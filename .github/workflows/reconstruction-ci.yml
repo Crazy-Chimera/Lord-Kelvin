@@ -74,6 +74,8 @@ jobs:
         run: python -m the_i.contract_validation_engine --json
       - name: Execute profile parameter validator
         run: python -m the_i.profile_parameter_validation_engine --json
+      - name: Execute profile depth-parameter scope validator
+        run: python -m the_i.profile_depth_parameter_scope_validator
       - name: Execute occurrence type validator
         run: python -m the_i.occurrence_type_system --json
       - name: Execute formula contract validator
