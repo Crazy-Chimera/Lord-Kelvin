@@ -17,6 +17,15 @@ class DepthBasisProfileScopeTests(unittest.TestCase):
   self.assertFalse(r["ok"])
   self.assertIn("ELEVEN_ASPECT_SET_MISMATCH",r["errors"])
   self.assertIn("LOCAL_BACKGROUND_RATIO_SET_MISMATCH",r["errors"])
+ def test_iota_formula_must_match_canonical_layer_registry(self):
+  d=json.loads(DEFAULT_PATH.read_text(encoding="utf-8"))
+  row=next(x for x in d["depth_map"] if x["layer"]=="ΙΩΤΑ")
+  row["expression"]="R=log₂(Σ_local/Σ_background)"
+  with tempfile.TemporaryDirectory() as td:
+   p=Path(td)/"audit.json";p.write_text(json.dumps(d),encoding="utf-8")
+   r=validate_reconciliation(p)
+  self.assertFalse(r["ok"])
+  self.assertIn("LAYER_REGISTRY_DEPTH_FORMULA_MISMATCH:ΙΩΤΑ",r["errors"])
  def test_discovered_candidates_cannot_expand_historical_v037_scope(self):
   d=json.loads(DEFAULT_PATH.read_text(encoding="utf-8"))
   d["historical_the_i_boundary"]["separate_diagnostic_bases"].append("ΙΩΤΑ")
