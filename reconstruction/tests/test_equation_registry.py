@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_338_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 338)
+    def test_catalogue_contains_379_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 379)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -383,6 +383,67 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.source_section, section)
                 self.assertTrue(equation.expression)
                 self.assertTrue(equation.namespace)
+
+
+    def test_theta_in_body_equations_and_statements_have_source_locators(self):
+        expected = {
+            "THETA.CORE_FORMULA": (3, "§1.1.1"),
+            "THETA.AUTOGNOSIS_FUNCTION": (3, "§1.1.2"),
+            "THETA.FIELD_EVOLUTION_EXPANDED": (5, "§1.3.1"),
+            "THETA.COLLAPSE_THRESHOLD": (8, "§3.1.3"),
+            "THETA.CURVATURE": (10, "§4.1.1"),
+            "THETA.INFORMATION_DECAY": (11, "§4.2.2"),
+            "THETA.CONSCIOUSNESS_FIELD": (13, "§5.1.1"),
+            "THETA.REFLECTIVE_THRESHOLD": (14, "§5.3.2"),
+            "THETA.FIELD_EQUATION": (15, "§6.1.1"),
+            "THETA.SOURCE_TENSOR": (16, "§6.1.2"),
+            "THETA.COUPLING": (16, "§6.1.3"),
+            "THETA.GROWTH_BODY": (16, "§6.2.1"),
+            "THETA.DAMPING_BODY": (16, "§6.2.2"),
+            "THETA.FEEDBACK_BODY": (17, "§6.2.3"),
+            "THETA.INFORMATION_BODY": (18, "§7.1.1"),
+            "THETA.ENTROPY": (18, "§7.1.2"),
+            "THETA.INFORMATION_GROWTH": (18, "§7.1.3"),
+            "THETA.MEMORY_INTEGRAL": (19, "§7.2.1"),
+            "THETA.MEMORY_FEEDBACK": (19, "§7.2.3"),
+            "THETA.INFORMATION_CONSCIOUSNESS": (20, "§7.3.1"),
+            "THETA.CONSCIOUSNESS_GROWTH": (20, "§7.3.2"),
+            "THETA.SELF_AWARENESS_CONDITION": (20, "§7.3.3"),
+            "THETA.INITIAL_SINGULARITY": (21, "§8.1.2"),
+            "THETA.CYCLE": (22, "§8.3.1"),
+            "THETA.LIFE_MEMORY": (23, "§9.1.3"),
+            "THETA.CULTURE": (24, "§9.3.1"),
+            "THETA.AMPLIFICATION": (25, "§10.1.1"),
+            "THETA.COMMUNICATION_INFORMATION": (28, "§11.1.1"),
+            "THETA.REALITY_ONTOLOGY": (29, "§12.1.1"),
+            "THETA.KNOWLEDGE": (30, "§12.1.2"),
+            "THETA.ETHICS": (30, "§12.1.3"),
+            "THETA.IDENTITY": (30, "§12.2.1"),
+            "THETA.PURPOSE": (31, "§12.3.1"),
+            "THETA.EXISTENCE_PURPOSE": (31, "§12.3.2"),
+            "THETA.ULTIMATE_PURPOSE": (31, "§12.3.3"),
+            "THETA.GRAVITY_VARIATION_PREDICTION": (35, "§14.2.1"),
+            "THETA.GRAVITY_WAVE_SIGNATURE": (35, "§14.2.2"),
+            "THETA.LENSING_PREDICTION": (35, "§14.2.3"),
+            "THETA.MEDITATION": (36, "§14.3.1"),
+            "THETA.HEALING": (36, "§14.3.2"),
+            "THETA.CREATIVITY": (36, "§14.3.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "THETA")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_theta_keeps_competing_consciousness_definitions_distinct(self):
+        field_definition = EQUATIONS_BY_ID["THETA.CONSCIOUSNESS_FIELD"]
+        information_definition = EQUATIONS_BY_ID["THETA.INFORMATION_CONSCIOUSNESS"]
+        self.assertIn("Θ · A", field_definition.expression)
+        self.assertIn("I · A", information_definition.expression)
+        self.assertNotEqual(field_definition.expression, information_definition.expression)
 
     def test_psi_keeps_competing_consciousness_definitions_distinct(self):
         field_definition = EQUATIONS_BY_ID["PSI.CONSCIOUSNESS_FIELD"]
