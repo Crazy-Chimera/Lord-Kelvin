@@ -325,3 +325,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 
 
 Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured validators; duplicate registry review remains 11 UNKNOWN / NO_MERGE.
+
+
+## v0.3.62 — Candidate formula-ID reference impact audit
+- Added `reconstruction/the_i/candidate_reference_impact_audit.py`, tests and report.
+- Scans repository text files for all 22 formula IDs in the 11 duplicate-registry candidate clusters; records file, line, snippet, file hash and reference category.
+- Separates source definitions, profile/runtime paths, tests, audit artifacts and documentation. Text references are not treated as executable dependency edges.
+- All removal impacts remain NOT_DECIDED; no formula IDs or rows are changed.
+- CI executes the reference-impact validator.
