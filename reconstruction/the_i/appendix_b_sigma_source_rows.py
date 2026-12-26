@@ -33,7 +33,7 @@ SIGMA_SOURCE_ROWS = (
     ("SIGMA", "GRAVITY_VARIATION_PREDICTION", "GRAVITY_PREDICTION", "ΔG/G ≈ 10⁻¹⁰ · Σ", 19, "§14.2.1", "SIGMA_SOURCE", "Source prediction; no calibration protocol or empirical validation established here."),
     ("SIGMA", "GRAVITY_WAVE_SIGNATURE", "GRAVITATIONAL_WAVE_PREDICTION", "h_μν(Σ) = h_μν⁰ · (1 + Σ/Σ₀)", 19, "§14.2.2", "SIGMA_SOURCE", "Source prediction; detector observable and parameter calibration unspecified."),
     ("SIGMA", "LENSING_PREDICTION", "LENSING_PREDICTION", "θ_lens(Σ) = θ_lens⁰ · (1 + Σ/Σ₀)", 19, "§14.2.3", "SIGMA_SOURCE", "Source prediction; no empirical validation implied."),
-    ("SIGMA", "MEDITATION", "CONSCIOUSNESS_EFFECT", "ΔΣ_med = η·C_Σ·Δt", 19, "§14.3.1", "SIGMA_SOURCE", "Source-stated meditation relation; C_Σ and measurement protocol are undefined."),
+    ("SIGMA", "MEDITATION", "CONSCIOUSNESS_EFFECT", "ΔΣ_med = η·C_Σ·Δt", 19, "§14.3.1", "SIGMA_SOURCE", "Source-stated meditation relation; C_Σ and the measurement protocol are not specified."),
     ("SIGMA", "HEALING", "HEALING_EFFECT", "ΔΣ_heal = γ·C_Σ·t_heal", 20, "§14.3.2", "SIGMA_SOURCE", "Source-stated healing relation; not clinical evidence."),
     ("SIGMA", "CREATIVITY", "CREATIVITY_EFFECT", "ΔΣ_creat = δ·C_Σ·t_creat", 20, "§14.3.3", "SIGMA_SOURCE", "Source-stated creativity relation; operational measures are unspecified."),
     ("SIGMA", "WHOLE_REALITY", "REALITY_SYNTHESIS", "Reality = Σ → Φ ⟷ Ω ⟷ Ω² ⟷ ΦΩ² ⟷ Γ ⟷ Π ⟷ Ψ ⟷ Θ ⟷ Ρ → Σ", 20, "§15.1.3", "SIGMA_SOURCE", "Source's synthesis cycle; relation between directed ground arrows and mutual co-definition arrows is not formalized."),
