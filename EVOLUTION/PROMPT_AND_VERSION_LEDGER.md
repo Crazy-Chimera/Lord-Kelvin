@@ -68,3 +68,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Confirmed the source/proposal boundary: formula slots 1–7 are marked SOURCE-RECORDED from prior prompt context; slots 8–17 are RETRIEVED; typed operators and domain restrictions remain PROPOSAL. The original standalone prompt and PDF binaries are not included in the archive.
 - Added `ARCHITECTURE/THE_I_ARCHIVE_REVIEW_AND_READINESS_2026-12-26.md`. It records unresolved operator semantics, geometric-mean and objective-domain issues, and the v0.3.8 dependencies on actual v0.3.7 interfaces.
 - No code or tests were run. v0.3.8 remains blocked as a compatible implementation until the original v0.3.7 source is recovered; a clean-room baseline would require separate versioning and explicit approval.
+
+
+### THE I v0.3.9 — multi-layer elegance audit design (2026-12-26)
+- Added `ARCHITECTURE/THE_I_v0.3.9_MULTI_LAYER_ELEGANCE_AUDIT.md` as a design proposal.
+- Preserved the eleven-layer canonical order and the recorded per-layer integral/geometric-mean expressions; no layer-specific equations or numeric values were invented.
+- Defined proposed audit statuses (`DEFINED`, `PARTIAL`, `UNDEFINED`, `NOT_MEASURABLE`), provenance/unit/scale/domain/zero/uncertainty fields, and an aggregation eligibility gate.
+- The aggregate is blocked for missing/undefined/non-finite/negative or unit-scale-incompatible components; zero is retained exactly and flagged because its intended semantic effect remains unresolved. No imputation, clamping, epsilon offset, absolute value, or silent normalization is allowed.
+- Added a planned validation matrix; no implementation or tests were run.
+- v0.3.9 remains a design proposal. Layer-specific operational definitions, cross-layer comparability, uncertainty propagation, and zero semantics remain unresolved.
+- v0.3.7 source recovery remains a prerequisite for a compatibility claim; v0.3.8 remains specification-only pending that source.
+- Verified documentation commit: `08af51b7c5bdef82b5700e151f3aa78e8cb0799a`; file blob SHA: `3da2471d84a59b9a20bc11ad0abe59549ff38496`.
