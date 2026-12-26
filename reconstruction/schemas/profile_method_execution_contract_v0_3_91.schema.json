@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent-omega.profile-method-execution-contract/0.3.91",
+  "title": "Agent Omega Profile-Aware Method Execution Contract v0.3.91",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_id",
+    "task_type",
+    "active_profile_id",
+    "method_id",
+    "fit_decision",
+    "fit_evidence_refs",
+    "input_data_refs",
+    "preconditions",
+    "constraints",
+    "authorization",
+    "implementation",
+    "execution",
+    "expected_output_schema_ref",
+    "invariant_checks",
+    "independent_validation",
+    "failure_and_rollback",
+    "fallback",
+    "original_R",
+    "recursion_depth_mode",
+    "recursion_depth_mode_basis"
+  ],
+  "properties": {
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "active_profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fit_decision": {
+      "enum": [
+        "NOT_ESTABLISHED",
+        "ANALYTICALLY_ELIGIBLE",
+        "INELIGIBLE",
+        "UNKNOWN"
+      ]
+    },
+    "fit_evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "input_data_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "authorization": {
+      "type": "object",
+      "required": [
+        "status",
+        "authorization_ref",
+        "authorized_by",
+        "scope"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_REQUESTED",
+            "AUTHORIZED",
+            "DENIED",
+            "UNKNOWN"
+          ]
+        },
+        "authorization_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authorized_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "implementation": {
+      "type": "object",
+      "required": [
+        "status",
+        "verification_ref"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_VERIFIED",
+            "VERIFIED",
+            "UNAVAILABLE",
+            "UNKNOWN"
+          ]
+        },
+        "verification_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "required": [
+        "attempt_status",
+        "outcome",
+        "evidence_ref"
+      ],
+      "properties": {
+        "attempt_status": {
+          "enum": [
+            "NOT_ATTEMPTED",
+            "ATTEMPTED",
+            "UNKNOWN"
+          ]
+        },
+        "outcome": {
+          "enum": [
+            "NOT_RUN",
+            "SUCCEEDED",
+            "FAILED",
+            "UNKNOWN"
+          ]
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "expected_output_schema_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "invariant_checks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "independent_validation": {
+      "type": "object",
+      "required": [
+        "status",
+        "evidence_ref"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_VALIDATED",
+            "PASSED",
+            "FAILED",
+            "UNKNOWN"
+          ]
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "failure_and_rollback": {
+      "type": "object",
+      "required": [
+        "status",
+        "evidence_ref"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_APPLICABLE",
+            "NOT_TRIGGERED",
+            "RECORDED",
+            "UNKNOWN"
+          ]
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "fallback": {
+      "type": "object",
+      "required": [
+        "status",
+        "authorization_ref"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_REQUESTED",
+            "ROUTED_WITH_AUTHORIZATION",
+            "DENIED",
+            "UNKNOWN"
+          ]
+        },
+        "authorization_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "original_R": {
+      "type": [
+        "number",
+        "string",
+        "null"
+      ]
+    },
+    "recursion_depth_mode": {
+      "enum": [
+        "CLASSICAL",
+        "ADVANCED",
+        "SUPER",
+        null
+      ]
+    },
+    "recursion_depth_mode_basis": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
