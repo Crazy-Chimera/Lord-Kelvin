@@ -53,3 +53,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Types, units, domains, codomains, dimensional status and mathematical consistency remain UNKNOWN/NOT_ASSESSED; no cross-profile compatibility is inferred.
 - Corrected regex escaping in the v0.3.41 dependency graph and matrix so lexical token extraction uses word-boundary patterns rather than escaped literal backslashes.
 - CI now runs both the dependency graph and matrix validators; latest commit's run must be checked before claiming validation success.
+
+
+## v0.3.43 — Dependency graph sparsity refinement
+- After regex correction exposed an overly dense candidate graph, the graph now scopes literal references to explicit scalar/derivative states within the same source layer and function-input edges to same-layer function definitions.
+- Derivative/integral candidate edges are layer-scoped; exact duplicate edge records are removed.
+- Regression coverage now enforces fewer than 5,000 candidate edges and prevents literal-reference edges from crossing layer namespaces. All remaining edges stay unresolved candidates.
