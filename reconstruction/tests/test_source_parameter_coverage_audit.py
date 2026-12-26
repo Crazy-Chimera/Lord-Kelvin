@@ -28,10 +28,8 @@ class SourceParameterCoverageTests(unittest.TestCase):
   def change(p,b,m):b["records"][0]["approved"]=True
   r=self._run(change)
   self.assertFalse(r["ok"])
-  self.assertIn("PARAMETER_BINDING_PROPOSAL_COVERAGE_MISMATCH",r["errors"]) if False else None
+  self.assertTrue(any(x.startswith("UNSUPPORTED_APPROVED_PARAMETER_FORMULA_BINDING:") for x in r["errors"]))
   self.assertEqual(r["approved_parameter_formula_bindings"],1)
-  # This validator reports the attempted approval; it does not endorse it.
-  self.assertTrue(r["parameter_bindings"][0]["approved"])
  def test_candidate_alias_must_resolve_to_exact_source_locator(self):
   def change(p,b,m):b["records"][0]["physical_pdf_page"]=999
   r=self._run(change)
