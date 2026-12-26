@@ -78,3 +78,10 @@ This backup is an append-only continuation and does not replace the earlier snap
 - Added clean-room implementation 0.3.7-reconstruction.1 to reconstruction/. It preserves separate EXTERNAL/THETA/RHO/SIGMA bases and external-R-only objective depth. It is not original source and has no original compatibility claim.
 - Local tests: 14/14 passed; compileall passed. These tests are synthetic and do not rerun the historical 51-test v0.3.7 suite.
 - Original source recovery remains the next gate before any v0.3.8 compatibility claim.
+
+
+## Supplemental depth-basis discovery — 2026-12-26
+- The layer-PDF review found five additional log-ratio depth formulas for Ω², ΦΩ², Γ, Π, and Ψ. Together with Θ, Ρ, and Σ, there are eight source-defined layer-specific log-ratio candidates.
+- The historical v0.3.7 chat explicitly reports only Θ, Ρ, Σ as parallel bases and external R as the objective input. The reconstruction intentionally remains faithful to that narrower reported contract; the five other bases are documented but not silently implemented.
+- Ω² also states R_total = R + R_memory; R_memory remains operationally undefined in the recovered v0.3.7 chat.
+- Added SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md and updated the recovery ZIP. Current SHA-256: 8d4cdf7ed8c842306c1d5cd2539c7a1b72827e9f09002f6aa394424108e639a8.
