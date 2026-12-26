@@ -265,3 +265,5 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Profile boundaries include Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate*, and the eleven-layer stack. Historical v0.3.8 and v0.3.9 proposals are not treated as implemented.
 - PRIME-Ω M-1…M-3 and formula slots 11–13 and 18 remain source gaps.
 - No tests, compileall, occurrence indexing, symbolic solver, or empirical validation performed.
+
+- Contract-matrix integrity follow-up: audit finding tags in the v0.3.30 proposal generator are keyed by exact equation ID where applicable; D-03/D-06 use constrained predicates; D-11 remains document-level until per-record review.
