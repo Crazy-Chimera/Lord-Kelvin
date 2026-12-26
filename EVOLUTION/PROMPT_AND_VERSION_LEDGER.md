@@ -836,3 +836,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #398 (`51925578833`) passed: 246 tests; formula registry input-overlap validator 0 errors / 11 UNKNOWN manual-review findings.
 - Confirmed source-module provenance for 22 formula IDs across 11 source-page occurrences; primary registry remains 490 rows. RHO module docstring/data conflict is structurally verified.
 - No source row was deleted, merged, re-keyed or corrected. The hypothetical 490→479 remains an unexecuted proposal only.
+
+
+### v0.3.60 — Non-destructive registry deduplication proposal (2026-12-26)
+- Added a decision matrix for 11 same-page source-module overlaps: 3 exact structural duplicate candidates, 5 semantic-alias candidates, 3 label/construct-conflict candidates.
+- Hypothetical counts: 490→487 if only 3 exact structural pairs are resolved; 490→479 if all 11 pairs are collapsed. Neither action is applied.
+- The proposal preserves all formula IDs and source rows, marks every decision UNRESOLVED_NO_CHANGE and requires human approval before any registry mutation.
+- CI updated to run the proposal validator.
