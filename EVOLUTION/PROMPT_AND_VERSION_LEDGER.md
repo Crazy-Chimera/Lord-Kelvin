@@ -1088,3 +1088,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Reconciled profile_manifest_proposal.json with canonical_profile_object_taxonomy_v0.3.74.json. Ten legacy IDs map one-to-one; object classes remain six conceptual/system objects, one eleven-aspect source catalogue and three lifecycle milestones.
 - Added structural validator/tests and CI invocation to prevent profile-kind/object-kind drift, alias drift, milestone promotion and layer membership/order changes.
 - No runtime deployment, profile conversion, mathematical validity or empirical claim inferred.
+
+
+### v0.3.79 — Layer-depth parameter ownership and THE I consumer scope (2026-12-26)
+- Corrected consumer-scope mismatch: source-layer registry owns all layer-local depth parameters, while THE I consumes only Θ/Ρ/Σ as independent diagnostics under the historical v0.3.7 chat boundary.
+- Expanded parameter registry from 19 to 25 records to include all nine primary-source local/background log-ratio definitions. Six additional candidates remain catalogue-only; not promoted into v0.3.7.
+- Preserved EXTERNAL R as sole objective depth input and PRIME-Ω R_target as a separate target namespace. No conversion or numeric value inferred.
+- Added structural validator, regression tests and CI invocation.
