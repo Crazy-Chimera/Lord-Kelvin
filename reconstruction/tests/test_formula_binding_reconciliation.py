@@ -2,9 +2,9 @@ import unittest,json
 from the_i.formula_binding_reconciliation import validate_binding_proposal,BASE
 class FormulaBindingProposalTests(unittest.TestCase):
  def test_all_parameter_records_are_covered(self):
-  r=validate_binding_proposal();self.assertEqual(r["parameter_count"],19);self.assertTrue(r["ok"])
+  r=validate_binding_proposal();self.assertEqual(r["parameter_count"],25);self.assertTrue(r["ok"])
  def test_candidate_aliases_are_not_approved(self):
-  r=validate_binding_proposal();self.assertEqual(r["candidate_alias_count"],8);self.assertEqual(r["unresolved_count"],11)
+  r=validate_binding_proposal();self.assertEqual(r["candidate_alias_count"],8);self.assertEqual(r["unresolved_count"],17)
  def test_validator_rejects_approved_alias(self):
   d=json.loads(BASE.read_text());d["records"][0]["approved"]=True
   self.assertFalse(validate_binding_proposal(d)["ok"])
