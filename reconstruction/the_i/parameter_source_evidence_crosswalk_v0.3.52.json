@@ -167,7 +167,6 @@
         "PSEM04-OMEGA-R-INPUT"
       ],
       "evidence_formula_ids": [
-        "AGENT_OMEGA.OMEGA_PROCESS_RATE",
         "OMEGA.RATE"
       ],
       "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
