@@ -4,15 +4,19 @@ import argparse,json
 from pathlib import Path
 from .equation_registry import EQUATIONS
 ROOT=Path(__file__).parent
-OVERLAP=ROOT/"formula_registry_input_overlap_audit_v0.3.59.json"\nDEDUP=ROOT/"formula_registry_deduplication_proposal_v0.3.60.json"
+OVERLAP=ROOT/"formula_registry_input_overlap_audit_v0.3.59.json"
+DEDUP=ROOT/"formula_registry_deduplication_proposal_v0.3.60.json"
 def build_duplicate_registry_review_matrix():
  data=json.loads(OVERLAP.read_text(encoding="utf-8"))
+ dedup=json.loads(DEDUP.read_text(encoding="utf-8"))
+ classes={r["cluster_id"]:r["classification"] for r in dedup["records"]}
  rows=[]
  for cluster in data["records"]:
   a,b=cluster["formula_origins"]
   fields=("formula_family","namespace","source_section")
   differences=[field for field in fields if a.get(field)!=b.get(field)]
   is_rho=cluster["source_document"].startswith("9. P")
+  classification=classes[cluster["cluster_id"]]
   rows.append({
    "cluster_id":cluster["cluster_id"],"source_document":cluster["source_document"],
    "physical_pdf_page":cluster["physical_pdf_page"],"literal_expression":cluster["literal_expression"],
@@ -32,7 +36,8 @@ def build_duplicate_registry_review_matrix():
    "ingestion_pattern":"TWO_MODULE_COLLECTIONS_ONE_PRIMARY_REGISTRY",
    "review_signal":("RHO_APPENDIX_B_DUPLICATE_INGESTION_CANDIDATE_WITH_DOCSTRING_CONFLICT" if is_rho
                     else "PHI_OMEGA2_IDENTICAL_METADATA_DUPLICATE_INGESTION_CANDIDATE"),
-   "recommended_review":"CONFIRM_CANONICAL_ROW_OR_ALIAS_POLICY; DO_NOT_DELETE_AUTOMATICALLY",
+   "deduplication_classification":classification,
+   "recommended_review":("REVIEW_CANONICAL_ID_OR_ALIAS_POLICY; NO_AUTOMATIC_DELETE" if classification=="EXACT_STRUCTURAL_DUPLICATE_CANDIDATE" else "REVIEW_FAMILY_NAMESPACE_OR_CONSTRUCT_DISTINCTION; RETAIN_BOTH_PENDING_DECISION"),
    "decision_state":"HUMAN_REVIEW_REQUIRED","review_status":"UNREVIEWED",
    "semantic_equivalence":"UNKNOWN","merge_decision":"NO_MERGE"})
  def counts(field):
@@ -44,6 +49,7 @@ def build_duplicate_registry_review_matrix():
   "candidate_cluster_count":len(rows),"candidate_registry_record_count":sum(len(r["formula_ids"]) for r in rows),
   "source_page_occurrence_count":sum(r["source_page_occurrence_count"] for r in rows),
   "review_signal_counts":counts("review_signal"),
+  "deduplication_classification_counts":counts("deduplication_classification"),
   "formula_family_match_count":sum(r["formula_family_match"] for r in rows),
   "namespace_match_count":sum(r["namespace_match"] for r in rows),
   "source_section_match_count":sum(r["source_section_match"] for r in rows),
@@ -51,6 +57,7 @@ def build_duplicate_registry_review_matrix():
   "policy":["A candidate pair is evidence of duplicate registry ingestion, not a decision to delete or merge.",
    "Different IDs, module origins, family labels, namespaces and source-section labels remain visible.",
    "The RHO source-module docstring conflict is recorded as a review signal, not as authorization to remove rows.",
+   "The v0.3.60 class (exact structural, semantic alias, or label/construct conflict) is retained as a proposal, not an approval.",
    "The primary 490-row registry is preserved unchanged; human review is required for every cluster.",
    "Semantic equivalence, canonical identity and intended catalogue cardinality remain UNKNOWN."]}
 def validate_duplicate_registry_review_matrix(data=None):
@@ -86,14 +93,16 @@ def validate_duplicate_registry_review_matrix(data=None):
                     ("namespace_match_count",count("namespace_match")),
                     ("source_section_match_count",count("source_section_match"))):
   if x.get(key)!=actual:errors.append({"code":"SUMMARY_COUNT_MISMATCH","field":key})
- if x.get("review_signal_counts")!=counts("review_signal"):errors.append({"code":"REVIEW_SIGNAL_COUNTS_MISMATCH"})\n if x.get("deduplication_classification_counts")!=counts("deduplication_classification"):errors.append({"code":"DEDUPLICATION_CLASSIFICATION_COUNTS_MISMATCH"})
+ if x.get("review_signal_counts")!=counts("review_signal"):errors.append({"code":"REVIEW_SIGNAL_COUNTS_MISMATCH"})
+ if x.get("deduplication_classification_counts")!=counts("deduplication_classification"):errors.append({"code":"DEDUPLICATION_CLASSIFICATION_COUNTS_MISMATCH"})
  if x.get("status")!="REVIEW_READINESS_ONLY":errors.append({"code":"FALSE_DECISION_STATE"})
  return {"validator":"agent-omega.duplicate-registry-review-matrix-validation/0.3.61","ok":not errors,
   "error_count":len(errors),"unknown_count":len(unknown),"candidate_cluster_count":len(rows),
   "candidate_registry_record_count":sum(len(r.get("formula_ids",[])) for r in rows),
   "primary_registry_count":len(EQUATIONS),"formula_family_match_count":count("formula_family_match"),
   "namespace_match_count":count("namespace_match"),"source_section_match_count":count("source_section_match"),
-  "review_signal_counts":counts("review_signal"),"deduplication_classification_counts":counts("deduplication_classification"),"diagnostics":errors+unknown,
+  "review_signal_counts":counts("review_signal"),"deduplication_classification_counts":counts("deduplication_classification"),
+  "diagnostics":errors+unknown,
   "limitations":["The validator checks source registry metadata and candidate provenance; it does not adjudicate author intent.",
    "A docstring contradiction is evidence of inconsistent implementation/documentation, not proof of the correct remedy.",
    "No source equation, formula ID, profile binding or registry row is changed."]}
