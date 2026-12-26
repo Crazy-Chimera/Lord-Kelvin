@@ -34,42 +34,38 @@ _FAMILY_TYPES = {
     "BOUNDARY_CONDITION": "BOUNDARY_CONDITION",
 }
 
-# Audit IDs attach only where the v0.3.29 audit explicitly covers the record family.
-_AUDIT_BY_FAMILY = {
-    ("OMEGA", "PROCESS_RATE"): ("D-01",),
-    ("OMEGA", "DEPTH_FUNCTION"): ("D-01",),
-    ("OMEGA", "DEPTH_DYNAMICS"): ("D-01",),
-    ("OMEGA2", "FIELD_DEFINITION"): ("D-02",),
-    ("OMEGA2", "FIELD_DYNAMICS"): ("D-02",),
-    ("OMEGA2", "DEPTH_RATIO"): ("D-03",),
-    ("PHI_OMEGA2", "DEPTH_RATIO"): ("D-03",),
-    ("GAMMA", "DEPTH_RATIO"): ("D-03",),
-    ("PI", "DEPTH_RATIO"): ("D-03",),
-    ("PSI", "DEPTH_RATIO"): ("D-03",),
-    ("THETA", "DEPTH_RATIO"): ("D-03",),
-    ("RHO", "DEPTH_RATIO"): ("D-03",),
-    ("SIGMA", "DEPTH_RATIO"): ("D-03",),
-    ("IOTA", "DEPTH_RATIO"): ("D-03",),
-    ("PHI_OMEGA2", "COMPOSITE_FUNCTION"): ("D-04",),
-    ("GAMMA", "COMPOSITE_FUNCTION"): ("D-05",),
-    ("PI", "COMPOSITE_FUNCTION"): ("D-05",),
-    ("PSI", "COMPOSITE_FUNCTION"): ("D-05",),
-    ("THETA", "COMPOSITE_FUNCTION"): ("D-05",),
-    ("PHI_OMEGA2", "FIELD_GROWTH"): ("D-06",),
-    ("GAMMA", "FIELD_GROWTH"): ("D-06",),
-    ("PI", "FIELD_GROWTH"): ("D-06",),
-    ("PSI", "FIELD_GROWTH"): ("D-06",),
-    ("THETA", "FIELD_GROWTH"): ("D-06",),
-    ("RHO", "FIELD_GROWTH"): ("D-06",),
-    ("SIGMA", "FIELD_GROWTH"): ("D-06",),
-    ("SIGMA", "FIELD_DEFINITION"): ("D-07",),
-    ("SIGMA", "FIELD_DYNAMICS"): ("D-07",),
-    ("IOTA", "FIELD_DEFINITION"): ("D-08",),
-    ("IOTA", "FIELD_DYNAMICS"): ("D-09",),
-    ("IOTA", "ENTROPY_FUNCTION"): ("D-10",),
-    ("RHO", "FIELD_DYNAMICS"): ("D-12",),
-    ("RHO", "RELATIONAL_CONSTRAINT"): ("D-12",),
+# Audit IDs are attached by exact equation ID, never by broad family alone.
+_AUDIT_BY_ID = {
+    "OMEGA.RATE": ("D-01",),
+    "OMEGA.R_OF_OMEGA": ("D-01",),
+    "OMEGA.R_GROWTH": ("D-01",),
+    "OMEGA2.MEMORY_INTEGRAL": ("D-02",),
+    "OMEGA2.MEMORY_ODE": ("D-02",),
+    "PHI_OMEGA2.FUNCTION": ("D-04",),
+    "GAMMA.FUNCTION": ("D-05",),
+    "PI.FUNCTION": ("D-05",),
+    "PSI.FUNCTION": ("D-05",),
+    "THETA.FUNCTION": ("D-05",),
+    "SIGMA.DEF": ("D-07",),
+    "SIGMA.EVOLUTION": ("D-07",),
+    "IOTA.DEF": ("D-08",),
+    "IOTA.EVOLUTION": ("D-09",),
+    "IOTA.ENTROPY": ("D-10",),
+    "RHO.CO_DEFINITION": ("D-12",),
+    "RHO.CONSISTENCY": ("D-12",),
+    "RHO.EVOLUTION": ("D-12",),
 }
+_DEPTH_LAYERS = {"OMEGA2", "PHI_OMEGA2", "GAMMA", "PI", "PSI", "THETA", "RHO", "SIGMA", "IOTA"}
+_GROWTH_LAYERS = {"PHI_OMEGA2", "GAMMA", "PI", "PSI", "THETA", "RHO", "SIGMA"}
+_DOCUMENT_LEVEL_FINDINGS = {"D-11": "Field/operator/tensor contract gate; assigned per record only after manual classification."}
+
+def _audit_findings(eq) -> Tuple[str, ...]:
+    findings = list(_AUDIT_BY_ID.get(eq.equation_id, ()))
+    if eq.family == "DEPTH_RATIO" and eq.layer_id in _DEPTH_LAYERS:
+        findings.append("D-03")
+    if eq.family == "FIELD_GROWTH" and eq.layer_id in _GROWTH_LAYERS and eq.equation_id.endswith(".GROWTH"):
+        findings.append("D-06")
+    return tuple(sorted(set(findings)))
 
 _BLOCKED_IDS = {
     "SIGMA.DEF", "SIGMA.EVOLUTION", "IOTA.DEF",
@@ -87,7 +83,7 @@ def build_contract_matrix() -> Tuple[Dict[str, object], ...]:
     """Return one contract row for every registry record, preserving source literals."""
     rows = []
     for eq in EQUATIONS:
-        audit_ids = _AUDIT_BY_FAMILY.get((eq.layer_id, eq.family), ())
+        audit_ids = _audit_findings(eq)
         rows.append({
             "equation_id": eq.equation_id,
             "layer_id": eq.layer_id,
