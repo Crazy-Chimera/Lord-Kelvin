@@ -448,3 +448,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Documentation/proposal only. No registry rows, source formulas, runtime APIs, objective behavior or deployed agent behavior changed. Occurrence index, tests, compileall, symbolic solving and empirical validation were not run.
 
 - Follow-up integrity correction: v0.3.30 matrix audit tags now use exact equation IDs for D-01/D-02/D-04/D-05/D-07…D-10/D-12; D-03 and D-06 use constrained layer/family plus exact suffix checks. D-11 remains a document-level gate and is not guessed onto records.
+
+
+### v0.3.32 — PROFILE MANIFEST & INTERFACE SCHEMA (2026-12-26)
+- Added proposal-only machine-readable profile manifest and Draft 2020-12 interface schema.
+- Profile boundaries distinguish Φ Theory, Agent Ω, THE I, PRIME-Ω 2.0, Architect Ω, Substrate*, the eleven-layer stack and THE I v0.3.7/.3.8/.3.9 lifecycle milestones.
+- Added typed evidence envelope proposal, Agent Ω event lifecycle with approval gate, THE I candidate-path evidence contract, PRIME phase artifacts and symbolic Architect Ω / Substrate* boundaries.
+- Source statements, historical chat reports, interpretations and interface proposals remain distinct.
+- No source equations, equation registry, symbol bindings or runtime APIs changed.
+- No JSON/schema validation, tests, compileall, solver or empirical validation run.
+- See `ARCHITECTURE/AGENT_OMEGA_v0.3.32_PROFILE_MANIFEST_INTERFACE_SCHEMA.md` and `SOURCE_RECOVERY/PROFILE_MANIFEST_INTERFACE_AUDIT_2026-12-26.md`.
