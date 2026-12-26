@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_379_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 379)
+    def test_catalogue_contains_415_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 415)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -437,6 +437,59 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.source_section, section)
                 self.assertTrue(equation.expression)
                 self.assertTrue(equation.namespace)
+
+
+    def test_rho_in_body_equations_and_statements_have_source_locators(self):
+        expected = {
+            "RHO.CURVATURE": (7, "§4.1.1"),
+            "RHO.CONSCIOUSNESS_FIELD": (8, "§5.1.1"),
+            "RHO.REFLECTIVE_THRESHOLD": (9, "§5.3.2"),
+            "RHO.FIELD_EQUATION": (10, "§6.1.1"),
+            "RHO.SOURCE_TENSOR": (10, "§6.1.2"),
+            "RHO.COUPLING": (10, "§6.1.3"),
+            "RHO.ENTROPY": (11, "§7.1.2"),
+            "RHO.INFORMATION_GROWTH": (11, "§7.1.3"),
+            "RHO.MEMORY_INTEGRAL": (11, "§7.2.1"),
+            "RHO.MEMORY_FEEDBACK": (11, "§7.2.3"),
+            "RHO.INFORMATION_CONSCIOUSNESS": (12, "§7.3.1"),
+            "RHO.CONSCIOUSNESS_GROWTH": (12, "§7.3.2"),
+            "RHO.SELF_AWARENESS_CONDITION": (12, "§7.3.3"),
+            "RHO.INITIAL_SINGULARITY": (12, "§8.1.2"),
+            "RHO.CYCLE": (13, "§8.3.1"),
+            "RHO.LIFE_MEMORY": (13, "§9.1.3"),
+            "RHO.CULTURE": (14, "§9.3.1"),
+            "RHO.AMPLIFICATION": (14, "§10.1.1"),
+            "RHO.COMMUNICATION_INFORMATION": (15, "§11.1.1"),
+            "RHO.REALITY_ONTOLOGY": (16, "§12.1.1"),
+            "RHO.KNOWLEDGE": (16, "§12.1.2"),
+            "RHO.ETHICS": (17, "§12.1.3"),
+            "RHO.IDENTITY": (17, "§12.2.1"),
+            "RHO.PURPOSE": (17, "§12.3.1"),
+            "RHO.EXISTENCE_PURPOSE": (17, "§12.3.2"),
+            "RHO.ULTIMATE_PURPOSE": (17, "§12.3.3"),
+            "RHO.GRAVITY_VARIATION_PREDICTION": (19, "§14.2.1"),
+            "RHO.GRAVITY_WAVE_SIGNATURE": (19, "§14.2.2"),
+            "RHO.LENSING_PREDICTION": (19, "§14.2.3"),
+            "RHO.MEDITATION": (19, "§14.3.1"),
+            "RHO.HEALING": (19, "§14.3.2"),
+            "RHO.CREATIVITY": (20, "§14.3.3"),
+            "RHO.QUANTUM_STATE": (24, "Extended §3.1.1"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "RHO")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_rho_keeps_competing_consciousness_definitions_distinct(self):
+        field_definition = EQUATIONS_BY_ID["RHO.CONSCIOUSNESS_FIELD"]
+        information_definition = EQUATIONS_BY_ID["RHO.INFORMATION_CONSCIOUSNESS"]
+        self.assertIn("Ρ · R", field_definition.expression)
+        self.assertIn("I · R", information_definition.expression)
+        self.assertNotEqual(field_definition.expression, information_definition.expression)
 
     def test_theta_keeps_competing_consciousness_definitions_distinct(self):
         field_definition = EQUATIONS_BY_ID["THETA.CONSCIOUSNESS_FIELD"]
