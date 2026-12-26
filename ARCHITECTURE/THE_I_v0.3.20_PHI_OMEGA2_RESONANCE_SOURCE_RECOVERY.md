@@ -10,9 +10,9 @@ The supplied PDF contains 56 physical pages. The review covered the opening defi
 
 ## Registry increment
 
-The unified catalogue advances from 211 to 239 records by adding 28 source records for layer `PHI_OMEGA2` in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`.
+The unified catalogue advances from 211 to 238 records by adding 27 source records for layer `PHI_OMEGA2` in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`.
 
-The 28 records include:
+The 27 records include:
 - quantum collapse threshold and resonance-depth ratio;
 - curvature, black-hole information, unified field equation, source tensor, and consciousness coupling;
 - entropy and information dynamics;
@@ -29,7 +29,7 @@ The existing base and extended Appendix B records already cover the core field d
 
 - `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 28 main-text and protocol records.
 - `reconstruction/the_i/equation_registry.py` — imports and merges the ΦΩ² source module.
-- `reconstruction/tests/test_equation_registry.py` — expected total 239 and page/section assertions for all 28 records.
+- `reconstruction/tests/test_equation_registry.py` — expected total 238 and page/section assertions for all 27 records.
 - `ARCHITECTURE/THE_I_v0.3.20_PHI_OMEGA2_RESONANCE_SOURCE_RECOVERY.md` — this document.
 - `SOURCE_RECOVERY/PHI_OMEGA2_RESONANCE_VALIDATION_2026-12-26.md` — coverage, caveats, and validation status.
 
@@ -81,4 +81,4 @@ This increment is a source-evidence catalogue only. It does not change THE I obj
 
 ## Test status
 
-The test source now asserts 239 catalogue records and validates all 28 ΦΩ² source IDs against their page/section locators. The Python test suite, compileall, full repository suite, and GitHub Actions CI have not been executed for this increment. No passing test result is claimed.
+The test source now asserts 239 catalogue records and validates all 27 ΦΩ² source IDs against their page/section locators. The Python test suite, compileall, full repository suite, and GitHub Actions CI have not been executed for this increment. No passing test result is claimed.
