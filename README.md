@@ -79,3 +79,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Formula binding, source authority/locator quality, value class, glyph occurrence, declared dependencies, contract completeness and conversion status remain separately reported.
 - Preliminary finding: exact formula-ID matches are absent; several parameter records point to other source corpora or historical/chat artifacts, and this is recorded as unresolved binding rather than fuzzy-matched.
 - No glyph-based equivalence, unit compatibility, derivation or cross-profile conversion is inferred. CI now runs the new validator.
+
+
+## v0.3.46 — Formula binding reconciliation proposal
+- Added `reconstruction/the_i/formula_binding_reconciliation_proposal.json`, validator, tests and report.
+- Covers all 19 parameter records with 8 source-locator-supported candidate aliases and 11 explicitly unresolved records. No alias is approved; original parameter formula IDs remain unchanged.
+- Candidate aliases are exact source-document/page matches only. External corpora, historical chat contracts, PRIME targets and Substrate* source formulas not in the 490-row registry remain separate.
+- CI executes the proposal validator; this is structural review support, not semantic or mathematical validation.
