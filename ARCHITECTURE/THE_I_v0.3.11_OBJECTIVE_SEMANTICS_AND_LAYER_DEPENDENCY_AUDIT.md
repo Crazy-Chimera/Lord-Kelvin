@@ -143,9 +143,7 @@ The source defines:
 \Omega^2(x,t)=\int_0^t \Phi(x,\tau)\Omega(x,\tau)\,d\tau.
 \]
 
-Later it describes a decay term \(\lambda\Omega^2\) and a very small \(\lambda\), but the inspected passage does not provide a complete evolution equation combining writing and decay. It separately states \(d\Omega^2/dt>0\iff dS/dt>0\).
-
-Do not invent an ODE such as \(\dot{\Omega}^2=\Phi\Omega-\lambda\Omega^2\) and label it source. It may be considered only as a separately marked proposal if explicitly approved.
+The source does provide the writing/decay equation `dΩ²/dt = Φ·Ω − λ·Ω²` in Chapter 12.3 and Appendix B. This corrects the earlier incomplete reading. A consistency question remains: differentiating the plain accumulation definition gives `dΩ²/dt = Φ·Ω`, whereas the later ODE includes the decay term. The source does not explicitly state whether the integral is a no-decay special case, whether a decay kernel/initial condition is implicit, or whether the definitions apply in different regimes. Preserve both; do not silently add a kernel or remove the decay term. The source also separately states `dΩ²/dt > 0 iff dS/dt > 0`.
 
 ### 5.2 Σ calculus mismatch
 
