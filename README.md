@@ -165,8 +165,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ## v0.3.52 — Manifest-alias-aware parameter/source evidence reconciliation
 - Rebuilds the parameter crosswalk against 19 parameter records, 27 evidence rows and the canonical 14-PDF manifest.
 - Uses only explicit source filename aliases in the manifest; the Ρ-depth source alias is resolved without fuzzy matching. Its formula ID still differs from the evidence ID and remains unresolved.
-- Records the additional Agent Ω PDF occurrence of the Ω process-rate formula. The C_self and Omega_process bindings remain distinct and unresolved where formula-role binding is ambiguous.
-- Current statuses: 8 formula-ID mismatches, 1 mixed formula binding, 6 source-located/formula-unbound records, 3 without exact source evidence, and 1 exact formula binding.
+- Records the additional Agent Ω PDF occurrence of the Ω process-rate formula. C_self is directly bound to its self-state integral; the Agent Ω process-rate occurrence is corroborating evidence for Omega_process only, whose registry formula-ID mismatch remains unresolved.
+- Current statuses: 8 formula-ID mismatches, 2 exact formula bindings, 6 source-located/formula-unbound records, and 3 without exact source evidence.
 - Added validator, tests and report; CI executes the alias-aware crosswalk.
 
 
