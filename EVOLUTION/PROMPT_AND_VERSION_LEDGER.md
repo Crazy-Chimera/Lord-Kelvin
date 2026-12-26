@@ -817,3 +817,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #372 (`51925173647`) passed: 235 tests; source occurrence validator 0 errors, 11 UNKNOWN manual-review findings, 11 clusters, 22 registry IDs and 11 extracted source-page occurrences.
 - PDF hash and page metadata agree with the source manifest; CI does not contain PDF bytes and does not independently re-extract page text.
 - All 11 duplicate-registry candidates remain unresolved; no equation, formula ID or registry row was modified.
+
+
+### v0.3.59 — verified pairwise provenance execution
+- CI #371 (`51925168860`) passed: 235 tests, compileall and all configured validators.
+- Pairwise matrix: 26 pairs, 0 errors, 26 semantic UNKNOWN. Patterns: 1 cross-corpus, 7 cross-layer, 7 same-document/different-page, 10 same-page/different-section, 1 same-source-context.
+- Differing metadata dimensions across pairs: corpus 1, layer 8, family 12, namespace 15, source document 8, physical page list 14, source section 21. No semantic difference is inferred.
