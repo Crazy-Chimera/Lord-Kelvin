@@ -50,6 +50,8 @@ jobs:
         run: python -m the_i.rho_appendix_locator_crosswalk --summary
       - name: Execute candidate formula-ID reference impact audit
         run: python -m the_i.candidate_reference_impact_audit --summary
+      - name: Execute duplicate candidate pair reference matrix
+        run: python -m the_i.duplicate_candidate_pair_reference_matrix --summary
       - name: Execute 490-row formula registry batch audit
         run: python -m the_i.formula_registry_batch_audit --self-check
       - name: Run standard-library test suite
