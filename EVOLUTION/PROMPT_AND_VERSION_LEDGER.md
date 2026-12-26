@@ -526,3 +526,6 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `reconstruction/tests/test_source_occurrence_locator_catalog.py` and expanded CI to execute `python -m the_i.profile_parameter_validation_engine --json` in addition to the existing contract validator.
 - Source extraction does not establish dimensional validity, empirical truth, canonical edition status or visual correctness of every flattened formula. No source equations, THE I objective, or historical 490-equation catalogue were changed or recounted.
 - The new v0.3.38 CI run is pending at this ledger revision; do not infer success from the commits.
+
+- Successful final v0.3.38 CI: run #37, ID `51918095833`, tested commit `ff3cdaab9cee51ce6fc0cd62cdb31db58aaed754`; CPython 3.11.18, compileall passed, 87 tests passed, both validators executed. Contract validator: 0 errors, 10 declared open-gap warnings, 1 schema-not-executed info. Parameter validator: 0 errors, 0 warnings, 91 UNKNOWN diagnostics (deliberate unresolved parameter contracts). Full result: `reconstruction/reports/EXECUTABLE_VALIDATION_RESULT_v0.3.38_2026-12-26.md`.
+- Intermediate CI failures #33/#34 were investigated and corrected: catalog test wording mismatch and incomplete PRIME-Ω E-target record. The final #37 run validates the corrected snapshot.
