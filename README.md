@@ -45,3 +45,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Edge classes distinguish literal symbol references, candidate function inputs, candidate derivative/integral relationships, source-note tensions and unspecified cross-formula relationships. All edges remain unresolved candidates.
 - Added `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md`. No semantic equivalence, causality, derivation, profile conversion, or mathematical/empirical validity is inferred.
 - CI now executes the graph validator. Latest run must be checked before reporting validation success.
+
+
+## v0.3.42 — Cross-layer formula consistency matrix
+- Added `reconstruction/the_i/consistency_matrix.py` and tests, projecting all 490 source formula records into source-located audit rows with syntactic profiles and unresolved candidate-edge summaries.
+- Added `reconstruction/reports/CROSS_LAYER_CONSISTENCY_MATRIX_v0.3.42.md`.
+- Types, units, domains, codomains, dimensional status and mathematical consistency remain UNKNOWN/NOT_ASSESSED; no cross-profile compatibility is inferred.
+- Corrected regex escaping in the v0.3.41 dependency graph and matrix so lexical token extraction uses word-boundary patterns rather than escaped literal backslashes.
+- CI now runs both the dependency graph and matrix validators; latest commit's run must be checked before claiming validation success.
