@@ -459,3 +459,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_cross_corpus_formula_concordance.py` — exact-match, no-match, state-assertion and anti-identity tests.
 - `reconstruction/reports/CROSS_CORPUS_FORMULA_CONCORDANCE_v0.3.51.md` — cross-corpus result and PSEM-02 ambiguity.
 - `.github/workflows/reconstruction-ci.yml` — executes the concordance validator.
+
+
+## v0.3.52 — Source filename alias and crosswalk hardening
+- `source_document_manifest_v0.3.50.json` — explicit RHO source filename alias, canonical filename retained.
+- `parameter_source_evidence_crosswalk_v0.3.51.json` — RHO evidence row now linked through alias; formula ID remains mismatched.
+- `parameter_source_evidence_crosswalk.py` — validates actual evidence references, formula ID sets, alias resolution and page ranges.
+- `test_source_document_manifest.py` and `test_parameter_source_evidence_crosswalk.py` — alias collision and RHO crosswalk regression tests.
