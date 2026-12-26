@@ -426,3 +426,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Key conditional findings: Ω rate expression gives T^-2 if Φ and R are dimensionless; Ω² integral and damped ODE can agree dimensionally if λ has T^-1; Σ integral/ODE pair conflicts under ordinary calculus; ΙΩΤΑ tenfold integral lacks domains/measures/normalization; unity evolution lacks a rate scale if t is physical time.
 - Documentation-only. No symbolic engine, numerical solver, Python tests, compileall, full suite or empirical tests were run.
 - Next proposed gate: THE I v0.3.30 — EQUATION CONTRACT MATRIX & SYMBOLIC VALIDATION PLAN.
+
+
+### THE I v0.3.30 — Equation Contract Matrix & Profile Catalog (2026-12-26)
+- Added `reconstruction/the_i/equation_contract_matrix_proposal.py`, a proposal-only projection over the literal `EQUATIONS` registry. It carries one contract row per source record and preserves equation ID, layer, family, literal expression, PDF locator, namespace, transcription/interpretation status and notes.
+- Missing symbol bindings, mathematical domains/codomains, dimensions, regularity, parameter contracts, measures, initial/boundary data and dependencies remain explicit `UNKNOWN_NOT_STATED_IN_REGISTRY`; no units or semantics are inferred.
+- Added `ARCHITECTURE/THE_I_v0.3.30_EQUATION_CONTRACT_MATRIX.md` and `SOURCE_RECOVERY/EQUATION_CONTRACT_MATRIX_2026-12-26.md`, integrating conditional audit findings D-01…D-12 and a staged symbolic-validation plan.
+- Added `ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md` after reviewing the supplied Agent Ω, Architect Ω and Phi.pdf opening sections plus the available Project chat snapshots. It preserves the distinction between Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate*, and the eleven-layer stack.
+- The current registry test asserts 490 records and eleven layers; its test method label was stale (“422”) and has been corrected to “490”. The generator derives the actual row count dynamically from the registry; no generated matrix snapshot or independent execution count is claimed in this commit.
+- No source equations, registry rows, runtime APIs or objective behavior changed. No symbolic parsing, numerical solving, unit assignment, empirical validation, Python tests, compileall or CI run was performed.
+- Original THE_I_v0.3.7 bundle and PRIME-Ω Phase M equations remain unrecovered; historical v0.3.7 test claims remain historical only.
