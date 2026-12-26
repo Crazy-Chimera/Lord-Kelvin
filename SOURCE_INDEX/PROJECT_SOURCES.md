@@ -267,3 +267,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - No tests, compileall, occurrence indexing, symbolic solver, or empirical validation performed.
 
 - Contract-matrix integrity follow-up: audit finding tags in the v0.3.30 proposal generator are keyed by exact equation ID where applicable; D-03/D-06 use constrained predicates; D-11 remains document-level until per-record review.
+
+
+## v0.3.32 — Profile manifest and interface schema
+- `reconstruction/the_i/profile_manifest_proposal.json` — proposal-only manifest for the distinct theory, agent, evaluator, meta-method, limit and target-state profiles plus THE I milestone records.
+- `reconstruction/the_i/interface_schema_proposal.json` — Draft 2020-12 structural schema for evidence envelopes, profile records, Agent Ω events and THE I candidate-path input.
+- `ARCHITECTURE/AGENT_OMEGA_v0.3.32_PROFILE_MANIFEST_INTERFACE_SCHEMA.md` — profile taxonomy and interface boundaries.
+- `SOURCE_RECOVERY/PROFILE_MANIFEST_INTERFACE_AUDIT_2026-12-26.md` — source/interpretation/proposal audit and unresolved gaps.
