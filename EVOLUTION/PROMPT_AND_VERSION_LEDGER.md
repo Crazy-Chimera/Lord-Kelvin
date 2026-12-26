@@ -44,3 +44,10 @@ Added:
 
 ## Next engineering action
 Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3.8. Do not fabricate missing code. Continue PRIME-Ω formalization only from exact source equations; phase M and PRIME-Ω-11, 12, 13, and 18 remain unresolved in available source extracts.
+
+
+### PRIME-Ω Phase M — source-gap audit (2026-12-26)
+- Added `ARCHITECTURE/PRIME_OMEGA_PHASE_M_SOURCE_GAP.md`.
+- Original equations M-1, M-2, M-3 and PRIME-Ω-11/12/13/18 were not recovered by targeted retrieval of the currently attached Project materials.
+- This is an unresolved documentation/source gap, not proof that the formulas do not exist.
+- No equations have been reconstructed from the Φ, Ω, Ρ, or other layer documents. Phase M remains blocked pending the original source text or a traceable file/page reference.
