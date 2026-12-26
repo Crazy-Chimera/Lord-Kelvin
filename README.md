@@ -297,3 +297,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Classified 11 same-page pairs as 3 exact structural duplicate candidates, 5 semantic-alias candidates and 3 label/construct conflicts.
 - Hypothetical primary count would be 487 if only the 3 exact structural candidates were resolved, or 479 if all 11 pairs were collapsed. Neither change is applied; the actual registry remains 490.
 - CI validates the proposal and rejects any premature merge or re-key.
+
+
+## v0.3.61 — Duplicate registry review readiness
+- Added `reconstruction/the_i/duplicate_registry_review_matrix.py`, tests and report.
+- Preserves pairwise metadata for 11 same-page candidates and carries forward v0.3.60 classes: 3 exact structural, 5 semantic-alias and 3 label/construct conflicts.
+- Records the RHO module docstring/data contradiction for ten Appendix B entries. All pairs remain HUMAN_REVIEW_REQUIRED / UNKNOWN / NO_MERGE; primary registry remains 490.
+- CI executes the review-readiness validator.
