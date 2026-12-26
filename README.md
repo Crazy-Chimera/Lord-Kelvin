@@ -616,3 +616,8 @@ The v0.3.86 audit inventories literal operator occurrences across all canonical 
 - Candidate classes are limited to same-formula evidence, same-namespace symbol overlap, and same-layer symbol overlap. Cross-scope glyph-only links are excluded.
 - Applicability, satisfiability, domain satisfaction, and mathematical binding remain UNKNOWN / NOT_ASSESSED; no constraint is promoted to a valid mathematical condition.
 - Scope is the 490-row canonical equation registry, not a claim of exhaustive mathematical extraction from all PDFs or chat history.
+
+
+### v0.3.87 verification record
+- Exact-main CI run #826 (`51951557456`) passed on `4253de4dd4e3edf403588c1d7ce1afc8479073a0`: compileall and 412 standard-library tests succeeded; all configured validators passed.
+- Constraint/domain projection: 490 source rows, 29 constraint rows, 317 operator-obligation rows, 362 candidate edges, 0 resolved applicability or mathematical bindings. See the v0.3.87 report for scope and limitations.
