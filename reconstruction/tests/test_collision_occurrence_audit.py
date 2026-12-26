@@ -1,5 +1,6 @@
 import unittest
 from the_i.collision_occurrence_audit import build_collision_occurrence_audit,validate_collision_occurrence_audit
+from the_i.formula_fingerprint_index import normalize_expression
 class CollisionOccurrenceAuditTests(unittest.TestCase):
  def test_all_24_collision_groups_have_location_topology(self):
   x=build_collision_occurrence_audit();r=validate_collision_occurrence_audit(x)
@@ -10,7 +11,7 @@ class CollisionOccurrenceAuditTests(unittest.TestCase):
   x=build_collision_occurrence_audit()
   for g in x["groups"]:
    self.assertEqual(len({g["normalized_expression"]}),1)
-   self.assertTrue(all(g["normalized_expression"]=="".join(m["literal_expression"].split()) for m in g["members"]))
+   self.assertTrue(all(g["normalized_expression"]==normalize_expression(m["literal_expression"]) for m in g["members"]))
  def test_cross_corpus_group_remains_separate(self):
   x=build_collision_occurrence_audit()
   g=next(r for r in x["groups"] if r["occurrence_pattern"]=="CROSS_CORPUS")
