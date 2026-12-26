@@ -193,6 +193,7 @@
       "type": "TARGET_VS_SOURCE_VALUE",
       "severity": "HIGH",
       "parameter_keys": [
+        "phi_theory:PHI_FIELD:phi_field",
         "prime_omega:PRIME_OMEGA_TARGETS:phi_target",
         "prime_omega:PRIME_OMEGA_TARGETS:omega_target",
         "prime_omega:PRIME_OMEGA_TARGETS:R_target",
