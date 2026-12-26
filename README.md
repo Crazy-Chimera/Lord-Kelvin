@@ -31,3 +31,10 @@ Every claim should be labelled source-derived, interpretation, proposal, impleme
 - Clean-room implementation: [reconstruction/README.md](reconstruction/README.md)
 
 The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under reconstruction/ is explicitly a clean-room reconstruction and does not claim original compatibility.
+
+
+## Current reconstruction audit pipeline (2026-12-26)
+- **v0.3.39:** occurrence-level mathematical type audit; 1,354 source-token occurrences remain unresolved type contracts.
+- **v0.3.40:** formula-level contract reconstruction over 490 registry entries; source-located syntactic profiles are available, while mathematical types, units, domains, codomains and dimensional validity remain UNKNOWN.
+- Latest verified CI: run #53, commit `df8ed1af4d6c0fc519dea84e2f00e0dc2120e9c0`; 101 tests passed and all five validation commands completed successfully. This is structural/software validation only, not mathematical or empirical validation.
+- Latest reports: `reconstruction/reports/OCCURRENCE_TYPE_SYSTEM_v0.3.39.md` and `reconstruction/reports/FORMULA_CONTRACT_RECONSTRUCTION_v0.3.40.md`.
