@@ -169,3 +169,7 @@ The 19-record parameter registry currently binds only selected profile parameter
 ## 9. Validation boundary
 
 The v0.3.70 page-token checks and this v0.3.71 crosswalk validate source identity, selected page presence and architectural distinctions only. They do not prove mathematical validity, dimensional consistency, physical truth, empirical predictions, or the existence of an executable integrated Agent Ω / THE I / PRIME-Ω / Architect Ω system.
+
+
+## CI verification
+CI #621 (`51933257594`) passed on the source/documentation snapshot at commit `ba1fd2cbec1464c9e499029b8d1aa96ea2b14e2c`: Python 3.11 compileall and 322 standard-library tests passed, including the four synthetic v0.3.70 concordance tests. CI did not read the uploaded PDFs; the 31/31 live-PDF token check was executed in the session runtime.
