@@ -978,3 +978,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The audit records each collection's contribution, order, offsets, layer distribution and tuple digest; it separately inspects repeated formula IDs, exact tuple duplicates, repeated layer/expression/page signatures and `EQUATIONS_BY_ID` cardinality.
 - These are assembly/provenance observations only. No semantic equivalence, canonical ID, author intent, runtime reachability or migration is inferred.
 - The validator enforces the 490-row primary registry invariant and rejects assembly-order tampering. CI integration added; exact latest run must be checked before claiming validation.
+
+
+#### v0.3.67 — measured findings and CI
+- Runtime import assembly: 14 ordered tuple collections → 490 `_ALL_ROWS` → 490 `EQUATIONS` → 490 `EQUATIONS_BY_ID`; registry validator issues 0.
+- No repeated qualified formula IDs and no exact full-tuple duplicates. Eleven repeated layer/expression/page signatures remain: ten Ρ Appendix B occurrences across `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`, plus the ΦΩ² depth-ratio occurrence across `_ROWS` and `PHI_OMEGA2_SOURCE_ROWS`.
+- Only one of the eleven repeated source signatures also matches its source-section label (ΦΩ² depth ratio); the ten Ρ pairs differ in section metadata. All are distinct qualified IDs; no canonicalization is inferred.
+- CI #581 (`51930173198`) passed on code commit `52ccd4aabe1290966297036d5ab3f2f48ac10f28`: compileall and 308 tests passed; v0.3.67 validator 0 errors / 11 UNKNOWN.
