@@ -93,3 +93,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Corroborates 8 candidate parameter records across 6 source formula excerpts using exact physical PDF pages, SHA-256 fingerprints, formula excerpt correspondence and literal glyph presence.
 - All aliases remain unapproved. The Ω Agent parameter formula-ID/source-locator discrepancy remains explicit; Θ/Ρ/Σ depth bases remain distinct.
 - CI runs the source-page evidence validator. Evidence metadata is checked; source PDF bytes are not independently re-hashed in CI because PDFs are not stored in the repository.
+
+
+### v0.3.47 validation update
+- Corrected an over-escaped whitespace comparison after intermediate CI failures. CI #124 (`51921911721`) passed with 134 tests; source-page validator: 0 errors, 6 UNKNOWN, 6 evidence records and 8 candidate parameters covered.
+- Source Φ retains a semantic tension: it calls E elegance and describes higher consistency/lower complexity as better, while E=C/K with K=consistency and C=complexity is later called in-elegance to be minimized. No interpretation is selected.
