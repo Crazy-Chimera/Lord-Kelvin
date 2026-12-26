@@ -281,3 +281,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/artifact_lifecycle_proposal.json` — proposal-only evidence lifecycle, state transitions and special profile workflows.
 - `ARCHITECTURE/AGENT_OMEGA_v0.3.33_PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE.md` — lifecycle and dependency semantics.
 - `SOURCE_RECOVERY/PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE_AUDIT_2026-12-26.md` — audit findings and validation boundary.
+
+
+## v0.3.34 — Contract validation engine
+- `reconstruction/the_i/contract_validation_engine.py` — deterministic standard-library structural validator for profile, graph, lifecycle, evidence-envelope, THE I candidate, Agent Ω execution and PRIME-Ω phase-transition contracts.
+- `reconstruction/tests/test_contract_validation_engine.py` — synthetic unittest coverage of structural failure gates.
+- `ARCHITECTURE/AGENT_OMEGA_v0.3.34_CONTRACT_VALIDATION_ENGINE.md` — implementation scope, CLI and authority boundaries.
+- `SOURCE_RECOVERY/CONTRACT_VALIDATION_ENGINE_AUDIT_2026-12-26.md` — inputs, severity policy, checks and non-goals.
+- The validator is not a full JSON Schema engine and does not execute/evaluate formulas, perform semantic symbol binding, compute scores, or establish empirical validity.
