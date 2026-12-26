@@ -103,3 +103,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - reconstruction/the_i/layer_registry.py — clean-room semantic registry for all eleven layer IDs, with PDF page locators, source statements, explicit source-input references, co-definition edges, and unresolved measurement issues.
 - reconstruction/tests/test_layer_registry.py — six synthetic registry/gate tests; execution status is not claimed until run.
 - The registry preserves the historical THE I external-R objective boundary and does not authorize numerical eleven-layer aggregation.
+
+
+## THE I v0.3.13 source equation registry (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.13_SOURCE_EQUATION_REGISTRY.md` — scope, equation transcription policy, symbol namespaces, and unresolved source conflicts.
+- `reconstruction/the_i/equation_registry.py` — 59 literal equation records across all eleven layer PDFs, with primary source filename and page locators.
+- `reconstruction/tests/test_equation_registry.py` — eight synthetic catalogue-integrity tests.
+- `SOURCE_RECOVERY/EQUATION_REGISTRY_VALIDATION_2026-12-26.md` — isolated validation result and limitations.
