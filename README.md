@@ -111,3 +111,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Agent Ω's self-state integral and process-rate expression are separately catalogued; the process-rate text also appears in the Ω-layer PDF, but literal matching does not merge source identity.
 - Architect Ω Α limit and recursive-depth threshold remain symbolic/source statements. Γ p.56 Substrate* remains a glossary state assertion, not an equation.
 - The 490-row eleven-layer registry is unchanged. CI runs a validator that prevents accidental merging or promotion of the state assertion.
+
+
+## v0.3.49 — Finding evidence locator and claim-traceability audit
+- Added `reconstruction/the_i/finding_evidence_locator_audit_v0.3.49.json`, validator, tests and report.
+- Maps all 10 v0.3.48 discrepancy findings to 26 evidence records: 21 primary-PDF page records and 5 curated-chat/repository-audit summary records.
+- Records PDF and extracted-page SHA-256 fingerprints, physical page counts, source classes and internal formula-ID references.
+- Distinguishes literal source excerpts from paraphrases and historical summaries. No finding is semantically resolved; CI cannot re-hash PDFs absent from the repository.
+- CI executes the new evidence-locator validator.
