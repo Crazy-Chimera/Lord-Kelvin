@@ -659,3 +659,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added validator, tests and report. Validator checks all 490 equation source locators and all supplemental-corpus page locators against the manifest.
 - PDFs are not stored in the repository; CI checks manifest metadata and page ranges but does not re-hash PDF bytes. `Phi.pdf` is not equated with the Φ layer source.
 - CI updated to run the manifest validator; latest exact-commit CI must be checked before claiming success.
+
+
+### v0.3.49 — Finding evidence locator audit (2026-12-26)
+- Added a 26-record evidence index for all 10 v0.3.48 semantic discrepancy findings: 21 physical PDF page excerpts and 5 curated chat/repository summaries.
+- Added validator, tests and report. Internal formula IDs are checked against the 490-row layer registry; external formula IDs are checked against the supplemental corpus registry; source inventory is checked against the 14-document manifest.
+- Architect Ω Alpha evidence is bound to `ARCHITECT_OMEGA.A_LIMIT`; Substrate* K/C is classified as literal prose/state assertion, not a formula.
+- PDF page and file hashes are metadata only in CI because source PDF bytes are not committed. Chat snapshots remain curated, not full verbatim transcripts. All semantic interpretation remains UNKNOWN.
+- CI updated to run the evidence locator validator; latest exact-commit CI must be checked before claiming success.
