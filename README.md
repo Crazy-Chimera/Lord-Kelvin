@@ -544,3 +544,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Flagged possible nested/dependent weighting if E_ΙΩΤΑ is derived from the ten other components; this is unresolved, not automatically invalid.
 - Confirmed no recovered mapping equates E[γ], E_total and the geometric mean. The historical v0.3.7 bundle remains absent.
 - Added JSON crosswalk, validator, tests and CI step. No source equation or objective was changed.
+
+
+### v0.3.76 — THE I layer-elegance evidence coverage
+- Audited all eleven historical THE I vector components against the current source locator and parameter registries.
+- Only Φ has a directly located E=C/K formula (pp.12–13); even the mapping to E_Φ is not explicit. The other ten E_i formulas were not recovered in the current audited catalogue; layer R/evolution/function equations are not substitutes.
+- Added JSON coverage matrix, conservative validator, regression tests and CI step. No missing formula was inferred and no objective was computed.
