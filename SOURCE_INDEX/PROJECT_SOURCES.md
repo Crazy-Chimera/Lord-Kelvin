@@ -46,3 +46,20 @@ The following source files were attached to the project and are intended to be t
 - A broader source-PDF search found five additional layer-specific log-ratio formulas: Ω², ΦΩ², Γ, Π, and Ψ. These are source-discovered candidates, not evidence that v0.3.7 implemented them.
 - The Ω² source also states R_total = R + R_memory; R_memory has no recovered operational contract in the v0.3.7 chat snapshot.
 - See SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md. The clean-room v0.3.7 reconstruction intentionally retains the narrower chat-recorded profile and does not silently expand it.
+
+
+## Full eleven-layer recursive-depth map (2026-12-26)
+
+A complete text extraction/search of all eleven uploaded layer PDFs found that R is used in each layer, but with different semantics. The full source-page register is now documented in:
+- `ARCHITECTURE/THE_I_ELEVEN_LAYER_DEPTH_MAP_2026-12-26.md` — all eleven layers, source PDF page positions, layer-specific R definitions and ODE availability, mathematical constraints, and THE I implementation boundary.
+- `ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md` — detailed derivative consistency checks for Ω, Ω², Θ, Ρ, and Σ.
+
+Additional findings beyond the earlier five-layer review:
+- Φ defines R conceptually as nested self-model depth (PDF p.37).
+- ΦΩ² defines (R=log_2((PhiOmega^2)_{local}/(PhiOmega^2)_{background})) (p.19) and (dR/dt=gamma(PhiOmega^2)(1-R/R_{max})) (pp.24, 54).
+- Γ defines a local/background log ratio (p.18).
+- Π defines a local/background log ratio (p.8).
+- Ψ defines a local/background log ratio (p.9).
+- ΙΩΤΑ defines a local/background log ratio (p.18).
+- Ω² also defines (R_{total}=R+R_{memory}) (Appendix B, p.48); the source does not specify a universal cross-layer combination rule.
+These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain separate diagnostic bases, and externally supplied R alone feeds the original objective.
