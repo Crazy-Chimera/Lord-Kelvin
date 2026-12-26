@@ -286,3 +286,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Traced all 11 same-page duplicate candidates to their registry input modules: 10 RHO pairs across appendix_b_extended_rows.py and appendix_b_rho_source_rows.py, plus one ΦΩ² depth pair across base _ROWS and PHI_OMEGA2_SOURCE_ROWS.
 - Found a direct docstring/data contradiction: the RHO source module says Appendix B duplicates are excluded, yet includes the same ten Appendix B formulas already in EXTENDED_ROWS.
 - Proposed remediation only; no rows removed. A hypothetical one-row-per-cluster dedup would reduce the primary catalogue from 490 to 479, but this is not applied.
+
+
+### v0.3.59 verified CI
+- CI #398 (`51925578833`) passed with 246 tests; registry input-overlap validator 0 errors / 11 UNKNOWN review findings.
+- All 22 formula IDs map to 11 source-page occurrences through 3 source-module inputs; the primary registry remains 490 rows.
