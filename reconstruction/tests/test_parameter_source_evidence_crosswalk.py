@@ -18,6 +18,12 @@ class ParameterSourceEvidenceCrosswalkTests(unittest.TestCase):
   d=build_parameter_source_evidence_crosswalk()
   self.assertTrue(any(x["status"]=="SOURCE_LOCATOR_FORMULA_ID_MISMATCH" and x["profile_id"]=="phi_theory" for x in d["bindings"]))
   self.assertTrue(any(x["status"]=="SOURCE_LOCATOR_FORMULA_ID_MISMATCH" and x["namespace"]=="THETA_DEPTH" for x in d["bindings"]))
+ def test_agent_omega_cross_corpus_corroboration_is_not_merged(self):
+  d=build_parameter_source_evidence_crosswalk()
+  r=next(x for x in d["bindings"] if x["parameter_id"]=="Omega_process")
+  self.assertIn("PSEM02-AGENT-OMEGA-RATE",r["corroborating_evidence_ids"])
+  self.assertEqual(r["corroborating_relation_status"],"LITERAL_MATCH_CANDIDATE_ONLY")
+  self.assertNotIn("PSEM02-AGENT-OMEGA-RATE",r["evidence_ids"])
  def test_rho_filename_alias_resolves_source_evidence(self):
   d=build_parameter_source_evidence_crosswalk()
   r=next(x for x in d["bindings"] if x["namespace"]=="RHO_DEPTH")
