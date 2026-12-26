@@ -23,3 +23,7 @@ No source PDF re-extraction, equation rewrite, objective/runtime modification, s
 
 ## v0.3.43 refinement — edge sparsity and namespace scope
 The lexical graph was tightened after CI exposed a dense candidate graph. Literal-symbol edges now require an explicit scalar/derivative left-hand state and are restricted to the same source layer. Function-input edges target only same-layer function-definition left sides. Derivative/integral candidates are similarly layer-scoped. Identical edge records are deduplicated. This is a conservative false-positive reduction, not a proof of dependency. The graph remains source-literal and all edge semantics remain unresolved.
+
+
+## v0.3.43 executable result
+Reconstruction CI run #82 (`51920766991`) passed on commit `35319f4280b36bf09eff8aba7e513f1cea22166e`: 113 tests passed, compileall passed, graph validator returned 490 nodes, 1,704 candidate edges, 0 errors and 1,704 UNKNOWN edge semantics. This is structural validation only; candidate relations remain unresolved.
