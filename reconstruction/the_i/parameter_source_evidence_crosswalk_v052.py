@@ -33,7 +33,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
   accepted=[canonical]+doc.get("source_filename_aliases",[]) if doc else [source]
   if r.get("canonical_source_document")!=canonical or r.get("accepted_source_filenames")!=accepted:errors.append({"code":"SOURCE_FILENAME_ALIAS_SET_MISMATCH","location":loc})
   alias_resolved=bool(doc and source!=canonical)
-  if r.get("source_filename_alias_resolved",False)!=alias_resolved:errors.append({"code":"SOURCE_FILENAME_ALIAS_FLAG_MISMATCH","location":loc})
+  if r.get("source_filename_alias_resolved",False)!=alias_resolved or r.get("filename_alias_used")!=alias_resolved:errors.append({"code":"SOURCE_FILENAME_ALIAS_FLAG_MISMATCH","location":loc})
   locator=p.get("source_ref",{}).get("locator","")
   m=re.search(r"PDF\s+p{1,2}\.\s*(\d+)",locator,re.I)
   page=int(m.group(1)) if m else None
@@ -52,8 +52,9 @@ def validate_parameter_source_evidence_crosswalk(data=None):
   for ev in corroborating_rows:
    if ev.get("source_kind")!="PRIMARY_PDF" or r.get("corroborating_relation_status")!="LITERAL_MATCH_CANDIDATE_ONLY":errors.append({"code":"CORROBORATING_EVIDENCE_NOT_CANDIDATE_ONLY","location":loc,"evidence_id":ev["evidence_id"]})
   direct_formula_ids=sorted({ev["formula_id"] for ev in direct_rows if ev.get("formula_id")})
-  all_formula_ids=sorted({ev["formula_id"] for ev in direct_rows+corroborating_rows if ev.get("formula_id")})
-  if r.get("evidence_formula_ids")!=all_formula_ids:errors.append({"code":"EVIDENCE_FORMULA_ID_SET_MISMATCH","location":loc,"expected":all_formula_ids,"actual":r.get("evidence_formula_ids")})
+  corroborating_formula_ids=sorted({ev["formula_id"] for ev in corroborating_rows if ev.get("formula_id")})
+  if r.get("evidence_formula_ids")!=direct_formula_ids:errors.append({"code":"DIRECT_EVIDENCE_FORMULA_ID_SET_MISMATCH","location":loc,"expected":direct_formula_ids,"actual":r.get("evidence_formula_ids")})
+  if r.get("corroborating_formula_ids")!=corroborating_formula_ids:errors.append({"code":"CORROBORATING_FORMULA_ID_SET_MISMATCH","location":loc,"expected":corroborating_formula_ids,"actual":r.get("corroborating_formula_ids")})
   expected=p.get("formula_id")
   if not direct:
    computed="NO_EXACT_SOURCE_EVIDENCE"
