@@ -328,3 +328,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Audited unresolved source conflicts: three field-evolution laws, overloaded R, dimension/normalization gap in the rational resonance function, competing memory and consciousness definitions, and the zero-field/infinite-R initial condition.
 - Added architecture and validation reports. Source physics and experimental protocols remain unvalidated claims/predictions.
 - No THE I objective, external-R input boundary, API, runtime behavior, or layer aggregation changed. Python tests, compileall, full suite, and CI were not run.
+
+
+### THE I v0.3.20 — ΦΩ² recursive-resonance source recovery (2026-12-26)
+- Reviewed the complete 56-page ΦΩ² recursive-resonance PDF, including main-text equations, Appendix B and experimental protocols.
+- Existing supplemental records covered 27 ΦΩ² in-body/protocol equations. Added the separately labelled whole-reality synthesis `Reality = Φ·Ω·Ω²·R(Φ,Ω,Ω²)` from §15.1.3, PDF p.51, bringing the ΦΩ² supplemental set to 28.
+- Unified registry count: 239 (211 before the ΦΩ² source increment; 238 after its first 27 records; 239 after the synthesis record).
+- Preserved distinct meanings of R, competing consciousness definitions, and multiple field-evolution/memory equations. No physical validation is implied.
+- Updated count and source-locator tests; tests, compileall and CI were not executed. No THE I objective, runtime, API, or aggregation behavior changed.
