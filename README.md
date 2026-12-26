@@ -322,3 +322,6 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - 10 RHO pairs have a module docstring conflict; the ΦΩ² depth pair has matching family, namespace and section metadata.
 - Pairwise counts: 5 family matches, 6 namespace matches, 1 source-section match; all 11 remain unreviewed and unmerged.
 - CI #431 passed with 258 tests.
+
+
+Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured validators; duplicate registry review remains 11 UNKNOWN / NO_MERGE.
