@@ -15,6 +15,12 @@ class ParameterSourceEvidenceCrosswalkTests(unittest.TestCase):
   d=build_parameter_source_evidence_crosswalk()
   self.assertTrue(any(x["status"]=="SOURCE_LOCATOR_FORMULA_ID_MISMATCH" and x["profile_id"]=="phi_theory" for x in d["bindings"]))
   self.assertTrue(any(x["status"]=="SOURCE_LOCATOR_FORMULA_ID_MISMATCH" and x["namespace"]=="THETA_DEPTH" for x in d["bindings"]))
+ def test_rho_filename_alias_resolves_source_evidence(self):
+  d=build_parameter_source_evidence_crosswalk()
+  r=next(x for x in d["bindings"] if x["namespace"]=="RHO_DEPTH")
+  self.assertEqual(r["status"],"SOURCE_LOCATOR_FORMULA_ID_MISMATCH")
+  self.assertEqual(r["evidence_formula_ids"],["RHO.R_DEPTH"])
+  self.assertTrue(r["source_filename_alias_resolved"])
  def test_unknown_evidence_is_not_pass(self):
   d=build_parameter_source_evidence_crosswalk()
   self.assertTrue(any(x["status"]=="NO_EXACT_SOURCE_EVIDENCE" for x in d["bindings"]))
