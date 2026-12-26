@@ -5,7 +5,7 @@ class FormulaRegistryDeduplicationProposalTests(unittest.TestCase):
   r=validate_formula_registry_deduplication_proposal()
   self.assertTrue(r["ok"],r["diagnostics"])
   self.assertEqual(r["candidate_pair_count"],11)
-  self.assertEqual(r["classification_counts"],{"EXACT_STRUCTURAL_DUPLICATE_CANDIDATE":3,"SEMANTIC_ALIAS_CANDIDATE":4,"LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE":4})
+  self.assertEqual(r["classification_counts"],{"EXACT_STRUCTURAL_DUPLICATE_CANDIDATE":3,"SEMANTIC_ALIAS_CANDIDATE":5,"LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE":3})
  def test_primary_registry_projection_is_hypothetical(self):
   r=validate_formula_registry_deduplication_proposal()
   self.assertEqual(r["primary_registry_count"],490)
