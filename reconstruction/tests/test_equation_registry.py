@@ -23,7 +23,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_154_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 154)
+        self.assertEqual(len(EQUATIONS), 194)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -113,4 +113,42 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.source_section)
                 self.assertTrue(equation.namespace)
 
+
+
+
+    def test_omega_in_body_equations_have_source_locators(self):
+        expected = {
+            "OMEGA.PHI_FIELD": (3, "§1.1"),
+            "OMEGA.PHI_MASTER": (4, "§1.3"),
+            "OMEGA.EXTENDED_MASTER": (7, "§4.2"),
+            "OMEGA.LAMBDA_OMEGA": (7, "§4.2.1"),
+            "OMEGA.HAMILTONIAN": (9, "§5.1"),
+            "OMEGA.OMEGA_VARIANCE": (10, "§5.3"),
+            "OMEGA.ENTROPY_OMEGA": (10, "§6.1"),
+            "OMEGA.RICCI_MODULATION": (12, "§7.2"),
+            "OMEGA.EXTENDED_UNCERTAINTY": (13, "§8.1"),
+            "OMEGA.COHERENCE_TIME": (13, "§8.2"),
+            "OMEGA.ARROW_OF_TIME": (15, "§9.2"),
+            "OMEGA.HUBBLE_EXPANSION": (16, "§10.2"),
+            "OMEGA.SUBSTRATE_TIME": (17, "§10.4"),
+            "OMEGA.OMEGA_CRITICAL": (18, "§11.3"),
+            "OMEGA.OMEGA_NET": (20, "§13.1"),
+            "OMEGA.OMEGA_GLOBAL": (21, "§13.2"),
+            "OMEGA.OMEGA_NOOSPHERE": (21, "§13.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "OMEGA")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_omega_source_uncertainty_and_reversibility_namespaces_are_distinct(self):
+        uncertainty = EQUATIONS_BY_ID["OMEGA.EXTENDED_UNCERTAINTY"]
+        reversibility = EQUATIONS_BY_ID["OMEGA.REVERSIBILITY"]
+        self.assertIn("β·C(Ω)", uncertainty.expression)
+        self.assertIn("R_ev", reversibility.expression)
+        self.assertIn("not recursive depth", " ".join(reversibility.notes))
 
