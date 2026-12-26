@@ -99,8 +99,9 @@ _ROWS = (
 )
 
 from .appendix_b_extended_rows import EXTENDED_ROWS
+from .appendix_b_omega2_rows import OMEGA2_APPENDIX_ROWS
 
-_ALL_ROWS = _ROWS + EXTENDED_ROWS
+_ALL_ROWS = _ROWS + EXTENDED_ROWS + OMEGA2_APPENDIX_ROWS
 
 EQUATIONS: Tuple[SourceEquation, ...] = tuple(
     SourceEquation(
