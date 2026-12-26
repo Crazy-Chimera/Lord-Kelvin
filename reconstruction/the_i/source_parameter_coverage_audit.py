@@ -34,13 +34,14 @@ def build_source_parameter_coverage(parameter_data=None,binding_data=None,manife
  layer_ids={e.layer_id for e in eqs}
  expected_layers={"PHI","OMEGA","OMEGA2","PHI_OMEGA2","GAMMA","PI","PSI","THETA","RHO","SIGMA","IOTA"}
  if layer_ids!=expected_layers:errors.append("SOURCE_EQUATION_LAYER_SET_MISMATCH")
- docs={d.get("id"):d for d in manifest.get("documents",[])}
- primary={k:v for k,v in docs.items() if k in expected_layers}
+ docs={d.get("document_id"):d for d in manifest.get("documents",[])}
+ primary={k:v for k,v in docs.items() if k in expected_layers and v.get("corpus_role")=="PRIMARY_LAYER_SOURCE"}
  if set(primary)!=expected_layers:errors.append("PRIMARY_DOCUMENT_MANIFEST_LAYER_COVERAGE_MISMATCH")
  for layer in expected_layers:
   doc=docs.get(layer,{})
+  allowed_names={doc.get("filename"),*doc.get("source_filename_aliases",[])}
   rows=[e for e in eqs if e.layer_id==layer]
-  if any(e.source_document!=doc.get("filename") for e in rows):
+  if any(e.source_document not in allowed_names for e in rows):
    errors.append("EQUATION_DOCUMENT_BINDING_MISMATCH:"+layer)
   if any(e.pdf_page<1 or e.pdf_page>doc.get("page_count",0) for e in rows):
    errors.append("EQUATION_PAGE_OUT_OF_MANIFEST_RANGE:"+layer)
