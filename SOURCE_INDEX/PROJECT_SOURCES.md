@@ -809,3 +809,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/profile_depth_parameter_scope_validator.py` — enforces ownership, consumers, and separation from THE I external R and PRIME-Ω R target.
 - `reconstruction/tests/test_profile_depth_parameter_scope.py` — regression tests for scope and binding drift.
 - `reconstruction/reports/PROFILE_DEPTH_PARAMETER_SCOPE_v0.3.79.md` — rationale, source/chat reconciliation, six new page-level evidence records, alias-review boundary and CI run #738 result (353 tests passed).
+
+
+### v0.3.79 — Depth parameter source binding and THE I scope
+- `reconstruction/the_i/depth_parameter_source_scope_validator.py` — reconciles nine depth parameter rows with primary source locators and historical THE I consumer scope.
+- `reconstruction/tests/test_depth_parameter_source_scope.py` — mutation tests for source binding, three diagnostic bases, six unpromoted candidates and external objective R.
+- `reconstruction/reports/DEPTH_PARAMETER_SOURCE_SCOPE_v0.3.79.md` — documentary reconciliation and limitations.
