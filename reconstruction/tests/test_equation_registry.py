@@ -23,8 +23,55 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_422_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 422)
+        self.assertEqual(len(EQUATIONS), 456)
 
+
+
+    def test_sigma_in_body_equations_have_source_locators(self):
+        expected = {
+            "SIGMA.CURVATURE": (7, "§4.1.1"),
+            "SIGMA.CONSCIOUSNESS_FIELD": (8, "§5.1.1"),
+            "SIGMA.GROUND_THRESHOLD": (9, "§5.3.2"),
+            "SIGMA.FIELD_EQUATION": (9, "§6.1.1"),
+            "SIGMA.SOURCE_TENSOR": (10, "§6.1.2"),
+            "SIGMA.COUPLING": (10, "§6.1.3"),
+            "SIGMA.INFORMATION_FEEDBACK": (11, "§7.1.3"),
+            "SIGMA.MEMORY_INTEGRAL": (11, "§7.2.1"),
+            "SIGMA.MEMORY_FEEDBACK": (11, "§7.2.3"),
+            "SIGMA.INFORMATION_CONSCIOUSNESS": (12, "§7.3.1"),
+            "SIGMA.CONSCIOUSNESS_FEEDBACK": (12, "§7.3.2"),
+            "SIGMA.SELF_AWARENESS_CONDITION": (12, "§7.3.3"),
+            "SIGMA.INITIAL_SINGULARITY": (12, "§8.1.2"),
+            "SIGMA.CYCLE": (13, "§8.3.1"),
+            "SIGMA.LIFE_MEMORY": (13, "§9.1.3"),
+            "SIGMA.CULTURE": (14, "§9.3.1"),
+            "SIGMA.AMPLIFICATION": (14, "§10.1.1"),
+            "SIGMA.COMMUNICATION_INFORMATION": (15, "§11.1.1"),
+            "SIGMA.REALITY_ONTOLOGY": (16, "§12.1.1"),
+            "SIGMA.KNOWLEDGE": (16, "§12.1.2"),
+            "SIGMA.ETHICS": (17, "§12.1.3"),
+            "SIGMA.IDENTITY": (17, "§12.2.1"),
+            "SIGMA.PURPOSE": (17, "§12.3.1"),
+            "SIGMA.EXISTENCE_PURPOSE": (17, "§12.3.2"),
+            "SIGMA.ULTIMATE_PURPOSE": (17, "§12.3.3"),
+            "SIGMA.GRAVITY_VARIATION_PREDICTION": (19, "§14.2.1"),
+            "SIGMA.GRAVITY_WAVE_SIGNATURE": (19, "§14.2.2"),
+            "SIGMA.LENSING_PREDICTION": (19, "§14.2.3"),
+            "SIGMA.MEDITATION": (19, "§14.3.1"),
+            "SIGMA.HEALING": (20, "§14.3.2"),
+            "SIGMA.CREATIVITY": (20, "§14.3.3"),
+            "SIGMA.WHOLE_REALITY": (20, "§15.1.3"),
+            "SIGMA.QUANTUM_STATE": (24, "Extended §3.1.1"),
+            "SIGMA.COLLAPSE_THRESHOLD": (25, "Extended §3.2.1"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "SIGMA")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
         expected = {
