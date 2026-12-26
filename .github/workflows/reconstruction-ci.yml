@@ -50,6 +50,8 @@ jobs:
         run: python -m the_i.finding_evidence_locator_audit --json
       - name: Execute parameter-source evidence crosswalk validator
         run: python -m the_i.parameter_source_evidence_crosswalk --json
+      - name: Execute v0.3.52 manifest-alias-aware parameter crosswalk validator
+        run: python -m the_i.parameter_source_evidence_crosswalk_v052 --json
       - name: Execute v0.3.52 alias-aware parameter crosswalk
         run: python -m the_i.parameter_source_evidence_crosswalk_v052 --json
       - name: Execute parameter semantic discrepancy validator
