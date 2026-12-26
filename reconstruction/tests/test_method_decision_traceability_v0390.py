@@ -38,6 +38,15 @@ class MethodDecisionTraceabilityTests(unittest.TestCase):
         result = validate_trace_records([valid_record(), valid_record()])
         self.assertTrue(any("DUPLICATE_TRACE_ID" in e for e in result["errors"]))
 
+    def test_unknown_execution_status_fails(self):
+        result = validate_trace_records([valid_record(execution_status="SUCCEDED")])
+        self.assertIn("RECORD_0:INVALID_EXECUTION_STATUS", result["errors"])
+
+    def test_unknown_execution_status_does_not_skip_outcome_validation(self):
+        result = validate_trace_records([valid_record(execution_status="SUCCEDED", execution_evidence_refs=[])])
+        self.assertFalse(result["ok"])
+        self.assertIn("RECORD_0:INVALID_EXECUTION_STATUS", result["errors"])
+
     def test_execution_success_requires_evidence(self):
         result = validate_trace_records([valid_record(execution_status="SUCCEEDED")])
         self.assertIn("RECORD_0:EXECUTION_OUTCOME_REQUIRES_EVIDENCE", result["errors"])

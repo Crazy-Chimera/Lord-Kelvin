@@ -73,3 +73,8 @@ Run its tests with the standard unittest suite.
 ## v0.3.90 method decision traceability
 
 `the_i.method_decision_traceability_v0_3_90` validates provenance completeness for task/profile/method decisions, execution attempts and outcomes, Φ-Ř³ routing, recursion-depth mode basis, and validation evidence. It is structural bookkeeping only; it does not establish semantic fit, truth, execution capability or runtime validity. Run tests with `python -m unittest discover -s tests -v`.
+
+
+## v0.3.91 profile-aware method execution contract
+
+`the_i.profile_method_execution_contract_v0_3_91` validates a conservative execution-contract record. Analytical fit, authorization, implementation verification, attempt, outcome and independent validation are separate states with separate evidence gates. It does not execute methods or grant/verify capabilities. Original R remains distinct from caller-supplied `recursion_depth_mode`. The JSON Schema is in `schemas/profile_method_execution_contract_v0_3_91.schema.json`.
