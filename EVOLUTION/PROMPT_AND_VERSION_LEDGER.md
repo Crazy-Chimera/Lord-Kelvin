@@ -51,3 +51,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Original equations M-1, M-2, M-3 and PRIME-Ω-11/12/13/18 were not recovered by targeted retrieval of the currently attached Project materials.
 - This is an unresolved documentation/source gap, not proof that the formulas do not exist.
 - No equations have been reconstructed from the Φ, Ω, Ρ, or other layer documents. Phase M remains blocked pending the original source text or a traceable file/page reference.
+
+
+### THE I — source recovery audit (2026-12-26)
+- Repository archive inspection recovered the documentary v0.3.0 draft: formula register, technical contract, provenance register, evolution snapshot, and planned validation suite.
+- The v0.3.0 contract explicitly contains proposals and no implementation.
+- Exact filename/code-symbol searches in currently searchable conversation and Library materials did not recover `THE_I_v0.3.7_bundle.zip` or the original Python source tree.
+- Added `ARCHITECTURE/THE_I_SOURCE_RECOVERY_AUDIT_2026-12-26.md` to preserve the evidence boundary and recovery sequence.
+- v0.3.7 remains a historical report (including the reported 51 tests), not independently verified source or a fresh test run. v0.3.8 remains specification-only.
+- Next gate: recover and hash the exact v0.3.7 artifact; if unavailable, any clean-room replacement must receive a new baseline/version rather than claim compatibility.
