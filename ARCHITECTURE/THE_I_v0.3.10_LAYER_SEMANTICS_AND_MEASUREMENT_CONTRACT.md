@@ -261,7 +261,7 @@ This is a review of the definitions inspected in the uploaded source PDFs, not a
 
 ## 7. Unresolved mathematical and semantic issues
 
-- **Dimensional homogeneity:** Products and sums of different powers/fields in the layer functions need declared units or dimensionless normalization.
+- **Superscript grouping:** The source-extracted strings `ΦΩ²⁴`, `ΦΩ²⁵`, `ΦΩ²⁶`, and `ΦΩ²⁷` are ambiguous; do not silently group or expand them.\n- **Dimensional homogeneity:** Products and sums of different powers/fields in the layer functions need declared units or dimensionless normalization.
 - **Ω domain:** Reciprocal factors require nonzero Φ and R; sign and singularity behavior require explicit handling.
 - **Ω² history:** The integral definition, initial condition, and later memory-decay equation need one coherent evolution contract.
 - **ΦΩ² resonance R:** It is distinct from recursive depth R; function domain and denominator-zero behavior require validation.
