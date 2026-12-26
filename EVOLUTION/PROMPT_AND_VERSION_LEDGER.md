@@ -777,3 +777,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Collision review: 24 groups / 49 records, 17 WITHIN_LAYER, 6 CROSS_LAYER, 1 CROSS_CORPUS; 0 errors, 24 semantic UNKNOWN.
 - Source-byte audit in CI: 0 errors, 14 unavailable/UNKNOWN because source PDFs are not present in the runner. Separately, the 14 PDFs mounted in this session matched all 14 manifest SHA-256 values locally.
 - Byte matches and literal collisions do not establish mathematical or empirical validity.
+
+
+### v0.3.57 — Source-located literal collision context (2026-12-26)
+- Collision review now includes exact registry literal expressions and their normalized fingerprint inputs for every collision member, preserving corpus, formula, layer, document and page locators.
+- Validator reconstructs expression strings from the primary/supplemental registries and rejects source-context tampering. No source formula or binding was changed.
+- Exact literal collisions remain UNREVIEWED / UNKNOWN / NO_MERGE; this is not semantic, dimensional, mathematical or empirical validation.
+- CI uses the existing collision review step to execute the extended checks; latest exact HEAD result must be verified.
