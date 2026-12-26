@@ -104,3 +104,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Added `reconstruction/the_i/parameter_semantic_discrepancy_register_v0.3.48.json`, validator, tests and report.
 - Ten source-aware findings cover all 19 unique parameter records, including Φ E=C/K ambiguity, Agent Ω formula-ID/source-locator mismatch, R/C/E glyph collisions, PRIME target separation, Substrate* and Architect Ω corpus boundaries, and missing historical THE I locators.
 - Findings remain unresolved; no formula repair, alias approval, conversion or profile compatibility is inferred. CI executes the discrepancy validator.
+
+
+## v0.3.49 — Supplemental source corpus registry
+- Added a separate supplemental registry for Agent Ω, Architect Ω and Γ/Substrate* source records: 4 formula records and 1 state assertion across 3 source corpora.
+- Agent Ω's self-state integral and process-rate expression are separately catalogued; the process-rate text also appears in the Ω-layer PDF, but literal matching does not merge source identity.
+- Architect Ω Α limit and recursive-depth threshold remain symbolic/source statements. Γ p.56 Substrate* remains a glossary state assertion, not an equation.
+- The 490-row eleven-layer registry is unchanged. CI runs a validator that prevents accidental merging or promotion of the state assertion.
