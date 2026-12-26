@@ -59,3 +59,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - After regex correction exposed an overly dense candidate graph, the graph now scopes literal references to explicit scalar/derivative states within the same source layer and function-input edges to same-layer function definitions.
 - Derivative/integral candidate edges are layer-scoped; exact duplicate edge records are removed.
 - Regression coverage now enforces fewer than 5,000 candidate edges and prevents literal-reference edges from crossing layer namespaces. All remaining edges stay unresolved candidates.
+
+
+## Latest verified reconstruction CI
+- Reconstruction CI run #82 (`51920766991`) passed on exact main commit `35319f4280b36bf09eff8aba7e513f1cea22166e`.
+- 113 unittest tests passed; compileall and all six validator commands passed. The v0.3.43 dependency graph contains 490 nodes and 1,704 unresolved candidate edges; graph validator reports 0 errors and 1,704 UNKNOWN edge semantics. The v0.3.42 matrix covers 490 rows, reports 0 errors and 490 UNKNOWN mathematical contracts.
+- This confirms structural/software checks only. It does not establish mathematical consistency, dimensional validity, physical truth, or empirical validation.
