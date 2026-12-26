@@ -51,6 +51,23 @@ class ExecutionContractTests(unittest.TestCase):
         self.assertIn("AUTHORIZED_REQUIRES_AUTHORIZED_BY", errors)
         self.assertIn("AUTHORIZED_REQUIRES_SCOPE", errors)
 
+    def test_recursion_depth_mode_basis_is_required_even_when_null(self):
+        row = valid_record()
+        del row["recursion_depth_mode_basis"]
+        self.assertIn("MISSING:recursion_depth_mode_basis",
+                      validate_execution_contract(row)["errors"])
+
+    def test_attempt_requires_analytical_eligibility(self):
+        row = valid_record()
+        row["fit_decision"] = "UNKNOWN"
+        row["authorization"] = {"status": "AUTHORIZED", "authorization_ref": "auth:1",
+                                "authorized_by": "caller", "scope": "single-run"}
+        row["implementation"] = {"status": "VERIFIED", "verification_ref": "impl:1"}
+        row["execution"] = {"attempt_status": "ATTEMPTED", "outcome": "UNKNOWN",
+                            "evidence_ref": None}
+        self.assertIn("ATTEMPT_REQUIRES_ANALYTICAL_ELIGIBILITY",
+                      validate_execution_contract(row)["errors"])
+
     def test_attempt_requires_authorization(self):
         row = valid_record()
         row["execution"] = {"attempt_status": "ATTEMPTED", "outcome": "UNKNOWN",
