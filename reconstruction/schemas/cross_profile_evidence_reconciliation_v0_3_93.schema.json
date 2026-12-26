@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent-omega.cross-profile-evidence-reconciliation/0.3.93",
+  "title": "Agent Omega Cross-Profile Evidence Reconciliation v0.3.93",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["profile_registry", "decision_trace_records", "execution_contract", "evidence_package"],
+  "properties": {
+    "profile_registry": {
+      "type": "object",
+      "required": ["records"],
+      "properties": {"records": {"type": "array", "items": {"type": "object"}}}
+    },
+    "decision_trace_records": {"type": "array", "items": {"type": "object"}},
+    "execution_contract": {"type": "object"},
+    "evidence_package": {"type": "object"}
+  }
+}

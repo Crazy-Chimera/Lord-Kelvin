@@ -83,3 +83,8 @@ Run its tests with the standard unittest suite.
 
 
 `the_i.profile_method_execution_contract_v0_3_91` validates a conservative execution-contract record. Analytical fit, authorization, implementation verification, attempt, outcome and independent validation are separate states with separate evidence gates. It does not execute methods or grant/verify capabilities. Original R remains distinct from caller-supplied `recursion_depth_mode`. The JSON Schema is in `schemas/profile_method_execution_contract_v0_3_91.schema.json`.
+
+
+## v0.3.93 cross-profile evidence reconciliation
+
+Run `python -m the_i.cross_profile_evidence_reconciliation_v0_3_93` for the module self-description. The audit joins the explicit profile/method registry, decision traces, execution contract and evidence package. It checks identity and reference consistency, rejects lifecycle milestones and NOT_APPLICABLE methods as active agent methods, and does not infer eligibility, capability, authorization, implementation, execution or evidence truth. See `schemas/cross_profile_evidence_reconciliation_v0_3_93.schema.json` and `reports/CROSS_PROFILE_EVIDENCE_RECONCILIATION_v0.3.93.md`.
