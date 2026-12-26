@@ -181,3 +181,15 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Explicit R-growth ODEs were located for Ω, ΦΩ², Ρ, and Σ. No matching R ODE was located in the reviewed passages for Γ, Π, Ψ, Θ, or ΙΩΤΑ. Do not copy one layer's dynamics to another.
 - THE I v0.3.7 implementation boundary remains unchanged: EXTERNAL/THETA/RHO/SIGMA only; no automatic cross-basis substitution; external R alone feeds the original objective.
 - Source index updated in commit `40853d7ebf3614e67d09e26e9605e15b3266b268`; full depth map committed as `e516ff8e093ee85d08f70cdcdca6830bfcfdd98a`.
+
+
+### Expanded cross-layer recursive-depth audit (2026-12-26)
+- Expanded the initial Ω/Ω²/Θ/Ρ/Σ audit to include the layer PDFs ΦΩ², Γ, Π, and Ψ.
+- The Ω PDF defines the dynamic depth model R(Ω)=R₀+α·ln(1+Ω/Ω₀) and dR/dt=α·Ω·(R_max−R) (Chapter 11, PDF p.17). This is separate from the local/background log-ratio family.
+- Eight layer PDFs define distinct local/background log-ratio depth formulas: Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, and Σ. Thus at least nine layer-local R contexts are explicit when Ω's dynamic R model is included.
+- The historical v0.3.7 chat profile still names only Θ, Ρ, and Σ as parallel bases, with EXTERNAL R alone feeding the objective. Do not silently add Ω, Ω², ΦΩ², Γ, Π, or Ψ to the reconstructed v0.3.7 profile.
+- Ω² additionally states R_total=R+R_memory; R_memory is described as memory of past recursive states but lacks a recovered operational definition.
+- IZO-Φ v6.0 Part V/§7.7 states dΩ²/dt=Φ·Ω·R. The detailed Ω² PDF separately states dΩ²/dt=Φ·Ω−λ·Ω². This is a prompt-vs-layer-source discrepancy in addition to the Ω² plain-integral-vs-decay-ODE consistency issue. Keep source namespaces separate.
+- Updated ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md and SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md; updated the source dossier and prompt reference.
+- Refreshed local recovery ZIP with the expanded audit. SHA-256: 6a61859f47efeb55aec1016e601d3c04c1865c4a8730bec7e47018dd45caf2ba.
+- Relevant commits: cross-layer table expansion 0d1107fc2786d0576f8119accd47ee8be2b732e1; full namespace map aec46c639ce413b168864f6da8fea8f51e04943b; Ω depth coverage 5ac89169587ef5d4c5f4d7e6520ee1c4b070e8a5; source dossier update 1cdb4eb717fe5083eef9da8f28c374cdaca91e69; prompt block repair 57c4887ab82bcedb8148437637b1d16245c5fb05; source-index update a348653a18afae9a43c7480f145620cc0a2552ee.
