@@ -5,9 +5,9 @@
   "evidence_record_count": 26,
   "binding_count": 19,
   "status_counts": {
-    "SOURCE_LOCATOR_FORMULA_ID_MISMATCH": 7,
+    "SOURCE_LOCATOR_FORMULA_ID_MISMATCH": 8,
     "EXACT_FORMULA_BINDING_PRESENT": 2,
-    "NO_EXACT_SOURCE_EVIDENCE": 4,
+    "NO_EXACT_SOURCE_EVIDENCE": 3,
     "SOURCE_LOCATED_FORMULA_UNBOUND": 6
   },
   "bindings": [
@@ -339,11 +339,17 @@
       "source_id": "9. P - RELATIONAL CO-DEFINITION (1).pdf",
       "locator": "PDF p.8 — R=log₂(Ρ_local/Ρ_background).",
       "page": 8,
-      "evidence_ids": [],
-      "evidence_formula_ids": [],
-      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "evidence_ids": [
+        "PSEM04-RHO-DEPTH"
+      ],
+      "evidence_formula_ids": [
+        "RHO.R_DEPTH"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
       "semantic_status": "PARTIAL",
-      "validation_state": "SOURCE_REVIEWED"
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "source_filename_alias_resolved": true
     },
     {
       "binding_index": 18,
