@@ -6,13 +6,13 @@ Date: 2026-12-26
 
 This increment reviews the complete supplied PDF `3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf`. The PDF contains 49 physical pages: theory content and appendices occupy pp.1–48, followed by the author/signature page 49. Text extraction was inspected across the full document, with formula-bearing passages reviewed in their section context.
 
-The unified equation registry grows from 194 to 210 records through 16 additional Ω²-layer source records.
+The unified equation registry grows from 194 to 211 records through 17 additional Ω²-layer source records.
 
 ## Implementation
 
-- `reconstruction/the_i/appendix_b_omega2_source_rows.py` stores the 16 in-body records.
+- `reconstruction/the_i/appendix_b_omega2_source_rows.py` stores the 17 in-body records.
 - `reconstruction/the_i/equation_registry.py` integrates the module.
-- `reconstruction/tests/test_equation_registry.py` expects 210 records and verifies all 16 new IDs and their PDF page/section locators.
+- `reconstruction/tests/test_equation_registry.py` expects 210 records and verifies all 17 new IDs and their PDF page/section locators.
 
 The module name follows the established supplemental source-row naming convention; these are main-text transcriptions, not additional Appendix B rows.
 
@@ -21,6 +21,7 @@ The module name follows the established supplemental source-row naming conventio
 | ID | PDF page | Section | Expression family |
 |---|---:|---|---|
 | OMEGA2.BOOTSTRAP | 1 | Opening | Bootstrap condition |
+| OMEGA2.REALITY_SYNTHESIS | 2 | §0.2.1 | Unified reality expression |
 | OMEGA2.TIME_ARROW | 7 | §3.2.1 | Increasing-memory/time condition |
 | OMEGA2.SUBSTRATE_LIMIT | 8 | §§3.4.1–3.4.2 | Substrate* boundary limit |
 | OMEGA2.MEASUREMENT_COLLAPSE | 8 | §4.2.1 | Measurement/collapse criterion |
