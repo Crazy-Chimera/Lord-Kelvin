@@ -902,3 +902,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #486 (`51927028405`) passed on exact main commit `4fbf46aac97f24deaac145ab9b7a70e8783a037e`: 275 tests, compileall and all configured validators passed.
 - Candidate reference audit: 0 errors / 22 UNKNOWN; 235 scanned files, 11 referenced files, 189 occurrences across 22 candidate IDs.
 - RHO locator crosswalk: 0 errors / 10 UNKNOWN; 10 clusters / 20 registry records / 10 source-page occurrences; 9 topic matches / 1 wording variant.
+
+
+### v0.3.63 — verified execution
+- CI #493 (`51927161314`) passed on exact main HEAD `599ef3a0e10ae8a7e628a76a96e3c7bdd2c233ca`: 275 tests, compileall and all configured validators passed.
+- Pairwise matrix validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 IDs / 189 references; 69 source-definition and 120 non-source-definition occurrences.
+- Candidate classes remain 3 exact structural / 5 semantic alias / 3 label-construct conflicts. No canonical-ID decision or registry migration was made.
