@@ -23,7 +23,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_266_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 299)
+        self.assertEqual(len(EQUATIONS), 338)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -332,6 +332,64 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.source_section, section)
                 self.assertTrue(equation.expression)
                 self.assertTrue(equation.namespace)
+
+    def test_psi_in_body_equations_and_statements_have_source_locators(self):
+        expected = {
+            "PSI.COLLAPSE_THRESHOLD": (6, "§3.1.3"),
+            "PSI.CURVATURE": (7, "§4.1.1"),
+            "PSI.INFORMATION_DECAY": (8, "§4.2.2"),
+            "PSI.DARK_ENERGY_BODY": (8, "§4.3.2"),
+            "PSI.EXPANSION_BODY": (8, "§4.3.3"),
+            "PSI.CONSCIOUSNESS_FIELD": (9, "§5.1.1"),
+            "PSI.REFLECTIVE_THRESHOLD": (10, "§5.3.2"),
+            "PSI.FIELD_EQUATION": (10, "§6.1.1"),
+            "PSI.SOURCE_TENSOR": (11, "§6.1.2"),
+            "PSI.COUPLING": (11, "§6.1.3"),
+            "PSI.GROWTH_BODY": (11, "§6.2.1"),
+            "PSI.SPECTRUM_BODY": (11, "§6.3.1"),
+            "PSI.FREQUENCY_BODY": (12, "§6.3.2"),
+            "PSI.INFORMATION_BODY": (12, "§7.1.1"),
+            "PSI.ENTROPY": (12, "§7.1.2"),
+            "PSI.INFORMATION_GROWTH": (12, "§7.1.3"),
+            "PSI.MEMORY_INTEGRAL": (12, "§7.2.1"),
+            "PSI.MEMORY_FEEDBACK": (13, "§7.2.3"),
+            "PSI.INFORMATION_CONSCIOUSNESS": (13, "§7.3.1"),
+            "PSI.CONSCIOUSNESS_GROWTH": (13, "§7.3.2"),
+            "PSI.INITIAL_SINGULARITY": (14, "§8.1.2"),
+            "PSI.CYCLE": (14, "§8.3.1"),
+            "PSI.LIFE_MEMORY": (15, "§9.1.3"),
+            "PSI.CULTURE": (16, "§9.3.1"),
+            "PSI.AMPLIFICATION": (16, "§10.1.1"),
+            "PSI.COMMUNICATION_INFORMATION": (18, "§11.1.1"),
+            "PSI.REALITY_ONTOLOGY": (19, "§12.1.1"),
+            "PSI.KNOWLEDGE": (19, "§12.1.2"),
+            "PSI.ETHICS": (19, "§12.1.3"),
+            "PSI.IDENTITY": (19, "§12.2.1"),
+            "PSI.PURPOSE": (20, "§12.3.1"),
+            "PSI.EXISTENCE_PURPOSE": (20, "§12.3.2"),
+            "PSI.ULTIMATE_PURPOSE": (20, "§12.3.3"),
+            "PSI.GRAVITY_VARIATION_PREDICTION": (22, "§14.2.1"),
+            "PSI.GRAVITY_WAVE_SIGNATURE": (22, "§14.2.2"),
+            "PSI.LENSING_PREDICTION": (22, "§14.2.3"),
+            "PSI.MEDITATION": (23, "§14.3.1"),
+            "PSI.HEALING": (23, "§14.3.2"),
+            "PSI.CREATIVITY": (23, "§14.3.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "PSI")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_psi_keeps_competing_consciousness_definitions_distinct(self):
+        field_definition = EQUATIONS_BY_ID["PSI.CONSCIOUSNESS_FIELD"]
+        information_definition = EQUATIONS_BY_ID["PSI.INFORMATION_CONSCIOUSNESS"]
+        self.assertIn("Ψ · U", field_definition.expression)
+        self.assertIn("I · U", information_definition.expression)
+        self.assertNotEqual(field_definition.expression, information_definition.expression)
 
     def test_pi_keeps_competing_consciousness_definitions_distinct(self):
         field_definition = EQUATIONS_BY_ID["PI.CONSCIOUSNESS"]
