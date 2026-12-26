@@ -182,7 +182,7 @@ _ENTRIES = (
     _entry(
         "IOTA", "ΙΩΤΑ",
         "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf", ("18",),
-        "Unity / whole-system singularity integrating the eleven-layer system.",
+        "Unity / unifying whole-meta-aspect over the ten named input aspects Φ through Σ; not an additional peer input.",
         "R = log₂(ΙΩΤΑ_local/ΙΩΤΑ_background)",
         EquationStatus.PARTIALLY_SPECIFIED,
         measurement_status="FORMULA_ONLY",
