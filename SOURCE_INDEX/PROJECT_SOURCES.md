@@ -391,3 +391,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_binding_reconciliation.py` — candidate alias and false-approval regression tests.
 - `reconstruction/reports/FORMULA_BINDING_RECONCILIATION_v0.3.46.md` — alias candidates, unresolved groups and review gates.
 - `.github/workflows/reconstruction-ci.yml` — executes the binding proposal validator.
+
+
+## v0.3.47 — Source-page binding evidence audit
+- `reconstruction/the_i/source_page_binding_evidence_v0.3.47.json` — six source-page excerpt records and SHA-256 fingerprints covering eight candidate parameter aliases.
+- `reconstruction/the_i/source_page_binding_audit.py` — checks formula ID, source document/page, excerpt correspondence, parameter glyph and non-approval.
+- `reconstruction/tests/test_source_page_binding_audit.py` — source evidence coverage and anti-overclaim regression tests.
+- `reconstruction/reports/SOURCE_PAGE_BINDING_AUDIT_v0.3.47.md` — results and source-evidence limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the source-page evidence validator.
