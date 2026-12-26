@@ -3,13 +3,7 @@ name: Reconstruction CI
 on:
   push:
     branches: [main]
-    paths:
-      - "reconstruction/**"
-      - ".github/workflows/reconstruction-ci.yml"
   pull_request:
-    paths:
-      - "reconstruction/**"
-      - ".github/workflows/reconstruction-ci.yml"
   workflow_dispatch:
 
 permissions:
