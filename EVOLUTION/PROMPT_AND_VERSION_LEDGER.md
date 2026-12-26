@@ -79,3 +79,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - v0.3.9 remains a design proposal. Layer-specific operational definitions, cross-layer comparability, uncertainty propagation, and zero semantics remain unresolved.
 - v0.3.7 source recovery remains a prerequisite for a compatibility claim; v0.3.8 remains specification-only pending that source.
 - Verified documentation commit: `08af51b7c5bdef82b5700e151f3aa78e8cb0799a`; file blob SHA: `3da2471d84a59b9a20bc11ad0abe59549ff38496`.
+
+
+### THE I — eleven-layer cost source audit (2026-12-26)
+- Inspected the uploaded theory PDFs for operational definitions of the eleven per-layer inputs in `E_i[γ] = ∫(C_i/K_i) ds`.
+- Confirmed global definitions in `Phi.pdf`: `K=1−ρ), `C` as elementary computational operations, and `E=C/K`; these passages do not define eleven separate `(C_i,K_i)` pairs.
+- Confirmed a process-dependent `C(Ω)` expression in the Ω source, but not a full eleven-layer cost schema.
+- Found layer-local C-prefixed expressions in ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, and ΙΩΤΑ documents. Their local descriptions identify them as consciousness constructs (e.g. `C_R`, `C_C`, `C_P`, `C_Ψ`, `C_Θ`, `C_Ρ`, `C_Σ`, `C_S`), not as the THE I computational cost `C_i`. They must not be silently repurposed as cost variables.
+- No corresponding complete layer-indexed `K_i` set was established in the inspected passages.
+- Added `SOURCE_INDEX/THE_I_ELEVEN_LAYER_COST_SOURCE_AUDIT_2026-12-26.md` with the source findings, page references, audit matrix, and next source/design gate.
+- Consequence: v0.3.9 numeric aggregation remains blocked until each layer's cost and consistency inputs are unambiguously defined, or a separately labeled proposal is explicitly approved. No formulas were changed and no tests were run.
+- Verified source-audit commit: `249c9f54337fab3f465579ca5783ace171af5317`; file blob SHA: `6c3e7f29c32ee3cccfb9ffc213aea51e90f95c30`.
