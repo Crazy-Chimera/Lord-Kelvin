@@ -194,6 +194,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
 
     def test_phi_omega2_in_body_equations_have_source_locators(self):
         expected = {
+            "PHI_OMEGA2.QUANTUM_COLLAPSE_THRESHOLD": (13, "§3.1.3"),
+            "PHI_OMEGA2.RESONANCE_DEPTH": (19, "§5.1.3"),
             "PHI_OMEGA2.GRAVITY_CURVATURE": (15, "§4.1.1"),
             "PHI_OMEGA2.BLACK_HOLE_INFORMATION": (16, "§4.2.2"),
             "PHI_OMEGA2.SELF_AWARENESS_THRESHOLD": (21, "§5.3.2"),
