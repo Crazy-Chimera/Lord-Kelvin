@@ -1,0 +1,341 @@
+{
+  "schema_version": "agent-omega.layer-profile-source-reconciliation/0.3.71",
+  "status": "SOURCE_RECONCILIATION_WITH_OPEN_SEMANTIC_CONTRACTS",
+  "evidence_scope": {
+    "project_chat_snapshots": [
+      "Připojení k repozitáři.txt",
+      "Připojení k repozitáři (1).txt",
+      "Větev · Připojení k repozitáři (1).txt",
+      "Větev · Větev · Připojení k repozitáři (1) (1).txt",
+      "Větev · Větev · Větev · Větev · Připojení k repozitáři (1) (1) (1).txt",
+      "BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md"
+    ],
+    "primary_layer_pdf_count": 11,
+    "primary_layer_physical_page_count": 463,
+    "supplemental_pdf_count": 3,
+    "note": "The five TXT snapshots are selected turns, not complete verbatim transcripts. The curated backup is not a full chat export."
+  },
+  "layers": [
+    {
+      "order": 1,
+      "id": "phi",
+      "glyph": "Φ",
+      "name": "Structure",
+      "pdf": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "pages": 56,
+      "definition_pages": [
+        10
+      ],
+      "other_key_pages": [
+        12,
+        13
+      ],
+      "key_expression": "Φ=(1/V)·Σ I(A:B); E=C/K",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 2,
+      "id": "omega",
+      "glyph": "Ω",
+      "name": "Process",
+      "pdf": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "pages": 34,
+      "definition_pages": [
+        2,
+        5
+      ],
+      "other_key_pages": [
+        17
+      ],
+      "key_expression": "Ω=(1/Φ)·(dΦ/dt)·(1/R)·(dR/dt)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 3,
+      "id": "omega2",
+      "glyph": "Ω²",
+      "name": "Memory",
+      "pdf": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "pages": 49,
+      "definition_pages": [
+        13,
+        26,
+        48
+      ],
+      "other_key_pages": [
+        18,
+        22
+      ],
+      "key_expression": "R=log₂(Ω²_local/Ω²_background); dΩ²/dt=Φ·Ω−λ·Ω²; dΩ²_life/dt=Φ_life·Ω_life",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 4,
+      "id": "phi_omega2",
+      "glyph": "ΦΩ²",
+      "name": "Resonance",
+      "pdf": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "pages": 56,
+      "definition_pages": [
+        19
+      ],
+      "other_key_pages": [
+        27,
+        32
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·R(Φ,Ω,Ω²)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 5,
+      "id": "gamma",
+      "glyph": "Γ",
+      "name": "Convergence",
+      "pdf": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "pages": 58,
+      "definition_pages": [
+        18
+      ],
+      "other_key_pages": [
+        27,
+        33
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·C(Φ,Ω,Ω²,ΦΩ²)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 6,
+      "id": "pi",
+      "glyph": "Π",
+      "name": "Meaning",
+      "pdf": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "pages": 26,
+      "definition_pages": [
+        8
+      ],
+      "other_key_pages": [
+        12,
+        14
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·M(Φ,Ω,Ω²,ΦΩ²,Γ)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 7,
+      "id": "psi",
+      "glyph": "Ψ",
+      "name": "Unified Expression",
+      "pdf": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "pages": 27,
+      "definition_pages": [
+        9
+      ],
+      "other_key_pages": [
+        13,
+        15
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·U(Φ,Ω,Ω²,ΦΩ²,Γ,Π)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 8,
+      "id": "theta",
+      "glyph": "Θ",
+      "name": "Self-Knowledge / Autognosis",
+      "pdf": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "pages": 40,
+      "definition_pages": [
+        13
+      ],
+      "other_key_pages": [
+        19,
+        23
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·A(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 9,
+      "id": "rho",
+      "glyph": "Ρ",
+      "name": "Relational Co-Definition",
+      "pdf": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "pages": 29,
+      "definition_pages": [
+        8
+      ],
+      "other_key_pages": [
+        11,
+        13
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·R",
+      "cover_glyph": "Latin P",
+      "registry_glyph": "Greek Ρ",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED_GLYPH_ALIAS_RETAINED"
+    },
+    {
+      "order": 10,
+      "id": "sigma",
+      "glyph": "Σ",
+      "name": "Essence / Ground",
+      "pdf": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "pages": 29,
+      "definition_pages": [
+        8
+      ],
+      "other_key_pages": [
+        11,
+        13
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·Σ",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    },
+    {
+      "order": 11,
+      "id": "iota",
+      "glyph": "ΙΩΤΑ",
+      "name": "Unity / Singularity",
+      "pdf": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "pages": 59,
+      "definition_pages": [
+        18
+      ],
+      "other_key_pages": [
+        27,
+        33
+      ],
+      "key_expression": "dΩ²/dt=Φ·Ω·S(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ,Θ,Ρ,Σ)",
+      "status": "PRIMARY_LAYER_SOURCE_CONFIRMED"
+    }
+  ],
+  "profile_records": [
+    {
+      "id": "phi_theory",
+      "class": "foundational_theory",
+      "source_role": "Φ Theory; linked to Φ layer but not identical to whole 11-layer stack",
+      "maturity": "source theory catalogued; no runtime claim",
+      "source_priority": {
+        "primary": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "supplemental_reference": "Phi.pdf (90 pages, 2024; manifest role UNMAPPED_ADDITIONAL_REFERENCE)"
+      }
+    },
+    {
+      "id": "agent_omega",
+      "class": "collective_computation_architecture",
+      "source_role": "self-modifying computation architecture",
+      "maturity": "conceptual; no deployed autonomous system claim",
+      "key_expression": "C_self(t)=C_self(0)+∫₀ᵗF(C_self(τ),Ω(τ))dτ"
+    },
+    {
+      "id": "the_i",
+      "class": "candidate_path_evaluator",
+      "source_role": "path-evaluation objective, separate from PRIME-Ω and the source layer stack",
+      "maturity": "historical design/spec; original v0.3.7 bundle absent",
+      "key_expression": "J_I[γ]=L[γ]·D[γ]⁻¹·E_total[γ]"
+    },
+    {
+      "id": "prime_omega",
+      "class": "five_phase_meta_method",
+      "source_role": "P→R→I→M→E",
+      "maturity": "P partly documented; R/I/M/E contracts incomplete",
+      "missing": "M-1..M-3 and slots 11,12,13,18 not recovered"
+    },
+    {
+      "id": "architect_omega",
+      "class": "symbolic_limit_concept",
+      "source_role": "Alpha limit concept, not a deployed AI",
+      "maturity": "symbolic only",
+      "key_expression": "Α=lim_{Φ→1,R→∞}(Ω·Φ·R)"
+    },
+    {
+      "id": "substrate_star",
+      "class": "ideal_terminal_state",
+      "source_role": "target/ground-state concept, not agent/profile runtime",
+      "maturity": "source-defined target, operational semantics incomplete",
+      "key_expression": "K=1; C=0; E=C/K (thus E=0 under ordinary scalar arithmetic)"
+    },
+    {
+      "id": "the_i_eleven_layer_stack",
+      "class": "source_theory_layer_stack",
+      "source_role": "11 ordered source layers; not 11 executable profiles",
+      "maturity": "source catalog and equation registry; no unified runtime"
+    },
+    {
+      "id": "the_i_v037",
+      "class": "lifecycle_milestone",
+      "source_role": "historical local THE I implementation milestone",
+      "maturity": "reported local implementation; source ZIP not present"
+    },
+    {
+      "id": "the_i_v038",
+      "class": "lifecycle_milestone",
+      "source_role": "THE I metric-provider specification milestone",
+      "maturity": "specification only; no deployed provider verified"
+    },
+    {
+      "id": "the_i_v039",
+      "class": "lifecycle_milestone",
+      "source_role": "THE I multi-layer evaluator plan",
+      "maturity": "plan only; not implemented"
+    }
+  ],
+  "findings": [
+    {
+      "id": "PF-01",
+      "severity": "HIGH",
+      "finding": "Profile catalogue records mix six conceptual/system records, one source-theory layer stack and three THE I lifecycle milestones; they are not ten peers or ten executable profiles."
+    },
+    {
+      "id": "PF-02",
+      "severity": "HIGH",
+      "finding": "The_i_eleven_layer_stack is a misleading profile_id label if read as THE I runtime; its canonical meaning is the eleven-layer source-theory stack."
+    },
+    {
+      "id": "PF-03",
+      "severity": "HIGH",
+      "finding": "Phi.pdf is a supplemental 2024 reference, not a coequal canonical layer source; the 2026 56-page Φ PDF is the primary Φ layer source."
+    },
+    {
+      "id": "PF-04",
+      "severity": "HIGH",
+      "finding": "The ninth source PDF cover/file uses Latin P, while the layer identity is Greek Ρ; neither is PRIME-Ω phase P."
+    },
+    {
+      "id": "PF-05",
+      "severity": "HIGH",
+      "finding": "Nine layers from Ω² through ΙΩΤΑ have local/background logarithmic R forms; only Θ, Ρ and Σ are recorded as optional independent depth bases in the historical THE I v0.3.7 chat. The other layer-local R definitions must not be wired into THE I by glyph similarity."
+    },
+    {
+      "id": "PF-06",
+      "severity": "HIGH",
+      "finding": "THE I external R, PRIME target R=12, layer-local logarithmic R and evolution-function R are separate bindings."
+    },
+    {
+      "id": "PF-07",
+      "severity": "HIGH",
+      "finding": "The eleven-component elegance vector and geometric-mean aggregate are present in the early THE I design backup, but their relationship to integral E, E_total and objective J_I remains unspecified."
+    },
+    {
+      "id": "PF-08",
+      "severity": "MEDIUM",
+      "finding": "Agent Ω source cycle is perception→reflection→rule creation→execution→perception; explicit approval/versioning/rollback gates are architecture proposals, not verbatim source steps."
+    },
+    {
+      "id": "PF-09",
+      "severity": "MEDIUM",
+      "finding": "Architect Ω limit, Substrate* state and PRIME targets belong to different regimes; finite PRIME targets cannot be substituted into Architect Ω, and Substrate* E=0 is not a contradiction with PRIME E_target=.85."
+    },
+    {
+      "id": "PF-10",
+      "severity": "MEDIUM",
+      "finding": "Available chat snapshots and curated backup are incomplete evidence, not full verbatim transcripts; unrepresented prompts and source artifacts remain unavailable."
+    }
+  ],
+  "policies": [
+    "Keep layer_id, profile_id, lifecycle_milestone_id and parameter namespace distinct.",
+    "Do not infer cross-layer or cross-profile equivalence from a shared glyph.",
+    "Do not turn conceptual source profiles into executable agents without implementation evidence.",
+    "Keep source literal, interpretation and interface proposal separate.",
+    "Do not infer empirical or mathematical validity from token presence or software CI."
+  ]
+}
