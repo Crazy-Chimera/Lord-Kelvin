@@ -407,3 +407,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved unresolved issues: undefined tenfold integration domains/measures/normalization; unity value 1 versus “infinite singularity”; multiple incompatible/unreconciled evolution laws; overloaded S; two consciousness definitions; inconsistent memory-function argument lists; singular initial condition; incomplete field and quantum-collapse formalism.
 - Added architecture and source-validation records. Bell, coherence, observer, gravity, lensing, meditation, healing and creativity effects remain unvalidated source predictions/proposals.
 - No objective, API, runtime behavior, numerical aggregation or physical interpretation changed. Python tests, compileall, full suite and CI were not run.
+
+
+### THE I v0.3.28 — Cross-Layer Synthesis (2026-12-26)
+- Added `ARCHITECTURE/THE_I_v0.3.28_CROSS_LAYER_SYNTHESIS.md` — eleven-layer dependency map, proposal-only typed symbol registry, ten-state global state-space contract, evolution and memory compatibility, consciousness-definition comparison, Substrate*/ΙΩΤΑ distinction, and field/quantum formalization gates.
+- Added `SOURCE_RECOVERY/CROSS_LAYER_INTEGRATION_AUDIT_2026-12-26.md` — cross-layer symbol collisions, source equation families, consciousness matrix, dimensional/domain gaps and validation boundaries.
+- Baseline source registry remains 490 records across eleven layer IDs. No source equation rows, runtime code, tests, objective or scoring behavior were modified.
+- Typed identifiers are proposals only; source glyphs and conflicting definitions remain preserved.
+- No numeric cross-layer aggregation or evaluation of the tenfold ΙΩΤΑ integral is authorized until domains, codomains, dimensions, measures and normalization are declared.
+- No Python tests, compileall, full suite or empirical tests were run for this documentation-only iteration; CI status is recorded separately.
+- Next proposed gate: THE I v0.3.29 — FORMAL CONTRACTS & DIMENSIONAL ANALYSIS.
