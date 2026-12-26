@@ -5,10 +5,10 @@ Rebuilds the 19-row parameter/source evidence crosswalk against the expanded 27-
 
 ## Results
 - SOURCE_LOCATOR_FORMULA_ID_MISMATCH: 8
-- MIXED_FORMULA_BINDINGS: 1
+- MIXED_FORMULA_BINDINGS: 0
 - NO_EXACT_SOURCE_EVIDENCE: 3
 - SOURCE_LOCATED_FORMULA_UNBOUND: 6
-- EXACT_FORMULA_BINDING_PRESENT: 1
+- EXACT_FORMULA_BINDING_PRESENT: 2
 - Parameter bindings: 19.
 - Evidence records: 27.
 - Explicit filename-alias bindings: 1.
