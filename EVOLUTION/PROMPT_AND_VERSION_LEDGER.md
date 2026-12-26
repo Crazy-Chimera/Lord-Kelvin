@@ -1139,3 +1139,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added validator and mutation tests to reject unsupported state-variable, causality and independence promotion. Existing source tensions (Ω², Σ, Ρ/Σ, Substrate*, namespace distinctions) remain unchanged.
 - No source equation, formula ID, runtime objective, profile conversion or runtime behavior was changed. Full first/second chat transcripts and original THE I v0.3.7 bundle remain unavailable.
 - CI invocation added; exact-HEAD result must be verified before claiming success.
+
+
+#### v0.3.83 — exact-HEAD CI verification
+- GitHub Actions run #51947558909 passed on exact main HEAD `0cdee86ae83e4175fb47c5a09067bbfc46b1048e`.
+- Python 3.11 compileall passed; **387 standard-library tests passed**.
+- v0.3.83 source-aspect/state-space reconstruction validator passed; formula-interface inventory validator passed; all configured workflow steps succeeded.
+- Structural result: 490/490 formula records; 11 named source aspects; ten ΙΩΤΑ integral input glyphs; 10 profile taxonomy objects; 0 resolved semantic state variables, 0 independent coordinates and 0 causal edges. These zeros reflect conservative evidence status, not absence of source constructs.
+- No source equation, formula ID, runtime objective, profile conversion or runtime behavior was changed.
