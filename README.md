@@ -474,3 +474,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Produces 490 ordered row-level records linking each literal AST tuple to its collection, source module, tuple line, source PDF/page, qualified ID and runtime `SourceEquation` fields.
 - Validates collection offsets, tuple hashes, source locators, unique IDs and exact tuple-to-runtime correspondence. Semantic/mathematical validity remains NOT_ASSESSED.
 - CI executes the row-level provenance validator; no registry rows or IDs are modified.
+
+
+#### v0.3.68 verified CI #596
+- CI #596 (`51930714977`) passed on exact main HEAD `eb2530478a1da1ead214642406f5b66b170309cc`.
+- 315 standard-library tests and Python 3.11 compileall passed.
+- Row provenance validator: 490 records / 14 collections, 490 unique formula IDs, 490 runtime tuple matches, zero mismatch offsets; manifest SHA-256 `e2b29b4237bba7e4cbbb94f225b1d779715ebd4e9ce4a461f225c30828775b73`.
+- The 490 UNKNOWN diagnostics are mathematical/semantic validity boundaries, not source-to-runtime mismatches.
