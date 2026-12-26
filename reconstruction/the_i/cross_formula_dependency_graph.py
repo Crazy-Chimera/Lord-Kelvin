@@ -52,28 +52,33 @@ def build_dependency_graph():
                 if dst!=src and re.search(r"(?<![\\w])"+re.escape(name)+r"(?![\\w])",dlhs):
                     add(src,dst,"CANDIDATE_FUNCTION_INPUT",name,function_name=name,
                         literal_argument_text=args)
-    # Derivative and integral notation is linked only to formulae sharing a
-    # literal differentiated/integrated state glyph; no calculus is performed.
+    # Derivative/integral candidates are narrowly matched to formulas whose
+    # left-hand state glyph matches the differentiated/integrated state.
+    # This avoids creating a dense all-pairs graph from generic shared tokens.
     for src,(lhs,rhs,eq) in parts.items():
-        if re.search(r"(?:d|∂).+?/d[tτ]",eq.expression):
+        lhs_tokens=_tokens(lhs)
+        derivative_match=re.search(r"(?:d|∂)\\s*([\\wΑ-Ωα-ω²]+)\\s*/\\s*d[tτ]",eq.expression)
+        if derivative_match:
+            state_tokens=_tokens(derivative_match.group(1))
             for dst,(dlhs,drhs,deq) in parts.items():
-                if dst!=src and _tokens(lhs) & (_tokens(dlhs)|_tokens(deq.expression)):
-                    add(src,dst,"CANDIDATE_DERIVATIVE_RELATION","derivative notation and shared glyph",
-                        shared_symbols=sorted(_tokens(lhs) & (_tokens(dlhs)|_tokens(deq.expression))))
-        if "∫" in eq.expression:
+                if dst!=src and state_tokens and state_tokens & _tokens(dlhs):
+                    add(src,dst,"CANDIDATE_DERIVATIVE_RELATION","differentiated glyph matches another formula left side",
+                        shared_symbols=sorted(state_tokens & _tokens(dlhs)))
+        if "∫" in eq.expression and lhs_tokens:
             for dst,(dlhs,drhs,deq) in parts.items():
-                if dst!=src and _tokens(lhs) & (_tokens(dlhs)|_tokens(deq.expression)):
-                    add(src,dst,"CANDIDATE_INTEGRAL_RELATION","integral notation and shared glyph",
-                        shared_symbols=sorted(_tokens(lhs) & (_tokens(dlhs)|_tokens(deq.expression))))
-    # Shared state is an explicit, non-directional observation represented as
-    # paired directed edges; the graph does not claim a dependency.
+                if dst!=src and lhs_tokens & _tokens(dlhs):
+                    add(src,dst,"CANDIDATE_INTEGRAL_RELATION","integral-result glyph matches another formula left side",
+                        shared_symbols=sorted(lhs_tokens & _tokens(dlhs)))
+    # Shared state observations are limited to same literal left-side state
+    # and same layer; they do not imply a common law or compatible contracts.
     evolution=[fid for fid,(_,_,eq) in parts.items() if eq.family in {"FIELD_DYNAMICS","FIELD_GROWTH","DEPTH_DYNAMICS","FUNCTION_FEEDBACK"}]
     for i,src in enumerate(evolution):
         for dst in evolution[i+1:]:
+            es,ed=parts[src][2],parts[dst][2]
             shared=sorted(_tokens(parts[src][0]) & _tokens(parts[dst][0]))
-            if shared:
-                add(src,dst,"UNSPECIFIED_CROSS_FORMULA_RELATION","shared left-side glyph only",shared_symbols=shared)
-                add(dst,src,"UNSPECIFIED_CROSS_FORMULA_RELATION","shared left-side glyph only",shared_symbols=shared)
+            if shared and es.layer_id==ed.layer_id:
+                add(src,dst,"UNSPECIFIED_CROSS_FORMULA_RELATION","same-layer formulae share a literal left-side glyph only",shared_symbols=shared)
+                add(dst,src,"UNSPECIFIED_CROSS_FORMULA_RELATION","same-layer formulae share a literal left-side glyph only",shared_symbols=shared)
     # Source notes are preserved as their own edge class, not converted to a proof.
     note_pairs=[
       ("SIGMA.DEF","SIGMA.EVOLUTION","The registry source note flags a potential ordinary-calculus derivation tension."),
