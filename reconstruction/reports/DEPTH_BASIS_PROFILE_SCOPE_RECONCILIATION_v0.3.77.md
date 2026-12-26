@@ -48,7 +48,7 @@ The layer registry described ΙΩΤΑ as a “whole-system singularity integrati
 
 The available source chat files establish different things: “Připojení k repozitáři (1).txt” records historical v0.3.7 behavior and Θ/Ρ/Σ scope; “Větev · Připojení k repozitáři (1).txt” explicitly says the original v0.3.7 Python source was not transferred to GitHub and its ZIP was still needed; “Připojení k repozitáři.txt” records missing PRIME-Ω M-1 to M-3 and slots 11, 12, 13 and 18; the v0.3.19 snapshot records Ω² source recovery; and the v0.3.39 snapshot records occurrence-level symbol typing. These are selected snapshots and summaries, not complete verbatim transcripts. The original THE I v0.3.7 ZIP remains absent.
 
-The validator now also cross-checks each of the nine depth expressions against the canonical `layer_registry.py` entries, verifies the Φ conceptual and Ω process-depth classes, and protects ΙΩΤΑ's ten-input meta-aspect role. A regression test deliberately substitutes Σ's ratio for ΙΩΤΑ's and must fail.
+The validator now also cross-checks each of the nine depth expressions against the canonical `layer_registry.py` entries, verifies the Φ conceptual and Ω process-depth classes, and protects ΙΩΤΑ's ten-input meta-aspect role. A regression test deliberately substitutes Σ's ratio for ΙΩΤΑ's and must fail. The validator also locks the historical prohibitions on averaging, imputation, automatic conversion and substituting layer-local R for externally supplied objective R.
 
 ## 7. Artifacts and validation boundary
 
