@@ -28,3 +28,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Execute repository contract validator
         run: python -m the_i.contract_validation_engine --json
+      - name: Execute profile parameter validator
+        run: python -m the_i.profile_parameter_validation_engine --json
