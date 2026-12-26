@@ -436,3 +436,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The current registry test asserts 490 records and eleven layers; its test method label was stale (“422”) and has been corrected to “490”. The generator derives the actual row count dynamically from the registry; no generated matrix snapshot or independent execution count is claimed in this commit.
 - No source equations, registry rows, runtime APIs or objective behavior changed. No symbolic parsing, numerical solving, unit assignment, empirical validation, Python tests, compileall or CI run was performed.
 - Original THE_I_v0.3.7 bundle and PRIME-Ω Phase M equations remain unrecovered; historical v0.3.7 test claims remain historical only.
+
+
+### THE I v0.3.31 — Symbol Binding & Cross-Profile Integration (2026-12-26)
+- Added `reconstruction/the_i/symbol_binding_catalog_proposal.py`, which indexes literal token occurrences from the equation registry with equation ID, layer, family, namespace, source locator and local context. Every occurrence remains unresolved until reviewed; no parsing or formula rewriting occurs.
+- Added `ARCHITECTURE/THE_I_v0.3.31_SYMBOL_BINDING_CROSS_PROFILE_INTEGRATION.md` and `SOURCE_RECOVERY/SYMBOL_BINDING_CROSS_PROFILE_AUDIT_2026-12-26.md`.
+- Explicitly separated overloaded meanings of R, C, S, I, Ω/Ω², Σ, A/Α, M and P, including recursive-depth evidence, resonance/relational/ground functions, complexity/convergence/consciousness, singularity/entropy, essence/summation, Θ autognosis/Architect Alpha, Π meaning/PRIME method and PRIME Podstata/P-hat.
+- Recovered historical THE I v0.3.7 chat snapshot: Θ/Ρ/Σ depth bases remain independent, externally supplied R remains the original objective input, no averaging or imputation, D>0, negative/zero R unresolved. Its 51-test/compileall report is historical and not reproduced.
+- Added cross-profile boundaries for Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate* and the eleven-layer stack. Also recorded historical v0.3.8 Metric Provider and v0.3.9 Multi-Layer Elegance Evaluator as proposals, not current runtime.
+- PRIME-Ω phase M equations M-1…M-3 and slots 11–13 and 18 remain unrecovered. No reconstruction was attempted.
+- Documentation/proposal only. No registry rows, source formulas, runtime APIs, objective behavior or deployed agent behavior changed. Occurrence index, tests, compileall, symbolic solving and empirical validation were not run.
