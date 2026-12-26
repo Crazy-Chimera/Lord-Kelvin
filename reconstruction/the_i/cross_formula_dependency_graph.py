@@ -31,10 +31,15 @@ def build_dependency_graph():
           "source_document":eq.source_document,"physical_pdf_page":eq.pdf_page,
           "source_section":eq.source_section,"literal_expression":eq.expression})
     edges=[]
+    edge_keys=set()
     def add(src,dst,kind,evidence,**extra):
         if src==dst: return
-        edges.append({"source_formula_id":src,"target_formula_id":dst,"edge_kind":kind,
-          "evidence":evidence,"semantic_status":"UNRESOLVED_CANDIDATE",**extra})
+        edge={"source_formula_id":src,"target_formula_id":dst,"edge_kind":kind,
+          "evidence":evidence,"semantic_status":"UNRESOLVED_CANDIDATE",**extra}
+        key=json.dumps(edge,sort_keys=True,ensure_ascii=False)
+        if key in edge_keys: return
+        edge_keys.add(key)
+        edges.append(edge)
     # A target's literal left-side token appearing in another formula's right side
     # is only a syntactic reference candidate, not an asserted input dependency.
     lhs_index=defaultdict(list)
@@ -123,7 +128,7 @@ def validate_dependency_graph(graph=None):
         if e.get("edge_kind") not in allowed: errors.append({"code":"UNSUPPORTED_EDGE_KIND","location":loc})
         if e.get("semantic_status")!="UNRESOLVED_CANDIDATE": errors.append({"code":"FALSE_SEMANTIC_RESOLUTION","location":loc})
         if not e.get("evidence"): errors.append({"code":"EDGE_WITHOUT_EVIDENCE","location":loc})
-        key=(src,dst,e.get("edge_kind"),e.get("evidence"))
+        key=json.dumps(e,sort_keys=True,ensure_ascii=False)
         if key in seen: errors.append({"code":"DUPLICATE_EDGE","location":loc})
         seen.add(key)
         for forbidden in ("causal","equivalent","derived","compatible","validated","proven"):
