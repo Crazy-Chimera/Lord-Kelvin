@@ -90,6 +90,8 @@ jobs:
         run: python -m the_i.formal_state_transition_contracts --json
       - name: Execute v0.3.86 mathematical operator and well-posedness evidence audit
         run: python -m the_i.operator_wellposedness_audit --summary
+      - name: Execute v0.3.87 constraint-to-domain applicability graph
+        run: python -m the_i.constraint_domain_applicability_graph --summary
       - name: Execute source-to-parameter coverage audit
         run: python -m the_i.source_parameter_coverage_audit
       - name: Execute candidate formula source-page review
