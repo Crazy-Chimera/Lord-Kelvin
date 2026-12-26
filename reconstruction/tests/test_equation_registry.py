@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_415_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 415)
+    def test_catalogue_contains_422_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 422)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -483,6 +483,27 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.source_section, section)
                 self.assertTrue(equation.expression)
                 self.assertTrue(equation.namespace)
+
+
+    def test_rho_appendix_b_missing_equations_have_source_locators(self):
+        expected = {
+            "RHO.DAMPING": (22, "Appendix B / DAMPING"),
+            "RHO.SPECTRUM": (22, "Appendix B / SPECTRUM"),
+            "RHO.FREQUENCY": (22, "Appendix B / FREQUENCY"),
+            "RHO.INFORMATION": (22, "Appendix B / INFORMATION"),
+            "RHO.CONSCIOUSNESS": (22, "Appendix B / CONSCIOUSNESS"),
+            "RHO.DARK_ENERGY": (22, "Appendix B / DARK_ENERGY"),
+            "RHO.EXPANSION": (22, "Appendix B / EXPANSION"),
+            "RHO.BELL": (22, "Appendix B / BELL"),
+            "RHO.COHERENCE": (22, "Appendix B / COHERENCE"),
+            "RHO.MEASUREMENT_EFFECT": (22, "Appendix B / MEASUREMENT_EFFECT"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "RHO")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
 
     def test_rho_keeps_competing_consciousness_definitions_distinct(self):
         field_definition = EQUATIONS_BY_ID["RHO.CONSCIOUSNESS_FIELD"]
