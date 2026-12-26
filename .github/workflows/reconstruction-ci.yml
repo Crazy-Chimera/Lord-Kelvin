@@ -88,6 +88,8 @@ jobs:
         run: python -m the_i.layer_transition_evidence_audit --json
       - name: Execute v0.3.85 formal state-transition contract reconstruction
         run: python -m the_i.formal_state_transition_contracts --json
+      - name: Execute v0.3.86 mathematical operator and well-posedness evidence audit
+        run: python -m the_i.operator_wellposedness_audit --summary
       - name: Execute source-to-parameter coverage audit
         run: python -m the_i.source_parameter_coverage_audit
       - name: Execute candidate formula source-page review
