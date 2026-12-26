@@ -654,3 +654,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 ### v0.3.63 validation
 - CI #493 (`51927161314`): 275 tests passed; pairwise reference validator 0 errors / 11 UNKNOWN; 11 pairs / 22 IDs / 189 occurrences.
 - 69 source-definition and 120 non-source-definition references; candidate classes 3 exact structural / 5 semantic alias / 3 label-or-construct conflict. No migration authorized.
+
+
+### v0.3.64 — RHO module-collection membership audit
+- `reconstruction/the_i/rho_module_collection_audit.py` — imports both row collections, pairs identical literal Appendix B expressions, checks metadata and docstring/data contradiction.
+- `reconstruction/tests/test_rho_module_collection_audit.py` — collection counts, metadata matches, unresolved decision state and mutation guards.
+- `reconstruction/reports/RHO_MODULE_COLLECTION_AUDIT_v0.3.64.md` — ten-pair audit and review boundary.
+- `.github/workflows/reconstruction-ci.yml` — runs the v0.3.64 validator.
