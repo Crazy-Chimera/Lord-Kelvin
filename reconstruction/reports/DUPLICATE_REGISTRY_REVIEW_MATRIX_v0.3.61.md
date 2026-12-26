@@ -17,6 +17,14 @@ All ten pairs have exact expression and same PDF/page matches, but the source-se
 ### One ΦΩ² depth candidate
 `PHI_OMEGA2.R_DEPTH` in the base `_ROWS` collection and `PHI_OMEGA2.RESONANCE_DEPTH` in `PHI_OMEGA2_SOURCE_ROWS` have the same literal expression, source PDF/page, family, namespace and section label (§5.1.3). Their formula IDs and ingestion origins differ. This is the closest match in metadata, but the correct canonical ID or alias policy is still not established.
 
+## Deduplication candidate classes carried forward from v0.3.60
+The pairwise matrix preserves the prior non-destructive classification:
+- 3 EXACT_STRUCTURAL_DUPLICATE_CANDIDATE (RHO damping, RHO consciousness, ΦΩ² depth): same literal/source locator and matching formula family plus namespace.
+- 5 SEMANTIC_ALIAS_CANDIDATE (RHO dark energy, spectrum, information, frequency, expansion): one of family or namespace matches, but not both.
+- 3 LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE (RHO Bell, coherence, consciousness effect): both family and namespace differ.
+
+These are metadata-based review classes, not decisions that the formulas have equal meaning. The RHO section labels differ across the ten pairs even where family/namespace match; the ΦΩ² pair also matches the section label.
+
 ## Review recommendation
 Treat all eleven as high-priority human review candidates. Review whether one row should be canonical and the other retained as an explicit alias/reference, or whether the distinct IDs encode intentionally different catalogue roles. Do not delete, merge, re-key, or alter profile bindings automatically.
 
