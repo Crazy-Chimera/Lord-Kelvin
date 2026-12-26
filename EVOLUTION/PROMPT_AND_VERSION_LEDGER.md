@@ -1166,3 +1166,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - v0.3.84 layer-transition evidence validator, v0.3.83 state-space reconstruction validator, formula-interface inventory, and upstream cross-formula/evolution/ontology validators all passed.
 - The 121-pair matrix, registry input candidates, eight mutual Rho co-definition pairs, and ten IOTA input aspects passed structural validation. No causal edge or executable state transition was resolved.
 - No source equation, formula ID, runtime objective, profile conversion or runtime behavior was changed.
+
+
+### v0.3.85 — Formal state-transition contract reconstruction (2026-12-26)
+- Added a source-literal contract-candidate audit over derivative, integral/balance and evolution-family formula records.
+- Retained exact formula IDs, layer/family/namespace, PDF/page/section, literal expression, derivative notation, RHS symbol/function occurrences and integral/differential-measure observations.
+- Added conservative same-layer condition-like formula review candidates; no initial or boundary condition is fabricated or semantically assigned.
+- Cross-referenced existing parameter proposals only by exact formula ID and reported namespace matches without approving semantic bindings or profile compatibility.
+- Preserved Ω² integral/ODE/life-law distinctions, the Σ definition/evolution tension, Ρ summation namespace and external/layer/PRIME R separation; ΙΩΤΑ remains ten-input.
+- Types, units, domains, codomains, well-posedness and executable transition semantics remain UNKNOWN/NOT_ASSESSED. No source formula, objective, profile conversion or runtime behavior changed.
+- Added regression tests, report, source index and CI invocation. Exact-HEAD CI result must be verified before claiming success.
