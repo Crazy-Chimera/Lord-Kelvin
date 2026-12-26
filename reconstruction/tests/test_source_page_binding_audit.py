@@ -5,7 +5,7 @@ class SourcePageBindingAuditTests(unittest.TestCase):
   data=build_source_page_binding_audit()
   self.assertEqual(data["evidence_record_count"],6)
   self.assertEqual(data["parameter_coverage_count"],8)
-  self.assertTrue(validate_source_page_binding_audit(data)["ok"])
+  result=validate_source_page_binding_audit(data);self.assertTrue(result["ok"],result["diagnostics"])
  def test_all_candidate_aliases_remain_unapproved(self):
   data=build_source_page_binding_audit()
   self.assertTrue(all(not r["approved"] for r in data["rows"]))
