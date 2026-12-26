@@ -858,3 +858,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/operator_wellposedness_audit.py` — lexical operator occurrence, denominator/logarithm argument and explicit relation evidence for all canonical source formula records.
 - `reconstruction/tests/test_operator_wellposedness_audit.py` — source coverage, operator recognition, derivative slash separation and anti-overclaim regression tests.
 - `reconstruction/reports/OPERATOR_WELLPOSEDNESS_AUDIT_v0.3.86.md` — method, status policy and limitations.
+
+
+## v0.3.87 constraint-to-domain evidence audit
+- `reconstruction/the_i/constraint_domain_applicability_graph.py` projects inequality-like source literals against lexical operator-domain obligations in the 490-row equation registry.
+- Candidate edges require same formula, same namespace, or same layer plus exact lexical symbol overlap; no cross-layer/namespace glyph-only mapping is admitted.
+- All applicability, mathematical binding, satisfiability, and domain-satisfaction claims remain unresolved. See `reconstruction/reports/CONSTRAINT_DOMAIN_APPLICABILITY_GRAPH_v0.3.87.md`.
