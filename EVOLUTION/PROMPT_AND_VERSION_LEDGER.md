@@ -243,7 +243,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The registry contains exactly eleven stable IDs with source glyphs, primary PDF filenames/page locators, source-recorded depth statements, semantic roles, source-input references, co-definition edges, and open measurement issues.
 - Ρ's mutual co-definition edges are kept separate from directed runtime dependencies; no causal/execution graph is inferred.
 - All eleven entries are intended to pass registry validity while remaining BLOCKED for numeric admissibility. No layer values are fabricated and no THE I objective/API change is made.
-- Added six synthetic tests for registry completeness, provenance locators, reference integrity, Gate 1, Gate 2 blocking, and preservation of Ρ co-definition semantics. Test execution is pending in this commit record; do not treat these as executed results.
+- Added six synthetic tests for registry completeness, provenance locators, reference integrity, Gate 1, Gate 2 blocking, and preservation of Ρ co-definition semantics. Their later isolated execution is recorded in the Registry validation completed entry below.
 - Registry module commit: 9b6f24292add838040f74dc77267bca8121a894f; test commit: c89e33620f9c2fcd0d85cdafdfaf451692df8a29; architecture commit: 0712ce946a0524f8dcb356988cb37cd4a4c778ff.
 
 
