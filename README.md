@@ -488,3 +488,8 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Session execution against all uploaded PDFs: 14/14 exact matches, 0 mismatches, 0 missing/ambiguous files; 685 pages and 1,030,481 extracted characters. Poppler 25.06.0.
 - Added synthetic tests for exact matches, changed bytes and missing files. PDFs are not stored in the repository, so CI cannot reproduce the 14-file check from checkout.
 - This confirms file-snapshot integrity and extraction metadata only; per-equation text-to-page reconciliation remains open.
+
+
+#### v0.3.69 CI #607
+- CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: compileall and 318 tests passed.
+- CI exercised synthetic PDF verifier tests only; the 14/14 uploaded-file check was performed in the session runtime, not on GitHub Actions.
