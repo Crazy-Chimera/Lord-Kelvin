@@ -90,3 +90,16 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `SOURCE_INDEX/THE_I_ELEVEN_LAYER_COST_SOURCE_AUDIT_2026-12-26.md` with the source findings, page references, audit matrix, and next source/design gate.
 - Consequence: v0.3.9 numeric aggregation remains blocked until each layer's cost and consistency inputs are unambiguously defined, or a separately labeled proposal is explicitly approved. No formulas were changed and no tests were run.
 - Verified source-audit commit: `249c9f54337fab3f465579ca5783ace171af5317`; file blob SHA: `6c3e7f29c32ee3cccfb9ffc213aea51e90f95c30`.
+
+
+### THE I v0.3.10 — layer semantics and measurement contract (2026-12-26)
+- Read the opening source sections of the eleven uploaded layer PDFs and established a canonical semantic registry: Φ structure, Ω process, Ω² memory, ΦΩ² resonance, Γ convergence, Π meaning, Ψ unified expression, Θ autognosis, Ρ relational co-definition, Σ essence/ground, ΙΩΤΑ singularity/unity.
+- Recorded the source equations and source-page locations without silently rewriting them.
+- Explicitly separated conceptual meaning, source-stated formula, operational measurement readiness, and empirical validation. The reviewed opening definitions state concepts and equations but do not by themselves provide reproducible measurement/calibration contracts.
+- Added mandatory qualified symbol namespaces: depth R, resonance function R(…), and Ρ relational constraint are distinct; Γ's convergence C(…) and layer-local consciousness constructs C_X are not THE I cost C_i.
+- Preserved the Ρ glyph and recorded the source-title discrepancy where the ninth PDF is titled with “P” but its body uses Greek Ρ.
+- Identified a mathematical conflict in Σ: the source states both Σ=∫Ρ dΡ and dΣ/dt=(1/Ρ)dΡ/dt. Under ordinary calculus, the first gives dΣ/dt=Ρ·dΡ/dt; this is flagged for source clarification, not repaired.
+- Recorded further open issues for Ω domain, Ω² accumulation/decay, dimensional homogeneity, dependencies/double-counting in synthesis layers, and ΙΩΤΑ's integration domain/measure.
+- Added `ARCHITECTURE/THE_I_v0.3.10_LAYER_SEMANTICS_AND_MEASUREMENT_CONTRACT.md`.
+- v0.3.10 is a documentation contract only. No software implementation or tests were run. THE I v0.3.9 numeric aggregation remains blocked pending operational (C_i/K_i) definitions and cross-layer comparability; the unrecovered v0.3.7 baseline still prevents a compatibility claim.
+- Verified v0.3.10 commit: `5b105dd247359950a69a4002fec1727b2fe0c254`; file blob SHA: `60df0bb37bb95310e7add83ea34b34c39e0fd03a`.
