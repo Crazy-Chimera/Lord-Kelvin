@@ -4,6 +4,31 @@ from the_i.equation_registry import (
 )
 
 
+    def test_extended_appendix_b_families_are_present_for_eight_layers(self):
+        layers = {"PHI_OMEGA2", "GAMMA", "PI", "PSI", "THETA", "RHO", "SIGMA", "IOTA"}
+        suffixes = {
+            "DAMPING", "SPECTRUM", "FREQUENCY", "INFORMATION",
+            "CONSCIOUSNESS", "DARK_ENERGY", "EXPANSION",
+            "BELL_VIOLATION", "COHERENCE_TIME", "CONSCIOUSNESS_EFFECT",
+        }
+        for layer in layers:
+            with self.subTest(layer=layer):
+                records = [e for e in EQUATIONS if e.layer_id == layer]
+                self.assertTrue({e.equation_id.split(".", 1)[1] for e in records} >= suffixes)
+
+    def test_extended_appendix_b_records_keep_individual_source_locators(self):
+        for equation in EQUATIONS:
+            with self.subTest(equation=equation.equation_id):
+                self.assertGreaterEqual(equation.pdf_page, 1)
+                self.assertTrue(equation.source_section.startswith("Appendix B /") or equation.family in {
+                    "DEPTH_RATIO", "PROCESS_RATE", "DEPTH_FUNCTION", "DEPTH_DYNAMICS",
+                    "FIELD_DEFINITION", "FIELD_DYNAMICS", "FIELD_FLUX",
+                    "DEPTH_COMPOSITION", "COST_CONSISTENCY", "FIELD_EQUATION",
+                    "RELATIONAL_CONSTRAINT", "COMPOSITE_FUNCTION", "FIELD_GROWTH",
+                    "FUNCTION_FEEDBACK", "UNITY_CONDITION",
+                })
+
+
 class SourceEquationRegistryTests(unittest.TestCase):
     def test_all_eleven_layers_are_covered(self):
         self.assertEqual({equation.layer_id for equation in EQUATIONS}, EXPECTED_LAYERS)
@@ -23,7 +48,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_fifty_nine_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 59)
+        self.assertEqual(len(EQUATIONS), 139)
 
     def test_registry_validator_is_clean(self):
         self.assertEqual(validate_equation_registry(), ())
