@@ -8,3 +8,9 @@ This matrix distinguishes source-module-local-ID occurrences from fully qualifie
 
 ## Decision boundary
 Every pair remains UNREVIEWED / canonical UNKNOWN / migration NOT_AUTHORIZED. No formula ID, alias, profile binding, registry row or runtime behavior is changed.
+
+
+## Executed CI evidence
+- CI run #493 (`51927161314`) passed on exact main HEAD `599ef3a0e10ae8a7e628a76a96e3c7bdd2c233ca`: 275 tests, compileall and all configured validators succeeded.
+- Pairwise reference matrix: 11 pairs / 22 formula IDs / 189 reference occurrences; 69 SOURCE_DEFINITION and 120 non-source-definition occurrences; 0 structural errors / 11 UNKNOWN canonical-ID decisions.
+- Candidate classes preserved: 3 exact structural, 5 semantic-alias, 3 label/construct conflicts. No migration or registry mutation occurred.
