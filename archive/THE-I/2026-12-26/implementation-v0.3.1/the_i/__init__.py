@@ -1,4 +1,4 @@
-"""THE I v0.3.5 — conservative implementation skeleton."""
+"""THE I v0.3.6 — conservative implementation skeleton."""
 from .acceptance import make_i2_record, register_i2
 from .model import (
     CANONICAL_LAYERS, Decision, Evaluation, FilterResult, I2Record,
@@ -18,7 +18,11 @@ from .phi_space import (
     LayerSpec, LAYER_SPECS, PhiSpaceState, PhiTransition,
     validate_phi_state, make_transition, layer_catalog,
 )
-
+from .recursive_depth import (
+    DepthBasis, RecursiveDepthObservation, RecursiveDepthGrowth,
+    validate_depth_observation, depth_from_ratio, validate_growth_law,
+    depth_growth_rate, path_depth,
+)
 __all__ = [
     "CANONICAL_LAYERS", "Decision", "Evaluation", "FilterResult", "I2Record",
     "I2Registry", "MetricInputs", "ObjectiveResult", "PathCandidate", "Provenance",
@@ -31,4 +35,7 @@ __all__ = [
     "RawEdgeRecord", "RawFieldValidation", "validate_state_record", "build_metric_output",
     "LayerSpec", "LAYER_SPECS", "PhiSpaceState", "PhiTransition",
     "validate_phi_state", "make_transition", "layer_catalog",
+    "DepthBasis", "RecursiveDepthObservation", "RecursiveDepthGrowth",
+    "validate_depth_observation", "depth_from_ratio", "validate_growth_law",
+    "depth_growth_rate", "path_depth",
 ]
