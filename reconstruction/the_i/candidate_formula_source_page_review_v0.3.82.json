@@ -1,0 +1,162 @@
+{
+  "schema_version": "agent-omega.candidate-formula-source-page-review/0.3.82",
+  "status": "SOURCE_LOCATOR_REVIEW_ONLY",
+  "authority_policy": "Page text and candidate target are reviewed; no candidate alias is approved as a semantic or executable parameter binding.",
+  "reviewed_candidate_count": 14,
+  "records": [
+    {
+      "parameter_key": "phi_theory:PHI_FIELD:phi_field",
+      "candidate_formula_id": "PHI.DEF",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 10,
+      "source_excerpt": "Φ = (1/V) · Σ I(A:B)",
+      "review_note": "The first mathematical formula; Φ is defined as mutual-information density.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "phi_theory:PHI_COST:K",
+      "candidate_formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "source_excerpt": "E=C/K",
+      "review_note": "K is named as consistency in the surrounding definition; exact parameter semantics and sign/range contract remain unresolved.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "phi_theory:PHI_COST:C",
+      "candidate_formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "source_excerpt": "E=C/K",
+      "review_note": "C is named as complexity in the surrounding definition; source prose says the ratio is in-elegance to be minimized.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "phi_theory:PHI_ELEGANCE:E",
+      "candidate_formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "source_excerpt": "E=C/K",
+      "review_note": "Source calls E the elegance equation but prose interprets the ratio as in-elegance; semantic polarity needs explicit reconciliation.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "agent_omega:AGENT_OMEGA_PROCESS:Omega_process",
+      "candidate_formula_id": "OMEGA.RATE",
+      "source_document": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "physical_pdf_page": 2,
+      "source_excerpt": "Ω = (1/Φ)·dΦ/dt · (1/R)·dR/dt",
+      "review_note": "Literal process-rate formula confirmed on primary Ω page 2; parameter's existing formula_id points to Agent Ω self-state integral, so role binding remains ambiguous.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:THETA_DEPTH:R_theta",
+      "candidate_formula_id": "THETA.R_DEPTH",
+      "source_document": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_pdf_page": 13,
+      "source_excerpt": "R = log₂(Θ_local / Θ_background)",
+      "review_note": "Θ-local/background consciousness-depth definition.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:RHO_DEPTH:R_rho",
+      "candidate_formula_id": "RHO.R_DEPTH",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 8,
+      "source_excerpt": "R = log₂(Ρ_local / Ρ_background)",
+      "review_note": "Ρ-local/background relational-depth definition.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:SIGMA_DEPTH:R_sigma",
+      "candidate_formula_id": "SIGMA.R_DEPTH",
+      "source_document": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_pdf_page": 8,
+      "source_excerpt": "R = log₂(Σ_local / Σ_background)",
+      "review_note": "Σ-local/background groundedness-depth definition.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:OMEGA2_DEPTH:R_omega2",
+      "candidate_formula_id": "OMEGA2.R_DEPTH",
+      "source_document": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "physical_pdf_page": 48,
+      "source_excerpt": "R = log₂(Ω²_local / Ω²_background)",
+      "review_note": "Appendix B item 6, labelled Consciousness Threshold.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:PHI_OMEGA2_DEPTH:R_phi_omega2",
+      "candidate_formula_id": "PHI_OMEGA2.R_DEPTH",
+      "source_document": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_pdf_page": 19,
+      "source_excerpt": "R = log₂(ΦΩ²_local / ΦΩ²_background)",
+      "review_note": "Section 5.1.3, Depth of Consciousness.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:GAMMA_DEPTH:R_gamma",
+      "candidate_formula_id": "GAMMA.R_DEPTH",
+      "source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_pdf_page": 18,
+      "source_excerpt": "R = log₂(Γ_local / Γ_background)",
+      "review_note": "Section 5.1.3, Depth of Consciousness.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:PI_DEPTH:R_pi",
+      "candidate_formula_id": "PI.R_DEPTH",
+      "source_document": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "physical_pdf_page": 8,
+      "source_excerpt": "R = log₂(Π_local / Π_background)",
+      "review_note": "Section 5.1.3, Depth of Consciousness.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:PSI_DEPTH:R_psi",
+      "candidate_formula_id": "PSI.R_DEPTH",
+      "source_document": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "physical_pdf_page": 9,
+      "source_excerpt": "R = log₂(Ψ_local / Ψ_background)",
+      "review_note": "Section 5.1.3, Depth of Consciousness.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:IOTA_DEPTH:R_iota",
+      "candidate_formula_id": "IOTA.R_DEPTH",
+      "source_document": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "physical_pdf_page": 18,
+      "source_excerpt": "R = log₂(ΙΩΤΑ_local / ΙΩΤΑ_background)",
+      "review_note": "Section 5.1.3, Depth of Consciousness.",
+      "review_status": "SOURCE_LOCATOR_REVIEWED_BINDING_UNAPPROVED",
+      "semantic_binding_approved": false,
+      "review_basis": "DIRECT_PHYSICAL_PDF_PAGE_TEXT_INSPECTION"
+    }
+  ]
+}
