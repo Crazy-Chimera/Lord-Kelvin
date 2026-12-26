@@ -170,3 +170,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added (ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md), including source equation register, derivative consistency checks, domain constraints, and implementation consequences.
 - Implementation boundary unchanged: THE I's reconstructed EXTERNAL/THETA/RHO/SIGMA profile remains separate; Ω and Ω² must not be added as objective bases without an approved schema extension. No layer-local R is substituted for external objective R.
 - Re-ran the clean-room reconstruction: 14/14 synthetic unit tests passed; compileall passed; source recovery ZIP integrity test passed. ZIP SHA-256 remains df603cbb5610aaf9d633e5759b8322044b919a37304bebd2bc4b5fd9c61ed54e (this archive predates the new cross-layer register; a refreshed package is pending).
+
+
+### Full eleven-layer recursive-depth map (2026-12-26)
+- Expanded the initial five-layer audit to all eleven uploaded layer PDFs. R is present in every layer, but its operational meaning is not uniform.
+- Added the full page-level register in `ARCHITECTURE/THE_I_ELEVEN_LAYER_DEPTH_MAP_2026-12-26.md`.
+- Additional source recovery: Φ conceptual nested self-model depth p.37; ΦΩ² log-ratio p.19 and feedback ODE pp.24/54; Γ log-ratio p.18; Π log-ratio p.8; Ψ log-ratio p.9; ΙΩΤΑ log-ratio p.18.
+- Ω² includes a separate memory-depth ratio and (R_{total}=R+R_{memory}) (Appendix B p.48). No source rule was found that authorizes adding this total depth to THE I's path objective.
+- The eleven-layer source pattern supports a shared *syntactic log-ratio template* for several layers, not a common calibrated metric. No cross-layer aggregation is source-authorized without units, local/background semantics, measurement protocols, and calibration.
+- Explicit R-growth ODEs were located for Ω, ΦΩ², Ρ, and Σ. No matching R ODE was located in the reviewed passages for Γ, Π, Ψ, Θ, or ΙΩΤΑ. Do not copy one layer's dynamics to another.
+- THE I v0.3.7 implementation boundary remains unchanged: EXTERNAL/THETA/RHO/SIGMA only; no automatic cross-basis substitution; external R alone feeds the original objective.
+- Source index updated in commit `40853d7ebf3614e67d09e26e9605e15b3266b268`; full depth map committed as `e516ff8e093ee85d08f70cdcdca6830bfcfdd98a`.
