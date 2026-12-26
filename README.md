@@ -38,3 +38,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - **v0.3.40:** formula-level contract reconstruction over 490 registry entries; source-located syntactic profiles are available, while mathematical types, units, domains, codomains and dimensional validity remain UNKNOWN.
 - Latest verified CI: run #53, commit `df8ed1af4d6c0fc519dea84e2f00e0dc2120e9c0`; 101 tests passed and all five validation commands completed successfully. This is structural/software validation only, not mathematical or empirical validation.
 - Latest reports: `reconstruction/reports/OCCURRENCE_TYPE_SYSTEM_v0.3.39.md` and `reconstruction/reports/FORMULA_CONTRACT_RECONSTRUCTION_v0.3.40.md`.
+
+
+## v0.3.41 — Cross-formula dependency audit
+- Added `reconstruction/the_i/cross_formula_dependency_graph.py` and tests; graph nodes cover the 490 source equation records.
+- Edge classes distinguish literal symbol references, candidate function inputs, candidate derivative/integral relationships, source-note tensions and unspecified cross-formula relationships. All edges remain unresolved candidates.
+- Added `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md`. No semantic equivalence, causality, derivation, profile conversion, or mathematical/empirical validity is inferred.
+- CI now executes the graph validator. Latest run must be checked before reporting validation success.
