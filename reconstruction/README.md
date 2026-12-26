@@ -68,3 +68,8 @@ Run its tests with the standard unittest suite.
 
 
 **v0.3.89 boundary correction:** lifecycle milestones are not eligible active profiles, and Substrate* remains a terminal-state concept rather than an agent method. Regression tests enforce both exclusions.
+
+
+## v0.3.90 method decision traceability
+
+`the_i.method_decision_traceability_v0_3_90` validates provenance completeness for task/profile/method decisions, execution attempts and outcomes, Φ-Ř³ routing, recursion-depth mode basis, and validation evidence. It is structural bookkeeping only; it does not establish semantic fit, truth, execution capability or runtime validity. Run tests with `python -m unittest discover -s tests -v`.
