@@ -33,13 +33,13 @@ def fingerprint_record(record):
   "source_document":record["source_document"],"physical_pdf_pages":record["physical_pdf_pages"],
   "raw_expression_sha256":hashlib.sha256(record["expression"].encode("utf-8")).hexdigest(),
   "normalized_expression_sha256":hashlib.sha256(normalized.encode("utf-8")).hexdigest(),
-  "normalized_character_count":len(normalized),"semantic_identity":"UNKNOWN"}
+  "literal_expression":record["expression"],"normalized_character_count":len(normalized),"semantic_identity":"UNKNOWN"}
 def _groups(fingerprints):
  groups={}
  for row in fingerprints:groups.setdefault(row["normalized_expression_sha256"],[]).append(row)
  return [{"normalized_expression_sha256":h,"member_count":len(rows),
   "corpora":sorted({r["corpus_id"] for r in rows}),
-  "members":[{"record_key":r["record_key"],"corpus_id":r["corpus_id"],"formula_id":r["formula_id"],"layer":r["layer"],
+  "members":[{"record_key":r["record_key"],"corpus_id":r["corpus_id"],"formula_id":r["formula_id"],"layer":r["layer"],"literal_expression":r["literal_expression"],"raw_expression_sha256":r["raw_expression_sha256"],
    "source_document":r["source_document"],"physical_pdf_pages":r["physical_pdf_pages"]} for r in rows]}
   for h,rows in sorted(groups.items()) if len(rows)>1]
 def build_formula_fingerprint_index(*,pause_after_chunks=None):
@@ -80,6 +80,7 @@ def validate_formula_fingerprint_index(data=None):
   if not src:errors.append({"code":"UNKNOWN_FORMULA_RECORD","location":loc});continue
   if row.get("corpus_id")!=src["corpus_id"] or row.get("formula_id")!=src["formula_id"] or row.get("source_document")!=src["source_document"] or row.get("physical_pdf_pages")!=src["physical_pdf_pages"]:errors.append({"code":"SOURCE_RECORD_IDENTITY_MISMATCH","location":loc})
   normalized=normalize_expression(src["expression"])
+  if row.get("literal_expression")!=src["expression"]:errors.append({"code":"LITERAL_EXPRESSION_MUTATION","location":loc})
   if row.get("raw_expression_sha256")!=hashlib.sha256(src["expression"].encode("utf-8")).hexdigest():errors.append({"code":"RAW_EXPRESSION_HASH_MISMATCH","location":loc})
   if row.get("normalized_expression_sha256")!=hashlib.sha256(normalized.encode("utf-8")).hexdigest():errors.append({"code":"NORMALIZED_EXPRESSION_HASH_MISMATCH","location":loc})
   if row.get("normalized_character_count")!=len(normalized):errors.append({"code":"NORMALIZED_LENGTH_MISMATCH","location":loc})
