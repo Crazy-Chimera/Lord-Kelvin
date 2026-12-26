@@ -297,3 +297,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Updated equation-registry test source to assert 154 records and validate the ten Φ IDs and source locators. Tests were not executed; no full test suite or CI run.
 - Architecture: `ARCHITECTURE/THE_I_v0.3.17_PHI_IN_BODY_EQUATION_SOURCE_RECOVERY.md`. Validation: `SOURCE_RECOVERY/PHI_IN_BODY_EQUATION_VALIDATION_2026-12-26.md`.
 - Expressions remain source statements, not mathematically or empirically validated laws. No objective/API/runtime behavior or historical v0.3.7 contract changed.
+### THE I v0.3.18 — Ω in-body equation source recovery (2026-12-26)
+- Inspected all 34 pages of `2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf` by text extraction and page-level review.
+- Added 40 in-body Ω equation records to `reconstruction/the_i/appendix_b_omega_source_rows.py`; integrated them into the unified registry. Catalogue count advances from 154 to 194.
+- Added source-locator tests for representative formulas and namespace distinctions. The existing Ω process-rate equation, R(Ω), and dR/dt records were not duplicated; repeated equations in the Ω PDF were consolidated where equivalent.
+- Added `ARCHITECTURE/THE_I_v0.3.18_OMEGA_IN_BODY_EQUATION_SOURCE_RECOVERY.md` and `SOURCE_RECOVERY/OMEGA_IN_BODY_EQUATION_VALIDATION_2026-12-26.md`.
+- Preserved source limitations: Ω-dependent physics expressions are transcriptions, not empirical validation; the Substrate arrival integral's convergence is asserted but not established by a sufficient Ω(t) law; uncertainty, decoherence, operator, and collective-measurement semantics remain open.
+- No objective, API, runtime behavior, layer aggregation, or compatibility claim changed. Python tests, compileall, full suite, and CI were not run.
