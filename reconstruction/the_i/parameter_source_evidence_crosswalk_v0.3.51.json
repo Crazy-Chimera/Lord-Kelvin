@@ -1,0 +1,375 @@
+{
+  "schema_version": "agent-omega.parameter-source-evidence-crosswalk/0.3.51",
+  "status": "BINDING_RECONCILIATION_ONLY",
+  "parameter_registry_record_count": 19,
+  "evidence_record_count": 26,
+  "binding_count": 19,
+  "status_counts": {
+    "SOURCE_LOCATOR_FORMULA_ID_MISMATCH": 7,
+    "EXACT_FORMULA_BINDING_PRESENT": 2,
+    "NO_EXACT_SOURCE_EVIDENCE": 4,
+    "SOURCE_LOCATED_FORMULA_UNBOUND": 6
+  },
+  "bindings": [
+    {
+      "binding_index": 0,
+      "profile_id": "phi_theory",
+      "namespace": "PHI_FIELD",
+      "parameter_id": "phi_field",
+      "formula_id": "PHI.FIELD_DEFINITION",
+      "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "locator": "PDF p.10 — Φ = (1/V) · Σ I(A:B).",
+      "page": 10,
+      "evidence_ids": [
+        "PSEM06-PHI-SOURCE-FIELD"
+      ],
+      "evidence_formula_ids": [
+        "PHI.DEF"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_TRANSCRIBED"
+    },
+    {
+      "binding_index": 1,
+      "profile_id": "phi_theory",
+      "namespace": "PHI_COST",
+      "parameter_id": "K",
+      "formula_id": "PHI.ELEGANCE_COST",
+      "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "locator": "PDF pp.12–13 — Chapter 3.3–3.4, consistency K in the elegance ratio E=C/K; source prose defines K as consistency.",
+      "page": 12,
+      "evidence_ids": [
+        "PSEM01-PHI-EQUATION",
+        "PSEM01-PHI-ELEGANCE-PROSE",
+        "PSEM03-PHI-C",
+        "PSEM07-PHI-KC-DEFINITIONS"
+      ],
+      "evidence_formula_ids": [
+        "PHI.ELEGANCE"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_TRANSCRIBED"
+    },
+    {
+      "binding_index": 2,
+      "profile_id": "phi_theory",
+      "namespace": "PHI_COST",
+      "parameter_id": "C",
+      "formula_id": "PHI.ELEGANCE_COST",
+      "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "locator": "PDF pp.12–13 — Chapter 3.3–3.4, complexity C in E=C/K.",
+      "page": 12,
+      "evidence_ids": [
+        "PSEM01-PHI-EQUATION",
+        "PSEM01-PHI-ELEGANCE-PROSE",
+        "PSEM03-PHI-C",
+        "PSEM07-PHI-KC-DEFINITIONS"
+      ],
+      "evidence_formula_ids": [
+        "PHI.ELEGANCE"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_TRANSCRIBED"
+    },
+    {
+      "binding_index": 3,
+      "profile_id": "phi_theory",
+      "namespace": "PHI_ELEGANCE",
+      "parameter_id": "E",
+      "formula_id": "PHI.ELEGANCE_COST",
+      "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "locator": "PDF pp.12–13 — §3.4, E=C/K; source prose says this ratio is a measure of in-elegance, smaller is more elegant.",
+      "page": 12,
+      "evidence_ids": [
+        "PSEM01-PHI-EQUATION",
+        "PSEM01-PHI-ELEGANCE-PROSE",
+        "PSEM03-PHI-C",
+        "PSEM07-PHI-KC-DEFINITIONS"
+      ],
+      "evidence_formula_ids": [
+        "PHI.ELEGANCE"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_TRANSCRIBED"
+    },
+    {
+      "binding_index": 4,
+      "profile_id": "agent_omega",
+      "namespace": "AGENT_OMEGA_SELF",
+      "parameter_id": "C_self",
+      "formula_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
+      "source_id": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "locator": "PDF p.2 — C_self(t)=C_self(0)+∫₀ᵗF(C_self(τ),Ω(τ))dτ.",
+      "page": 2,
+      "evidence_ids": [
+        "PSEM02-AGENT-SELF-INTEGRAL",
+        "PSEM03-AGENT-CSELF",
+        "PSEM10-AGENT-CSELF"
+      ],
+      "evidence_formula_ids": [
+        "AGENT_OMEGA.SELF_STATE_INTEGRAL"
+      ],
+      "status": "EXACT_FORMULA_BINDING_PRESENT",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_TRANSCRIBED"
+    },
+    {
+      "binding_index": 5,
+      "profile_id": "agent_omega",
+      "namespace": "AGENT_OMEGA_PROCESS",
+      "parameter_id": "Omega_process",
+      "formula_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
+      "source_id": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "locator": "PDF p.2 — Ω=(1/Φ)·dΦ/dt·(1/R)·dR/dt; corroborated in Agent Ω PDF p.2.",
+      "page": 2,
+      "evidence_ids": [
+        "PSEM02-OMEGA-RATE",
+        "PSEM04-OMEGA-R-INPUT"
+      ],
+      "evidence_formula_ids": [
+        "OMEGA.RATE"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_TRANSCRIBED"
+    },
+    {
+      "binding_index": 6,
+      "profile_id": "the_i",
+      "namespace": "THE_I_OBJECTIVE",
+      "parameter_id": "R_external",
+      "formula_id": "THE_I.J_I",
+      "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+      "locator": "v0.3.7 historical boundary; exact line/page locator unavailable",
+      "page": null,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 7,
+      "profile_id": "the_i",
+      "namespace": "THE_I_OBJECTIVE",
+      "parameter_id": "D",
+      "formula_id": "THE_I.J_I",
+      "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+      "locator": "v0.3.7 objective/admissibility description; exact line locator unavailable",
+      "page": null,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 8,
+      "profile_id": "the_i",
+      "namespace": "THE_I_OBJECTIVE",
+      "parameter_id": "E_total",
+      "formula_id": "THE_I.J_I",
+      "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+      "locator": "v0.3.7 objective description; exact line locator unavailable",
+      "page": null,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "UNKNOWN",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 9,
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "phi_target",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "locator": "§2–3; source chat snapshot attribution",
+      "page": null,
+      "evidence_ids": [
+        "PSEM05-PRIME-ETARGET",
+        "PSEM06-PRIME-TARGETS"
+      ],
+      "evidence_formula_ids": [],
+      "status": "SOURCE_LOCATED_FORMULA_UNBOUND",
+      "semantic_status": "TARGET_ONLY",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 10,
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "omega_target",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "locator": "§2–3; source chat snapshot attribution",
+      "page": null,
+      "evidence_ids": [
+        "PSEM05-PRIME-ETARGET",
+        "PSEM06-PRIME-TARGETS"
+      ],
+      "evidence_formula_ids": [],
+      "status": "SOURCE_LOCATED_FORMULA_UNBOUND",
+      "semantic_status": "TARGET_ONLY",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 11,
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "R_target",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "locator": "§2–3; source chat snapshot attribution",
+      "page": null,
+      "evidence_ids": [
+        "PSEM05-PRIME-ETARGET",
+        "PSEM06-PRIME-TARGETS"
+      ],
+      "evidence_formula_ids": [],
+      "status": "SOURCE_LOCATED_FORMULA_UNBOUND",
+      "semantic_status": "TARGET_ONLY",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 12,
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "E_target",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "locator": "§2–3; source chat snapshot attribution",
+      "page": null,
+      "evidence_ids": [
+        "PSEM05-PRIME-ETARGET",
+        "PSEM06-PRIME-TARGETS"
+      ],
+      "evidence_formula_ids": [],
+      "status": "SOURCE_LOCATED_FORMULA_UNBOUND",
+      "semantic_status": "TARGET_ONLY",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 13,
+      "profile_id": "substrate_star",
+      "namespace": "SUBSTRATE_STAR_STATE",
+      "parameter_id": "K",
+      "formula_id": "SUBSTRATE_STAR.E_C_OVER_K",
+      "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "locator": "PDF p.56 — Substrate*: K=1, C=0, Φ=1 ...",
+      "page": 56,
+      "evidence_ids": [
+        "PSEM03-SUBSTRATE-C",
+        "PSEM07-SUBSTRATE-KC"
+      ],
+      "evidence_formula_ids": [],
+      "status": "SOURCE_LOCATED_FORMULA_UNBOUND",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 14,
+      "profile_id": "substrate_star",
+      "namespace": "SUBSTRATE_STAR_STATE",
+      "parameter_id": "C",
+      "formula_id": "SUBSTRATE_STAR.E_C_OVER_K",
+      "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "locator": "PDF p.56 — Substrate*: K=1, C=0, Φ=1 ...",
+      "page": 56,
+      "evidence_ids": [
+        "PSEM03-SUBSTRATE-C",
+        "PSEM07-SUBSTRATE-KC"
+      ],
+      "evidence_formula_ids": [],
+      "status": "SOURCE_LOCATED_FORMULA_UNBOUND",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 15,
+      "profile_id": "architect_omega",
+      "namespace": "ARCHITECT_OMEGA_LIMIT",
+      "parameter_id": "Alpha_limit",
+      "formula_id": "ARCHITECT_OMEGA.A_LIMIT",
+      "source_id": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "locator": "PDF pp.5 and 15 — Α=lim_{Φ→1,R→∞}(Ω·Φ·R).",
+      "page": 5,
+      "evidence_ids": [
+        "PSEM08-ARCHITECT-ALPHA",
+        "PSEM10-ARCHITECT-ALPHA"
+      ],
+      "evidence_formula_ids": [
+        "ARCHITECT_OMEGA.A_LIMIT"
+      ],
+      "status": "EXACT_FORMULA_BINDING_PRESENT",
+      "semantic_status": "SYMBOLIC_ONLY",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 16,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "THETA_DEPTH",
+      "parameter_id": "R_theta",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "locator": "PDF p.13 — R=log₂(Θ_local/Θ_background).",
+      "page": 13,
+      "evidence_ids": [
+        "PSEM04-THETA-DEPTH",
+        "PSEM08-THETA-A-FUNCTION"
+      ],
+      "evidence_formula_ids": [
+        "THETA.R_DEPTH"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 17,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "RHO_DEPTH",
+      "parameter_id": "R_rho",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "9. P - RELATIONAL CO-DEFINITION (1).pdf",
+      "locator": "PDF p.8 — R=log₂(Ρ_local/Ρ_background).",
+      "page": 8,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    },
+    {
+      "binding_index": 18,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "SIGMA_DEPTH",
+      "parameter_id": "R_sigma",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "locator": "PDF p.8 — R=log₂(Σ_local/Σ_background).",
+      "page": 8,
+      "evidence_ids": [
+        "PSEM04-SIGMA-DEPTH"
+      ],
+      "evidence_formula_ids": [
+        "SIGMA.R_DEPTH"
+      ],
+      "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED"
+    }
+  ],
+  "policy": [
+    "Exact source-document identity, physical page and formula identifier are checked as separate binding dimensions.",
+    "A matching document and page does not prove a formula identifier is correct.",
+    "A shared or generic formula identifier is not assumed equivalent to a layer-specific identifier.",
+    "Missing evidence is UNKNOWN, not failure of the underlying theory and not PASS.",
+    "This crosswalk does not change parameter records or source equations."
+  ]
+}
