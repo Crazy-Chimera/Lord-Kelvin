@@ -417,3 +417,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - No numeric cross-layer aggregation or evaluation of the tenfold ΙΩΤΑ integral is authorized until domains, codomains, dimensions, measures and normalization are declared.
 - No Python tests, compileall, full suite or empirical tests were run for this documentation-only iteration; CI status is recorded separately.
 - Next proposed gate: THE I v0.3.29 — FORMAL CONTRACTS & DIMENSIONAL ANALYSIS.
+
+
+### THE I v0.3.29 — Formal Contracts & Dimensional Analysis (2026-12-26)
+- Added ARCHITECTURE/THE_I_v0.3.29_FORMAL_CONTRACTS_DIMENSIONAL_ANALYSIS.md — equation contract schema, global state contract, conditional dimensional derivations for Ω, Ω², recursive-depth ratios, composite functions, growth laws, Σ and ΙΩΤΑ, plus integral/operator/field requirements.
+- Added SOURCE_RECOVERY/FORMAL_CONTRACTS_DIMENSIONAL_AUDIT_2026-12-26.md — twelve prioritized findings D-01 through D-12 and an eleven-layer contract matrix.
+- Preserved source equations and the 490-record registry; no runtime, objective, API or test changes.
+- Key conditional findings: Ω rate expression gives T^-2 if Φ and R are dimensionless; Ω² integral and damped ODE can agree dimensionally if λ has T^-1; Σ integral/ODE pair conflicts under ordinary calculus; ΙΩΤΑ tenfold integral lacks domains/measures/normalization; unity evolution lacks a rate scale if t is physical time.
+- Documentation-only. No symbolic engine, numerical solver, Python tests, compileall, full suite or empirical tests were run.
+- Next proposed gate: THE I v0.3.30 — EQUATION CONTRACT MATRIX & SYMBOLIC VALIDATION PLAN.
