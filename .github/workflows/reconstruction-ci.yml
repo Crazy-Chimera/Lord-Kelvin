@@ -42,3 +42,5 @@ jobs:
         run: python -m the_i.evolution_contrast_register --json
       - name: Execute parameter provenance audit validator
         run: python -m the_i.parameter_provenance_audit --json
+      - name: Execute formula binding reconciliation validator
+        run: python -m the_i.formula_binding_reconciliation --json
