@@ -952,3 +952,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The order is administrative triage, not a semantic confidence score or merge recommendation. All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED.
 - No source row, formula ID, profile binding, registry entry or runtime behavior is modified; primary registry remains 490.
 - CI now runs the v0.3.66 validator; exact latest run must be checked before claiming validation.
+
+
+### v0.3.66 — exact-HEAD CI verification (2026-12-26)
+- CI run #558 (`51928136320`) passed on exact main HEAD `6ea1067f2e069a74ba7e1649727e6196ef7ce577`.
+- Python 3.11 compileall passed; **301 tests passed**.
+- Candidate source tuple delta validator: 0 structural errors / 11 semantic UNKNOWN; candidate review queue validator: 0 structural errors / 11 semantic UNKNOWN. Queue coverage: 11 pairs / 22 source tuples; tiers 1/2/5/3 for 2/3/4/5 differing fields.
+- All invoked reconstruction validators completed with 0 structural errors. UNKNOWN diagnostics remain explicitly unresolved; no mathematical, empirical or semantic equivalence is inferred.
+- The 490-row primary formula registry remains unchanged. No source equation, formula ID, canonical mapping, merge, deletion, or migration was modified.
