@@ -274,3 +274,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/interface_schema_proposal.json` — Draft 2020-12 structural schema for evidence envelopes, profile records, Agent Ω events and THE I candidate-path input.
 - `ARCHITECTURE/AGENT_OMEGA_v0.3.32_PROFILE_MANIFEST_INTERFACE_SCHEMA.md` — profile taxonomy and interface boundaries.
 - `SOURCE_RECOVERY/PROFILE_MANIFEST_INTERFACE_AUDIT_2026-12-26.md` — source/interpretation/proposal audit and unresolved gaps.
+
+
+## v0.3.33 — Profile dependency graph and artifact lifecycle
+- `reconstruction/the_i/profile_dependency_graph_proposal.json` — typed conceptual/evidence dependencies; no implicit conversions.
+- `reconstruction/the_i/artifact_lifecycle_proposal.json` — proposal-only evidence lifecycle, state transitions and special profile workflows.
+- `ARCHITECTURE/AGENT_OMEGA_v0.3.33_PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE.md` — lifecycle and dependency semantics.
+- `SOURCE_RECOVERY/PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE_AUDIT_2026-12-26.md` — audit findings and validation boundary.
