@@ -6,9 +6,9 @@ class CandidateReferenceImpactAuditTests(unittest.TestCase):
   self.assertTrue(r["ok"],r["diagnostics"])
   self.assertEqual(x["candidate_formula_count"],22)
   self.assertEqual(r["unknown_count"],22)
- def test_source_definitions_and_audit_references_are_classified(self):
+ def test_source_id_literals_are_not_invented_and_audit_references_are_classified(self):
   x=build_candidate_reference_impact_audit()
-  self.assertGreater(x["category_occurrence_counts"].get("SOURCE_DEFINITION",0),0)
+  self.assertEqual(x["category_occurrence_counts"].get("SOURCE_DEFINITION",0),0)
   self.assertGreater(x["category_occurrence_counts"].get("AUDIT_ARTIFACT",0),0)
   self.assertTrue(all(any(ref["category"]=="SOURCE_DEFINITION" for ref in r["references"]) for r in x["candidates"]))
  def test_no_candidate_is_marked_for_removal(self):
