@@ -12,9 +12,10 @@ It is a provenance and interface-evidence inventory. It does not infer a complet
 - Primary layer PDFs: 11 documents, with page ranges checked against the source document manifest.
 - Profile parameter registry: 25 records.
 - Formula-binding review records: 25, with one review record per parameter binding.
-- Candidate formula aliases: 14, all explicitly unapproved and requiring human review.
+- Candidate formula aliases: 14, all explicitly unapproved and requiring human review; these point to 12 distinct source formula rows.
 - Parameters without a source-equation target: 11, kept unresolved because their provenance is a chat snapshot, design target, external corpus, or source expression not represented as a formula-registry row.
 - Approved parameter-to-formula bindings: 0.
+- Exact matches between a parameter record's declared formula ID and the 490-row source equation ID set: 0.
 
 The formula registry count describes source transcription rows, not 490 distinct mathematical constructs. Duplicate/collision review remains a separate concern and this audit does not deduplicate the source catalogue.
 
@@ -26,7 +27,26 @@ Every source formula receives one of the following documentary states:
 - `EXACT_AND_CANDIDATE_REFERENCES` — both forms of reference exist.
 - `NO_EXPLICIT_PARAMETER_BINDING_EVIDENCE` — no parameter binding record explicitly references that formula.
 
-The final state is not a defect verdict. Many source equations are evolution laws, identities, functions, constraints, or auxiliary expressions rather than standalone scalar parameters. A missing explicit binding must not be interpreted as a missing source parameter or as permission to invent one.
+The CI inventory currently classifies 12 formula rows as `UNAPPROVED_CANDIDATE_ALIAS_REFERENCE` and 478 as `NO_EXPLICIT_PARAMETER_BINDING_EVIDENCE`; no formula row currently has an exact parameter formula-ID match. The final state is not a defect verdict. Many source equations are evolution laws, identities, functions, constraints, or auxiliary expressions rather than standalone scalar parameters. A missing explicit binding must not be interpreted as a missing source parameter or as permission to invent one.
+
+## Per-layer source equation inventory
+
+| Layer | Registry rows |
+|---|---:|
+| Φ | 13 |
+| Ω | 43 |
+| Ω² | 27 |
+| ΦΩ² | 44 |
+| Γ | 43 |
+| Π | 49 |
+| Ψ | 55 |
+| Θ | 57 |
+| Ρ | 59 |
+| Σ | 50 |
+| ΙΩΤΑ | 50 |
+| **Total** | **490** |
+
+The manifest contains 14 documents in total: the eleven primary layer PDFs, two supplemental sources and one additional reference. Only the eleven primary PDFs participate in the layer equation page-bound checks.
 
 ## Parameter-side classification
 
