@@ -291,3 +291,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ### v0.3.59 verified CI
 - CI #398 (`51925578833`) passed with 246 tests; registry input-overlap validator 0 errors / 11 UNKNOWN review findings.
 - All 22 formula IDs map to 11 source-page occurrences through 3 source-module inputs; the primary registry remains 490 rows.
+
+
+## v0.3.60 — Non-destructive registry deduplication proposal
+- Classified 11 same-page pairs as 3 exact structural duplicate candidates, 5 semantic-alias candidates and 3 label/construct conflicts.
+- Hypothetical primary count would be 487 if only the 3 exact structural candidates were resolved, or 479 if all 11 pairs were collapsed. Neither change is applied; the actual registry remains 490.
+- CI validates the proposal and rejects any premature merge or re-key.
