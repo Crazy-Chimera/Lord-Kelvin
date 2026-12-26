@@ -637,3 +637,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - CI #477 (`51926874674`) passed on exact main commit `a62900795fe9ff5104c2e0d46a26df3c49ed062b`: 269 tests and all configured validators passed.
 - Candidate reference impact: 0 errors / 22 UNKNOWN; 22 IDs, 189 occurrences, 11 referenced files / 232 scanned.
 - RHO locator crosswalk: 0 errors / 10 UNKNOWN; 10 clusters, 20 registry records, 10 page occurrences; 9 topic matches / 1 variant.
+
+
+## v0.3.63 — Pairwise duplicate-candidate reference impact
+- `reconstruction/the_i/duplicate_candidate_pair_reference_matrix.py` — combines pairwise provenance, deduplication class and v0.3.62 per-ID reference counts/paths.
+- `reconstruction/tests/test_duplicate_candidate_pair_reference_matrix.py` — 11-pair coverage, 3/5/3 class counts, 189 reference count and anti-migration tests.
+- `reconstruction/reports/DUPLICATE_CANDIDATE_PAIR_REFERENCE_MATRIX_v0.3.63.md` — method and no-decision boundary.
+- `.github/workflows/reconstruction-ci.yml` — executes the pairwise reference matrix validator.
