@@ -540,3 +540,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_collision_review.py` — added source-text presence and tamper-rejection tests.
 - `reconstruction/reports/FORMULA_COLLISION_SOURCE_CONTEXT_v0.3.57.md` — describes evidence fields and limitations.
 - Existing CI collision-review validator checks enriched members against source registries.
+
+
+## v0.3.57 — Collision occurrence topology audit
+- `reconstruction/the_i/collision_occurrence_audit.py` — exposes literal expressions and source-location topology for the 24 fingerprint collision groups / 49 formula records.
+- `reconstruction/tests/test_collision_occurrence_audit.py` — verifies normalized literal equality, cross-corpus preservation, UNKNOWN status and no-merge behavior.
+- `reconstruction/reports/COLLISION_OCCURRENCE_AUDIT_v0.3.57.md` — method and evidence limits.
+- `.github/workflows/reconstruction-ci.yml` — executes the occurrence-topology validator.
