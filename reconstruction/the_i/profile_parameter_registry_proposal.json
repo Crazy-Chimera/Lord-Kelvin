@@ -30,7 +30,9 @@
       "codomain": null,
       "normalization": null,
       "calibration": null,
-      "allowed_consumer_profiles": [],
+      "allowed_consumer_profiles": [
+        "phi_theory"
+      ],
       "derivation_dependencies": [],
       "missing_policy": "UNKNOWN",
       "zero_policy": "UNKNOWN",
@@ -65,7 +67,9 @@
       "codomain": null,
       "normalization": null,
       "calibration": null,
-      "allowed_consumer_profiles": [],
+      "allowed_consumer_profiles": [
+        "phi_theory"
+      ],
       "derivation_dependencies": [],
       "missing_policy": "UNKNOWN",
       "zero_policy": "UNKNOWN",
@@ -100,7 +104,9 @@
       "codomain": null,
       "normalization": null,
       "calibration": null,
-      "allowed_consumer_profiles": [],
+      "allowed_consumer_profiles": [
+        "phi_theory"
+      ],
       "derivation_dependencies": [],
       "missing_policy": "UNKNOWN",
       "zero_policy": "UNKNOWN",
@@ -133,7 +139,9 @@
       "codomain": null,
       "normalization": null,
       "calibration": null,
-      "allowed_consumer_profiles": [],
+      "allowed_consumer_profiles": [
+        "phi_theory"
+      ],
       "derivation_dependencies": [
         "phi_theory:PHI_COST:C",
         "phi_theory:PHI_COST:K"
