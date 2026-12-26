@@ -554,3 +554,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved overloaded R/C/S/A/Α/Ω/Σ, THE I external R separation, and independent Θ/Ρ/Σ depth bases. No profile conversion, semantic equivalence, causality, derivation or mathematical validity is asserted.
 - Updated CI to execute the new graph validator. CI result is pending; code presence is not test success.
 - No source equations, objective/runtime behavior, source PDFs or empirical claims were changed or validated.
+
+
+### v0.3.42 — Cross-layer formula consistency matrix (2026-12-26)
+- Added `reconstruction/the_i/consistency_matrix.py`, projecting the complete 490-record source equation registry into per-formula audit rows.
+- Each row preserves layer/family/namespace, exact source document and physical page, literal expression, shallow symbol/function/derivative/integral observations, incoming/outgoing unresolved graph edges, and explicit UNKNOWN/NOT_ASSESSED mathematical contract fields.
+- Added `reconstruction/tests/test_consistency_matrix.py` and `reconstruction/reports/CROSS_LAYER_CONSISTENCY_MATRIX_v0.3.42.md`.
+- Corrected regex escaping in the v0.3.41 graph and v0.3.42 matrix to ensure lexical extraction uses intended word-boundary and whitespace patterns.
+- Preserved the three Ω² memory forms, distinct layer evolution functions/multipliers, Σ source-note tension, overloaded glyph boundaries, THE I external R and independent Θ/Ρ/Σ depth bases.
+- CI workflow now executes both dependency graph and consistency matrix validators. Latest-commit CI is pending until its exact run is polled.
+- No source equation, formula transcription, objective, runtime behavior, profile conversion or empirical claim was changed or validated.
