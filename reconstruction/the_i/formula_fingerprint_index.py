@@ -39,7 +39,7 @@ def _groups(fingerprints):
  for row in fingerprints:groups.setdefault(row["normalized_expression_sha256"],[]).append(row)
  return [{"normalized_expression_sha256":h,"member_count":len(rows),
   "corpora":sorted({r["corpus_id"] for r in rows}),
-  "members":[{"record_key":r["record_key"],"corpus_id":r["corpus_id"],"formula_id":r["formula_id"],"layer":r["layer"],"literal_expression":r["literal_expression"],"raw_expression_sha256":r["raw_expression_sha256"],
+  "members":[{"record_key":r["record_key"],"corpus_id":r["corpus_id"],"formula_id":r["formula_id"],"layer":r["layer"],"family":r.get("family"),"namespace":r.get("namespace"),"source_section":r.get("source_section"),"literal_expression":r["literal_expression"],"raw_expression_sha256":r["raw_expression_sha256"],
    "source_document":r["source_document"],"physical_pdf_pages":r["physical_pdf_pages"]} for r in rows]}
   for h,rows in sorted(groups.items()) if len(rows)>1]
 def build_formula_fingerprint_index(*,pause_after_chunks=None):
