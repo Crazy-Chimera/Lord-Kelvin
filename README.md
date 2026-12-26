@@ -364,3 +364,8 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - CI #486 (`51927028405`) passed on exact main commit `4fbf46aac97f24deaac145ab9b7a70e8783a037e`: 275 tests and all configured validators succeeded.
 - Candidate reference scan: 235 files scanned, 11 referenced, 189 occurrences / 22 IDs; 0 errors / 22 UNKNOWN removal decisions.
 - RHO locator crosswalk: 10 pairs / 20 registry records / 10 source-page occurrences; 0 errors / 10 UNKNOWN; 9 topic matches / 1 wording variant.
+
+
+### v0.3.62 latest exact-HEAD CI #493
+- CI #493 (`51927161314`) passed on exact main commit `599ef3a0e10ae8a7e628a76a96e3c7bdd2c233ca`: 275 tests, compileall and all configured validators succeeded.
+- Both v0.3.62 audits remain at 0 structural errors; candidate-reference impact 22 UNKNOWN, RHO locator crosswalk 10 UNKNOWN. The 490-row registry is unchanged.
