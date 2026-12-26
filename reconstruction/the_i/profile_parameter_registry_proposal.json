@@ -626,7 +626,8 @@
       "normalization": "log2(local/background)",
       "calibration": null,
       "allowed_consumer_profiles": [
-        "the_i_eleven_layer_stack"
+        "the_i_eleven_layer_stack",
+        "the_i"
       ],
       "derivation_dependencies": [],
       "missing_policy": "NO_IMPUTATION",
@@ -663,7 +664,8 @@
       "normalization": "log2(local/background)",
       "calibration": null,
       "allowed_consumer_profiles": [
-        "the_i_eleven_layer_stack"
+        "the_i_eleven_layer_stack",
+        "the_i"
       ],
       "derivation_dependencies": [],
       "missing_policy": "NO_IMPUTATION",
@@ -700,7 +702,8 @@
       "normalization": "log2(local/background)",
       "calibration": null,
       "allowed_consumer_profiles": [
-        "the_i_eleven_layer_stack"
+        "the_i_eleven_layer_stack",
+        "the_i"
       ],
       "derivation_dependencies": [],
       "missing_policy": "NO_IMPUTATION",
@@ -715,6 +718,228 @@
       "semantic_status": "PARTIAL",
       "notes": [
         "Σ basis remains distinct from Θ and Ρ."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "OMEGA2_DEPTH",
+      "parameter_id": "R_omega2",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+        "locator": "PDF pp.13, 26, 48 — R=log₂(Ω²_local/Ω²_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Ω² source-local depth candidate. Not named among the three Θ/Ρ/Σ diagnostic bases in historical THE I v0.3.7; not an approved THE I input."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "PHI_OMEGA2_DEPTH",
+      "parameter_id": "R_phi_omega2",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+        "locator": "PDF p.19 — R=log₂((ΦΩ²)_local/(ΦΩ²)_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "ΦΩ² source-local depth candidate. Not named among the three Θ/Ρ/Σ diagnostic bases in historical THE I v0.3.7; not an approved THE I input."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "GAMMA_DEPTH",
+      "parameter_id": "R_gamma",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+        "locator": "PDF p.18 — R=log₂(Γ_local/Γ_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Γ source-local depth candidate. Not named among the three Θ/Ρ/Σ diagnostic bases in historical THE I v0.3.7; not an approved THE I input."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "PI_DEPTH",
+      "parameter_id": "R_pi",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+        "locator": "PDF p.8 — R=log₂(Π_local/Π_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Π source-local depth candidate. Not named among the three Θ/Ρ/Σ diagnostic bases in historical THE I v0.3.7; not an approved THE I input."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "PSI_DEPTH",
+      "parameter_id": "R_psi",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+        "locator": "PDF p.9 — R=log₂(Ψ_local/Ψ_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Ψ source-local depth candidate. Not named among the three Θ/Ρ/Σ diagnostic bases in historical THE I v0.3.7; not an approved THE I input."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "IOTA_DEPTH",
+      "parameter_id": "R_iota",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+        "locator": "PDF p.18 — R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "ΙΩΤΑ source-local depth candidate. Not named among the three Θ/Ρ/Σ diagnostic bases in historical THE I v0.3.7; not an approved THE I input."
       ]
     }
   ]
