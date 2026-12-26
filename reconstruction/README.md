@@ -77,4 +77,9 @@ Run its tests with the standard unittest suite.
 
 ## v0.3.91 profile-aware method execution contract
 
+## v0.3.92 execution evidence integrity audit
+
+`the_i.execution_evidence_integrity_audit_v0_3_92` checks evidence IDs, metadata, digest syntax, contract references, evidence-kind matching and declared separation between execution and validation evidence. It does not retrieve artifacts, recompute hashes, authenticate issuers or establish truth/sufficiency. See `schemas/execution_evidence_package_v0_3_92.schema.json` and the v0.3.92 audit report.
+
+
 `the_i.profile_method_execution_contract_v0_3_91` validates a conservative execution-contract record. Analytical fit, authorization, implementation verification, attempt, outcome and independent validation are separate states with separate evidence gates. It does not execute methods or grant/verify capabilities. Original R remains distinct from caller-supplied `recursion_depth_mode`. The JSON Schema is in `schemas/profile_method_execution_contract_v0_3_91.schema.json`.
