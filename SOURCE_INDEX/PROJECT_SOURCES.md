@@ -781,3 +781,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/the_i_elegance_aggregate_reconciliation_validator.py` — protects the ten-input Iota integral, historical eleven-component vector, objective expression and unresolved aggregate contract.
 - `reconstruction/tests/test_the_i_elegance_aggregate_reconciliation.py` — regression tests.
 - `reconstruction/reports/THE_I_ELEGANCE_AGGREGATE_RECONCILIATION_v0.3.75.md` — nested aggregate/dependence issue and chat-to-source reconciliation.
+
+
+### v0.3.76 — THE I layer-elegance evidence coverage
+- `reconstruction/the_i/the_i_layer_elegance_evidence_coverage_v0.3.76.json` — eleven-component source-coverage matrix.
+- `reconstruction/the_i/the_i_layer_elegance_evidence_coverage_validator.py` — prevents layer evolution functions from being promoted into unsupported E_i definitions.
+- `reconstruction/tests/test_the_i_layer_elegance_evidence_coverage.py` — regression tests.
+- `reconstruction/reports/THE_I_LAYER_ELEGANCE_EVIDENCE_COVERAGE_v0.3.76.md` — located versus unrecovered component formulas and limitations.
