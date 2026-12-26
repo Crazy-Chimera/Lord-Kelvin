@@ -154,3 +154,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Reconciled RHO depth evidence: its source page is now located and its generic formula ID remains explicitly mismatched with RHO.R_DEPTH.
 - Strengthened the parameter-source crosswalk to validate evidence IDs/formula IDs, canonical filenames, explicit aliases and physical page ranges.
 - The crosswalk status counts are now 8 formula-ID mismatches, 2 exact bindings, 3 without exact source evidence and 6 source-located but formula-unbound.
+
+
+### v0.3.52 crosswalk refinement
+- Added a manifest-alias-aware 19-parameter crosswalk against the expanded 27-record evidence index. It records 8 formula-ID mismatches, 1 mixed page-level formula binding, 1 exact binding, 6 source-located formula-unbound records and 3 without exact source evidence.
+- Agent Ω C_self is now MIXED_FORMULA_BINDINGS because PDF p.2 contains both the self-state integral and Ω process-rate formula; the original ID matches one but page-level evidence contains both. No choice is made.
+- CI now runs the v0.3.52 crosswalk validator separately from the earlier v0.3.51 snapshot.
