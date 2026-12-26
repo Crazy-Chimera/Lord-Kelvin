@@ -1202,3 +1202,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Python 3.11 compileall succeeded; the standard-library suite passed 412 tests; all configured validators completed successfully, including `python -m the_i.constraint_domain_applicability_graph --summary`.
 - v0.3.87 measured projection: 490 source formulas, 29 inequality-like constraint formulas, 317 operator-obligation formulas, and 362 candidate edges (12 same-formula, 318 same-layer, 32 same-namespace). Resolved applicability and mathematical-binding counts both remain 0.
 - CI verifies deterministic software structure and audit policy only; it does not validate the mathematical truth, domain satisfaction, or empirical validity of the source theory.
+
+
+### v0.3.88 — Profile method eligibility audit
+- Added `reconstruction/the_i/profile_method_eligibility_v0.3.88.json`, a source-aware method register covering all ten canonical taxonomy records.
+- Added `reconstruction/the_i/profile_method_eligibility_audit.py` and synthetic mutation tests.
+- Separates source evidence status, implementation status and validation status; a source-described workflow is not promoted to an executable method.
+- Keeps Agent Ω's feedback cycle conceptual/not verified as deployed, THE I as partial specification with reconstruction components and absent original v0.3.7 bundle, PRIME-Ω as partial specification, Architect Ω symbolic-only, Substrate* not applicable as an agent method, the eleven-aspect catalogue as source registry only, and THE I v0.3.7–v0.3.9 as lifecycle milestones.
+- Adds the validator to CI. No source equations, parameter values, namespaces, profile identities, runtime objectives or runtime behavior changed.
+- Validation is structural register validation only; mathematical, empirical and runtime validation remain NOT_ASSESSED.
