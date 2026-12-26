@@ -446,3 +446,5 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added cross-profile boundaries for Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate* and the eleven-layer stack. Also recorded historical v0.3.8 Metric Provider and v0.3.9 Multi-Layer Elegance Evaluator as proposals, not current runtime.
 - PRIME-Ω phase M equations M-1…M-3 and slots 11–13 and 18 remain unrecovered. No reconstruction was attempted.
 - Documentation/proposal only. No registry rows, source formulas, runtime APIs, objective behavior or deployed agent behavior changed. Occurrence index, tests, compileall, symbolic solving and empirical validation were not run.
+
+- Follow-up integrity correction: v0.3.30 matrix audit tags now use exact equation IDs for D-01/D-02/D-04/D-05/D-07…D-10/D-12; D-03 and D-06 use constrained layer/family plus exact suffix checks. D-11 remains a document-level gate and is not guessed onto records.
