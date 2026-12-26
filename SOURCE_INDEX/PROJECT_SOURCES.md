@@ -703,3 +703,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_registry_import_assembly_audit.py` — assembly order, cardinality, contiguous offsets, recomputation and anti-semantic-resolution tests.
 - `reconstruction/reports/REGISTRY_IMPORT_ASSEMBLY_AUDIT_v0.3.67.md` — method and evidence boundary.
 - `.github/workflows/reconstruction-ci.yml` — executes the v0.3.67 validator.
+
+
+#### v0.3.67 measured assembly results
+- 14 ordered source collections contribute 490 rows; collection offsets and counts are recorded in `REGISTRY_IMPORT_ASSEMBLY_AUDIT_v0.3.67.md`.
+- Runtime registry and ID index both contain 490 entries; 0 duplicate qualified-ID groups and 0 exact tuple duplicate groups.
+- 11 repeated layer/expression/page signatures: 10 Ρ Appendix B pairs (`EXTENDED_ROWS` / `RHO_SOURCE_ROWS`) and one ΦΩ² depth-ratio pair (`_ROWS` / `PHI_OMEGA2_SOURCE_ROWS`). Only the ΦΩ² pair also matches the section label.
+- CI #581 passed: 308 tests, compileall, 0 validator errors / 11 UNKNOWN.
