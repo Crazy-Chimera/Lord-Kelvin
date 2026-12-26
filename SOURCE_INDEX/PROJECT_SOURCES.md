@@ -164,3 +164,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.20_PHI_OMEGA2_RESONANCE_SOURCE_RECOVERY.md` — equation coverage, deduplication, mathematical consistency audit, and compatibility boundaries.
 - `SOURCE_RECOVERY/PHI_OMEGA2_RESONANCE_VALIDATION_2026-12-26.md` — source coverage, structural assertions, unresolved issues, and unexecuted-test disclosure.
 - Unified registry target: 238 records (211 previous + 27 ΦΩ² records). The source is a 56-page PDF. Test assertions are updated but were not executed.
+
+
+## THE I v0.3.20 ΦΩ² recursive-resonance source recovery (2026-12-26)
+- `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 28 source-located ΦΩ² records, including the whole-reality synthesis from §15.1.3 (PDF p.51).
+- `ARCHITECTURE/THE_I_v0.3.20_PHI_OMEGA2_RESONANCE_SOURCE_RECOVERY.md` — 56-page source coverage, duplicate equation handling, mathematical consistency audit and boundaries.
+- `SOURCE_RECOVERY/PHI_OMEGA2_RESONANCE_VALIDATION_2026-12-26.md` — record counts, structural test coverage, unresolved mathematical issues and unexecuted-test disclosure.
+- Unified equation registry: 239 records. No empirical validation or runtime change is claimed.
