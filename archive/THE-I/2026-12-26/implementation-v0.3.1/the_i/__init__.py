@@ -5,10 +5,12 @@ from .model import (
     I2Registry, MetricInputs, ObjectiveResult, PathCandidate, Provenance,
 )
 from .validation import evaluate_objective, fhat, khat, validate_candidate
+from .evolution import EvolutionResult, RejectedCandidate, ScoredCandidate, m_operator
 
 __all__ = [
     "CANONICAL_LAYERS", "Decision", "Evaluation", "FilterResult", "I2Record",
     "I2Registry", "MetricInputs", "ObjectiveResult", "PathCandidate", "Provenance",
     "evaluate_objective", "fhat", "khat", "validate_candidate",
     "make_i2_record", "register_i2",
+    "EvolutionResult", "RejectedCandidate", "ScoredCandidate", "m_operator",
 ]
