@@ -15,9 +15,9 @@ class ParameterSemanticDiscrepancyTests(unittest.TestCase):
   from the_i.parameter_semantic_discrepancy_register import BASE
   d=json.loads(BASE.read_text());d["findings"][0]["status"]="RESOLVED"
   self.assertFalse(validate_parameter_semantic_discrepancies(d)["ok"])
- def test_duplicate_parameter_coverage_rejected(self):
+ def test_duplicate_finding_id_rejected(self):
   import json
   from the_i.parameter_semantic_discrepancy_register import BASE
-  d=json.loads(BASE.read_text());d["findings"][1]["parameter_keys"].append(d["findings"][0]["parameter_keys"][0])
+  d=json.loads(BASE.read_text());d["findings"][1]["finding_id"]=d["findings"][0]["finding_id"]
   self.assertFalse(validate_parameter_semantic_discrepancies(d)["ok"])
 if __name__=="__main__":unittest.main()
