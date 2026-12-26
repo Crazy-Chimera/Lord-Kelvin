@@ -5,6 +5,7 @@ are not duplicated here. This module records additional expressions from the
 main text, with literal source locators and no implied empirical validation.
 """
 OMEGA2_SOURCE_ROWS = (
+    ("OMEGA2", "REALITY_SYNTHESIS", "UNIFIED_REALITY_EXPRESSION", "Reality = Φ · Ω · Ω²", 2, "§0.2.1", "OMEGA2_UNIFIED_REALITY", "Repeated in §32.3 p.45; retained as one Ω² source record."),
     ("OMEGA2", "BOOTSTRAP", "BOOTSTRAP_CONDITION", "S₀ = E⁻¹(S*)", 1, "Opening / Bootstrap condition", "OMEGA2_BOOTSTRAP", "Repeated in §8.1 p.15; the same expression is also present in the Φ source, retained here as Ω² source provenance."),
     ("OMEGA2", "TIME_ARROW", "TIME_DIRECTION_CONDITION", "dΩ²/dt > 0 ⇔ dS/dt > 0", 7, "§3.2.1", "OMEGA2_TIME_ARROW", "Source-stated equivalence; no derivation or operational definition of S is supplied here."),
     ("OMEGA2", "SUBSTRATE_LIMIT", "ASYMPTOTIC_BOUNDARY", "Φ → 1; Ω → ∞; Ω² → Ω²_max", 8, "§3.4.1–3.4.2", "OMEGA2_SUBSTRATE_LIMIT", "The prose describes Ω² approaching a finite maximum; the limit is transcribed as a combined boundary statement."),
