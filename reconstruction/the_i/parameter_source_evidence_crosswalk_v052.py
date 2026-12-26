@@ -31,7 +31,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
    if d["filename"]==source or source in aliases:accepted=list(dict.fromkeys([d["filename"]]+aliases))
   if r.get("accepted_source_filenames")!=accepted:errors.append({"code":"SOURCE_FILENAME_ALIAS_SET_MISMATCH","index":i})
   locator=p.get("source_ref",{}).get("locator","")
-  m=re.search(r"PDF\s+p{1,2}\\.?\s*(\d+)",locator,re.I)
+  m=re.search(r"PDF\s+p{1,2}\.\?\s*(\d+)",locator,re.I)
   page=int(m.group(1)) if m else None
   if r.get("page")!=page:errors.append({"code":"SOURCE_PAGE_LOCATOR_MISMATCH","index":i})
   hits=[e for e in evidence if e.get("source_document") in accepted and (page is None or e.get("physical_pdf_page")==page)]
@@ -41,6 +41,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
   exact=p.get("formula_id") in fs
   if status=="EXACT_FORMULA_BINDING_PRESENT" and (not exact or any(f!=p.get("formula_id") for f in fs)):errors.append({"code":"FALSE_EXACT_BINDING","index":i})
   if status=="SOURCE_LOCATOR_FORMULA_ID_MISMATCH" and (not fs or exact):errors.append({"code":"FALSE_FORMULA_ID_MISMATCH","index":i})
+  if status=="MIXED_FORMULA_BINDINGS" and (not exact or not any(f!=p.get("formula_id") for f in fs)):errors.append({"code":"FALSE_MIXED_FORMULA_BINDING","index":i})
   if status=="SOURCE_LOCATED_FORMULA_UNBOUND" and (not hits or fs):errors.append({"code":"FALSE_FORMULA_UNBOUND","index":i})
   if status=="NO_EXACT_SOURCE_EVIDENCE" and hits:errors.append({"code":"FALSE_NO_EVIDENCE","index":i})
   if status not in {"EXACT_FORMULA_BINDING_PRESENT","SOURCE_LOCATOR_FORMULA_ID_MISMATCH","SOURCE_LOCATED_FORMULA_UNBOUND","NO_EXACT_SOURCE_EVIDENCE","MIXED_FORMULA_BINDINGS"}:errors.append({"code":"UNSUPPORTED_BINDING_STATUS","index":i})
