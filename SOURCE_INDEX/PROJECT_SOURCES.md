@@ -171,3 +171,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.20_PHI_OMEGA2_RESONANCE_SOURCE_RECOVERY.md` — 56-page source coverage, duplicate equation handling, mathematical consistency audit and boundaries.
 - `SOURCE_RECOVERY/PHI_OMEGA2_RESONANCE_VALIDATION_2026-12-26.md` — record counts, structural test coverage, unresolved mathematical issues and unexecuted-test disclosure.
 - Unified equation registry: 239 records. No empirical validation or runtime change is claimed.
+
+
+## THE I v0.3.21 Γ convergent-resonance source recovery (2026-12-26)
+- `reconstruction/the_i/appendix_b_gamma_source_rows.py` — 27 unique main-text Γ expressions/statements with PDF page and section locators.
+- `ARCHITECTURE/THE_I_v0.3.21_GAMMA_CONVERGENCE_SOURCE_RECOVERY.md` — 58-page source coverage, deduplication, mathematical consistency audit, and compatibility boundaries.
+- `SOURCE_RECOVERY/GAMMA_CONVERGENCE_VALIDATION_2026-12-26.md` — 27-record locator checklist, structural test scope, unresolved issues, and unexecuted-test disclosure.
+- Unified equation registry target: 266 records (239 + 27). Γ layer total: 43 records. No empirical validation or runtime change is claimed.
