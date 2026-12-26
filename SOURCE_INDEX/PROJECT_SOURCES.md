@@ -852,3 +852,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/formal_state_transition_contracts.py` — source-literal derivative/evolution candidate inventory, conservative condition-candidate crosswalk and namespace-aware parameter proposal overlap.
 - `reconstruction/tests/test_formal_state_transition_contracts.py` — provenance, no-fabricated-condition, namespace and anti-executable-transition regression tests.
 - `reconstruction/reports/FORMAL_STATE_TRANSITION_CONTRACTS_v0.3.85.md` — method, preservation constraints and limitations.
+
+
+### v0.3.86 — Mathematical operator and well-posedness evidence audit
+- `reconstruction/the_i/operator_wellposedness_audit.py` — lexical operator occurrence, denominator/logarithm argument and explicit relation evidence for all canonical source formula records.
+- `reconstruction/tests/test_operator_wellposedness_audit.py` — source coverage, operator recognition, derivative slash separation and anti-overclaim regression tests.
+- `reconstruction/reports/OPERATOR_WELLPOSEDNESS_AUDIT_v0.3.86.md` — method, status policy and limitations.
