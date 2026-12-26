@@ -27,3 +27,9 @@ The RHO Appendix B docstring/data contradiction remains a separate unresolved fi
 
 ## Decision boundary
 All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED. No formula IDs, aliases, source tuples, profile bindings or registry rows are changed. The primary registry remains 490.
+
+
+## Executed CI evidence
+- CI run #558 (`51928136320`) passed on exact main commit `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: 301 tests, compileall and all configured validators succeeded.
+- Candidate review-queue validator: 0 structural errors / 11 UNKNOWN semantic decisions. The queue retains 11 pairs / 22 source rows / primary registry 490.
+- The 2/3/4/5-field difference distribution was reproduced; no canonical-ID or migration decision was made.
