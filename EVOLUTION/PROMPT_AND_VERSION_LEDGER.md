@@ -797,7 +797,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 ### v0.3.57 — verified execution
 - CI #349 (`51924688811`) passed: 220 tests, all configured validators; collision review 0 errors / 24 UNKNOWN groups.
 - Occurrence pattern checks: 10 SAME_DOCUMENT_SAME_PAGE, 7 SAME_DOCUMENT_MULTI_PAGE, 7 CROSS_DOCUMENT. Source-section metadata remains provenance context only; no collision is merged or declared semantically equivalent.
-\n\n### v0.3.58 — verified collision source-section topology\n- CI run #358 (`51924953439`) passed on `b160cf8ea2692d7ac1628c7807b91af716c7a759`: 225 tests, compileall and all configured validators passed.\n- Section topology: 7 multiple documents, 16 multiple sections within one document, 1 same section. Appendix labels: 7 mixed appendix/non-appendix, 10 appendix-only, 7 non-appendix-only.\n- Family metadata: 10 multiple values, 1 partial single value, 13 single value. Namespace metadata: 14 multiple values, 10 single value.\n- Collision-section validator: 0 errors, 24 semantic UNKNOWN. This is provenance metadata, not semantic or mathematical validation.\n
+
+
+### v0.3.58 — verified collision source-section topology
+- CI run #358 (`51924953439`) passed on `b160cf8ea2692d7ac1628c7807b91af716c7a759`: 225 tests, compileall and all configured validators passed.
+- Section topology: 7 multiple documents, 16 multiple sections within one document, 1 same section. Appendix labels: 7 mixed appendix/non-appendix, 10 appendix-only, 7 non-appendix-only.
+- Family metadata: 10 multiple values, 1 partial single value, 13 single value. Namespace metadata: 14 multiple values, 10 single value.
+- Collision-section validator: 0 errors, 24 semantic UNKNOWN. This is provenance metadata, not semantic or mathematical validation.
+
 
 ### v0.3.58 — Formula source-page occurrence audit (2026-12-26)
 - Added source-page occurrence evidence for 11 collision clusters: 10 on Rho PDF p.22 and 1 on ΦΩ² PDF p.19.
