@@ -204,3 +204,12 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Unified registry count: 379. Existing Appendix B repetitions and the already-indexed Θ recursive-depth equation were not duplicated.
 - Preserved source conflicts: two C_Θ definitions; memory-function argument mismatch; multiple Θ dynamics; initial singularity; threshold and damping-law interpretation gaps.
 - Tests updated but not run; no empirical validation is claimed.
+
+
+## THE I v0.3.25 — Ρ Relational Co-Definition source recovery (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.25_RHO_RELATIONAL_CODEFINITION_SOURCE_RECOVERY.md` — source coverage, 43 new records, semantic distinctions and mathematical audit.
+- `SOURCE_RECOVERY/RHO_RELATIONAL_CODEFINITION_VALIDATION_2026-12-26.md` — page coverage, counts and validation boundary.
+- `reconstruction/the_i/appendix_b_rho_source_rows.py` — 33 in-body rows plus 10 recovered Appendix B rows.
+- Unified registry count: 422. Duplicate source formulas and the already-indexed recursive-depth definition were not re-added.
+- Critical issue: `R` overloads relational function, recursive depth and spectrum notation; typed separation required before computation.
+- Tests updated but not run; no empirical validation is claimed.
