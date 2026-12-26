@@ -201,3 +201,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Uses the resumable batch engine with stable processor identity and 50-record chunks. Records raw/normalized SHA-256, source corpus, formula ID and physical page locator.
 - Exact fingerprint collisions are literal-string matches only. The known Agent Ω process-rate / Ω-layer OMEGA.RATE pair remains two separate corpus records; no semantic identity or formula conversion is inferred.
 - CI executes the deterministic fingerprint-index validator.
+
+
+### v0.3.55 executed results
+- CI #293 (`51923943650`) passed with 201 tests and all validators.
+- Formula fingerprint index: 494 formulas (490 primary + 4 supplemental), 469 unique normalized strings, 24 literal collision groups / 49 records, including 1 cross-corpus collision. Semantic identity remains UNKNOWN.
+- 490-row batch audit: 20 chunks of 25; paused at 175, resumed to 490; output and checkpoint hashes matched the single-pass run.
