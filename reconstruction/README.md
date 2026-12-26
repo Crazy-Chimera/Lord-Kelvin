@@ -22,3 +22,8 @@ From this directory:
     python -m unittest discover -s tests -v
 
 Tests use synthetic fixtures. They validate this reconstruction only; they do not validate the underlying theory or physical claims.
+
+
+## Scope warning
+
+A broader search of the layer PDFs found additional log-ratio depth formulas for Ω², ΦΩ², Γ, Π, and Ψ. They are documented as source-discovered candidates in SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md, but are not part of the chat-recorded v0.3.7 profile contract. This reconstruction intentionally keeps the reported v0.3.7 subset (EXTERNAL, THETA, RHO, SIGMA) and does not silently expand it.
