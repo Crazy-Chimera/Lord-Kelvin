@@ -20,3 +20,8 @@ The source PDFs are not committed to the repository. CI validates document/page/
 
 ## Non-goals
 No equation is corrected, removed, merged, re-keyed or semantically adjudicated. Mathematical and empirical validity remain unassessed.
+
+
+## Executed CI evidence
+- CI #372 (`51925173647`) passed with 235 tests; source occurrence validator: 0 structural errors, 11 UNKNOWN manual-review findings, 11 clusters, 22 registry IDs and 11 extracted page occurrences.
+- The metadata validator confirmed all PDF hashes and page locators agree with the source manifest. It did not re-extract PDF bytes in CI.
