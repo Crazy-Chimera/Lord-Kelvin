@@ -482,3 +482,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_parameter_source_evidence_crosswalk_v052.py` — alias, mismatch and UNKNOWN regression tests.
 - `reconstruction/reports/PARAMETER_SOURCE_EVIDENCE_CROSSWALK_v0.3.52.md` — current review queue and limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the alias-aware crosswalk validator.
+
+
+## v0.3.53 — Deterministic resumable batch processing
+- `reconstruction/the_i/batch_processing.py` — reusable deterministic, resumable batch engine with atomic checkpoint writes and hash-chain integrity validation.
+- `reconstruction/tests/test_batch_processing.py` — six integrity and recovery tests.
+- `reconstruction/reports/RESUMABLE_BATCH_PROCESSING_v0.3.53.md` — commit model, operating constraints and limitations.
+- `.github/workflows/reconstruction-ci.yml` — runs the batch self-check.
