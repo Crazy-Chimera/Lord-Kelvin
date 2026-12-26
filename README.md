@@ -552,7 +552,7 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Added JSON coverage matrix, conservative validator, regression tests and CI step. No missing formula was inferred and no objective was computed.
 
 
-### v0.3.77 — Depth-basis count and THE I profile-scope reconciliation
+### The append-only `BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE_UPDATE_2026-12-26.md` now records the correction without rewriting the earlier historical eight/five count.
 - Corrected the primary-source count from eight to **nine** local/background log-ratio depth definitions by including ΙΩΤΑ (PDF p.18). There are six source-discovered candidates beyond the three Θ/Ρ/Σ bases named by the historical v0.3.7 chat.
 - Preserved the historical THE I boundary: Θ/Ρ/Σ remain separate diagnostics; externally supplied R alone feeds the original objective; D>0; no averaging, imputation or automatic conversion.
 - Distinguished Φ conceptual depth and Ω process-controlled depth from the nine log-ratio definitions.
