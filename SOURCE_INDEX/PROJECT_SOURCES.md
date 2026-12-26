@@ -139,3 +139,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.17_PHI_IN_BODY_EQUATION_SOURCE_RECOVERY.md` — source scope, catalogue counts, and interpretation boundaries.
 - `SOURCE_RECOVERY/PHI_IN_BODY_EQUATION_VALIDATION_2026-12-26.md` — locator and structural review.
 - Unified registry count: 154 (Φ 13, Ω 3, Ω² 10, eight later layers 16 each). The Φ PDF is not yet exhaustively transcribed; tests and CI were not run in v0.3.17.
+
+
+## THE I v0.3.18 Ω in-body source recovery (2026-12-26)
+- `reconstruction/the_i/appendix_b_omega_source_rows.py` — 40 page-located equations transcribed from the body of the Ω process PDF (pp.3–21).
+- `ARCHITECTURE/THE_I_v0.3.18_OMEGA_IN_BODY_EQUATION_SOURCE_RECOVERY.md` — coverage map, deduplication policy, and interpretation boundaries.
+- `SOURCE_RECOVERY/OMEGA_IN_BODY_EQUATION_VALIDATION_2026-12-26.md` — representative locators, structural test expectations, and unexecuted-test disclosure.
+- Unified registry count: 194. The Ω PDF's 34 pages were reviewed; repeated formulas already represented were not duplicated. This is not a claim that all mathematics across all 14 project PDFs has now been exhaustively transcribed.
