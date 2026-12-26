@@ -1,11 +1,9 @@
 """Cross-corpus literal formula concordance audit v0.3.51."""
 from __future__ import annotations
 import argparse,hashlib,json,re,unicodedata
-from pathlib import Path
 from .equation_registry import EQUATIONS
 from .supplemental_source_corpus_registry import BASE as SUPPLEMENTAL
 from .source_document_manifest import BASE as SOURCE_MANIFEST
-BASE=Path(__file__).with_name("cross_corpus_formula_concordance_v0.3.51.json")
 def normalize_literal(expression:str)->str:
  return unicodedata.normalize("NFC",re.sub(r"\s+","",expression))
 def build_cross_corpus_formula_concordance():
@@ -41,13 +39,14 @@ def validate_cross_corpus_formula_concordance(data=None):
   loc=f"formula_records[{i}]";src=source_rows.get(r.get("source_record_id"))
   if not src:errors.append({"code":"UNKNOWN_SUPPLEMENTAL_SOURCE_RECORD","location":loc});continue
   if r.get("primary_registry_member") is not False:errors.append({"code":"SUPPLEMENTAL_RECORD_PROMOTED_TO_PRIMARY","location":loc})
+  if r.get("corpus_id")!=src.get("corpus_id") or r.get("source_document")!=src.get("source_document") or r.get("physical_pdf_pages")!=src.get("physical_pdf_pages"):errors.append({"code":"SUPPLEMENTAL_SOURCE_LOCATOR_MISMATCH","location":loc})
   doc=docs.get(r.get("source_document"))
   if not doc or doc.get("sha256")!=src.get("pdf_sha256"):errors.append({"code":"SOURCE_DOCUMENT_MANIFEST_MISMATCH","location":loc})
-  elif any(p<1 or p>doc["page_count"] for p in r.get("physical_pdf_pages",[])):errors.append({"code":"SOURCE_PAGE_OUT_OF_RANGE","location":loc})
+  elif any(p<1 or p>doc["page_count"] for p in r.get("physical_pdf_pages",[])) or r.get("source_page_count")!=doc["page_count"]:errors.append({"code":"SOURCE_PAGE_OUT_OF_RANGE_OR_COUNT_MISMATCH","location":loc})
   normalized=normalize_literal(src["literal_expression"])
   expected_matches=[e for e in EQUATIONS if normalize_literal(e.expression)==normalized]
-  actual=[m.get("formula_id") for m in r.get("candidate_matches",[])]
-  wanted=[e.equation_id for e in expected_matches]
+  actual=[(m.get("formula_id"),m.get("source_document"),m.get("physical_pdf_page")) for m in r.get("candidate_matches",[])]
+  wanted=[(e.equation_id,e.source_document,e.pdf_page) for e in expected_matches]
   if actual!=wanted:errors.append({"code":"LITERAL_MATCH_SET_MISMATCH","location":loc,"expected":wanted,"actual":actual})
   if r.get("relation_status")!=("EXACT_LITERAL_MATCH_CANDIDATE" if wanted else "NO_EXACT_LITERAL_MATCH"):errors.append({"code":"RELATION_STATUS_MISMATCH","location":loc})
   if r.get("semantic_identity")!="UNKNOWN":errors.append({"code":"SEMANTIC_IDENTITY_OVERCLAIM","location":loc})
