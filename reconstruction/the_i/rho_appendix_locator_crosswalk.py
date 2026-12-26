@@ -1,6 +1,6 @@
 """RHO Appendix B numeric-index to named source-section locator crosswalk v0.3.62."""
 from __future__ import annotations
-import argparse,json
+import argparse,json,re
 from pathlib import Path
 ROOT=Path(__file__).parent
 OVERLAP=ROOT/"formula_registry_input_overlap_audit_v0.3.59.json"
@@ -67,7 +67,7 @@ def validate_rho_appendix_locator_crosswalk(data=None):
   if not src:errors.append({"code":"UNKNOWN_RHO_APPENDIX_CLUSTER","location":loc});continue
   for key in ("formula_ids","literal_expression","source_document","physical_pdf_page","source_page_occurrence_count",
               "numeric_source_section","named_source_section","appendix_item_number","appendix_item_heading",
-              "named_locator_topic","named_locator_matches_heading","source_page_raw_sha256",
+              "named_locator_topic","source_heading_slug","named_locator_matches_heading","source_page_raw_sha256",
               "source_page_normalized_sha256","source_pdf_sha256","locator_alignment","topic_label_status"):
    if r.get(key)!=src.get(key):errors.append({"code":"APPENDIX_LOCATOR_CROSSWALK_MISMATCH","location":loc,"field":key})
   if r.get("source_page_occurrence_count")!=1 or r.get("physical_pdf_page")!=22:errors.append({"code":"SOURCE_PAGE_OCCURRENCE_MISMATCH","location":loc})
