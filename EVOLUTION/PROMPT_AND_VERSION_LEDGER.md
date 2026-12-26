@@ -103,3 +103,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `ARCHITECTURE/THE_I_v0.3.10_LAYER_SEMANTICS_AND_MEASUREMENT_CONTRACT.md`.
 - v0.3.10 is a documentation contract only. No software implementation or tests were run. THE I v0.3.9 numeric aggregation remains blocked pending operational (C_i/K_i) definitions and cross-layer comparability; the unrecovered v0.3.7 baseline still prevents a compatibility claim.
 - Verified v0.3.10 commit: `5b105dd247359950a69a4002fec1727b2fe0c254`; file blob SHA: `60df0bb37bb95310e7add83ea34b34c39e0fd03a`.
+
+
+### v0.3.10 source-equation transcription correction (2026-12-26)
+- Rechecked the extracted source pages for the Γ, Π, Ψ, and Θ function denominators.
+- Corrected the v0.3.10 contract to preserve the source-extracted strings `ΦΩ²⁴`, `ΦΩ²⁵`, `ΦΩ²⁶`, and `ΦΩ²⁷` literally. Their superscript grouping is ambiguous in the extracted text; the previous normalized composite-power rendering was too strong and has been removed.
+- Replaced malformed LaTeX text with plain-text equations and verified the document contains no control characters.
+- Follow-up formatting and source-fidelity commits: `8c59b3ff1cbda3559073771acfb5895113ffb4c0`, `44016b2e46daba47b734630516cd392a4fc0ba02`, `aa2af1fa7e29e9d5bcdb5370ae4e3b0399356c02`, `2c39ef24be6ce1349180da3abcef835d4b4021ec`.
+- Current v0.3.10 contract blob SHA: `35550f7d6c0a26d83dd59e8d95c51ccd63a1cb14`.
