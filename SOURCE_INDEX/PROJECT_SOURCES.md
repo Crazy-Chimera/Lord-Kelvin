@@ -644,3 +644,8 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_duplicate_candidate_pair_reference_matrix.py` — 11-pair coverage, 3/5/3 class counts, 189 reference count and anti-migration tests.
 - `reconstruction/reports/DUPLICATE_CANDIDATE_PAIR_REFERENCE_MATRIX_v0.3.63.md` — method and no-decision boundary.
 - `.github/workflows/reconstruction-ci.yml` — executes the pairwise reference matrix validator.
+
+
+### v0.3.62 exact-HEAD CI #486
+- CI #486 (`51927028405`): 275 tests passed; candidate-reference validator 0 errors / 22 UNKNOWN (235 scanned files, 11 referenced, 189 occurrences).
+- RHO locator crosswalk validator 0 errors / 10 UNKNOWN; 10 clusters / 20 registry records / 10 page occurrences; topic labels 9 match / 1 variant.
