@@ -863,3 +863,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #431 (`51926024361`) passed on `c202cedd1ee9c77d10b33ba198d4fc1b8dee7005`: 258 tests, compileall and all configured validators passed.
 - Review-matrix validator: 0 errors, 11 UNKNOWN manual-review findings, 11 clusters / 22 registry records; primary registry 490.
 - Preserved classes: 3 exact structural candidates, 5 semantic-alias candidates, 3 label/construct conflicts. No rows were removed, merged or re-keyed.
+
+
+### v0.3.61 — exact-HEAD verification
+- CI #441 (51926193663) passed on commit 217660d33a2d96bbf97d2713926f8de9dc43b93a with 258 tests; every configured workflow step succeeded.
+- Duplicate registry review-readiness validator: 0 errors / 11 UNKNOWN decisions; 490-row primary catalogue unchanged.
