@@ -213,3 +213,13 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Unified registry count: 422. Duplicate source formulas and the already-indexed recursive-depth definition were not re-added.
 - Critical issue: `R` overloads relational function, recursive depth and spectrum notation; typed separation required before computation.
 - Tests updated but not run; no empirical validation is claimed.
+
+
+## THE I v0.3.26 — Σ Essence source recovery (2026-12-26)
+- Primary source: `10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf` (29 physical pages).
+- `reconstruction/the_i/appendix_b_sigma_source_rows.py` — 34 unique in-body and extended-chapter records with page/section locators. Existing Appendix B coverage was complete and was not duplicated.
+- `ARCHITECTURE/THE_I_v0.3.26_SIGMA_ESSENCE_SOURCE_RECOVERY.md` — coverage, mathematical consistency audit, and interpretation boundaries.
+- `SOURCE_RECOVERY/SIGMA_ESSENCE_VALIDATION_2026-12-26.md` — record counts, locator checks and validation limitations.
+- Unified registry target: 456 records (422 + 34). Tests updated to assert 456 and all 34 Σ locators.
+- Source conflicts preserved: Σ integral/evolution derivative mismatch; ground/fundamentality tension; two consciousness definitions; R/Σ symbol overload; logarithm and dimensional gaps; underspecified field equation; initial singularity and incomplete quantum formalism.
+- Tests, compileall, full suite and CI were not run. Empirical predictions remain unvalidated.
