@@ -601,3 +601,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Candidate aliases: PHI.DEF, PHI.ELEGANCE, OMEGA.RATE, THETA.R_DEPTH, RHO.R_DEPTH and SIGMA.R_DEPTH. The Ω process record has a formula-ID/source-locator discrepancy explicitly requiring review.
 - External Agent Ω, historical THE I, PRIME-Ω target, Substrate* and Architect Ω records remain outside the eleven-layer equation registry where appropriate.
 - CI workflow updated to execute the proposal validator. Latest exact-commit CI must be checked before claiming validation success.
+
+
+### v0.3.46 — verified CI evidence
+- CI run #108 (`51921611363`) passed: 128 tests, compileall and all configured validators. Binding proposal validator: 19 records, 0 errors, 8 candidate aliases, 11 unresolved and 19 UNKNOWN review diagnostics.
+- CI run #111 (`51921636238`) passed on documentation-updated HEAD `41ec4c44cc6ea9dc468ddb8ab2597c9754df389b`.
+- Candidate aliases remain unapproved; passing CI validates proposal structure, not source semantics or mathematical equivalence.
