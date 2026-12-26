@@ -757,3 +757,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Independently hashed all 14 PDFs mounted in the project runtime: 14/14 exact SHA-256 matches, 0 mismatches, 0 missing. This check is recorded in `reconstruction/reports/SOURCE_BYTE_INTEGRITY_AUDIT_v0.3.56.md`.
 - CI invokes the verifier without source bytes, so it must report 14 unavailable/UNKNOWN records rather than imply that CI re-hashed the PDFs. Source PDFs are not committed.
 - No source equations, formula interpretations, parameter bindings, THE I objective, or runtime computation were changed. Byte identity does not establish authenticity, correctness, or empirical validity.
+
+
+### v0.3.56 — Collision and source-byte integrity audits (2026-12-26)
+- Added formula collision review over the 24 exact-literal collision groups / 49 records, classifying scope without merging or inferring semantic equivalence.
+- Added source-byte integrity audit for the 14-document PDF manifest. The uploaded PDFs mounted in this session matched all 14 recorded SHA-256 values; CI does not contain PDF bytes, so unavailable files remain UNKNOWN.
+- CI updated to run collision review and source-byte audit; no source equations or mathematical claims were changed.
