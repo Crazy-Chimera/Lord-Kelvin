@@ -1220,3 +1220,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Φ-Ř³ fallback is represented only as a routing status after explicit authorization; it is not executed. Ř_depth_mode is caller-supplied (CLASSICAL/ADVANCED/SUPER), never derived from original R and not numerically optimized.
 - No source equations, parameters, namespaces, profile identities or runtime objectives were changed.
 - CI verification pending; tests and module self-description are wired into the workflow.
+
+
+#### v0.3.89.1 corrective audit
+Follow-up review found that historical/specification/plan evidence labels could pass the generic analytical evidence allow-list even on lifecycle-milestone records. The gate now explicitly rejects lifecycle milestones as active profiles and rejects Substrate* as a terminal-state concept without an agent method. Two regression tests were added. This is a conservative eligibility correction; no profile taxonomy, source definition, parameter or runtime objective was changed.
