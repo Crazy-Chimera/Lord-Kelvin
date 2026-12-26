@@ -529,3 +529,18 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 
 - Successful final v0.3.38 CI: run #37, ID `51918095833`, tested commit `ff3cdaab9cee51ce6fc0cd62cdb31db58aaed754`; CPython 3.11.18, compileall passed, 87 tests passed, both validators executed. Contract validator: 0 errors, 10 declared open-gap warnings, 1 schema-not-executed info. Parameter validator: 0 errors, 0 warnings, 91 UNKNOWN diagnostics (deliberate unresolved parameter contracts). Full result: `reconstruction/reports/EXECUTABLE_VALIDATION_RESULT_v0.3.38_2026-12-26.md`.
 - Intermediate CI failures #33/#34 were investigated and corrected: catalog test wording mismatch and incomplete PRIME-Ω E-target record. The final #37 run validates the corrected snapshot.
+
+### v0.3.39 — Cross-layer mathematical occurrence type system (2026-12-26)
+- Added `reconstruction/the_i/occurrence_type_system.py`, occurrence-level tests and audit report. It records literal symbol occurrences with formula, namespace, layer and PDF locator; syntactic roles remain candidates rather than resolved mathematical types.
+- Preserved explicit separation rules for R, C, A/Α, S, Ω and Σ, including THE I external R and independent Θ/Ρ/Σ bases.
+- CI run #46 passed (run ID `51918542815`): compileall, 95 tests, contract validator, parameter validator and occurrence validator. Occurrence validator reported 0 errors and 1,354 UNKNOWN type contracts. UNKNOWN is not a pass.
+- CI run #48 passed (run ID `51918615660`) on the subsequent documentation snapshot.
+
+### v0.3.40 — Formula-level contract reconstruction (2026-12-26)
+- Added `reconstruction/the_i/formula_contract_reconstruction.py`, tests and `reconstruction/reports/FORMULA_CONTRACT_RECONSTRUCTION_v0.3.40.md`.
+- Added formula-level records over the current 490-entry equation registry: source locator, literal expression, candidate relation split, function applications, symbol sequence, derivative/integral notation and operator inventory.
+- Formula type signatures, units, domains, codomains, operator contracts, admissibility and dimensional status remain UNKNOWN; mathematical validity is NOT_ASSESSED. The lexical scanner is not a full mathematical parser.
+- Explicitly preserved the Ω² integral definition, general memory ODE and life-specific accumulation law as separate formula records. Their relationship is not inferred. The Σ definition/evolution pair remains flagged by the pre-existing source note as a potential derivation tension; no repair is made.
+- CI run #52 passed on the first integrated snapshot. After correcting the life-law registry identifier to `OMEGA2.LIFE_ACCUMULATION`, CI run #53 (ID `51919195320`, commit `df8ed1af4d6c0fc519dea84e2f00e0dc2120e9c0`) also passed: Python 3.11 compileall, 101 unittest tests, contract validator, parameter validator, occurrence validator and formula-contract validator.
+- Run #53 validator outputs: formula contracts 490, 0 errors, 490 UNKNOWN; occurrence validator 0 errors, 1,354 UNKNOWN; parameter validator 0 errors, 91 UNKNOWN. No resolved formula types or dimensional PASS results were produced.
+- No source equation, THE I objective, profile runtime or empirical claim was changed or validated.
