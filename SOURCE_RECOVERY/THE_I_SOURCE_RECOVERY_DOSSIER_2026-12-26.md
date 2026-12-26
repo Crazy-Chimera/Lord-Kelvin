@@ -117,6 +117,8 @@ Thus the inspected layer sources contain eight layer-specific log-ratio depth de
 The Ω² source additionally states `R_total = R + R_memory` and describes R_memory as memory of past recursive states. Its operational definition and relation to the local/background Ω² log-ratio remain unresolved.
 
 
+The Ω PDF separately defines a generic recursive-depth function and growth law: R(Ω)=R₀+α·ln(1+Ω/Ω₀) and dR/dt=α·Ω·(R_max−R) (Chapter 11, PDF p.17). This is an Ω-controlled dynamic R model, not another local/background log-ratio basis.
+
 The v0.3.7 conversation reports:
 - \`DepthStateEvidence\` — evidence for one state;
 - \`BasisDepthResult\` — result for one basis;
@@ -151,7 +153,8 @@ A mathematical relationship remains unresolved: differentiating the plain integr
 ## 7. IZO-Φ v6.0 is a separate prompt namespace
 
 The recovered IZO-Φ v6.0 prompt contains its own layer shorthand, including:
-- \`Ω² = ∫ Ω dt\`;
+- \`Ω² = ∫ Ω dt;
+- IZO-Φ v6.0 Part V/§7.7 also states dΩ²/dt = Φ·Ω·R, distinct from the detailed Ω² PDF's dΩ²/dt = Φ·Ω − λ·Ω²\`;
 - \`ΦΩ² = Φ · Ω²\`;
 - \`Γ = -∇(C/K)\`;
 - \`Π = K/C\`;
