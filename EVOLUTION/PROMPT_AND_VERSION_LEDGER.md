@@ -1113,3 +1113,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Compared 490 source equation rows across 11 layer PDFs with 25 profile parameter rows and 25 formula-binding review records.
 - 14 candidate aliases remain unapproved; 11 parameter bindings remain unresolved; no formula alias was approved. No-explicit-binding formula rows are reported without interpreting them as missing parameters.
 - Added source-manifest/page checks, regression tests and CI invocation. This is documentary interface coverage, not type, dimensional, mathematical or empirical validation.
+
+### Formula interface inventory v0.3.82 (2026-12-26)
+- Added `reconstruction/the_i/formula_interface_inventory.py` and tests.
+- Added a per-formula inventory of literal relation sides, candidate LHS role, derivative-state notation, RHS symbol occurrences, function argument text, integral signs and differential-measure tokens.
+- The inventory covers the repository's 490 source formula records and checks literal expression/source-locator fidelity.
+- Semantic `inputs`, `outputs`, types, units, domains, codomains and operator contracts remain UNKNOWN; mathematical validity and profile compatibility remain NOT_ASSESSED.
+- Ω² integral/general ODE/life-specific law remain distinct; Σ source tension remains unchanged; THE I external R and independent Θ/Ρ/Σ bases remain protected.
+- No source equations, objective/runtime behavior, profile conversions or empirical claims were changed.
+- CI workflow now runs `python -m the_i.formula_interface_inventory --json`; success must be confirmed on the exact latest HEAD before being reported.
