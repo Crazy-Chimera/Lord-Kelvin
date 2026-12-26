@@ -381,5 +381,5 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Added `reconstruction/the_i/rho_module_collection_audit.py`, tests and report.
 - Directly inspects imported `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`: ten identical literal Ρ Appendix B expressions occur in each collection, yielding 20 registry records for ten source-page occurrences.
 - The RHO source module docstring says Appendix B duplicates are excluded, but its tuple contains ten such rows. This contradiction does not determine author intent or canonical IDs.
-- Pairwise metadata: family match 10/10, namespace match 6/10, section-label match 0/10. All remain UNKNOWN / UNREVIEWED / NO_MERGE; primary registry 490.
+- Pairwise metadata: family match 4/10, namespace match 5/10, section-label match 0/10. All remain UNKNOWN / UNREVIEWED / NO_MERGE; primary registry 490.
 - CI now runs the v0.3.64 audit.
