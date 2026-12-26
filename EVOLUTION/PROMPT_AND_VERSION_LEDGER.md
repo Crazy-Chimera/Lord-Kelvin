@@ -385,3 +385,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Documented overloaded R notation (relational function, recursive depth, spectrum and curvature), undefined co-definition closure, ambiguity in relational evolution, two consciousness definitions, memory mismatch and singular initial condition.
 - Added architecture and source-validation reports. Philosophical claims are not treated as physical laws; empirical predictions remain unvalidated hypotheses.
 - Python tests, compileall and full suite were not run; no passing test or CI claim is made.
+
+
+### THE I v0.3.26 — Σ Essence source recovery (2026-12-26)
+- Inspected all 29 physical pages of `10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf`, including Appendices A–D and the extended quantum chapter.
+- Existing core and supplemental Appendix B rows already covered the Σ core equations and all 15 Appendix B items; no Appendix B duplicates were added.
+- Added 34 unique in-body/extended-chapter records in `reconstruction/the_i/appendix_b_sigma_source_rows.py`, with page and section locators.
+- Unified registry target advances from 422 to 456; `SIGMA_SOURCE_ROWS` is merged into `equation_registry.py`.
+- Tests now assert 456 records and include source locators for all 34 additions.
+- Preserved unresolved issues: integral/evolution derivative mismatch; Σ as both ground and allegedly non-fundamental aspect; two consciousness definitions; overloaded R and Σ notation; logarithm domains/dimensions; underspecified field equation; initial singularity; incomplete quantum-state and collapse formalism.
+- Added architecture and source-validation records. Gravity, Bell, coherence, observer, meditation, healing and creativity effects remain unvalidated source predictions/proposals.
+- No objective, external-R contract, runtime behavior or numerical aggregation changed. Python tests, compileall, full suite and CI were not run.
