@@ -186,3 +186,12 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.22_PI_MEANING_SOURCE_RECOVERY.md` — coverage, deduplication, source ambiguities, and compatibility boundary.
 - `SOURCE_RECOVERY/PI_MEANING_VALIDATION_2026-12-26.md` — source locator checklist and validation limitations.
 - Unified registry target: 299 records; Π layer: 49 records. Appendix B repetitions were not duplicated. Automated tests/CI remain unexecuted.
+
+
+## THE I v0.3.23 — Ψ Unified Expression source recovery (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.23_PSI_UNIFIED_EXPRESSION_SOURCE_RECOVERY.md` — scope, 39 new in-body source records, distinctions and mathematical/operational audit.
+- `SOURCE_RECOVERY/PSI_UNIFIED_EXPRESSION_VALIDATION_2026-12-26.md` — page coverage, counts and validation boundary.
+- `reconstruction/the_i/appendix_b_psi_source_rows.py` — 39 literal in-body source rows from the Ψ PDF.
+- Unified registry count: 338. Appendix B entries already represented are not duplicated.
+- Source conflicts preserved: two C_Ψ definitions; distinct U argument lists in memory equations; multiple Ψ evolution laws; unresolved initial singularity and U-domain/normalization issues.
+- Tests were updated but not run; this is a source transcription increment, not empirical validation.
