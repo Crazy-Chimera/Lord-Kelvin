@@ -31,7 +31,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
    if d["filename"]==source or source in aliases:accepted=list(dict.fromkeys([d["filename"]]+aliases))
   if r.get("accepted_source_filenames")!=accepted:errors.append({"code":"SOURCE_FILENAME_ALIAS_SET_MISMATCH","location":loc})
   locator=p.get("source_ref",{}).get("locator","")
-  m=re.search(r"PDF\\s+p{1,2}\\.?\\s*(\\d+)",locator,re.I)
+  m=re.search(r"PDF\s+p{1,2}\.?\s*(\d+)",locator,re.I)
   page=int(m.group(1)) if m else None
   if r.get("page")!=page:errors.append({"code":"SOURCE_PAGE_LOCATOR_MISMATCH","location":loc})
   direct_ids=r.get("evidence_ids",[]);corroborating_ids=r.get("corroborating_evidence_ids",[])
