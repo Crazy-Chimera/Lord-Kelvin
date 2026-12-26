@@ -423,3 +423,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Orders all 11 candidate pairs by ascending count of differing source-tuple fields: 1 pair with 2 differences, 2 with 3, 5 with 4, and 3 with 5.
 - The queue is a deterministic human-review sequence only; fewer field differences do not imply semantic equivalence or deletion likelihood. All pairs remain UNKNOWN / UNREVIEWED / NOT_AUTHORIZED; registry remains 490.
 - CI executes the review-queue validator.
+
+
+### v0.3.66 exact-HEAD CI verification
+- CI #558 passed on main HEAD `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: Python 3.11 compileall and 301 tests passed.
+- Candidate source tuple delta and review queue validators: 0 structural errors each; 11 semantic decisions remain UNKNOWN in each audit.
+- The 490-row primary registry is unchanged; no formula IDs or source rows were merged or migrated.
