@@ -537,3 +537,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Preserved legacy IDs while mapping `the_i_eleven_layer_stack` to canonical `source_layer_catalogue_11_aspects`; it is not THE I path evaluator.
 - Classified Substrate* as an ideal terminal-state concept, not a deployed agent profile. Clarified primary versus supplemental Φ source authority.
 - Added JSON taxonomy, structural validator, regression tests and CI step; no source equations or runtime behavior changed.
+
+
+### v0.3.75 — THE I elegance aggregate reconciliation
+- Cross-checked the curated THE I chat backup, profile manifest and primary layer ontology. Kept six distinct representations separate: 11-aspect catalogue, 10-input ΙΩΤΑ integral, 11-component THE I elegance vector, proposed geometric mean, path integral E[γ], and E_total in J_I.
+- Flagged possible nested/dependent weighting if E_ΙΩΤΑ is derived from the ten other components; this is unresolved, not automatically invalid.
+- Confirmed no recovered mapping equates E[γ], E_total and the geometric mean. The historical v0.3.7 bundle remains absent.
+- Added JSON crosswalk, validator, tests and CI step. No source equation or objective was changed.
