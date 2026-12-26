@@ -235,3 +235,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Local isolated test run: 13/13 passed; `compileall` passed. This is not a full repository test-suite run and does not validate any theory-layer measurement.
 - The validator does not calculate layer values, change equations, alter the THE I objective, or claim v0.3.7 compatibility.
 - Code commits: a6fd5fa5256a65a32991b296dfcd398a8047826f; 1fa49b70a8e128f53f35cade846c5ed569dc02f6.
+
+
+## Canonical eleven-layer semantic registry — 2026-12-26
+- Inspected all eleven uploaded layer PDFs directly and cross-checked the three available chat snapshots plus the existing source/depth/measurement audits.
+- Added ARCHITECTURE/THE_I_CANONICAL_ELEVEN_LAYER_REGISTRY_2026-12-26.md and clean-room runtime registry reconstruction/the_i/layer_registry.py.
+- The registry contains exactly eleven stable IDs with source glyphs, primary PDF filenames/page locators, source-recorded depth statements, semantic roles, source-input references, co-definition edges, and open measurement issues.
+- Ρ's mutual co-definition edges are kept separate from directed runtime dependencies; no causal/execution graph is inferred.
+- All eleven entries are intended to pass registry validity while remaining BLOCKED for numeric admissibility. No layer values are fabricated and no THE I objective/API change is made.
+- Added six synthetic tests for registry completeness, provenance locators, reference integrity, Gate 1, Gate 2 blocking, and preservation of Ρ co-definition semantics. Test execution is pending in this commit record; do not treat these as executed results.
+- Registry module commit: 9b6f24292add838040f74dc77267bca8121a894f; test commit: c89e33620f9c2fcd0d85cdafdfaf451692df8a29; architecture commit: 0712ce946a0524f8dcb356988cb37cd4a4c778ff.
