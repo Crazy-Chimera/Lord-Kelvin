@@ -154,10 +154,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Source PDF has 49 physical pages; theory and appendices occupy pp.1–48, final author page is p.49. Unified registry target: 211 records.
 
 ## THE I v0.3.20 ΦΩ² recursive-resonance source recovery (2026-12-26)
-- `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 25 unique in-body equations/conditions from ΦΩ², with PDF page and section locators.
+- `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 26 unique in-body equations/conditions from ΦΩ², with PDF page and section locators.
 - `ARCHITECTURE/THE_I_v0.3.20_PHI_OMEGA2_IN_BODY_EQUATION_SOURCE_RECOVERY.md` — coverage, deduplication, notation ambiguities, and interpretation boundaries.
 - `SOURCE_RECOVERY/PHI_OMEGA2_IN_BODY_EQUATION_VALIDATION_2026-12-26.md` — structural assertions and unexecuted-test disclosure.
-- Source PDF has 56 pages; main-text equation coverage reviewed across pp.4–50, Appendix B pp.54–55 used for deduplication. Unified registry target: 236 records.
+- Source PDF has 56 pages; main-text equation coverage reviewed across pp.4–50, Appendix B pp.54–55 used for deduplication. Unified registry target: 237 records.
 
 ## THE I v0.3.20 ΦΩ² recursive-resonance source recovery (2026-12-26)
 - `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 28 additional ΦΩ² source records from the main text and Appendix C experimental protocols.
