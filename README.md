@@ -467,3 +467,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - The repository-wide literal reference scan now reports 197 candidate-ID text occurrences: 69 source-definition, 108 audit-artifact and 20 test-fixture occurrences.
 - The prior test baseline (189 total / 69 source / 120 non-source) became stale as new audit/report/test artifacts added eight literal references. The test baseline was refreshed to 197 / 69 / 128; no runtime binding or formula registry entry changed.
 - CI #586 (`51930422573`) passed on exact code HEAD `b19834e963182c13a0cca1296eaa8402fb92dba8`: 308 tests and compileall passed; v0.3.67 validator 0 errors / 11 UNKNOWN.
+
+
+### v0.3.68 — Row-level registry provenance manifest
+- Added `reconstruction/the_i/registry_row_provenance_manifest.py`, tests and report.
+- Produces 490 ordered row-level records linking each literal AST tuple to its collection, source module, tuple line, source PDF/page, qualified ID and runtime `SourceEquation` fields.
+- Validates collection offsets, tuple hashes, source locators, unique IDs and exact tuple-to-runtime correspondence. Semantic/mathematical validity remains NOT_ASSESSED.
+- CI executes the row-level provenance validator; no registry rows or IDs are modified.
