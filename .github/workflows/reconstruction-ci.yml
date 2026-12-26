@@ -34,3 +34,5 @@ jobs:
         run: python -m the_i.occurrence_type_system --json
       - name: Execute formula contract validator
         run: python -m the_i.formula_contract_reconstruction --json
+      - name: Execute cross-formula dependency graph validator
+        run: python -m the_i.cross_formula_dependency_graph --json
