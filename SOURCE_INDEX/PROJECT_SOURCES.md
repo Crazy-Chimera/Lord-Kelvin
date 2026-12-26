@@ -502,3 +502,8 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_registry_batch_audit.py` — 490-row order, pause/resume equivalence, checkpoint hash and lexical-only tests.
 - `reconstruction/reports/FORMULA_REGISTRY_BATCH_AUDIT_v0.3.55.md` — batch scope and interpretation limits.
 - `.github/workflows/reconstruction-ci.yml` — executes the full 490-row pause/resume self-check.
+
+
+### v0.3.55 executed validation
+- CI #293 (`51923943650`): 201 tests passed; formula fingerprint validator 0 errors / 494 UNKNOWN; formula batch validator 0 errors, 490 rows / 20 chunks.
+- Fingerprint result: 469 unique normalized strings, 24 collision groups containing 49 records, 1 cross-corpus collision candidate.
