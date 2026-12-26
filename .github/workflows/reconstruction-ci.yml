@@ -32,3 +32,5 @@ jobs:
         run: python -m the_i.profile_parameter_validation_engine --json
       - name: Execute occurrence type validator
         run: python -m the_i.occurrence_type_system --json
+      - name: Execute formula contract validator
+        run: python -m the_i.formula_contract_reconstruction --json
