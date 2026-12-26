@@ -416,4 +416,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Python 3.11 compileall passed; 295 standard-library tests passed.
 - Candidate source tuple delta validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 rows. Field differences: local key 11, family 6, section 10, namespace 5, source note 11; expression/page/layer key 0. Pairwise difference distribution: 1 pair with 2 fields, 2 with 3, 5 with 4, 3 with 5.
 - All configured validators passed; UNKNOWN diagnostics remain unresolved, not validation failures. Primary formula registry remains 490.
-\n\n## v0.3.66 — Duplicate candidate mechanical review queue\n- Added `reconstruction/the_i/candidate_review_queue.py`, tests and report.\n- Orders all 11 candidate pairs by ascending count of differing source-tuple fields: 1 pair with 2 differences, 2 with 3, 5 with 4, and 3 with 5.\n- The queue is a deterministic human-review sequence only; fewer field differences do not imply semantic equivalence or deletion likelihood. All pairs remain UNKNOWN / UNREVIEWED / NOT_AUTHORIZED; registry remains 490.\n- CI executes the review-queue validator.\n
+
+
+## v0.3.66 — Duplicate candidate mechanical review queue
+- Added `reconstruction/the_i/candidate_review_queue.py`, tests and report.
+- Orders all 11 candidate pairs by ascending count of differing source-tuple fields: 1 pair with 2 differences, 2 with 3, 5 with 4, and 3 with 5.
+- The queue is a deterministic human-review sequence only; fewer field differences do not imply semantic equivalence or deletion likelihood. All pairs remain UNKNOWN / UNREVIEWED / NOT_AUTHORIZED; registry remains 490.
+- CI executes the review-queue validator.
