@@ -585,3 +585,7 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_registry_input_overlap_audit.py` — overlap coverage and no-remediation regression tests.
 - `reconstruction/reports/FORMULA_REGISTRY_INPUT_OVERLAP_AUDIT_v0.3.59.md` — documents RHO docstring conflict and candidate remediation.
 - CI executes the source-module overlap validator.
+
+
+### v0.3.59 validation
+- CI #398 (`51925578833`): 246 tests passed; source-module overlap validator 0 errors / 11 UNKNOWN, 11 clusters / 22 formula IDs / 11 page occurrences, 490 primary registry rows.
