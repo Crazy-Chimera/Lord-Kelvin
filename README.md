@@ -232,3 +232,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Collision-review members now include the exact registry expression and normalized fingerprint input alongside their corpus/formula/layer/source-page locators.
 - Validator reconstructs the literal text from the source registries and rejects expression tampering. Existing collision scope and membership checks remain.
 - Literal matches remain UNREVIEWED / semantic UNKNOWN / NO_MERGE; this is not semantic or mathematical validation.
+
+
+## v0.3.57 — Source-occurrence collision detail
+- Fingerprint members now preserve source family, namespace and source-section locators.
+- Collision review distinguishes 10 same-document/same-page groups, 7 same-document/multi-page groups and 7 cross-document groups.
+- Same-page collisions are review candidates, not assumed duplicate rows; body/Appendix B repetitions and cross-document literal matches remain distinct.
