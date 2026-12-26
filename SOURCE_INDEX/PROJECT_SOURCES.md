@@ -23,3 +23,19 @@ The following source files were attached to the project and are intended to be t
 - Distinguish source text from interpretation and proposed implementation.
 - Do not resolve contradictions or fill gaps silently.
 - In particular, keep Θ, Ρ, and Σ depth constructs distinct unless an explicit source mapping is found.
+
+
+## Additional prompt and conversation sources recovered during deep audit
+
+15. `Systémový prompt.pdf` — IZO-Φ v6.0 default communication prompt, 37 pages, dated 2026-10-29. It is a distinct prompt family, not the standalone THE I prompt. Raw Library PDF bytes were readable through indexed content but could not be materialized into the source-recovery ZIP.
+16. `Připojení k repozitáři.txt` — conversation snapshot.
+17. `Připojení k repozitáři (1).txt` — THE I v0.3.7 recursive-depth profile report, including reported API names and historical 51-test result.
+18. `Větev · Připojení k repozitáři (1).txt` — repository continuity note; explicitly says original v0.3.7 Python source was not transferred to GitHub and asks for the original ZIP.
+
+## Source recovery status (2026-12-26)
+
+- The 14 Project PDFs and three available chat snapshots are included byte-identically in the local recovery archive `THE_I_SOURCE_RECOVERY_2026-12-26.zip`.
+- The original `THE_I_v0.3.7_bundle.zip` remains NOT RECOVERED.
+- Library entries `lord-kelvin-preflight.zip` and `architecture-of-existence-02.zip` were not readable/materializable; their contents are not attributed to THE I.
+- A clean-room implementation is stored under `reconstruction/` as `0.3.7-reconstruction.1`; it is not claimed to be the original v0.3.7 or API-compatible.
+- IZO-Φ v6.0 formula shorthand is kept in its own namespace and is not substituted for THE I or the detailed layer-PDF equations.
