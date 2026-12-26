@@ -882,3 +882,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Candidate reference audit: 22 formula IDs, 189 literal/local-ID references across 11 files; 232 repository text files scanned. Categories: 100 AUDIT_ARTIFACT, 69 SOURCE_DEFINITION, 20 TEST_FIXTURE. Validator 0 errors / 22 UNKNOWN removal decisions.
 - RHO Appendix B locator crosswalk: 10 pairs / 20 registry rows / 10 source-page occurrences; 9 topic matches / 1 wording variant; validator 0 errors / 10 UNKNOWN semantic decisions.
 - These are structural and provenance checks only. No profile/runtime reachability, semantic equivalence, canonical-ID decision, formula deletion or registry merge is inferred.
+
+
+### v0.3.62 — exact-HEAD CI verification
+- CI #477 (`51926874674`) passed on exact main commit `a62900795fe9ff5104c2e0d46a26df3c49ed062b`: 269 tests, compileall and all configured validators succeeded.
+- Candidate-reference audit: 0 errors / 22 UNKNOWN removal decisions; 232 scanned files, 11 referenced files, 189 occurrences.
+- RHO Appendix B crosswalk: 0 errors / 10 UNKNOWN canonical-ID decisions; 10 clusters / 20 registry records / 10 source-page occurrences; 9 topic matches / 1 variant.
