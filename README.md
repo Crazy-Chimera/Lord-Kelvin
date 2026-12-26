@@ -584,3 +584,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Added a structural audit across 10 profile objects, 11 source layers and 25 parameter bindings.
 - Locked profile/namespace/parameter/formula/version ownership, consumer scopes, nine layer-depth bindings and non-equivalence of Agent Ω vs Ω, PRIME targets vs source values, and external THE I R vs layer-local R.
 - Added regression tests and CI invocation. No runtime, conversion, mathematical or empirical validity inferred.
+
+
+### v0.3.81 — Source-to-parameter coverage and formula interface audit
+- Compared the 490-row source equation registry and 11 primary layer PDFs with 25 profile-parameter records and 25 binding-review records.
+- Classified 14 candidate formula aliases as unapproved and 11 parameter bindings as unresolved; zero aliases approved. Formula rows without explicit parameter bindings remain unclassified semantically, not labelled missing.
+- Added source page/layer manifest checks, regression tests and CI invocation. No formula, objective or runtime changed.
