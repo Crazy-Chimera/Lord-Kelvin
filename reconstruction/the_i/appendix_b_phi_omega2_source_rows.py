@@ -5,6 +5,7 @@ duplicated here. These records preserve literal source expressions, page
 locators, and interpretation caveats; they do not imply empirical validation.
 """
 PHI_OMEGA2_SOURCE_ROWS = (
+    ("PHI_OMEGA2", "RESONANCE_DEPTH", "DEPTH_RATIO", "R = log₂(ΦΩ²_local / ΦΩ²_background)", 19, "§5.1.3", "PHI_OMEGA2_DEPTH", "Depth-ratio use of R; keep distinct from the resonance function R(Φ,Ω,Ω²)."),
     ("PHI_OMEGA2", "QUANTUM_COLLAPSE_THRESHOLD", "QUANTUM_COLLAPSE_THRESHOLD", "Collapse ⇔ R(Φ, Ω, Ω²) > R_critical", 13, "§3.1.3", "PHI_OMEGA2_QUANTUM", "Source-stated collapse threshold; not established quantum physics."),
     ("PHI_OMEGA2", "GRAVITY_CURVATURE", "CURVATURE_RELATION", "R_μν = α · ∇_μ∇_ν(ΦΩ²)", 15, "§4.1.1", "PHI_OMEGA2_GRAVITY", "Source-stated curvature relation; tensor conventions, units, and derivation are unspecified."),
     ("PHI_OMEGA2", "BLACK_HOLE_INFORMATION", "INFORMATION_DECAY", "I_emitted = I_fallen · exp(-t/τ_res)", 16, "§4.2.2", "PHI_OMEGA2_BLACK_HOLE", "Source-stated information-release relation; observable definitions and time origin are unspecified."),
