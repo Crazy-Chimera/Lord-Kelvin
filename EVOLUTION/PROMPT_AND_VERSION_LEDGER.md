@@ -722,3 +722,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Rejects bool for chunk_size/max_chunks to avoid Python bool-is-int coercion.
 - Added regression tests for zero-chunk/no-op resume, chunk-boundary mutation and boolean argument rejection.
 - No source equations, parameter values or theory semantics changed.
+
+
+### v0.3.52 — verified crosswalk execution
+- CI run #269 (`51923600948`) passed on `ab271ebe7260e6ad9ef543a36654a01cc994ad84`: 186 tests, compileall and all configured validators passed.
+- Parameter-source crosswalk: 19 bindings, 27 evidence records, 0 errors, 17 unresolved binding diagnostics; status counts 8 formula-ID mismatches, 2 exact source formula transcriptions, 6 source-located/formula-unbound, 3 no exact source evidence, 0 mixed.
+- Exact source transcription is not semantic or mathematical validation; unresolved binding diagnostics remain UNKNOWN.
