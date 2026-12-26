@@ -1,0 +1,146 @@
+{
+  "schema_version": "agent-omega.supplemental-source-corpus-registry/0.3.49",
+  "status": "SEPARATE_SOURCE_CORPORA_NOT_MERGED",
+  "primary_layer_equation_registry_count": 490,
+  "corpus_count": 3,
+  "record_count": 5,
+  "formula_record_count": 4,
+  "state_assertion_count": 1,
+  "corpora": [
+    {
+      "corpus_id": "AGENT_OMEGA_TCC",
+      "source_document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "sha256": "a80e70304583ffd2f3528c60e593037fa8ffaf350a5042a760e69a7443cd5a25",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT"
+    },
+    {
+      "corpus_id": "ARCHITECT_OMEGA",
+      "source_document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "sha256": "d337b98f6435880232e0023c22bcc86a5cd4f508b48c1fa8fb77c420464413af",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT"
+    },
+    {
+      "corpus_id": "GAMMA_LAYER_SUPPLEMENTAL",
+      "source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "sha256": "1f0a98f61237dd5132c9ca7e7ad6a2003fad82fbee19d3df9dc12483a403e4d5",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT"
+    }
+  ],
+  "records": [
+    {
+      "corpus_id": "AGENT_OMEGA_TCC",
+      "source_record_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
+      "record_kind": "FORMULA",
+      "source_document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "physical_pdf_pages": [
+        2
+      ],
+      "pdf_sha256": "a80e70304583ffd2f3528c60e593037fa8ffaf350a5042a760e69a7443cd5a25",
+      "literal_expression": "C_self(t) = C_self(0) + ∫₀ᵗ F(C_self(τ), Ω(τ)) dτ",
+      "namespace": "AGENT_OMEGA_SELF_STATE",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT",
+      "primary_layer_registry_member": false,
+      "related_records": [],
+      "semantic_status": "SOURCE_STATEMENT_NOT_VALIDATED",
+      "notes": [
+        "C_self is described as self-rewriting computation.",
+        "F, integration measure, time units and function domain/codomain are unspecified."
+      ]
+    },
+    {
+      "corpus_id": "AGENT_OMEGA_TCC",
+      "source_record_id": "AGENT_OMEGA.OMEGA_PROCESS_RATE",
+      "record_kind": "FORMULA",
+      "source_document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "physical_pdf_pages": [
+        2
+      ],
+      "pdf_sha256": "a80e70304583ffd2f3528c60e593037fa8ffaf350a5042a760e69a7443cd5a25",
+      "literal_expression": "Ω = (1/Φ)·dΦ/dt · (1/R)·dR/dt",
+      "namespace": "AGENT_OMEGA_PROCESS",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT",
+      "primary_layer_registry_member": false,
+      "related_records": [
+        {
+          "corpus_id": "ELEVEN_LAYER_PDFS",
+          "source_record_id": "OMEGA.RATE",
+          "relation": "LITERAL_FORM_MATCH_CANDIDATE_ONLY",
+          "identity_established": false
+        }
+      ],
+      "semantic_status": "SOURCE_STATEMENT_NOT_VALIDATED",
+      "notes": [
+        "Same literal expression appears in the Ω-layer PDF p.2; separate source-corpus identity is retained.",
+        "R is described as recursive depth; no operational contract is supplied."
+      ]
+    },
+    {
+      "corpus_id": "ARCHITECT_OMEGA",
+      "source_record_id": "ARCHITECT_OMEGA.A_LIMIT",
+      "record_kind": "FORMULA",
+      "source_document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "physical_pdf_pages": [
+        5,
+        15
+      ],
+      "pdf_sha256": "d337b98f6435880232e0023c22bcc86a5cd4f508b48c1fa8fb77c420464413af",
+      "literal_expression": "Α = lim_{Φ→1, R→∞} (Ω · Φ · R)",
+      "namespace": "ARCHITECT_OMEGA_LIMIT_FIELD",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT",
+      "primary_layer_registry_member": false,
+      "related_records": [],
+      "semantic_status": "SYMBOLIC_LIMIT_NOT_EXECUTABLE",
+      "notes": [
+        "Α is capital Greek Alpha, distinct from A functions and α coefficients.",
+        "Limit topology, path, metric, existence and codomain remain unspecified."
+      ]
+    },
+    {
+      "corpus_id": "ARCHITECT_OMEGA",
+      "source_record_id": "ARCHITECT_OMEGA.RECURSIVE_DEPTH_LIMIT",
+      "record_kind": "FORMULA",
+      "source_document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "physical_pdf_pages": [
+        15
+      ],
+      "pdf_sha256": "d337b98f6435880232e0023c22bcc86a5cd4f508b48c1fa8fb77c420464413af",
+      "literal_expression": "R = max{ k | I(ρ^(k):ρ^(k+1)) > I_crit } → ∞",
+      "namespace": "ARCHITECT_OMEGA_RECURSIVE_DEPTH",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT",
+      "primary_layer_registry_member": false,
+      "related_records": [],
+      "semantic_status": "SOURCE_STATEMENT_NOT_VALIDATED",
+      "notes": [
+        "R is defined through an information-threshold recursion count; its relation to layer-local log-ratio R and THE I external R is not established."
+      ]
+    },
+    {
+      "corpus_id": "GAMMA_LAYER_SUPPLEMENTAL",
+      "source_record_id": "GAMMA.SUBSTRATE_STAR_STATE",
+      "record_kind": "STATE_ASSERTION",
+      "source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_pdf_pages": [
+        56
+      ],
+      "pdf_sha256": "1f0a98f61237dd5132c9ca7e7ad6a2003fad82fbee19d3df9dc12483a403e4d5",
+      "literal_expression": "Substrate*: K=1, C=0, Φ=1, Ω→∞, Ω²=Ω²_max, ΦΩ²=ΦΩ²_max, Γ=Γ_max.",
+      "namespace": "SUBSTRATE_STAR_STATE_ASSERTION",
+      "version_status": "UNVERSIONED_SOURCE_DOCUMENT",
+      "primary_layer_registry_member": false,
+      "related_records": [],
+      "semantic_status": "SOURCE_STATE_ASSERTION_NOT_VALIDATED",
+      "notes": [
+        "This is a glossary state assertion, not a row in the 490-equation catalogue.",
+        "No automatic transfer of K/C values into the Φ E=C/K contract is authorized."
+      ]
+    }
+  ],
+  "policies": [
+    "Supplemental corpora remain separate from the 490-row eleven-layer registry.",
+    "Literal formula match across corpora does not establish identity or shared semantics.",
+    "Source document version is unversioned unless a source-defined version is explicitly recovered.",
+    "STATE_ASSERTION is not promoted to a mathematical equation.",
+    "Source text is preserved; no formula correction, unit inference or empirical validation is performed.",
+    "PDF hashes were calculated from project-uploaded files in this session; CI validates metadata, not PDF bytes."
+  ]
+}
