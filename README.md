@@ -564,3 +564,11 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Locked profile-kind/object-kind mappings, lifecycle milestone separation, the canonical alias for the eleven-aspect source catalogue, and exact layer membership/order.
 - Confirmed the ten records are not ten equivalent executable profiles: six conceptual/system objects, one source-layer catalogue and three THE I lifecycle milestones.
 - Added regression tests and CI invocation. Structural concordance only; no runtime, mathematical or empirical claims.
+
+
+### v0.3.79 — Layer-depth parameter ownership and THE I consumer scope
+- Expanded the parameter registry from 19 to 25 records to include all nine primary-source layer-local log-ratio depth parameters.
+- Kept source ownership in the eleven-aspect catalogue; allowed THE I to consume only the historical independent Θ/Ρ/Σ diagnostic bases.
+- Kept six additional source-discovered bases catalogue-only; they are not retroactively promoted into THE I v0.3.7.
+- Preserved external R as the sole objective depth input and PRIME-Ω R=12 as a separate target. All layer values remain UNKNOWN; no conversions approved.
+- Added validator, regression tests and CI invocation.
