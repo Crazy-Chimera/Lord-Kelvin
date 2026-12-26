@@ -251,3 +251,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Labels are derived only from source metadata; they do not prove semantic equivalence, duplicate error or derivation. All groups remain UNREVIEWED / UNKNOWN / NO_MERGE.
 - CI executes the source-section topology validator.
 \n\n### v0.3.58 verified CI\n- CI #358 (`51924953439`) passed with 225 tests and all configured validators.\n- Section topology: 7 multiple documents, 16 multiple sections within one document, 1 same section. Appendix relation: 7 mixed, 10 appendix-only, 7 non-appendix-only.\n- Family metadata: 10 multiple values, 1 partial, 13 single; namespace: 14 multiple, 10 single. All 24 groups remain semantic UNKNOWN.\n
+
+## v0.3.58 — Source-page occurrence audit
+- Verified 11 same-page clusters: 22 formula registry IDs point to 11 extracted literal occurrences (10 clusters on Rho p.22, 1 on ΦΩ² p.19).
+- Each expression occurs once in the normalized extracted page text; records remain high-priority duplicate-entry candidates, not automatically deleted or merged.
+- CI validates source hashes, page ranges and candidate metadata; PDF bytes are not in the runner, so local source-page occurrence counts remain provenance evidence rather than CI re-extraction.
