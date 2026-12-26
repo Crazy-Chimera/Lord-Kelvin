@@ -157,42 +157,48 @@
           "pages": [
             13
           ],
-          "excerpt": "R=log₂(Ω²_local/Ω²_background)."
+          "excerpt": "R=log₂(Ω²_local/Ω²_background).",
+          "formula_id": "OMEGA2.R_DEPTH"
         },
         {
           "source": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
           "pages": [
             19
           ],
-          "excerpt": "R=log₂((ΦΩ²)_local/(ΦΩ²)_background)."
+          "excerpt": "R=log₂((ΦΩ²)_local/(ΦΩ²)_background).",
+          "formula_id": "PHI_OMEGA2.R_DEPTH"
         },
         {
           "source": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
           "pages": [
             18
           ],
-          "excerpt": "R=log₂(Γ_local/Γ_background)."
+          "excerpt": "R=log₂(Γ_local/Γ_background).",
+          "formula_id": "GAMMA.R_DEPTH"
         },
         {
           "source": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
           "pages": [
             8
           ],
-          "excerpt": "R=log₂(Π_local/Π_background)."
+          "excerpt": "R=log₂(Π_local/Π_background).",
+          "formula_id": "PI.R_DEPTH"
         },
         {
           "source": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
           "pages": [
             9
           ],
-          "excerpt": "R=log₂(Ψ_local/Ψ_background)."
+          "excerpt": "R=log₂(Ψ_local/Ψ_background).",
+          "formula_id": "PSI.R_DEPTH"
         },
         {
           "source": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
           "pages": [
             18
           ],
-          "excerpt": "R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background)."
+          "excerpt": "R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background).",
+          "formula_id": "IOTA.R_DEPTH"
         }
       ],
       "unresolved_questions": [
