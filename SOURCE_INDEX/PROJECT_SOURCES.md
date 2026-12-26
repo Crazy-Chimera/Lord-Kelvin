@@ -246,3 +246,12 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - ARCHITECTURE/THE_I_v0.3.29_FORMAL_CONTRACTS_DIMENSIONAL_ANALYSIS.md — formal equation contract schema and conditional dimensional checks across eleven layers.
 - SOURCE_RECOVERY/FORMAL_CONTRACTS_DIMENSIONAL_AUDIT_2026-12-26.md — prioritized D-01 to D-12 findings and per-layer contract matrix.
 - Registry baseline remains 490 source records. This is documentation-only; source expressions and runtime behavior are unchanged.
+
+
+## THE I v0.3.30 — contract matrix and profile expansion (2026-12-26)
+- `reconstruction/the_i/equation_contract_matrix_proposal.py` — proposal-only generator that projects one contract row per current `EQUATIONS` record without changing source literals. Unknown dimensions, domains, symbol bindings, regularity, parameters, measures, initial/boundary data and dependencies remain explicit.
+- `ARCHITECTURE/THE_I_v0.3.30_EQUATION_CONTRACT_MATRIX.md` — matrix schema, status semantics, D-01…D-12 mapping, safe symbolic-validation gates and reproducibility plan.
+- `SOURCE_RECOVERY/EQUATION_CONTRACT_MATRIX_2026-12-26.md` — source-recovery audit and matrix coverage boundary.
+- `ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md` — distinct profile map for Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate* and the eleven-layer source stack; grounded in supplied PDFs and available Project chat snapshots.
+- Registry test assertion remains 490 records / eleven layers; the stale test method label was corrected. The generator's output count has not yet been executed in this commit.
+- Documentation/proposal only; no runtime or source equation changes, tests, compileall, symbolic solver, numerical or empirical validation.
