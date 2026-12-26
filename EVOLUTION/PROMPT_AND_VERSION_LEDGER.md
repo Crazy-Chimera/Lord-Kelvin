@@ -336,3 +336,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Unified registry count: 239 (211 before the ΦΩ² source increment; 238 after its first 27 records; 239 after the synthesis record).
 - Preserved distinct meanings of R, competing consciousness definitions, and multiple field-evolution/memory equations. No physical validation is implied.
 - Updated count and source-locator tests; tests, compileall and CI were not executed. No THE I objective, runtime, API, or aggregation behavior changed.
+
+
+### THE I v0.3.21 — Γ convergent-resonance source recovery (2026-12-26)
+- Inspected all 58 physical pages of `5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf`, including main-text formula passages and Appendix B p.57 as the deduplication baseline.
+- Added 27 unique Γ main-text source records in `reconstruction/the_i/appendix_b_gamma_source_rows.py`; integrated them into the unified registry. Catalogue target advances 239→266; Γ layer contains 43 records (6 core, 10 extended Appendix B, 27 in-body).
+- Added locator tests for all 27 new records and a test preserving the source's two distinct consciousness definitions.
+- Preserved unresolved source issues: dimensional/normalization gap in C, logarithm domain, competing consciousness definitions, differing memory formulations, singular initial state, multiple Γ evolution laws, and underspecified field-equation conventions.
+- Added architecture and source-validation records. Source physics, consciousness and cosmological predictions remain unvalidated hypotheses.
+- Tests, compileall, full suite, and CI have not been executed. No THE I objective, API, runtime behavior, or aggregation contract changed.
+
+**Catalogue count correction:** the authoritative pre-Γ HEAD had 239 records (not 238). Earlier duplicated v0.3.20 notes in this ledger contain stale intermediate counts and inconsistent summaries; the v0.3.20 final source increment is 239. The v0.3.21 target is therefore 266.
