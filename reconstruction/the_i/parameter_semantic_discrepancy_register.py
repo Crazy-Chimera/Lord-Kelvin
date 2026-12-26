@@ -24,7 +24,7 @@ def validate_parameter_semantic_discrepancies(data=None):
  if x.get("status")!="AUDIT_FINDINGS_ONLY":errors.append({"code":"FALSE_RESOLUTION_STATE"})
  return {"validator":"agent-omega.parameter-semantic-discrepancy-validation/0.3.48","ok":not errors,
   "error_count":len(errors),"unknown_count":len(unknown),"finding_count":len(rows),
-  "parameter_coverage_count":len(covered),"diagnostics":errors+unknown,
+  "parameter_coverage_count":len(set(covered)),"parameter_reference_count":len(covered),"diagnostics":errors+unknown,
   "limitations":["Findings identify review obligations, not proven mathematical contradictions.","No semantic or profile resolution is performed."]}
 def main():
  p=argparse.ArgumentParser();p.add_argument("--json",action="store_true");p.parse_args()
