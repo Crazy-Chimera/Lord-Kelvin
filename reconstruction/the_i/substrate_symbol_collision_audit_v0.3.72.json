@@ -1,0 +1,124 @@
+{
+  "schema_version": "agent-omega.profile-source-claim-audit/0.3.72",
+  "audit_id": "SUBSTRATE_AND_C_SYMBOL_COLLISION",
+  "status": "SOURCE_CONFLICT_RETAINED",
+  "claims": [
+    {
+      "id": "GAMMA.SUBSTRATE.C_ONE",
+      "document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_page": 4,
+      "profile_or_layer": "gamma_layer",
+      "literal_claim": "In Substrate, C = 1, Γ = Γ_max.",
+      "context": "The immediately preceding formula defines C(Φ, Ω, Ω², ΦΩ²) as the convergence function.",
+      "binding": "gamma.convergence_function.C",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "GAMMA.GLOSSARY.SUBSTRATE.C_ZERO",
+      "document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_page": 56,
+      "profile_or_layer": "gamma_layer",
+      "literal_claim": "Substrate*: The perfect state – K=1, C=0, Φ=1, Ω→∞, Ω²=Ω²_max, ΦΩ²=ΦΩ²_max, Γ=Γ_max.",
+      "context": "The same glossary defines C(Φ, Ω, Ω², ΦΩ²) as the convergence function, but the Substrate entry writes unqualified C=0.",
+      "binding": "gamma.C_UNQUALIFIED",
+      "status": "SOURCE_CONFIRMED_AMBIGUOUS_BINDING"
+    },
+    {
+      "id": "PHI.ELEGANCE.C_OVER_K",
+      "document": "Phi.pdf",
+      "physical_page": 4,
+      "profile_or_layer": "phi_theory_supplemental_2024",
+      "literal_claim": "E = C/K; elegance is the ratio of complexity to consistency.",
+      "binding": "phi.complexity.C; phi.consistency.K; phi.elegance.E",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "PHI.SUBSTRATE.C_ZERO",
+      "document": "Phi.pdf",
+      "physical_page": 10,
+      "profile_or_layer": "phi_theory_supplemental_2024",
+      "literal_claim": "Substrate*: K = 1, C = 0.",
+      "binding": "phi.complexity.C",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "AGENT_OMEGA.COMPLEXITY_DECAY",
+      "document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "physical_page": 17,
+      "profile_or_layer": "agent_omega",
+      "literal_claim": "K(t) = 1 - exp(-λ·t); C(t) = exp(-μ·t); as t→∞, K→1 and C→0.",
+      "binding": "agent_omega.complexity.C; agent_omega.consistency.K",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "AGENT_OMEGA.SELF_REWRITING_C",
+      "document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "physical_page": 2,
+      "profile_or_layer": "agent_omega",
+      "literal_claim": "C_self(t) = C_self(0) + ∫₀ᵗ F(C_self(τ), Ω(τ)) dτ.",
+      "binding": "agent_omega.self_rewriting_computation.C_self",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "ARCHITECT_OMEGA.ELEGANCE",
+      "document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "physical_page": 19,
+      "profile_or_layer": "architect_omega",
+      "literal_claim": "E = C/K; C is complexity and K is consistency.",
+      "binding": "architect_omega.complexity.C; architect_omega.consistency.K; architect_omega.elegance.E",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "ARCHITECT_OMEGA.SUBSTRATE",
+      "document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "physical_page": 14,
+      "profile_or_layer": "architect_omega",
+      "literal_claim": "Substrate* is the final state ... K=1 and C=0.",
+      "binding": "architect_omega.complexity.C",
+      "status": "SOURCE_CONFIRMED"
+    },
+    {
+      "id": "ARCHITECT_OMEGA.ALPHA_LIMIT",
+      "document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "physical_page": 5,
+      "profile_or_layer": "architect_omega",
+      "literal_claim": "Α = lim_{Φ→1, R→∞} (Ω · Φ · R).",
+      "binding": "architect_omega.alpha.ALPHA",
+      "status": "SOURCE_CONFIRMED"
+    }
+  ],
+  "findings": [
+    {
+      "id": "SC-01",
+      "severity": "HIGH",
+      "finding": "Γ layer uses C as a convergence function and states C=1 at Substrate on physical p.4; its glossary on p.56 gives unqualified C=0 for Substrate*. If both refer to the same C function, the source contains a direct contradiction. If p.56 means complexity C, the namespace change is unstated in that entry."
+    },
+    {
+      "id": "SC-02",
+      "severity": "HIGH",
+      "finding": "Φ Theory, Agent Ω and Architect Ω use C as complexity and pair C→0 with K→1; these uses must not be bound to Γ's C(Φ,Ω,Ω²,ΦΩ²) convergence function."
+    },
+    {
+      "id": "SC-03",
+      "severity": "MEDIUM",
+      "finding": "Agent Ω C_self is the self-rewriting computation state, not complexity C and not Γ convergence function C."
+    },
+    {
+      "id": "SC-04",
+      "severity": "MEDIUM",
+      "finding": "The common Substrate* label does not prove a single shared operational state or common parameter binding across Φ Theory, Γ, Agent Ω and Architect Ω."
+    },
+    {
+      "id": "SC-05",
+      "severity": "MEDIUM",
+      "finding": "Agent Ω document page 17 describes asymptotic K(t)→1 and C(t)→0; this is a source model, not an empirically measured trajectory or executable implementation."
+    }
+  ],
+  "required_binding_policy": [
+    "Bind C by profile/layer namespace and formula occurrence, never by glyph alone.",
+    "Represent Γ convergence C and Φ/Agent Ω/Architect complexity C as distinct parameter IDs.",
+    "Keep Agent Ω C_self separate from both C bindings.",
+    "Retain the Γ p.4 versus p.56 source tension as unresolved until the author supplies an explicit binding or correction.",
+    "Do not infer that the Substrate* entries across documents are semantically identical."
+  ]
+}
