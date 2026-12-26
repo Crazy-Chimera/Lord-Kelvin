@@ -680,4 +680,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 ### v0.3.65 exact-HEAD CI #543
 - CI #543 (`51927954855`) passed on exact main HEAD `2ea4413117457fa46bc18202200fdfa84a6c2b23`: compileall and 295 tests passed.
 - Candidate source tuple delta validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 rows. No semantic/canonical/migration decision was made.
-\n\n## v0.3.66 — Duplicate candidate mechanical review queue\n- `reconstruction/the_i/candidate_review_queue.py` — deterministic review order based on v0.3.65 literal tuple-field difference counts.\n- `reconstruction/tests/test_candidate_review_queue.py` — 11-pair coverage, tier distribution, deterministic ordering and anti-semantic-promotion tests.\n- `reconstruction/reports/CANDIDATE_REVIEW_QUEUE_v0.3.66.md` — human review protocol and decision boundary.\n- `.github/workflows/reconstruction-ci.yml` — executes the review-queue validator.\n
+
+
+## v0.3.66 — Duplicate candidate mechanical review queue
+- `reconstruction/the_i/candidate_review_queue.py` — deterministic review order based on v0.3.65 literal tuple-field difference counts.
+- `reconstruction/tests/test_candidate_review_queue.py` — 11-pair coverage, tier distribution, deterministic ordering and anti-semantic-promotion tests.
+- `reconstruction/reports/CANDIDATE_REVIEW_QUEUE_v0.3.66.md` — human review protocol and decision boundary.
+- `.github/workflows/reconstruction-ci.yml` — executes the review-queue validator.
