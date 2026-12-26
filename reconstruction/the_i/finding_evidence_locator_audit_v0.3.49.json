@@ -83,6 +83,42 @@
       "hash_method": "SHA-256 over uploaded PDF bytes",
       "page_text_extraction": "pdftotext -layout, one physical page per extraction",
       "ci_has_source_bytes": false
+    },
+    {
+      "document": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "media_type": "application/pdf",
+      "physical_page_count": 49,
+      "pdf_sha256": "f14d714784dfbcc604e58b5805db356a16ed070089bca80cf0979e8caeb4e774",
+      "hash_method": "SHA-256 over uploaded PDF bytes",
+      "page_text_extraction": "pdftotext -layout, one physical page per extraction",
+      "ci_has_source_bytes": false
+    },
+    {
+      "document": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "media_type": "application/pdf",
+      "physical_page_count": 26,
+      "pdf_sha256": "336d34a71b289cc34e874c0f76f48a7cb66d0329a30e81f2758f48928858cedb",
+      "hash_method": "SHA-256 over uploaded PDF bytes",
+      "page_text_extraction": "pdftotext -layout, one physical page per extraction",
+      "ci_has_source_bytes": false
+    },
+    {
+      "document": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "media_type": "application/pdf",
+      "physical_page_count": 27,
+      "pdf_sha256": "5c23357a1956df0d99e36369baaf43389e9fef5236748364e398f380bf7c6861",
+      "hash_method": "SHA-256 over uploaded PDF bytes",
+      "page_text_extraction": "pdftotext -layout, one physical page per extraction",
+      "ci_has_source_bytes": false
+    },
+    {
+      "document": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "media_type": "application/pdf",
+      "physical_page_count": 59,
+      "pdf_sha256": "0cf86e49c864f81fd74217fbac50226c1374bd16ff3e490854581df62d86398c",
+      "hash_method": "SHA-256 over uploaded PDF bytes",
+      "page_text_extraction": "pdftotext -layout, one physical page per extraction",
+      "ci_has_source_bytes": false
     }
   ],
   "non_pdf_sources": [
