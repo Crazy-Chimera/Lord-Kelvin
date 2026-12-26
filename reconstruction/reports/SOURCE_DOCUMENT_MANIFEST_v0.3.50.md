@@ -20,3 +20,7 @@ The PDF bytes are not stored in the repository. CI cannot independently recomput
 
 ## Non-goals
 No source text, equation, source authority, profile mapping or empirical claim is modified or validated.
+
+
+## v0.3.52 filename alias
+The RHO source record uses a one-space filename spelling while the mounted PDF's canonical filename has two spaces. The manifest now stores the one-space spelling as an explicit source_filename_aliases entry. The canonical filename is unchanged; alias resolution is for source lookup only and does not change provenance or formula semantics.
