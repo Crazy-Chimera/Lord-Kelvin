@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_237_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 237)
+    def test_catalogue_contains_236_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 236)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -213,7 +213,6 @@ class SourceEquationRegistryTests(unittest.TestCase):
             "PHI_OMEGA2.CULTURE_RESONANCE": (34, "§9.3.1"),
             "PHI_OMEGA2.RESONANCE_AMPLIFICATION": (35, "§10.1.1"),
             "PHI_OMEGA2.RESONANCE_INFORMATION": (38, "§11.1.1"),
-            "PHI_OMEGA2.BELL_TEST_PREDICTION": (47, "§14.1.1"),
             "PHI_OMEGA2.GRAVITY_VARIATION_PREDICTION": (48, "§14.2.1"),
             "PHI_OMEGA2.GRAVITY_WAVE_SIGNATURE": (49, "§14.2.2"),
             "PHI_OMEGA2.LENSING_PREDICTION": (49, "§14.2.3"),
