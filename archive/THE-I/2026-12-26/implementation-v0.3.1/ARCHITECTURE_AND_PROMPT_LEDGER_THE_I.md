@@ -1,4 +1,4 @@
-# THE I — Architecture & Prompt Ledger (v0.3.5)
+# THE I — Architecture & Prompt Ledger (v0.3.6)
 Snapshot: 2026-12-26. Scope: files and conversation context available in Agent Omega project.
 
 ## Completeness
@@ -77,5 +77,20 @@ No operational coordinate chart, metric tensor gμν or line element ds was reco
 8. Archive versioned artifacts on feature branch; leave main untouched absent explicit instruction.
 9. At iteration boundaries, report changes and request approval before next iteration.
 
+## v0.3.6 — Recursive depth findings
+Reviewed Ω, Θ, Ρ and Σ source documents. R is not a single fully unified source variable:
+- Ω uses R as recursive depth in Ω=(1/Φ)(dΦ/dt)·(1/R)(dR/dt), and gives dR/dt=α·Ω·(R_max−R).
+- Θ gives R=log₂(Θ_local/Θ_background), depth of self-knowledge, plus qualitative levels R=0,1,2,3,≥4.
+- Ρ gives R=log₂(Ρ_local/Ρ_background), depth of relationality, and dR/dt=γ·Ρ·(1−R/R_max).
+- Σ gives R=log₂(Σ_local/Σ_background), depth of groundedness, and dR/dt=γ·Σ·(1−R/R_max).
+
+These are distinct SOURCE variants and must not be conflated. The log-ratio formulas can be negative for local<background; this conflicts with THE I's 1/D objective unless the domain is constrained. No clamp, offset, or regularizer has been introduced.
+
+Implementation v0.3.6 adds source-specific DepthBasis values (THETA_RATIO, RHO_RATIO, SIGMA_RATIO, EXTERNAL), RecursiveDepthObservation, the Ω growth-rate contract, and min-depth aggregation that rejects mixed bases. It deliberately does not choose THE I's canonical R basis.
+
+Exact latest user instruction: „Ano“ (approval for v0.3.6).
+
+Local validation: 47 tests passed (37 existing + 10 new recursive-depth tests); compileall passed. These are software contract tests only, not empirical or physical validation. No GitHub Actions run.
+
 ## Next boundary
-Investigate source-backed operational meaning of recursive depth R and whether the eleven aspects define it. Until then, keep R external.
+Ask whether THE I should use Θ-, Ρ-, Σ-based R for D[γ], or preserve externally supplied abstract R. Do not alter the objective's positive-depth domain without an explicit decision.
