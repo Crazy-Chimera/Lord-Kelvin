@@ -8,10 +8,14 @@ BASE=Path(__file__).with_name("source_document_manifest_v0.3.50.json")
 def validate_source_document_manifest(data=None):
  x=data if data is not None else json.loads(BASE.read_text(encoding="utf-8"))
  docs=x.get("documents",[]);errors=[];unknown=[]
- by_name={d.get("filename"):d for d in docs}
+ by_name={};canonical_names=[d.get("filename") for d in docs]
  ids=[d.get("document_id") for d in docs]
  if len(ids)!=len(set(ids)):errors.append({"code":"DUPLICATE_DOCUMENT_ID"})
- if len(by_name)!=len(docs):errors.append({"code":"DUPLICATE_SOURCE_FILENAME"})
+ if len(canonical_names)!=len(set(canonical_names)):errors.append({"code":"DUPLICATE_SOURCE_FILENAME"})
+ for d in docs:
+  for name in [d.get("filename")]+d.get("source_filename_aliases",[]):
+   if name in by_name and by_name[name] is not d:errors.append({"code":"DUPLICATE_SOURCE_FILENAME_ALIAS","filename":name})
+   by_name[name]=d
  for i,d in enumerate(docs):
   loc=f"documents[{i}]";ex=d.get("extraction",{})
   if not re.fullmatch(r"[0-9a-f]{64}",d.get("sha256","")):errors.append({"code":"INVALID_SHA256","location":loc})
