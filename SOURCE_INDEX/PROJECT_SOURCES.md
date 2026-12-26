@@ -788,3 +788,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/the_i_layer_elegance_evidence_coverage_validator.py` — prevents layer evolution functions from being promoted into unsupported E_i definitions.
 - `reconstruction/tests/test_the_i_layer_elegance_evidence_coverage.py` — regression tests.
 - `reconstruction/reports/THE_I_LAYER_ELEGANCE_EVIDENCE_COVERAGE_v0.3.76.md` — located versus unrecovered component formulas and limitations.
+
+
+### v0.3.77 — Depth-basis count and THE I profile-scope reconciliation
+- `reconstruction/the_i/depth_basis_profile_scope_reconciliation_v0.3.77.json` — corrected eleven-aspect depth map, nine log-ratio definitions and historical THE I scope.
+- `reconstruction/the_i/depth_basis_profile_scope_reconciliation_validator.py` — protects the nine-versus-eight count and prevents retroactive expansion of v0.3.7.
+- `reconstruction/tests/test_depth_basis_profile_scope_reconciliation.py` — regression tests.
+- `reconstruction/reports/DEPTH_BASIS_PROFILE_SCOPE_RECONCILIATION_v0.3.77.md` — reconciles chat snapshot, depth coverage matrix and full source depth map.
