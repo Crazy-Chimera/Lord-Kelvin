@@ -1241,3 +1241,5 @@ Follow-up review found that historical/specification/plan evidence labels could 
 - Φ-Ř³ fallback remains routing-only and requires an authorization reference. Original profile `R` is preserved independently from caller-supplied `recursion_depth_mode` and its basis.
 - The validator does not execute methods, grant authorization, verify implementation truth, or establish mathematical/empirical validity. Unknown/unverified states remain explicit.
 - No source equations, profile parameters, namespaces, profile identities, objectives or runtime behavior changed. Exact-HEAD CI result is pending.
+
+- Post-CI consistency review added an explicit required `recursion_depth_mode_basis` field (including when mode is null), required analytical eligibility before an execution attempt, and closed nested JSON Schema objects to unknown fields. Added two regression tests; CI rerun required for the revised HEAD.
