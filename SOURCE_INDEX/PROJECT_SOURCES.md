@@ -570,3 +570,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 
 ### v0.3.58 validation
 - CI #372 (`51925173647`): 235 tests passed; source-occurrence validator 0 errors / 11 UNKNOWN manual-review findings; 11 clusters / 22 registry records / 11 source occurrences.
+
+
+## v0.3.59 — Pairwise collision provenance matrix
+- `reconstruction/the_i/collision_pairwise_provenance.py` — pairwise provenance differences within exact-literal collision groups; compares corpus/layer/family/namespace/document/page/section.
+- `reconstruction/tests/test_collision_pairwise_provenance.py` — pair coverage, cross-corpus preservation and anti-semantic-promotion tests.
+- `reconstruction/reports/COLLISION_PAIRWISE_PROVENANCE_v0.3.59.md` — method, counts and evidence limits.
+- CI #371 (`51925168860`) passed: 235 tests; 26 pairs, 0 errors, 26 semantic UNKNOWN.
