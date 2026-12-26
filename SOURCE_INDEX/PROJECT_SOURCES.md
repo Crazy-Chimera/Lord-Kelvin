@@ -420,3 +420,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_supplemental_source_corpus_registry.py` — checks separate corpora and prevents Substrate* assertion promotion.
 - `reconstruction/reports/SUPPLEMENTAL_SOURCE_CORPUS_REGISTRY_v0.3.49.md` — scope and provenance limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the supplemental corpus validator.
+
+
+## v0.3.49 — Finding evidence locator and claim-traceability audit
+- `reconstruction/the_i/finding_evidence_locator_audit_v0.3.49.json` — 26 evidence records, nine PDF source fingerprints and physical-page locators; distinguishes primary PDF evidence from curated summaries.
+- `reconstruction/the_i/finding_evidence_locator_audit.py` — validates finding links, source classes, page ranges, fingerprints and internal formula IDs.
+- `reconstruction/tests/test_finding_evidence_locator_audit.py` — provenance, coverage and false-resolution regression tests.
+- `reconstruction/reports/FINDING_EVIDENCE_LOCATOR_AUDIT_v0.3.49.md` — evidence coverage and limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the evidence locator validator.
