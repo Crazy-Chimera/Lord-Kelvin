@@ -37,7 +37,7 @@ class FormalStateTransitionContractsTests(unittest.TestCase):
     def test_sigma_and_omega2_distinctions_remain(self):
         data = build_formal_state_transition_contracts()
         by_id = {r["formula_id"]: r for r in data["records"]}
-        self.assertEqual("Σ = ∫ Ρ dΡ", by_id["SIGMA.DEFINITION"]["literal_expression"])
+        self.assertEqual("Σ = ∫ Ρ dΡ", by_id["SIGMA.DEF"]["literal_expression"])
         self.assertIn("dΣ/dt", by_id["SIGMA.EVOLUTION"]["literal_expression"])
         self.assertIn("∫", by_id["OMEGA2.MEMORY_INTEGRAL"]["literal_expression"])
         self.assertIn("dΩ²/dt", by_id["OMEGA2.MEMORY_ODE"]["literal_expression"])
