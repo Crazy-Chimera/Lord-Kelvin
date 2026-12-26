@@ -304,3 +304,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `ARCHITECTURE/THE_I_v0.3.18_OMEGA_IN_BODY_EQUATION_SOURCE_RECOVERY.md` and `SOURCE_RECOVERY/OMEGA_IN_BODY_EQUATION_VALIDATION_2026-12-26.md`.
 - Preserved source limitations: Ω-dependent physics expressions are transcriptions, not empirical validation; the Substrate arrival integral's convergence is asserted but not established by a sufficient Ω(t) law; uncertainty, decoherence, operator, and collective-measurement semantics remain open.
 - No objective, API, runtime behavior, layer aggregation, or compatibility claim changed. Python tests, compileall, full suite, and CI were not run.
+
+### THE I v0.3.19 — Ω² in-body equation source recovery (2026-12-26)
+- Reviewed the full 49-page Ω² PDF (theory and appendices pp.1–48; final author/signature page p.49) and inspected formula-bearing passages in section context.
+- Added 16 main-text Ω² source records in `reconstruction/the_i/appendix_b_omega2_source_rows.py`; integrated them into the unified registry. Catalogue target advances 194→210.
+- Existing Appendix A/B equations repeated in the main text were not duplicated. The bootstrap condition is separately source-attributed to Ω² despite the same expression also occurring in Φ.
+- Preserved the distinction between the general memory ODE and the life-specific accumulation law; their relationship is unspecified in the source.
+- Added architecture and validation records. Source claims about quantum collapse, curvature, cosmological/quantum effects, and meditation remain unvalidated proposals/predictions.
+- No objective, API, runtime behavior, layer aggregation, or compatibility claim changed. Python tests, compileall, full suite, and CI were not run.
