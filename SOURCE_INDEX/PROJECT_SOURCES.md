@@ -412,3 +412,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_parameter_semantic_discrepancy_register.py` — tests for coverage and prevention of premature resolution.
 - `reconstruction/reports/PARAMETER_SEMANTIC_DISCREPANCY_REGISTER_v0.3.48.md` — findings, evidence boundaries and review gates.
 - `.github/workflows/reconstruction-ci.yml` — executes the discrepancy validator.
+
+
+## v0.3.49 — Supplemental source corpus registry
+- `reconstruction/the_i/supplemental_source_corpus_registry_v0.3.49.json` — five records across Agent Ω, Architect Ω and Γ/Substrate* supplemental corpora.
+- `reconstruction/the_i/supplemental_source_corpus_registry.py` — validates corpus identity, page/hash metadata, record kind and non-merging policy.
+- `reconstruction/tests/test_supplemental_source_corpus_registry.py` — checks separate corpora and prevents Substrate* assertion promotion.
+- `reconstruction/reports/SUPPLEMENTAL_SOURCE_CORPUS_REGISTRY_v0.3.49.md` — scope and provenance limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the supplemental corpus validator.
