@@ -1,0 +1,26 @@
+# v0.3.61 — Duplicate registry candidate review-readiness matrix
+
+## Scope and evidence
+This matrix expands the 11 physical-page clusters already cross-checked by v0.3.58–v0.3.60. Each cluster has two registry IDs, one exact normalized literal expression and one extracted source-page occurrence. The two rows enter the primary registry through separate source-module collections.
+
+The source PDFs were inspected directly in this session:
+- Ρ PDF, physical page 22: Appendix B lists the relevant formulas once in its numbered mathematical summary.
+- ΦΩ² PDF, physical page 19: §5.1.3 lists the depth-ratio expression once.
+
+## Pairwise distinction
+
+### Ten Ρ / Appendix B candidates
+The ten pairs are loaded from `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`. The RHO source module docstring explicitly says Appendix B duplicates are intentionally excluded, yet ten Appendix B rows are present in `RHO_SOURCE_ROWS` and enter `_ALL_ROWS`.
+
+All ten pairs have exact expression and same PDF/page matches, but the source-section labels differ: numbered labels such as `Appendix B / 11` versus named labels such as `Appendix B / DARK_ENERGY`. Some pairs also differ in formula-family and/or namespace metadata. These differences are preserved; they may reflect intended classification, not just accidental duplication.
+
+### One ΦΩ² depth candidate
+`PHI_OMEGA2.R_DEPTH` in the base `_ROWS` collection and `PHI_OMEGA2.RESONANCE_DEPTH` in `PHI_OMEGA2_SOURCE_ROWS` have the same literal expression, source PDF/page, family, namespace and section label (§5.1.3). Their formula IDs and ingestion origins differ. This is the closest match in metadata, but the correct canonical ID or alias policy is still not established.
+
+## Review recommendation
+Treat all eleven as high-priority human review candidates. Review whether one row should be canonical and the other retained as an explicit alias/reference, or whether the distinct IDs encode intentionally different catalogue roles. Do not delete, merge, re-key, or alter profile bindings automatically.
+
+The hypothetical 490→479 count is only the arithmetic projection if exactly one row per cluster were removed; it is not an approved target or an implemented change. The primary registry remains 490.
+
+## Validation boundary
+The validator checks exact pair metadata, source occurrence counts, source-module provenance, review state and anti-merge constraints. It does not infer author intent, semantic equivalence, mathematical validity, dimensional consistency or empirical truth.
