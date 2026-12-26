@@ -26,7 +26,7 @@ def validate_formula_registry_input_overlap(data=None):
   for o in r.get("formula_origins",[]):
    eq=equations.get(o.get("formula_id"))
    if not eq:errors.append({"code":"FORMULA_ID_NOT_IN_PRIMARY_REGISTRY","location":loc,"formula_id":o.get("formula_id")});continue
-   if eq.source_document!=r.get("source_document") or eq.pdf_page!=r.get("physical_pdf_page") or eq.expression!=r.get("literal_expression"):
+   if eq.source_document!=r.get("source_document") or eq.pdf_page!=r.get("physical_pdf_page") or eq.expression!=r.get("literal_expression") or eq.family!=o.get("formula_family") or eq.namespace!=o.get("namespace") or eq.source_section!=o.get("source_section"):
     errors.append({"code":"FORMULA_SOURCE_RECORD_MISMATCH","location":loc,"formula_id":o["formula_id"]})
    module_path=ROOT/o["source_module"].split("/")[-1]
    if not module_path.exists():errors.append({"code":"FORMULA_ORIGIN_MODULE_MISSING","location":loc,"module":o["source_module"]})
@@ -34,6 +34,7 @@ def validate_formula_registry_input_overlap(data=None):
     source=module_path.read_text(encoding="utf-8")
     if r["literal_expression"] not in source:errors.append({"code":"LITERAL_EXPRESSION_NOT_FOUND_IN_ORIGIN_MODULE","location":loc,"module":o["source_module"]})
     if o["source_section"] not in source:errors.append({"code":"SOURCE_SECTION_NOT_FOUND_IN_ORIGIN_MODULE","location":loc,"module":o["source_module"]})
+    if o.get("module_collection") and o["module_collection"] not in source:errors.append({"code":"MODULE_COLLECTION_SYMBOL_NOT_FOUND","location":loc,"module":o["source_module"]})
   if r.get("review_status")!="UNRESOLVED_NO_CHANGE":errors.append({"code":"PREMATURE_REMEDIATION","location":loc})
   if r.get("registry_record_count")!=2 or r.get("source_page_occurrence_count")!=1:errors.append({"code":"OVERLAP_COUNT_MISMATCH","location":loc})
   unknown.append({"code":"SOURCE_MODULE_OVERLAP_REQUIRES_MANUAL_REVIEW","location":loc})
