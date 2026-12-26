@@ -944,4 +944,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #543 (`51927954855`) passed on exact main HEAD `2ea4413117457fa46bc18202200fdfa84a6c2b23`: Python 3.11 compileall and 295 tests passed.
 - Source tuple delta validator: 0 structural errors / 11 UNKNOWN; 11 candidate pairs / 22 source tuples. Differences: local key 11, family 6, section 10, namespace 5, source note 11; layer key, literal expression and PDF page 0. Pairwise difference distribution: 2 fields (1), 3 (2), 4 (5), 5 (3).
 - Existing validators also executed successfully; open UNKNOWN diagnostics remain unresolved. The 490-row primary registry is unchanged.
-\n\n### v0.3.66 — Duplicate candidate mechanical review queue (2026-12-26)\n- Added a deterministic review queue over the 11 duplicate-registry candidate pairs, derived only from v0.3.65 AST-extracted tuple field deltas.\n- Queue tiers by differing-field count: 2 fields (1 pair), 3 (2), 4 (5), 5 (3). Tie-break order is prior review class then cluster ID.\n- The order is administrative triage, not a semantic confidence score or merge recommendation. All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED.\n- No source row, formula ID, profile binding, registry entry or runtime behavior is modified; primary registry remains 490.\n- CI now runs the v0.3.66 validator; exact latest run must be checked before claiming validation.\n
+
+
+### v0.3.66 — Duplicate candidate mechanical review queue (2026-12-26)
+- Added a deterministic review queue over the 11 duplicate-registry candidate pairs, derived only from v0.3.65 AST-extracted tuple field deltas.
+- Queue tiers by differing-field count: 2 fields (1 pair), 3 (2), 4 (5), 5 (3). Tie-break order is prior review class then cluster ID.
+- The order is administrative triage, not a semantic confidence score or merge recommendation. All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED.
+- No source row, formula ID, profile binding, registry entry or runtime behavior is modified; primary registry remains 490.
+- CI now runs the v0.3.66 validator; exact latest run must be checked before claiming validation.
