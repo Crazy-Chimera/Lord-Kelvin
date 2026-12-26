@@ -87,6 +87,11 @@ def validate_rho_module_collection_audit(data=None):
   "formula_family_match_count","namespace_match_count","section_label_match_count","metadata_difference_counts",
   "rho_source_module_docstring","extended_rows_module_docstring","rho_source_docstring_data_contradiction"):
   if x.get(key)!=expected.get(key):errors.append({"code":"MODULE_COLLECTION_SUMMARY_OR_DOCSTRING_MISMATCH","field":key})
+ expected_diff_counts={}
+ for r in expected["records"]:
+  for field in r["metadata_differences"]:expected_diff_counts[field]=expected_diff_counts.get(field,0)+1
+ expected_diff_counts=dict(sorted(expected_diff_counts.items()))
+ if x.get("metadata_difference_counts")!=expected_diff_counts:errors.append({"code":"METADATA_DIFFERENCE_COUNTS_MISMATCH"})
  if x.get("primary_registry_count")!=490:errors.append({"code":"PRIMARY_REGISTRY_CARDINALITY_CHANGED"})
  if x.get("rho_source_docstring_data_contradiction") is not True:errors.append({"code":"DOCSTRING_DATA_CONTRADICTION_NOT_RECORDED"})
  return {"validator":"agent-omega.rho-module-collection-audit-validation/0.3.64",
