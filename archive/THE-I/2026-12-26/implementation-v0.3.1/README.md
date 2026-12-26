@@ -19,6 +19,8 @@ It intentionally does **not** implement the geometry, path integrals, state-spac
 
 ## Run tests
 
+The v0.3.4 local validation record reports 30 passing tests; see `VALIDATION_v0.3.4.md`. This is a local test result, not a remote GitHub Actions run.
+
 Requires Python 3.10+ and `pytest`:
 
 ```bash
@@ -33,7 +35,7 @@ The graph, neighborhood, and mutation rules are implementation proposals. The fu
 
 ## Raw field adapter (proposal)
 
-`the_i.raw_fields.build_metric_output` aggregates supplied state records and directed edge records. It computes discrete depth as the minimum recorded recursive depth and sums supplied path-length and already-integrated layer-cost increments. It does not derive distances from a metric tensor, compute C_i/K_i from raw point samples, or choose a quadrature rule. See `RAW_FIELD_ADAPTERS_v0.3.4.md` and `EVOLUTION_AND_PROMPT_LEDGER.md`.
+`the_i.raw_fields.build_metric_output` aggregates supplied state records and directed edge records. It computes discrete depth as the minimum recorded recursive depth and sums supplied path-length and already-integrated layer-cost increments. It does not derive distances from a metric tensor, compute C_i/K_i from raw point samples, or choose a quadrature rule. See `RAW_FIELD_ADAPTERS_v0.3.4.md` and `EVOLUTION_AND_PROMPT_LEDGER.md`. The latter preserves the available prompt history, current goals, decisions, source findings, and implementation status.
 
 ## Provenance
 
