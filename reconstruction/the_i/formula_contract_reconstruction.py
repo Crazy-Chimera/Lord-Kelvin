@@ -90,10 +90,10 @@ def build_formula_contract_catalog() -> Dict[str, object]:
             "status": "COEXISTENCE_RELATION_UNSPECIFIED",
             "note": "The source registry records both forms; no regime or derivation relation is established."
         })
-    if "OMEGA2.MEMORY_ODE" in by_id and "OMEGA2.LIFE" in by_id:
+    if "OMEGA2.MEMORY_ODE" in by_id and "OMEGA2.LIFE_ACCUMULATION" in by_id:
         relations.append({
             "relation_id": "OMEGA2_GENERAL_VS_LIFE_LAW",
-            "formula_ids": ["OMEGA2.MEMORY_ODE", "OMEGA2.LIFE"],
+            "formula_ids": ["OMEGA2.MEMORY_ODE", "OMEGA2.LIFE_ACCUMULATION"],
             "status": "RELATION_UNSPECIFIED",
             "note": "General memory and life-specific laws are retained separately."
         })
