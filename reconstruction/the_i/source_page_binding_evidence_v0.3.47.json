@@ -82,6 +82,78 @@
       "source_excerpt": "R = log₂(Σ_local / Σ_background)",
       "normalization": "Whitespace-insensitive comparison only.",
       "scope_note": "R is depth relative to the Σ basis; it is not THE I external R or Θ/Ρ depth."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:OMEGA2_DEPTH:R_omega2"
+      ],
+      "formula_id": "OMEGA2.R_DEPTH",
+      "source_document": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "physical_pdf_page": 48,
+      "pdf_sha256": "f14d714784dfbcc604e58b5805db356a16ed070089bca80cf0979e8caeb4e774",
+      "source_excerpt": "R = log₂(Ω²_local / Ω²_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "Ω² depth ratio; this is a source-layer basis, not an accepted THE I v0.3.7 diagnostic."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:PHI_OMEGA2_DEPTH:R_phi_omega2"
+      ],
+      "formula_id": "PHI_OMEGA2.R_DEPTH",
+      "source_document": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_pdf_page": 19,
+      "pdf_sha256": "bda936342d8ff4840866f3b9efd7a99c1f95d42e49e859ee84bc49f3a8e97002",
+      "source_excerpt": "R = log₂(ΦΩ²_local / ΦΩ²_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "ΦΩ² depth ratio; this is a source-layer basis, not an accepted THE I v0.3.7 diagnostic."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:GAMMA_DEPTH:R_gamma"
+      ],
+      "formula_id": "GAMMA.R_DEPTH",
+      "source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_pdf_page": 18,
+      "pdf_sha256": "1f0a98f61237dd5132c9ca7e7ad6a2003fad82fbee19d3df9dc12483a403e4d5",
+      "source_excerpt": "R = log₂(Γ_local / Γ_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "Γ depth ratio; this is a source-layer basis, not an accepted THE I v0.3.7 diagnostic."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:PI_DEPTH:R_pi"
+      ],
+      "formula_id": "PI.R_DEPTH",
+      "source_document": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "physical_pdf_page": 8,
+      "pdf_sha256": "336d34a71b289cc34e874c0f76f48a7cb66d0329a30e81f2758f48928858cedb",
+      "source_excerpt": "R = log₂(Π_local / Π_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "Π depth ratio; this is a source-layer basis, not an accepted THE I v0.3.7 diagnostic."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:PSI_DEPTH:R_psi"
+      ],
+      "formula_id": "PSI.R_DEPTH",
+      "source_document": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "physical_pdf_page": 9,
+      "pdf_sha256": "5c23357a1956df0d99e36369baaf43389e9fef5236748364e398f380bf7c6861",
+      "source_excerpt": "R = log₂(Ψ_local / Ψ_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "Ψ depth ratio; this is a source-layer basis, not an accepted THE I v0.3.7 diagnostic."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:IOTA_DEPTH:R_iota"
+      ],
+      "formula_id": "IOTA.R_DEPTH",
+      "source_document": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "physical_pdf_page": 18,
+      "pdf_sha256": "0cf86e49c864f81fd74217fbac50226c1374bd16ff3e490854581df62d86398c",
+      "source_excerpt": "R = log₂(ΙΩΤΑ_local / ΙΩΤΑ_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "ΙΩΤΑ depth ratio; this is a source-layer basis, not an accepted THE I v0.3.7 diagnostic."
     }
   ],
   "rules": [
