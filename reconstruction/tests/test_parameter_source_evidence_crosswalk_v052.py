@@ -4,7 +4,7 @@ class ParameterSourceEvidenceCrosswalkV052Tests(unittest.TestCase):
  def test_manifest_alias_resolves_rho_source_locator(self):
   d=build_parameter_source_evidence_crosswalk()
   r=next(x for x in d["bindings"] if x["parameter_id"]=="R_rho")
-  self.assertTrue(r["filename_alias_used"])
+  self.assertTrue(r["source_filename_alias_resolved"])
   self.assertIn("PSEM04-RHO-DEPTH",r["evidence_ids"])
   self.assertEqual(r["status"],"SOURCE_LOCATOR_FORMULA_ID_MISMATCH")
  def test_agent_self_integral_exact_binding_is_not_polluted_by_same_page_formula(self):
