@@ -34,3 +34,15 @@ The stdlib validator checks unique occurrence IDs, required provenance fields, a
 - No equations, source rows, THE I objective, profile manifest or parameter values are changed.
 - No empirical validation, symbolic solving or dimensional proof is claimed.
 - Historical THE I/PRIME bindings appear only as separation constraints, not as eleven-layer PDF occurrences.
+
+## Executable CI result
+
+GitHub Actions run **#44** (run ID `51918542815`) on commit `baec13a002cbb1c411a211fc0d4036ee57e5afd8` completed successfully.
+
+- Python 3.11 compile step: passed.
+- Standard-library test suite: **95 tests passed**.
+- Contract validator: passed with 0 errors; existing open-profile-gap warnings and schema-not-executed information remain as documented by the prior validator contract.
+- Profile parameter validator: passed with 0 errors and 91 UNKNOWN diagnostics.
+- Occurrence type validator: passed with 0 errors; **1,354 source-token occurrences**, **1,354 UNKNOWN type-contract diagnostics**, **0 resolved types**.
+
+The occurrence audit's success means its conservative structural checks passed. It does not mean the underlying equations have passed mathematical, dimensional or empirical validation.
