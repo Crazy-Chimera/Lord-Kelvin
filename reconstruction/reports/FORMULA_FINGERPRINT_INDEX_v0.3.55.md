@@ -16,3 +16,11 @@ The Agent Ω process-rate expression and the Ω-layer OMEGA.RATE expression prod
 
 ## Validation boundary
 The validator reconstructs each fingerprint and collision group from current registries, checks record coverage and source locators, and requires the known Agent Ω/Ω literal match. It does not establish formula equivalence, units, derivation, mathematical validity or empirical truth. UNKNOWN semantic identity is retained for every record.
+
+
+## Executed result
+- Primary formulas: 490; supplemental formulas: 4; Substrate* state assertion excluded: 1.
+- Indexed formula records: 494; unique normalized fingerprints: 469.
+- Literal collision groups: 24 containing 49 records; 23 groups are primary-only and 1 is cross-corpus.
+- The cross-corpus collision is the Agent Ω process-rate expression and the Ω-layer OMEGA.RATE expression. They remain separate source records with semantic identity UNKNOWN.
+- Deterministic batch size 50, 10 chunks. CI #293 (`51923943650`) passed with 201 tests; fingerprint validator reported 0 errors and 494 UNKNOWN semantic identities.
