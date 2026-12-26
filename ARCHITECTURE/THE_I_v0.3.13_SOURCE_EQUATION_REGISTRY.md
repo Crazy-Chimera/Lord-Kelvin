@@ -67,7 +67,7 @@ The Ψ and Θ composite-function denominators contain expressions such as ΦΩ²
 ## 4. Implementation
 
 - `reconstruction/the_i/equation_registry.py` — immutable `SourceEquation` records and 59 literal entries.
-- `reconstruction/tests/test_equation_registry.py` — eight tests for coverage, unique IDs, locators, registry integrity, Ρ co-definition, symbol collisions, the Σ inconsistency, and R namespace separation.
+- `reconstruction/tests/test_equation_registry.py` — nine tests for coverage, unique IDs, locators, registry integrity, Ρ co-definition, symbol collisions, the Σ inconsistency, and R namespace separation.
 - `reconstruction/the_i/layer_registry.py` remains the semantic layer inventory; this new module is the equation-level companion.
 
 ## 5. Validation result and scope
