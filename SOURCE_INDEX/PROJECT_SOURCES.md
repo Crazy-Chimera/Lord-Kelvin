@@ -566,3 +566,7 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_source_occurrence_audit.py` — verifies Rho p.22 and ΦΩ² p.19 duplicate candidates.
 - `reconstruction/reports/FORMULA_SOURCE_OCCURRENCE_AUDIT_v0.3.58.md` — describes evidence and no-merge boundary.
 - CI runs the metadata validator; it cannot re-extract source PDFs absent from the runner.
+
+
+### v0.3.58 validation
+- CI #372 (`51925173647`): 235 tests passed; source-occurrence validator 0 errors / 11 UNKNOWN manual-review findings; 11 clusters / 22 registry records / 11 source occurrences.
