@@ -1094,4 +1094,4 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Corrected consumer-scope mismatch: source-layer registry owns all layer-local depth parameters, while THE I consumes only Θ/Ρ/Σ as independent diagnostics under the historical v0.3.7 chat boundary.
 - Expanded parameter registry from 19 to 25 records to include all nine primary-source local/background log-ratio definitions. Six additional candidates remain catalogue-only; not promoted into v0.3.7.
 - Preserved EXTERNAL R as sole objective depth input and PRIME-Ω R_target as a separate target namespace. No conversion or numeric value inferred.
-- Added structural validator, regression tests and CI invocation.
+- Added structural validator, regression tests and CI invocation. Integrated CI run #717 passed on commit c25f0de192016a0704b8aed5ff8ab669efd9ed7b: Python 3.11 compileall and 351 tests passed.
