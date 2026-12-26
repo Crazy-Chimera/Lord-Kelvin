@@ -46,3 +46,5 @@ jobs:
         run: python -m the_i.formula_binding_reconciliation --json
       - name: Execute source-page binding evidence validator
         run: python -m the_i.source_page_binding_audit --json
+      - name: Execute parameter semantic discrepancy validator
+        run: python -m the_i.parameter_semantic_discrepancy_register --json
