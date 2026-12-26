@@ -649,3 +649,8 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 ### v0.3.62 exact-HEAD CI #486
 - CI #486 (`51927028405`): 275 tests passed; candidate-reference validator 0 errors / 22 UNKNOWN (235 scanned files, 11 referenced, 189 occurrences).
 - RHO locator crosswalk validator 0 errors / 10 UNKNOWN; 10 clusters / 20 registry records / 10 page occurrences; topic labels 9 match / 1 variant.
+
+
+### v0.3.63 validation
+- CI #493 (`51927161314`): 275 tests passed; pairwise reference validator 0 errors / 11 UNKNOWN; 11 pairs / 22 IDs / 189 occurrences.
+- 69 source-definition and 120 non-source-definition references; candidate classes 3 exact structural / 5 semantic alias / 3 label-or-construct conflict. No migration authorized.
