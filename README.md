@@ -315,3 +315,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - CI #431 (`51926024361`) passed with 258 tests and all configured validators.
 - Review matrix: 11 candidate clusters / 22 registry rows, 0 structural errors, 11 UNKNOWN manual-review findings; classes 3 exact structural, 5 semantic alias, 3 label/construct conflict.
 - Primary registry remains 490; no rows merged, deleted or re-keyed.
+
+
+## v0.3.61 — Duplicate registry review readiness
+- The 11 candidate pairs are now compared by family, namespace, source section and source-module origin.
+- 10 RHO pairs have a module docstring conflict; the ΦΩ² depth pair has matching family, namespace and section metadata.
+- Pairwise counts: 5 family matches, 6 namespace matches, 1 source-section match; all 11 remain unreviewed and unmerged.
+- CI #431 passed with 258 tests.
