@@ -98,3 +98,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ### v0.3.47 validation update
 - Corrected an over-escaped whitespace comparison after intermediate CI failures. CI #124 (`51921911721`) passed with 134 tests; source-page validator: 0 errors, 6 UNKNOWN, 6 evidence records and 8 candidate parameters covered.
 - Source Φ retains a semantic tension: it calls E elegance and describes higher consistency/lower complexity as better, while E=C/K with K=consistency and C=complexity is later called in-elegance to be minimized. No interpretation is selected.
+
+
+## v0.3.48 — Parameter semantic discrepancy register
+- Added `reconstruction/the_i/parameter_semantic_discrepancy_register_v0.3.48.json`, validator, tests and report.
+- Ten source-aware findings cover all 19 unique parameter records, including Φ E=C/K ambiguity, Agent Ω formula-ID/source-locator mismatch, R/C/E glyph collisions, PRIME target separation, Substrate* and Architect Ω corpus boundaries, and missing historical THE I locators.
+- Findings remain unresolved; no formula repair, alias approval, conversion or profile compatibility is inferred. CI executes the discrepancy validator.
