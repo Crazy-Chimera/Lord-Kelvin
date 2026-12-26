@@ -592,3 +592,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Added source page/layer manifest checks, regression tests and CI invocation. No formula, objective or runtime changed.## Formula interface inventory v0.3.82
 
 A conservative inventory records literal LHS/RHS positions and lexical occurrences for all 490 source formula records. It does not infer semantic input/output signatures; interface contracts remain UNKNOWN and mathematical validity remains NOT_ASSESSED. See `reconstruction/reports/FORMULA_INTERFACE_INVENTORY_v0.3.82.md`.
+
+
+### v0.3.82 — Candidate formula alias source-page review
+- Physically reviewed all 14 candidate parameter-to-formula aliases against their cited primary PDF pages; all 14 source document/page/target IDs match.
+- Preserved all aliases as unapproved: 0 semantic or executable bindings approved. Flagged the Φ E=C/K polarity ambiguity and Agent Ω process formula-ID/role ambiguity.
+- Added source-page review JSON, validator, regression tests and CI step. This confirms locators only, not mathematical contracts or parameter equivalence.
