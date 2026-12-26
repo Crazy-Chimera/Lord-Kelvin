@@ -924,3 +924,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Records source tuple line, layer key, local suffix, family, expression, page, section, namespace and note. All pairs retain distinct local keys and module origins.
 - Preserves the 3/5/3 candidate classes; all canonical-ID decisions remain UNKNOWN and migration NOT_AUTHORIZED. The primary registry remains 490.
 - CI executes the source-row identity validator; exact latest run must be checked before claiming validation.
+
+
+### v0.3.65 — Candidate source tuple field-delta audit (2026-12-26)
+- Added a pairwise AST-derived comparison of eight literal source tuple fields for all 11 duplicate-registry candidate pairs (22 source rows).
+- Preserves both values and per-field difference flags for layer key, local key, family, literal expression, physical PDF page, section, namespace and source note.
+- Field differences are source-record distinctions only; no semantic equivalence, canonical ID, alias, merge, deletion or migration is inferred.
+- All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED. The primary registry remains 490.
+- CI executes the delta validator; exact latest run must be checked before claiming validation.
