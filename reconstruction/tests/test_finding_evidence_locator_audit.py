@@ -8,7 +8,7 @@ class FindingEvidenceLocatorTests(unittest.TestCase):
   self.assertEqual(r["findings_with_evidence_count"],10)
  def test_pdf_pages_and_fingerprints_are_located(self):
   r=validate_finding_evidence_locator_audit()
-  self.assertEqual(r["primary_pdf_evidence_count"],21)
+  self.assertEqual(r["primary_pdf_evidence_count"],22)
   self.assertEqual(r["error_count"],0)
  def test_chat_and_audit_summaries_are_not_primary_pdf_quotes(self):
   d=build_finding_evidence_locator_audit()
