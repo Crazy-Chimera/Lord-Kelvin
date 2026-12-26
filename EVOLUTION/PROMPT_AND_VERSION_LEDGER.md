@@ -1095,3 +1095,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Expanded parameter registry from 19 to 25 records to include all nine primary-source local/background log-ratio definitions. Six additional candidates remain catalogue-only; not promoted into v0.3.7.
 - Preserved EXTERNAL R as sole objective depth input and PRIME-Ω R_target as a separate target namespace. No conversion or numeric value inferred.
 - Added structural validator, regression tests and CI invocation. Integrated CI run #738 passed on commit b026f9d11172d1d1e521d9ef0a86f5b97b3d6df6: Python 3.11 compileall and 353 tests passed. Six added source-depth page excerpts have PDF/page hashes and six source-specific formula aliases remain review-only.
+
+
+### v0.3.79 — Depth parameter source binding and THE I scope (2026-12-26)
+- Added six source-discovered layer-local depth parameter rows to the existing Θ/Ρ/Σ rows, yielding nine distinct source-bound layer depth constructs.
+- Only Θ/Ρ/Σ remain historical v0.3.7 THE I diagnostics. Six further source candidates remain stack-local. `R_external` remains a separate THE I objective parameter.
+- Added validator, tests and CI step to enforce source PDF/page binding, consumer scope and external-R boundary. This does not imply calibration or mathematical equivalence.
