@@ -7,7 +7,7 @@ from .parameter_provenance_audit import _key
 from .formula_binding_reconciliation import BASE as BINDING_PROPOSAL
 EVIDENCE=Path(__file__).with_name("source_page_binding_evidence_v0.3.47.json")
 PARAMS=Path(__file__).with_name("profile_parameter_registry_proposal.json")
-def _compact(s): return re.sub(r"\\s+","",s)
+def _compact(s): return re.sub(r"\s+","",s)
 def build_source_page_binding_audit():
  evidence=json.loads(EVIDENCE.read_text(encoding="utf-8"))
  proposal=json.loads(BINDING_PROPOSAL.read_text(encoding="utf-8"))
