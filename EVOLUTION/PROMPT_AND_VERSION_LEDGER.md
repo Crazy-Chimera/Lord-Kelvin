@@ -593,3 +593,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI run #99 (`51921400337`) passed: 124 tests, compileall and all validators; provenance validator reported 19 rows, 0 errors, 92 UNKNOWN diagnostics, 19 unresolved exact formula-ID bindings and 6 glyph-collision groups.
 - CI run #101 (`51921423932`) passed on documentation-updated HEAD `10a550d735dc638eff54c888ce3ca9ddfdfea61d`.
 - The 19 unresolved bindings are not interpreted as missing source formulae; they show the current parameter registry formula IDs do not yet map exactly to the 490-row equation registry.
+
+
+### v0.3.46 — Formula binding reconciliation proposal (2026-12-26)
+- Added `reconstruction/the_i/formula_binding_reconciliation_proposal.json`, `reconstruction/the_i/formula_binding_reconciliation.py`, tests and report.
+- All 19 parameter records are covered: 8 exact source-document/page candidate aliases and 11 unresolved records. No alias is approved; source parameter formula IDs are preserved unchanged.
+- Candidate aliases: PHI.DEF, PHI.ELEGANCE, OMEGA.RATE, THETA.R_DEPTH, RHO.R_DEPTH and SIGMA.R_DEPTH. The Ω process record has a formula-ID/source-locator discrepancy explicitly requiring review.
+- External Agent Ω, historical THE I, PRIME-Ω target, Substrate* and Architect Ω records remain outside the eleven-layer equation registry where appropriate.
+- CI workflow updated to execute the proposal validator. Latest exact-commit CI must be checked before claiming validation success.
