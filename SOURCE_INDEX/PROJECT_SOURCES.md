@@ -404,3 +404,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 ### v0.3.47 validation note
 - CI #124 (`51921911721`): 134 tests passed; source-page evidence validator 0 errors, 6 UNKNOWN semantic bindings, 6 formula excerpts and 8 candidate parameter records.
 - Φ source's E=C/K naming/optimization-direction tension is explicitly retained in the report; no formula correction is made.
+
+
+## v0.3.48 — Parameter semantic discrepancy register
+- `reconstruction/the_i/parameter_semantic_discrepancy_register_v0.3.48.json` — ten audit findings covering all 19 parameter identities.
+- `reconstruction/the_i/parameter_semantic_discrepancy_register.py` — coverage and unresolved-state validator.
+- `reconstruction/tests/test_parameter_semantic_discrepancy_register.py` — tests for coverage and prevention of premature resolution.
+- `reconstruction/reports/PARAMETER_SEMANTIC_DISCREPANCY_REGISTER_v0.3.48.md` — findings, evidence boundaries and review gates.
+- `.github/workflows/reconstruction-ci.yml` — executes the discrepancy validator.
