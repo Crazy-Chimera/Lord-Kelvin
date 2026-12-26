@@ -1122,3 +1122,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Ω² integral/general ODE/life-specific law remain distinct; Σ source tension remains unchanged; THE I external R and independent Θ/Ρ/Σ bases remain protected.
 - No source equations, objective/runtime behavior, profile conversions or empirical claims were changed.
 - CI workflow now runs `python -m the_i.formula_interface_inventory --json`; success must be confirmed on the exact latest HEAD before being reported.
+
+
+### v0.3.82 — Candidate formula alias source-page review (2026-12-26)
+- Inspected physical PDF pages for all 14 v0.3.81 candidate aliases; confirmed 14 locator matches to 12 source equation rows.
+- Kept 0 bindings approved. Flagged Φ elegance polarity and Agent Ω process formula-ID/parameter-role ambiguity; retained nine layer-local depth bases as distinct.
+- Added page-review JSON, validator, mutation tests, report and CI invocation. Page support is not semantic or executable binding approval.
