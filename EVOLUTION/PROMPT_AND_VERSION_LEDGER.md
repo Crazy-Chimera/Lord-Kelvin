@@ -875,3 +875,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added a Ρ Appendix B locator crosswalk for ten numeric versus named section labels, matched to numbered item headings and literal page occurrences. Nine topic labels match; the Consciousness Effect / MEASUREMENT_EFFECT label is a wording variant.
 - Crosswalk narrows the locator discrepancy but does not decide formula equivalence, canonical IDs, family/namespace meaning or author intent. All 11 candidate pairs remain unreviewed and unmerged; registry remains 490.
 - CI now runs both audits; exact latest run must be checked before claiming validation.
+
+
+### v0.3.62 — verified execution
+- CI #471 (`51926722550`) passed on `fd8eb918996240b42af3042ae4eefe7018ccce91`: 269 tests, compileall and all configured validators passed.
+- Candidate reference audit: 22 formula IDs, 189 literal/local-ID references across 11 files; 232 repository text files scanned. Categories: 100 AUDIT_ARTIFACT, 69 SOURCE_DEFINITION, 20 TEST_FIXTURE. Validator 0 errors / 22 UNKNOWN removal decisions.
+- RHO Appendix B locator crosswalk: 10 pairs / 20 registry rows / 10 source-page occurrences; 9 topic matches / 1 wording variant; validator 0 errors / 10 UNKNOWN semantic decisions.
+- These are structural and provenance checks only. No profile/runtime reachability, semantic equivalence, canonical-ID decision, formula deletion or registry merge is inferred.
