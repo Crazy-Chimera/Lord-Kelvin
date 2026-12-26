@@ -1,0 +1,156 @@
+{
+  "schema_version": "agent-omega.canonical-profile-object-taxonomy/0.3.74",
+  "status": "NORMALIZED_CROSSWALK_PROPOSAL",
+  "legacy_manifest": "reconstruction/the_i/profile_manifest_proposal.json",
+  "record_count": 10,
+  "counts": {
+    "foundational_theory": 1,
+    "collective_computation_architecture": 1,
+    "candidate_path_evaluator": 1,
+    "five_phase_meta_method": 1,
+    "symbolic_limit_concept": 1,
+    "ideal_terminal_state_concept": 1,
+    "source_layer_catalogue": 1,
+    "lifecycle_milestone": 3
+  },
+  "records": [
+    {
+      "legacy_id": "phi_theory",
+      "canonical_id": "phi_theory",
+      "object_kind": "FOUNDATIONAL_THEORY",
+      "role": "Source theory for Φ structure, consistency, complexity and elegance.",
+      "runtime_status": "NO_RUNTIME_CLAIM",
+      "source_authority": [
+        "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "Phi.pdf"
+      ],
+      "source_priority": "2026 primary layer PDF; 2024 Phi.pdf supplemental reference"
+    },
+    {
+      "legacy_id": "agent_omega",
+      "canonical_id": "agent_omega",
+      "object_kind": "COLLECTIVE_COMPUTATION_ARCHITECTURE",
+      "role": "Conceptual architecture for self-modifying/collective computation.",
+      "runtime_status": "CONCEPTUAL_NOT_DEPLOYED",
+      "source_authority": [
+        "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf"
+      ],
+      "source_priority": "Primary Agent Ω theory document"
+    },
+    {
+      "legacy_id": "the_i",
+      "canonical_id": "the_i",
+      "object_kind": "CANDIDATE_PATH_EVALUATOR",
+      "role": "Candidate path evaluation using L, external R-derived D and E_total.",
+      "runtime_status": "HISTORICAL_DESIGN_SPECIFICATION; ORIGINAL_V0_3_7_BUNDLE_ABSENT",
+      "source_authority": [
+        "Připojení k repozitáři (1).txt",
+        "BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md"
+      ],
+      "source_priority": "Historical chat and curated backup; not layer PDFs"
+    },
+    {
+      "legacy_id": "prime_omega",
+      "canonical_id": "prime_omega",
+      "object_kind": "FIVE_PHASE_META_METHOD",
+      "role": "P→R→I→M→E methodology; not an agent or layer stack.",
+      "runtime_status": "PARTIAL_SPECIFICATION; PHASE_CONTRACTS_INCOMPLETE",
+      "source_authority": [
+        "Připojení k repozitáři.txt",
+        "Project supplied PRIME-Ω 2.0 notes"
+      ],
+      "source_priority": "Chat snapshot and user-supplied source material"
+    },
+    {
+      "legacy_id": "architect_omega",
+      "canonical_id": "architect_omega",
+      "object_kind": "SYMBOLIC_LIMIT_CONCEPT",
+      "role": "Symbolic Alpha limit concept.",
+      "runtime_status": "SYMBOLIC_ONLY_NOT_IMPLEMENTED",
+      "source_authority": [
+        "ARCHITECT Ω – THE ULTIMATE AI.pdf"
+      ],
+      "source_priority": "Primary Architect Ω document"
+    },
+    {
+      "legacy_id": "substrate_star",
+      "canonical_id": "substrate_star",
+      "object_kind": "IDEAL_TERMINAL_STATE_CONCEPT",
+      "role": "Source-defined terminal/ideal state bundle; not an executable agent profile.",
+      "runtime_status": "CONCEPTUAL_TARGET; TERMINAL_CONTRACT_UNRESOLVED",
+      "source_authority": [
+        "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+        "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+        "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+        "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf"
+      ],
+      "source_priority": "Cross-document concept; claims differ by local namespace"
+    },
+    {
+      "legacy_id": "the_i_eleven_layer_stack",
+      "canonical_id": "source_layer_catalogue_11_aspects",
+      "object_kind": "SOURCE_LAYER_CATALOGUE",
+      "role": "Eleven named conceptual aspects; not eleven peer executable profiles or proven independent dimensions.",
+      "runtime_status": "SOURCE_REGISTRY_ONLY_NO_UNIFIED_RUNTIME",
+      "source_authority": [
+        "Eleven primary layer PDFs"
+      ],
+      "source_priority": "Eleven canonical primary PDFs; ΙΩΤΑ is a unifying meta-aspect with ten input components"
+    },
+    {
+      "legacy_id": "the_i_v037",
+      "canonical_id": "the_i_v037",
+      "object_kind": "LIFECYCLE_MILESTONE",
+      "milestone_kind": "HISTORICAL_IMPLEMENTATION_REPORT",
+      "role": "Historical THE I v0.3.7 implementation milestone.",
+      "runtime_status": "HISTORICALLY_REPORTED; ORIGINAL_BUNDLE_NOT_PRESENT",
+      "source_authority": [
+        "Připojení k repozitáři (1).txt",
+        "BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md"
+      ],
+      "source_priority": "Historical report only; no current executable bundle evidence"
+    },
+    {
+      "legacy_id": "the_i_v038",
+      "canonical_id": "the_i_v038",
+      "object_kind": "LIFECYCLE_MILESTONE",
+      "milestone_kind": "SPECIFICATION",
+      "role": "THE I v0.3.8 provider/metric specification milestone.",
+      "runtime_status": "SPECIFICATION_ONLY",
+      "source_authority": [
+        "Připojení k repozitáři (1).txt"
+      ],
+      "source_priority": "Historical specification record"
+    },
+    {
+      "legacy_id": "the_i_v039",
+      "canonical_id": "the_i_v039",
+      "object_kind": "LIFECYCLE_MILESTONE",
+      "milestone_kind": "PLAN",
+      "role": "THE I v0.3.9 multi-layer evaluation plan.",
+      "runtime_status": "PLAN_ONLY_NOT_IMPLEMENTED",
+      "source_authority": [
+        "Připojení k repozitáři (1).txt"
+      ],
+      "source_priority": "Historical plan record"
+    }
+  ],
+  "rules": [
+    "Legacy profile_id values are preserved as aliases; object_kind determines actual record class.",
+    "Only records explicitly typed as an executable runtime may be called deployed profiles; none of these ten records is currently verified as a deployed integrated runtime.",
+    "Lifecycle milestones are not peer profiles and must not be used as runtime nodes.",
+    "The source layer catalogue is not THE I path evaluator; retain legacy ID only for backward compatibility.",
+    "Substrate* is a terminal-state concept bundle, not an agent or profile implementation.",
+    "Φ Theory's supplemental Phi.pdf is not coequal to the primary 2026 Φ layer source.",
+    "All source layer constructs remain conceptual aspects; do not infer independent dimensions."
+  ],
+  "unresolved": [
+    "The complete historical THE I v0.3.7 source bundle is absent.",
+    "PRIME-Ω M-1..M-3 and slots 11,12,13,18 remain unrecovered.",
+    "Agent Ω governance, rollback and execution authorization remain proposals.",
+    "Architect Ω limit path and topology are unspecified.",
+    "Substrate* cross-document terminal state is not a single typed contract.",
+    "The source layer catalogue has no unified executable runtime."
+  ]
+}
