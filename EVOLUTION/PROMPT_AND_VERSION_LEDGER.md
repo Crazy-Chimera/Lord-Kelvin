@@ -997,3 +997,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Manifest records retain registry offset, formula ID, module path, source tuple hash, layer/family/expression, PDF filename/page/section, namespace and source note.
 - Validator checks complete ordered reconstruction, 490 unique IDs, contiguous offsets, source locators and exact runtime field correspondence. Semantic/mathematical validity remains NOT_ASSESSED.
 - No source equation, formula ID, registry record or runtime behavior is modified. CI integration added; exact latest run must be checked before claiming validation.
+
+
+#### v0.3.68 — verified execution
+- CI #596 (`51930714977`) passed on exact code HEAD `eb2530478a1da1ead214642406f5b66b170309cc`: Python 3.11 compileall and 315 standard-library tests passed.
+- Row provenance validator: 490 records / 14 collections; 490 unique IDs; 490 runtime tuple matches; 0 mismatch offsets. Manifest SHA-256 `e2b29b4237bba7e4cbbb94f225b1d779715ebd4e9ce4a461f225c30828775b73`.
+- The 490 UNKNOWN diagnostics are limited to mathematical/semantic validity not assessed by the audit; no provenance mismatch remains.
