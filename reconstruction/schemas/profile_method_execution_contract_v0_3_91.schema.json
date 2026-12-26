@@ -114,7 +114,8 @@
             "null"
           ]
         }
-      }
+      },
+      "additionalProperties": false
     },
     "implementation": {
       "type": "object",
@@ -137,7 +138,8 @@
             "null"
           ]
         }
-      }
+      },
+      "additionalProperties": false
     },
     "execution": {
       "type": "object",
@@ -168,7 +170,8 @@
             "null"
           ]
         }
-      }
+      },
+      "additionalProperties": false
     },
     "expected_output_schema_ref": {
       "type": "string",
@@ -202,7 +205,8 @@
             "null"
           ]
         }
-      }
+      },
+      "additionalProperties": false
     },
     "failure_and_rollback": {
       "type": "object",
@@ -225,7 +229,8 @@
             "null"
           ]
         }
-      }
+      },
+      "additionalProperties": false
     },
     "fallback": {
       "type": "object",
@@ -248,7 +253,8 @@
             "null"
           ]
         }
-      }
+      },
+      "additionalProperties": false
     },
     "original_R": {
       "type": [
