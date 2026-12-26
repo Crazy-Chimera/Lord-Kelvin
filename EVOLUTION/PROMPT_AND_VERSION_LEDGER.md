@@ -1224,3 +1224,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 
 #### v0.3.89.1 corrective audit
 Follow-up review found that historical/specification/plan evidence labels could pass the generic analytical evidence allow-list even on lifecycle-milestone records. The gate now explicitly rejects lifecycle milestones as active profiles and rejects Substrate* as a terminal-state concept without an agent method. Two regression tests were added. This is a conservative eligibility correction; no profile taxonomy, source definition, parameter or runtime objective was changed.
+
+
+### v0.3.90 — method decision traceability (2026-12-26)
+- Added structural traceability validator, ten regression tests and report.
+- Trace records bind task, active profile, method, caller-supplied fit state/evidence, decision status/evidence, execution status/evidence, fallback status, Ř_depth_mode and its basis, validation status/evidence, and prior trace ID.
+- Structural validity is explicitly not semantic validation, proof of source relevance, runtime execution, or execution capability.
+- No source equations, parameters, profile identities, namespaces or runtime objectives changed.
+- CI verification pending.
