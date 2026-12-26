@@ -52,13 +52,13 @@ def test_mixed_units_are_rejected():
             {("A","B"):e1,("B","C"):e2}, provider_id="p", provider_version="1", metric_version="m")
 
 def test_layer_unit_mismatch_rejected():
-    e = edge("A","B")
-    increments = dict(e.layer_integrals)
+    e1, e2 = edge("A","B"), edge("B","C")
+    increments = dict(e2.layer_integrals)
     increments["Ω"] = LayerIntegralIncrement(0.1, "m", "other-unit")
-    e = RawEdgeRecord("A","B",1.0,"m","length-unit",increments)
+    e2 = RawEdgeRecord("B","C",1.0,"m","length-unit",increments)
     with pytest.raises(ValueError, match="LAYER_UNIT_MISMATCH:Ω"):
-        build_metric_output(("A","B"), {"A":state("A"),"B":state("B")}, {("A","B"):e},
-            provider_id="p", provider_version="1", metric_version="m")
+        build_metric_output(("A","B","C"), {"A":state("A"),"B":state("B"),"C":state("C")},
+            {("A","B"):e1,("B","C"):e2}, provider_id="p", provider_version="1", metric_version="m")
 
 def test_exact_eleven_layer_values_required():
     e = edge("A","B")
