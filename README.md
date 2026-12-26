@@ -557,3 +557,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Preserved the historical THE I boundary: Θ/Ρ/Σ remain separate diagnostics; externally supplied R alone feeds the original objective; D>0; no averaging, imputation or automatic conversion.
 - Distinguished Φ conceptual depth and Ω process-controlled depth from the nine log-ratio definitions.
 - Clarified ΙΩΤΑ as a ten-input unifying meta-aspect, not eleven peer integral inputs. Added a machine-readable reconciliation, validator, tests and CI step.
+
+
+### v0.3.78 — Profile manifest and canonical taxonomy concordance
+- Added cross-file validation between the ten legacy profile-manifest records and the ten canonical taxonomy objects.
+- Locked profile-kind/object-kind mappings, lifecycle milestone separation, the canonical alias for the eleven-aspect source catalogue, and exact layer membership/order.
+- Confirmed the ten records are not ten equivalent executable profiles: six conceptual/system objects, one source-layer catalogue and three THE I lifecycle milestones.
+- Added regression tests and CI invocation. Structural concordance only; no runtime, mathematical or empirical claims.
