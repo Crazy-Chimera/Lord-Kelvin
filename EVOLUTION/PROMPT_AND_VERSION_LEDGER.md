@@ -1041,3 +1041,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Found an unresolved Γ Substrate* C ambiguity: main-text p.4 says C=1 in the convergence-function context; glossary p.56 says unqualified C=0. If same binding, source contradiction; if complexity C, namespace shift is unstated.
 - Distinguished `gamma.convergence_function.C`, `phi/agent_omega/architect_omega.complexity.C` and `agent_omega.self_rewriting_computation.C_self`.
 - Added JSON audit, conservative validator, tests and CI invocation. No source formulas or runtime objective changed.
+
+
+### v0.3.73 — Primary-layer PDF live evidence (2026-12-26)
+- Re-ran all 31 declared locator groups directly against the uploaded PDFs using `pdftotext 25.06.0` and the verifier's token-presence method.
+- Result: 31/31 groups matched required tokens across 11/11 primary layer PDFs; no incomplete groups and no missing PDFs.
+- Added machine-readable run evidence. This does not establish exact transcription, operator ordering or full 490-row concordance. CI tests the verifier with synthetic fixtures only.
