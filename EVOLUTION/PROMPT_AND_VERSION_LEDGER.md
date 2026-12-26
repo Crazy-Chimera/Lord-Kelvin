@@ -675,3 +675,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Concrete discrepancy retained: Agent Ω Omega_process cites the Ω process PDF p.2 while carrying AGENT_OMEGA.SELF_STATE_INTEGRAL; the page evidence identifies OMEGA.RATE.
 - Φ field/elegance and Θ/Σ depth bindings use differing registry/evidence IDs; Ρ depth lacks an exact evidence row under the current source filename. Historical THE I chat bindings and PRIME target bindings remain incompletely sourced.
 - Added validator, tests, report and CI step. No source equation, parameter value, THE I objective or runtime behavior changed.
+
+
+### v0.3.51 — Cross-corpus formula concordance audit (2026-12-26)
+- Added `reconstruction/the_i/cross_corpus_formula_concordance.py`, tests and report.
+- Compared four supplemental formula records against the 490-row eleven-layer registry by exact NFC-normalized, whitespace-insensitive literal expression. One exact pair was found: Agent Ω `AGENT_OMEGA.OMEGA_PROCESS_RATE` ↔ layer `OMEGA.RATE`; three external formulas have no exact literal match. Γ p.56 Substrate* remains a state assertion, not a formula.
+- Exact matching does not establish semantic identity, authorship, units, derivation or profile conversion. The two corpus records and namespaces remain separate, and semantic identity remains UNKNOWN.
+- PSEM-02 clarification: Agent Ω PDF p.2 contains both its self-state integral and the Ω process-rate formula. The profile parameter still points to the self-integral ID while its source locator points to the Ω layer rate; the exact intended binding remains ambiguous. No registry field is changed.
+- CI updated to run the cross-corpus concordance validator. Latest exact-commit CI must be checked before claiming success.
