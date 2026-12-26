@@ -383,3 +383,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - The RHO source module docstring says Appendix B duplicates are excluded, but its tuple contains ten such rows. This contradiction does not determine author intent or canonical IDs.
 - Pairwise metadata: family match 4/10, namespace match 5/10, section-label match 0/10. All remain UNKNOWN / UNREVIEWED / NO_MERGE; primary registry 490.
 - CI now runs the v0.3.64 audit.
+
+
+## v0.3.64 — Candidate source-row identity audit
+- Added `reconstruction/the_i/candidate_source_row_identity_audit.py`, tests and report.
+- AST-maps all 22 candidate formula IDs to their literal source tuples and verifies the registry's `LAYER.LOCAL_KEY` ID construction.
+- Preserves tuple line, local key, family, namespace, section and source note. All 11 pairs remain canonical UNKNOWN / migration NOT_AUTHORIZED; registry remains 490.
+- CI executes the source-row identity validator.
