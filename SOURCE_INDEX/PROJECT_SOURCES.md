@@ -589,3 +589,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 
 ### v0.3.59 validation
 - CI #398 (`51925578833`): 246 tests passed; source-module overlap validator 0 errors / 11 UNKNOWN, 11 clusters / 22 formula IDs / 11 page occurrences, 490 primary registry rows.
+
+
+## v0.3.60 — Non-destructive registry deduplication proposal
+- `reconstruction/the_i/formula_registry_deduplication_proposal_v0.3.60.json` — 11 candidate pairs classified by family/namespace agreement.
+- `reconstruction/the_i/formula_registry_deduplication_proposal.py` — validates exact source-pair identity and no-change state.
+- `reconstruction/tests/test_formula_registry_deduplication_proposal.py` — verifies 3/5/3 class counts and no destructive action.
+- `reconstruction/reports/FORMULA_REGISTRY_DEDUPLICATION_PROPOSAL_v0.3.60.md` — hypothetical impact and review guidance.
+- CI executes the proposal validator.
