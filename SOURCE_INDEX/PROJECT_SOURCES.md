@@ -296,3 +296,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_contract_validation_engine.py` — adds repository-level baseline regression assertion for execution in the test environment.
 - Architecture and source recovery audit documents updated with the baseline's provenance and limits.
 - The report is not output from executing the Python engine; unittest, compileall, full suite and CI remain unrun.
+
+
+## v0.3.36 — CI and profile parameter audit
+- .github/workflows/reconstruction-ci.yml — configured Python 3.11 compileall, unittest discovery and validator CLI smoke check; execution status must be confirmed from Actions.
+- SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md — all ten profile records, early design targets, formula/value ownership, cross-profile conversions and first/second-chat evidence limitations.
+- BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md — curated earliest available conversation/state backup; not a verbatim transcript.
+- The profile manifest is a catalogue, not yet a parameter registry. PRIME target values must not be globally applied to THE I, Agent Ω, Architect Ω or Substrate*. Independent EXTERNAL/THETA/RHO/SIGMA depth bases remain distinct.
