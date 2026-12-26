@@ -3,17 +3,17 @@ from __future__ import annotations
 import json
 from pathlib import Path
 DEFAULT_PATH=Path(__file__).with_name("the_i_layer_elegance_evidence_coverage_v0.3.76.json")
-EXPECTED={"E_Φ","E_Ω","E_Ω²","E_ΦΩ²","E_Γ","E_Π","E_Ψ","E_Θ","E_Ρ","E_Σ","E_ΙΩΤΑ"}
+EXPECTED={"E_PHI","E_OMEGA","E_OMEGA2","E_PHI_OMEGA2","E_GAMMA","E_PI","E_PSI","E_THETA","E_RHO","E_SIGMA","E_IOTA"}
 def validate_coverage(path=DEFAULT_PATH):
  d=json.loads(Path(path).read_text(encoding="utf-8"));errors=[]
  comps=d.get("components",[]);ids=[x.get("component") for x in comps]
  if len(ids)!=len(set(ids)):errors.append("DUPLICATE_COMPONENT")
  if set(ids)!=EXPECTED:errors.append("COMPONENT_SET_MISMATCH")
- phi=next((x for x in comps if x.get("component")=="E_Φ"),None)
+ phi=next((x for x in comps if x.get("component")=="E_PHI"),None)
  if not phi or phi.get("binding_status")!="EXPLICIT_E_FORMULA; SUBSCRIPTED_E_PHI_BINDING_NOT_EXPLICIT":
   errors.append("PHI_E_BINDING_OVERCLAIMED_OR_LOST")
  for x in comps:
-  if x.get("component")!="E_Φ" and x.get("binding_status")!="NO_E_"+x["layer"].upper().replace("Φ","PHI").replace("Ω","OMEGA").replace("²","2").replace("Γ","GAMMA").replace("Π","PI").replace("Ψ","PSI").replace("Θ","THETA").replace("Ρ","RHO").replace("Σ","SIGMA").replace("ΙΩΤΑ","IOTA")+"_BINDING_IN_CURRENT_LOCATOR_CATALOGUE":
+  if x.get("component")!="E_PHI" and x.get("binding_status")!="NO_E_"+x["layer"].upper().replace("Φ","PHI").replace("Ω","OMEGA").replace("²","2").replace("Γ","GAMMA").replace("Π","PI").replace("Ψ","PSI").replace("Θ","THETA").replace("Ρ","RHO").replace("Σ","SIGMA").replace("ΙΩΤΑ","IOTA")+"_BINDING_IN_CURRENT_LOCATOR_CATALOGUE":
    # Exact status strings are validated by catalogue membership, without assigning formulas.
    if "NOT_RECOVERED" not in x.get("binding_status","") and "NO_E_" not in x.get("binding_status",""):
     errors.append("UNSUPPORTED_COMPONENT_BINDING:"+x["component"])
