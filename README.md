@@ -20,3 +20,13 @@ Repository for the Agent Ω architecture, source documents, formal specification
 
 ## Evidence discipline
 Every claim should be labelled source-derived, interpretation, proposal, implementation, or validation. Software tests do not establish empirical or physical validity. Do not silently reconcile source documents or merge Θ, Ρ, and Σ measurements without an explicit source-supported mapping.
+
+
+## THE I source recovery
+
+- Source dossier: [SOURCE_RECOVERY/THE_I_SOURCE_RECOVERY_DOSSIER_2026-12-26.md](SOURCE_RECOVERY/THE_I_SOURCE_RECOVERY_DOSSIER_2026-12-26.md)
+- Depth-basis coverage: [SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md](SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md)
+- v0.3.7 reconstruction blueprint: [SOURCE_RECOVERY/THE_I_v0.3.7_RECONSTRUCTION_BLUEPRINT.md](SOURCE_RECOVERY/THE_I_v0.3.7_RECONSTRUCTION_BLUEPRINT.md)
+- Clean-room implementation: [reconstruction/README.md](reconstruction/README.md)
+
+The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under reconstruction/ is explicitly a clean-room reconstruction and does not claim original compatibility.
