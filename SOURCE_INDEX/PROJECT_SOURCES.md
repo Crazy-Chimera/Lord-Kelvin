@@ -383,3 +383,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_parameter_provenance_audit.py` — coverage and anti-overclaim regression tests.
 - `reconstruction/reports/PARAMETER_PROVENANCE_AUDIT_v0.3.45.md` — results and evidence boundaries.
 - `.github/workflows/reconstruction-ci.yml` — executes the provenance validator.
+
+
+## v0.3.46 — Formula binding reconciliation proposal
+- `reconstruction/the_i/formula_binding_reconciliation_proposal.json` — 19-row proposal, 8 candidate aliases, 11 unresolved records, 0 approved bindings.
+- `reconstruction/the_i/formula_binding_reconciliation.py` — exact target/source locator and coverage validator.
+- `reconstruction/tests/test_formula_binding_reconciliation.py` — candidate alias and false-approval regression tests.
+- `reconstruction/reports/FORMULA_BINDING_RECONCILIATION_v0.3.46.md` — alias candidates, unresolved groups and review gates.
+- `.github/workflows/reconstruction-ci.yml` — executes the binding proposal validator.
