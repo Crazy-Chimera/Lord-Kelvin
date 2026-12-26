@@ -40,3 +40,5 @@ jobs:
         run: python -m the_i.consistency_matrix --json
       - name: Execute evolution-law contrast validator
         run: python -m the_i.evolution_contrast_register --json
+      - name: Execute parameter provenance audit validator
+        run: python -m the_i.parameter_provenance_audit --json
