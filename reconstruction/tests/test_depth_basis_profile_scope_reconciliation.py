@@ -26,6 +26,14 @@ class DepthBasisProfileScopeTests(unittest.TestCase):
    r=validate_reconciliation(p)
   self.assertFalse(r["ok"])
   self.assertIn("LAYER_REGISTRY_DEPTH_FORMULA_MISMATCH:ΙΩΤΑ",r["errors"])
+ def test_no_averaging_or_imputation_rule_is_mandatory(self):
+  d=json.loads(DEFAULT_PATH.read_text(encoding="utf-8"))
+  d["historical_the_i_boundary"]["prohibitions"].remove("No averaging of Θ/Ρ/Σ")
+  with tempfile.TemporaryDirectory() as td:
+   p=Path(td)/"audit.json";p.write_text(json.dumps(d),encoding="utf-8")
+   r=validate_reconciliation(p)
+  self.assertFalse(r["ok"])
+  self.assertIn("HISTORICAL_EVIDENCE_DISCIPLINE_CHANGED",r["errors"])
  def test_discovered_candidates_cannot_expand_historical_v037_scope(self):
   d=json.loads(DEFAULT_PATH.read_text(encoding="utf-8"))
   d["historical_the_i_boundary"]["separate_diagnostic_bases"].append("ΙΩΤΑ")
