@@ -333,3 +333,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Separates source definitions, profile/runtime paths, tests, audit artifacts and documentation. Text references are not treated as executable dependency edges.
 - All removal impacts remain NOT_DECIDED; no formula IDs or rows are changed.
 - CI executes the reference-impact validator.
+
+
+### v0.3.62 — RHO Appendix B locator crosswalk
+- Ten numeric Appendix B labels are crosswalked to named source-section labels on Ρ PDF physical page 22, using the numbered heading and exact literal expression.
+- Nine topic labels match; “Consciousness Effect” vs `MEASUREMENT_EFFECT` is a wording variant. This resolves locator correspondence only, not formula identity or intended canonical IDs.
+- All candidate pairs remain unreviewed and unmerged; the 490-row registry is unchanged. CI runs both v0.3.62 audits.
