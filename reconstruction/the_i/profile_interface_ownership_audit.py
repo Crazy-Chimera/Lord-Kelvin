@@ -40,11 +40,11 @@ EXPECTED_DEPTH_OWNERS={
 }
 HISTORICAL_DIAGNOSTICS={"R_theta","R_rho","R_sigma"}
 EXPECTED_SPECIAL_OWNERS={
- "phi_field":"phi_theory","K":"phi_theory","C":"phi_theory","E":"phi_theory",
- "C_self":"agent_omega","Omega_process":"agent_omega",
- "R_external":"the_i","D":"the_i","E_total":"the_i",
- "phi_target":"prime_omega","omega_target":"prime_omega","R_target":"prime_omega","E_target":"prime_omega",
- "Alpha_limit":"architect_omega",
+ ("phi_field","phi_theory"),("K","phi_theory"),("C","phi_theory"),("E","phi_theory"),
+ ("C_self","agent_omega"),("Omega_process","agent_omega"),
+ ("R_external","the_i"),("D","the_i"),("E_total","the_i"),
+ ("phi_target","prime_omega"),("omega_target","prime_omega"),("R_target","prime_omega"),("E_target","prime_omega"),
+ ("K","substrate_star"),("C","substrate_star"),("Alpha_limit","architect_omega"),
 }
 def _load(path):
  return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -76,10 +76,9 @@ def validate_profile_interface_ownership(manifest_path=MANIFEST,taxonomy_path=TA
   if r.get("profile_id")!=owner:errors.append("DEPTH_PARAMETER_WRONG_OWNER:"+pid)
   expected={"the_i_eleven_layer_stack","the_i"} if pid in HISTORICAL_DIAGNOSTICS else {"the_i_eleven_layer_stack"}
   if set(r.get("allowed_consumer_profiles",[]))!=expected:errors.append("DEPTH_PARAMETER_CONSUMER_SCOPE:"+pid)
- for pid,owner in EXPECTED_SPECIAL_OWNERS.items():
-  matches=by_parameter.get(pid,[])
-  if len(matches)!=1:errors.append("SPECIAL_PARAMETER_CARDINALITY:"+pid);continue
-  if matches[0].get("profile_id")!=owner:errors.append("SPECIAL_PARAMETER_WRONG_OWNER:"+pid)
+ for pid,owner in EXPECTED_SPECIAL_OWNERS:
+  matches=[r for r in by_parameter.get(pid,[]) if r.get("profile_id")==owner]
+  if len(matches)!=1:errors.append("SPECIAL_PARAMETER_CARDINALITY:"+owner+":"+pid);continue
  # Same glyphs in different profiles/namespaces must remain separate bindings.
  glyph_groups={}
  for row in rows:
