@@ -257,6 +257,6 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `reconstruction/the_i/equation_registry.py` with 59 literal, page-located equation records across all eleven primary layer PDFs; each record includes layer ID, equation family, expression, exact source filename, one-based PDF page, section, and qualified symbol namespace.
 - Added `reconstruction/tests/test_equation_registry.py` and `ARCHITECTURE/THE_I_v0.3.13_SOURCE_EQUATION_REGISTRY.md`.
 - Source review explicitly preserves the Ω² accumulation/decay pair, the Σ integral/derivative inconsistency, Ρ mutual co-definition and summation-operator collision, and distinct R namespaces. Ambiguous Ψ/Θ superscript strings remain literal.
-- Isolated local validation: 59 records, 11/11 layer coverage, empty registry-issue tuple, 8/8 tests passed, compileall passed. Not full repository testing or CI; no empirical validation or v0.3.7 compatibility claim.
+- Isolated local validation: 59 records, 11/11 layer coverage, empty registry-issue tuple, 9/9 tests passed, compileall passed. Not full repository testing or CI; no empirical validation or v0.3.7 compatibility claim.
 - Validation report: `SOURCE_RECOVERY/EQUATION_REGISTRY_VALIDATION_2026-12-26.md`.
 - No objective, API, or numeric aggregation behavior changed.
