@@ -36,6 +36,8 @@ jobs:
         run: python -m the_i.collision_occurrence_audit --summary
       - name: Execute collision section audit validator
         run: python -m the_i.collision_section_audit --summary
+      - name: Execute pairwise collision provenance validator
+        run: python -m the_i.collision_pairwise_provenance --summary
       - name: Execute 490-row formula registry batch audit
         run: python -m the_i.formula_registry_batch_audit --self-check
       - name: Run standard-library test suite
