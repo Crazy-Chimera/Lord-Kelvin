@@ -375,3 +375,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved unresolved differences in memory function arguments, multiple Θ evolution laws, singular initial state, threshold relation and the damping-law sign/prose relationship.
 - Added architecture and source-validation reports. Philosophical statements remain conceptual source claims; physics/consciousness/healing predictions remain unvalidated hypotheses.
 - Python tests, compileall and full suite were not run; no passing test or CI claim is made.
+
+
+### THE I v0.3.25 — Ρ Relational Co-Definition source recovery (2026-12-26)
+- Inspected all 29 physical pages of `9. P - RELATIONAL CO-DEFINITION (1).pdf`, including Appendices A–D and the extended quantum chapter.
+- Recovered 10 Appendix B records missing from the prior registry and added 33 unique in-body records in `reconstruction/the_i/appendix_b_rho_source_rows.py`.
+- Unified registry advanced from 379 to 422 records; `RHO_SOURCE_ROWS` is merged by `equation_registry.py`.
+- Tests now assert 422 records, the 33 in-body locators, 10 Appendix B locators and distinct consciousness definitions.
+- Documented overloaded R notation (relational function, recursive depth, spectrum and curvature), undefined co-definition closure, ambiguity in relational evolution, two consciousness definitions, memory mismatch and singular initial condition.
+- Added architecture and source-validation reports. Philosophical claims are not treated as physical laws; empirical predictions remain unvalidated hypotheses.
+- Python tests, compileall and full suite were not run; no passing test or CI claim is made.
