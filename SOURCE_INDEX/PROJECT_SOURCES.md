@@ -675,3 +675,8 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_candidate_source_tuple_delta_audit.py` — exact delta flags, pair coverage and anti-canonicalization tests.
 - `reconstruction/reports/CANDIDATE_SOURCE_TUPLE_DELTA_AUDIT_v0.3.65.md` — method and interpretation boundary.
 - `.github/workflows/reconstruction-ci.yml` — executes the delta validator.
+
+
+### v0.3.65 exact-HEAD CI #543
+- CI #543 (`51927954855`) passed on exact main HEAD `2ea4413117457fa46bc18202200fdfa84a6c2b23`: compileall and 295 tests passed.
+- Candidate source tuple delta validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 rows. No semantic/canonical/migration decision was made.
