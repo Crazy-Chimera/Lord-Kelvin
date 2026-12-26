@@ -303,3 +303,7 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md — all ten profile records, early design targets, formula/value ownership, cross-profile conversions and first/second-chat evidence limitations.
 - BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md — curated earliest available conversation/state backup; not a verbatim transcript.
 - The profile manifest is a catalogue, not yet a parameter registry. PRIME target values must not be globally applied to THE I, Agent Ω, Architect Ω or Substrate*. Independent EXTERNAL/THETA/RHO/SIGMA depth bases remain distinct.
+
+- SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md — all ten profile records, parameter ownership, early PRIME targets, version and cross-profile compatibility, and limits of first/second-chat evidence.
+- SOURCE_RECOVERY/RECONSTRUCTION_CI_EXECUTION_2026-12-26.md — GitHub Actions run #6, 74 passing tests, compileall and CLI smoke check; records earlier failures and metadata corrections.
+- .github/workflows/reconstruction-ci.yml — automated Python 3.11 compilation, unittest and validator CLI workflow.
