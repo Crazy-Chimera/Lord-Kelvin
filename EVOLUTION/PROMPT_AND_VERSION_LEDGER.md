@@ -1082,3 +1082,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Six additional source candidates (Ω², ΦΩ², Γ, Π, Ψ, ΙΩΤΑ) are outside the three diagnostic bases explicitly named by the historical v0.3.7 chat (Θ, Ρ, Σ).
 - Preserved EXTERNAL R as the only depth input to the original THE I objective; no change to objective or historical profile scope.
 - Clarified ΙΩΤΑ's ten-input unifying role in `layer_registry.py`; added reconciliation JSON, validator, tests, CI invocation and an append-only correction to the historical chat backup.
+
+
+### v0.3.78 — Profile manifest and canonical taxonomy concordance (2026-12-26)
+- Reconciled profile_manifest_proposal.json with canonical_profile_object_taxonomy_v0.3.74.json. Ten legacy IDs map one-to-one; object classes remain six conceptual/system objects, one eleven-aspect source catalogue and three lifecycle milestones.
+- Added structural validator/tests and CI invocation to prevent profile-kind/object-kind drift, alias drift, milestone promotion and layer membership/order changes.
+- No runtime deployment, profile conversion, mathematical validity or empirical claim inferred.
