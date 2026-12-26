@@ -7,6 +7,12 @@ class ParameterSourceEvidenceCrosswalkV052Tests(unittest.TestCase):
   self.assertTrue(r["filename_alias_used"])
   self.assertIn("PSEM04-RHO-DEPTH",r["evidence_ids"])
   self.assertEqual(r["status"],"SOURCE_LOCATOR_FORMULA_ID_MISMATCH")
+ def test_agent_self_integral_exact_binding_is_not_polluted_by_same_page_formula(self):
+  d=build_parameter_source_evidence_crosswalk()
+  r=next(x for x in d["bindings"] if x["parameter_id"]=="C_self")
+  self.assertEqual(r["status"],"EXACT_FORMULA_BINDING_PRESENT")
+  self.assertEqual(r["evidence_formula_ids"],["AGENT_OMEGA.SELF_STATE_INTEGRAL"])
+  self.assertNotIn("PSEM02-AGENT-OMEGA-RATE",r["evidence_ids"])
  def test_agent_omega_formula_id_mismatch_remains(self):
   d=build_parameter_source_evidence_crosswalk()
   r=next(x for x in d["bindings"] if x["parameter_id"]=="Omega_process")
