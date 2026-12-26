@@ -21,14 +21,18 @@ def build_formula_collision_review():
  groups=[]
  for g in index["collision_groups"]:
   scope=_scope(g)
-  groups.append({"collision_id":g["normalized_expression_sha256"],"normalized_expression_sha256":g["normalized_expression_sha256"],
-   "collision_scope":scope,"source_occurrence_pattern":_occurrence_pattern(g),"member_count":g["member_count"],"corpora":g["corpora"],
-   "layers":sorted({m.get("layer") for m in g["members"] if m.get("layer")}),
-   "source_documents":sorted({m["source_document"] for m in g["members"]}),
-   "source_sections":sorted({sources[m["record_key"]].get("source_section") for m in g["members"] if sources[m["record_key"]].get("source_section")}),
-   "source_families":sorted({sources[m["record_key"]].get("family") for m in g["members"] if sources[m["record_key"]].get("family")}),
-   "members":[{**m,"family":sources[m["record_key"]].get("family"),"namespace":sources[m["record_key"]].get("namespace"),"source_section":sources[m["record_key"]].get("source_section"),"literal_expression":sources[m["record_key"]]["expression"],"normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in g["members"]],"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
-   "merge_decision":"NO_MERGE","interpretation":"EXACT_LITERAL_STRING_DUPLICATE_ONLY"})
+  members=[{**m,"literal_expression":sources[m["record_key"]]["expression"],
+    "normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in g["members"]]
+  group={"collision_id":g["normalized_expression_sha256"],"normalized_expression_sha256":g["normalized_expression_sha256"],
+   "collision_scope":scope,"member_count":g["member_count"],"corpora":g["corpora"],
+   "layers":sorted({m.get("layer") for m in members if m.get("layer")}),
+   "source_documents":sorted({m["source_document"] for m in members}),
+   "source_sections":sorted({m.get("source_section") for m in members if m.get("source_section")}),
+   "source_families":sorted({m.get("family") for m in members if m.get("family")}),
+   "source_occurrence_pattern":_occurrence_pattern({"members":members}),
+   "members":members,"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
+   "merge_decision":"NO_MERGE","interpretation":"EXACT_LITERAL_STRING_DUPLICATE_ONLY"}
+  groups.append(group)
  counts={};occurrence_counts={}
  for g in groups:
   counts[g["collision_scope"]]=counts.get(g["collision_scope"],0)+1
@@ -37,8 +41,9 @@ def build_formula_collision_review():
   "status":"COLLISION_INVENTORY_ONLY","fingerprint_index_version":"0.3.55",
   "indexed_formula_count":index["indexed_formula_count"],"unique_fingerprint_count":index["unique_fingerprint_count"],
   "collision_group_count":len(groups),"collision_record_count":sum(g["member_count"] for g in groups),
-  "collision_scope_counts":dict(sorted(counts.items())),"source_occurrence_pattern_counts":dict(sorted(occurrence_counts.items())),"batch_checkpoint_sha256":index["batch_checkpoint_sha256"],
-  "groups":groups,"policy":["Collision means exact normalized literal string after NFC and whitespace removal only.",
+  "collision_scope_counts":dict(sorted(counts.items())),"source_occurrence_pattern_counts":dict(sorted(occurrence_counts.items())),
+  "batch_checkpoint_sha256":index["batch_checkpoint_sha256"],"groups":groups,
+  "policy":["Collision means exact normalized literal string after NFC and whitespace removal only.",
    "Collision scope is descriptive; it does not imply semantic equivalence, source duplication error or derivation.",
    "All records remain separate; no formula ID, source locator or corpus is merged.",
    "Review status remains UNREVIEWED and semantic equivalence remains UNKNOWN."]}
