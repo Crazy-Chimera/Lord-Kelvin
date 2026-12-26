@@ -30,6 +30,8 @@ jobs:
         run: python -m the_i.formula_fingerprint_index --collisions
       - name: Execute formula collision review validator
         run: python -m the_i.formula_collision_review --summary
+      - name: Execute formula source occurrence audit
+        run: python -m the_i.formula_source_occurrence_audit --json
       - name: Execute collision occurrence audit validator
         run: python -m the_i.collision_occurrence_audit --summary
       - name: Execute collision section audit validator
