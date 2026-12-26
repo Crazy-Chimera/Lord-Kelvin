@@ -572,3 +572,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Kept six additional source-discovered bases catalogue-only; they are not retroactively promoted into THE I v0.3.7.
 - Preserved external R as the sole objective depth input and PRIME-Ω R=12 as a separate target. All layer values remain UNKNOWN; no conversions approved.
 - Added validator, regression tests and CI invocation. Integrated CI run #738 passed: 353 tests, Python 3.11 compilation, and all registered validators successful. Six new page-level evidence records were added; six source-specific formula aliases remain review-only.
+
+
+### v0.3.79 — Depth parameter source binding and THE I scope
+- Reconciled all nine primary-source local/background depth ratios with separate parameter IDs, namespaces, source PDFs and page locators.
+- Preserved the historical THE I v0.3.7 boundary: Θ/Ρ/Σ are separate diagnostics; external R alone feeds the original objective; six other source candidates are not retroactively promoted.
+- Added source/scope validator, mutation tests and CI invocation. No cross-layer calibration, conversion or mathematical validity inferred.
