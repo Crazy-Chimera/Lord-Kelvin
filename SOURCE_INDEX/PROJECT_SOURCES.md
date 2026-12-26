@@ -808,4 +808,4 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/profile_parameter_registry_proposal.json` — 25 records, including nine layer-local depth bases; only Θ/Ρ/Σ are also declared THE I diagnostic consumers.
 - `reconstruction/the_i/profile_depth_parameter_scope_validator.py` — enforces ownership, consumers, and separation from THE I external R and PRIME-Ω R target.
 - `reconstruction/tests/test_profile_depth_parameter_scope.py` — regression tests for scope and binding drift.
-- `reconstruction/reports/PROFILE_DEPTH_PARAMETER_SCOPE_v0.3.79.md` — rationale and source/chat reconciliation.
+- `reconstruction/reports/PROFILE_DEPTH_PARAMETER_SCOPE_v0.3.79.md` — rationale, source/chat reconciliation and CI run #717 result (351 tests passed).
