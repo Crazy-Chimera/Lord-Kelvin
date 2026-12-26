@@ -61,3 +61,7 @@ The validator protects the nine-parameter inventory, THE I's three diagnostic co
 The primary layer PDFs establish the nine source formulas. The historical chat snapshot establishes the v0.3.7 subset Θ/Ρ/Σ and the external-R-only objective rule. The v0.3.7 ZIP itself is not present in the repository snapshot; therefore this is a source/manifest consumer-scope correction, not a reconstruction or modification of the historical implementation.
 
 No numerical values, calibration, dimensional contracts, conversions, objective runtime or empirical claims were added. UNKNOWN remains UNKNOWN.
+
+## 6. CI result
+
+The integrated CI run #717 (run ID 51940547037) passed on commit c25f0de192016a0704b8aed5ff8ab669efd9ed7b. Python 3.11 compilation succeeded and 351 standard-library tests passed. The new depth-parameter scope validator and the existing parameter provenance, formula-binding, source-evidence crosswalk and semantic-discrepancy validators all executed successfully. Earlier intermediate CI runs failed while the 19-record assumptions in downstream audit fixtures were being updated; the final integrated run includes the synchronized 25-record fixtures and passed.
