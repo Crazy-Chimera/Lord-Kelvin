@@ -22,10 +22,12 @@ def build_formula_collision_review():
  for g in index["collision_groups"]:
   scope=_scope(g)
   groups.append({"collision_id":g["normalized_expression_sha256"],"normalized_expression_sha256":g["normalized_expression_sha256"],
-   "collision_scope":scope,"member_count":g["member_count"],"corpora":g["corpora"],
+   "collision_scope":scope,"source_occurrence_pattern":_occurrence_pattern(g),"member_count":g["member_count"],"corpora":g["corpora"],
    "layers":sorted({m.get("layer") for m in g["members"] if m.get("layer")}),
    "source_documents":sorted({m["source_document"] for m in g["members"]}),
-   "members":[{**m,"literal_expression":sources[m["record_key"]]["expression"],"normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in g["members"]],"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
+   "source_sections":sorted({sources[m["record_key"]].get("source_section") for m in g["members"] if sources[m["record_key"]].get("source_section")}),
+   "source_families":sorted({sources[m["record_key"]].get("family") for m in g["members"] if sources[m["record_key"]].get("family")}),
+   "members":[{**m,"family":sources[m["record_key"]].get("family"),"namespace":sources[m["record_key"]].get("namespace"),"source_section":sources[m["record_key"]].get("source_section"),"literal_expression":sources[m["record_key"]]["expression"],"normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in g["members"]],"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
    "merge_decision":"NO_MERGE","interpretation":"EXACT_LITERAL_STRING_DUPLICATE_ONLY"})
  counts={};occurrence_counts={}
  for g in groups:
