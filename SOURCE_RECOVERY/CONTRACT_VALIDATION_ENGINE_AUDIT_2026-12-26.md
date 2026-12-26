@@ -38,3 +38,8 @@ No source equation transcription, registry mutation, numerical evaluation, objec
 ## Test plan
 
 The synthetic unittest module covers the principal failure gates listed above. Record actual test execution and CI results in the evolution ledger after running them; the presence of test code alone is not a passing test result.
+
+
+## v0.3.35 baseline update
+
+A read-only structural audit of the four repository JSON inputs was recorded in `reconstruction/reports/contract_validation_baseline_v0.3.35.json`: 10 profiles, 19 graph nodes, 12 edges and 9 lifecycle states; zero structural errors; ten warnings, one per profile's declared open gaps; one informational note that JSON Schema was not executed. The report pins the exact Git blob SHAs. It explicitly states that this audit was not a Python-engine execution. A repository integration regression test was added to exercise `validate_repository` when the test suite is run.
