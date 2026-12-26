@@ -47,3 +47,7 @@ The PDF bytes remain outside the repository. GitHub Actions cannot independently
 ## Implementation
 - `reconstruction/the_i/source_pdf_snapshot_verification.py`
 - `reconstruction/tests/test_source_pdf_snapshot_verification.py`
+
+
+## CI verification
+CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: Python 3.11 compileall and 318 standard-library tests passed. The test suite includes synthetic verifier tests. This CI run did not access the uploaded PDF bytes.
