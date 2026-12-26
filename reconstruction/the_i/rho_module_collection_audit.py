@@ -47,7 +47,7 @@ def build_rho_module_collection_audit():
   "formula_family_match_count":sum(r["formula_family_match"] for r in rows),
   "namespace_match_count":sum(r["namespace_match"] for r in rows),
   "section_label_match_count":sum(r["section_label_match"] for r in rows),
-  "metadata_difference_counts":counts("metadata_differences"),
+  "metadata_difference_counts":difference_counts(),
   "rho_source_module_docstring":" ".join(rho_doc.split()),
   "extended_rows_module_docstring":" ".join(ext_doc.split()),
   "rho_source_docstring_data_contradiction":contradiction,
