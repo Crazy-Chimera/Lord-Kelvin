@@ -514,3 +514,15 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Initial bindings preserve separate namespaces for PRIME targets, THE I external R/D/E_total, Agent Ω process quantities, Substrate* K/C, Architect Ω symbolic limit and Θ/Ρ/Σ depth bases. TARGET is not SOURCE_VALUE. Same glyph in different namespaces is not a duplicate.
 - The registry does not modify the source equation catalogue, THE I objective, or profile runtime. No 490-row recount, source-PDF re-extraction, dimensional analysis, symbolic evaluation, or empirical validation was performed in this increment.
 - CI execution is pending at this ledger revision; do not treat commit presence as test success.
+
+
+### v0.3.37 — CI result and v0.3.38 source locator recovery (2026-12-26)
+- Reconstruction CI run #26, ID `51917585337`, on commit `aa2a492c96a1535557e1dccb8d69badcd077b38c`: success. Python 3.11.18, compileall passed, 82 unittest tests passed, and the repository contract validator executed successfully (0 errors, 10 open-gap warnings, 1 schema-not-executed informational diagnostic). This run includes the v0.3.37 parameter registry tests; it predates the subsequent primary-PDF locator updates and new CI step.
+
+### v0.3.38 — Primary source occurrence locator audit (2026-12-26)
+- Re-extracted the 11 layer PDFs using `pdftotext -layout`, counted physical PDF pages, and recorded source occurrence locators for layer definitions/depth expressions and memory-evolution equations.
+- Added `reconstruction/the_i/source_occurrence_locator_catalog_v0.3.38.json` and `reconstruction/reports/SOURCE_OCCURRENCE_LOCATOR_AUDIT_v0.3.38.md`.
+- Updated 10 source references in `profile_parameter_registry_proposal.json` to exact primary-PDF file names and physical page locators, including Φ field/elegance, Agent Ω self-state, Ω process, Θ/Ρ/Σ depth bases, Substrate* K/C and Architect Ω Α limit. THE I objective inputs and PRIME-Ω targets remain tied to chat/repository evidence where not specified by the layer PDFs.
+- Added `reconstruction/tests/test_source_occurrence_locator_catalog.py` and expanded CI to execute `python -m the_i.profile_parameter_validation_engine --json` in addition to the existing contract validator.
+- Source extraction does not establish dimensional validity, empirical truth, canonical edition status or visual correctness of every flattened formula. No source equations, THE I objective, or historical 490-equation catalogue were changed or recounted.
+- The new v0.3.38 CI run is pending at this ledger revision; do not infer success from the commits.
