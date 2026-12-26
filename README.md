@@ -119,3 +119,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Records PDF and extracted-page SHA-256 fingerprints, physical page counts, source classes and internal formula-ID references.
 - Distinguishes literal source excerpts from paraphrases and historical summaries. No finding is semantically resolved; CI cannot re-hash PDFs absent from the repository.
 - CI executes the new evidence-locator validator.
+
+
+## v0.3.50 — Source document integrity manifest
+- Added a SHA-256/page-count/extraction manifest for 14 uploaded PDFs (685 pages): 11 primary layer sources, 2 external supplemental corpora and 1 unmapped additional reference (`Phi.pdf`).
+- Added validation of all 490 equation source-page locators and all supplemental source-page locators against manifest page counts.
+- `Phi.pdf` remains unmapped; it is not assumed identical to the primary Φ layer PDF. PDF bytes are not in the repository, so CI validates metadata and locators but does not recompute hashes.
