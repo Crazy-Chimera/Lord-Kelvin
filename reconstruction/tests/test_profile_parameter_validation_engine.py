@@ -32,6 +32,16 @@ class ParameterRegistryTests(unittest.TestCase):
     def test_version_is_part_of_key(self):
         a=record(version="v1"); b=record(version="v2")
         self.assertEqual(validate_registry({"records":[a,b]})["error_count"],0)
+    def test_repository_registry_has_no_structural_errors_or_scope_warnings(self):
+        import json
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        registry=json.loads((root/"the_i"/"profile_parameter_registry_proposal.json").read_text(encoding="utf-8"))
+        r=validate_registry(registry)
+        self.assertEqual(r["error_count"],0)
+        self.assertEqual(r["warning_count"],0)
+        self.assertGreater(r["unknown_count"],0)
+
     def test_bad_record_shape_is_error(self):
         r=validate_registry({"records":[{"profile_id":"the_i"}]})
         self.assertGreater(r["error_count"],0)
