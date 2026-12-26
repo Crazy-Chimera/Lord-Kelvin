@@ -1003,3 +1003,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #596 (`51930714977`) passed on exact code HEAD `eb2530478a1da1ead214642406f5b66b170309cc`: Python 3.11 compileall and 315 standard-library tests passed.
 - Row provenance validator: 490 records / 14 collections; 490 unique IDs; 490 runtime tuple matches; 0 mismatch offsets. Manifest SHA-256 `e2b29b4237bba7e4cbbb94f225b1d779715ebd4e9ce4a461f225c30828775b73`.
 - The 490 UNKNOWN diagnostics are limited to mathematical/semantic validity not assessed by the audit; no provenance mismatch remains.
+
+
+### v0.3.69 — Source PDF snapshot verification (2026-12-26)
+- Added `source_pdf_snapshot_verification.py` and tests to recompute source PDF SHA-256, physical page count, `pdftotext -layout` character count and nonempty-page count when source files are mounted.
+- Actual mounted-corpus execution: 14/14 PDFs match the v0.3.50 manifest on all four fields; 0 mismatches; 0 missing/ambiguous files; 685 pages; 1,030,481 extracted characters. Poppler 25.06.0.
+- Source PDFs are not stored in the repository; CI tests the verifier synthetically but cannot reproduce this uploaded-file check from checkout.
+- Boundary: exact snapshot integrity is verified; formula-by-formula textual presence on all 490 declared pages remains a separate task. No formula, source transcription, equation semantics or runtime behavior changed.
