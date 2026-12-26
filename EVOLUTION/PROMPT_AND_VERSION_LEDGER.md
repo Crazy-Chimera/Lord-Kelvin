@@ -1202,3 +1202,44 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Python 3.11 compileall succeeded; the standard-library suite passed 412 tests; all configured validators completed successfully, including `python -m the_i.constraint_domain_applicability_graph --summary`.
 - v0.3.87 measured projection: 490 source formulas, 29 inequality-like constraint formulas, 317 operator-obligation formulas, and 362 candidate edges (12 same-formula, 318 same-layer, 32 same-namespace). Resolved applicability and mathematical-binding counts both remain 0.
 - CI verifies deterministic software structure and audit policy only; it does not validate the mathematical truth, domain satisfaction, or empirical validity of the source theory.
+
+
+### v0.3.88 — Profile method eligibility audit
+- Added `reconstruction/the_i/profile_method_eligibility_v0.3.88.json`, a source-aware method register covering all ten canonical taxonomy records.
+- Added `reconstruction/the_i/profile_method_eligibility_audit.py` and synthetic mutation tests.
+- Separates source evidence status, implementation status and validation status; a source-described workflow is not promoted to an executable method.
+- Keeps Agent Ω's feedback cycle conceptual/not verified as deployed, THE I as partial specification with reconstruction components and absent original v0.3.7 bundle, PRIME-Ω as partial specification, Architect Ω symbolic-only, Substrate* not applicable as an agent method, the eleven-aspect catalogue as source registry only, and THE I v0.3.7–v0.3.9 as lifecycle milestones.
+- Adds the validator to CI. No source equations, parameter values, namespaces, profile identities, runtime objectives or runtime behavior changed.
+- Validation is structural register validation only; mathematical, empirical and runtime validation remain NOT_ASSESSED.
+
+
+### v0.3.89 — profile-aware method decision gate (2026-12-26)
+- Added `reconstruction/the_i/profile_method_decision_gate_v0_3_89.py`, unit tests and `reconstruction/reports/PROFILE_METHOD_DECISION_GATE_v0.3.89.md`.
+- The gate requires explicit task type, active profile, registered method, caller-supplied fit state and a traceable evidence reference for SUPPORTED fit. It does not infer task/method compatibility.
+- Analytical eligibility is distinct from execution. The v0.3.88 register does not verify executable runtime capability; execution remains EXECUTION_NOT_VERIFIED.
+- Φ-Ř³ fallback is represented only as a routing status after explicit authorization; it is not executed. Ř_depth_mode is caller-supplied (CLASSICAL/ADVANCED/SUPER), never derived from original R and not numerically optimized.
+- No source equations, parameters, namespaces, profile identities or runtime objectives were changed.
+- CI verification pending; tests and module self-description are wired into the workflow.
+
+
+#### v0.3.89.1 corrective audit
+Follow-up review found that historical/specification/plan evidence labels could pass the generic analytical evidence allow-list even on lifecycle-milestone records. The gate now explicitly rejects lifecycle milestones as active profiles and rejects Substrate* as a terminal-state concept without an agent method. Two regression tests were added. This is a conservative eligibility correction; no profile taxonomy, source definition, parameter or runtime objective was changed.
+
+
+### v0.3.90 — method decision traceability (2026-12-26)
+- Added structural traceability validator, ten regression tests and report.
+- Trace records bind task, active profile, method, caller-supplied fit state/evidence, decision status/evidence, execution status/evidence, fallback status, Ř_depth_mode and its basis, validation status/evidence, and prior trace ID.
+- Structural validity is explicitly not semantic validation, proof of source relevance, runtime execution, or execution capability.
+- No source equations, parameters, profile identities, namespaces or runtime objectives changed.
+- CI verification pending.
+
+
+### v0.3.91 — Profile-Aware Method Execution Contract (2026-12-26)
+- Added `reconstruction/schemas/profile_method_execution_contract_v0_3_91.schema.json`, a structural contract schema, validator, eleven regression tests and an audit report.
+- Separates analytical eligibility, explicit caller authorization, implementation verification, execution attempt, execution outcome and independent result validation. No state implies the next.
+- An attempt is structurally permitted only with explicit authorization and separately verified implementation references; outcomes and validation require their own evidence.
+- Φ-Ř³ fallback remains routing-only and requires an authorization reference. Original profile `R` is preserved independently from caller-supplied `recursion_depth_mode` and its basis.
+- The validator does not execute methods, grant authorization, verify implementation truth, or establish mathematical/empirical validity. Unknown/unverified states remain explicit.
+- No source equations, profile parameters, namespaces, profile identities, objectives or runtime behavior changed. Exact-HEAD CI result is pending.
+
+- Post-CI consistency review added an explicit required `recursion_depth_mode_basis` field (including when mode is null), required analytical eligibility before an execution attempt, and closed nested JSON Schema objects to unknown fields. Added two regression tests; CI rerun required for the revised HEAD.

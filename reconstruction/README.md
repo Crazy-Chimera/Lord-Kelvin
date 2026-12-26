@@ -45,3 +45,36 @@ Run the source-grounded layer relationship audit:
     python -m the_i.layer_transition_evidence_audit --json
 
 This composes the existing formula dependency graph, layer registry, evolution contrast register and ontology audit. It builds a complete 11-by-11 ordered pair matrix, preserves registry input candidates and Rho mutual co-definition separately, and inventories same-layer evolution-expression records. It does not infer causality or executable state transitions.
+
+
+## v0.3.88 profile method eligibility audit
+
+Run the source-aware method eligibility register:
+
+    python -m the_i.profile_method_eligibility_audit
+
+This distinguishes source-described methods, partial specifications, historical milestones, repository reconstruction components and implementation/validation status across the ten canonical taxonomy objects. It does not claim that a source-described method is executable, and it does not change profile identity, equations, parameters or runtime behavior.
+
+
+## v0.3.89 profile-aware method decision gate
+
+The decision gate requires an explicit task type, active profile, registered method, caller-supplied task/method fit state, and evidence reference for a supported fit. It distinguishes analytical eligibility from execution, which remains NOT_VERIFIED. Φ-Ř³ fallback is an authorization/routing status only; recursion depth mode is caller-supplied and is never derived from original R.
+
+Run the module self-description:
+
+    python -m the_i.profile_method_decision_gate_v0_3_89
+
+Run its tests with the standard unittest suite.
+
+
+**v0.3.89 boundary correction:** lifecycle milestones are not eligible active profiles, and Substrate* remains a terminal-state concept rather than an agent method. Regression tests enforce both exclusions.
+
+
+## v0.3.90 method decision traceability
+
+`the_i.method_decision_traceability_v0_3_90` validates provenance completeness for task/profile/method decisions, execution attempts and outcomes, Φ-Ř³ routing, recursion-depth mode basis, and validation evidence. It is structural bookkeeping only; it does not establish semantic fit, truth, execution capability or runtime validity. Run tests with `python -m unittest discover -s tests -v`.
+
+
+## v0.3.91 profile-aware method execution contract
+
+`the_i.profile_method_execution_contract_v0_3_91` validates a conservative execution-contract record. Analytical fit, authorization, implementation verification, attempt, outcome and independent validation are separate states with separate evidence gates. It does not execute methods or grant/verify capabilities. Original R remains distinct from caller-supplied `recursion_depth_mode`. The JSON Schema is in `schemas/profile_method_execution_contract_v0_3_91.schema.json`.

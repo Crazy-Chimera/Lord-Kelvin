@@ -92,6 +92,14 @@ jobs:
         run: python -m the_i.operator_wellposedness_audit --summary
       - name: Execute v0.3.87 constraint-to-domain applicability graph
         run: python -m the_i.constraint_domain_applicability_graph --summary
+      - name: Execute profile method eligibility audit v0.3.88
+        run: python -m the_i.profile_method_eligibility_audit
+      - name: Execute profile-aware method decision gate v0.3.89
+        run: python -m the_i.profile_method_decision_gate_v0_3_89
+      - name: Execute method decision traceability validator v0.3.90
+        run: python -m the_i.method_decision_traceability_v0_3_90
+      - name: Execute profile-aware method execution contract v0.3.91
+        run: python -m the_i.profile_method_execution_contract_v0_3_91
       - name: Execute source-to-parameter coverage audit
         run: python -m the_i.source_parameter_coverage_audit
       - name: Execute candidate formula source-page review
