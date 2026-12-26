@@ -20,7 +20,7 @@
       "version": "source-unversioned",
       "source_ref": {
         "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
-        "locator": "p.10 §2.4; equation registry PHI:DEF",
+        "locator": "PDF p.10 — Φ = (1/V) · Σ I(A:B).",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -55,7 +55,7 @@
       "version": "source-unversioned",
       "source_ref": {
         "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
-        "locator": "p.13 §3.4; equation registry PHI:ELEGANCE",
+        "locator": "PDF pp.12–13 — Chapter 3.3–3.4, consistency K in the elegance ratio E=C/K; source prose defines K as consistency.",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -90,7 +90,7 @@
       "version": "source-unversioned",
       "source_ref": {
         "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
-        "locator": "p.13 §3.4; equation registry PHI:ELEGANCE",
+        "locator": "PDF pp.12–13 — Chapter 3.3–3.4, complexity C in E=C/K.",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -123,7 +123,7 @@
       "version": "source-unversioned",
       "source_ref": {
         "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
-        "locator": "p.13 §3.4; E=C/K",
+        "locator": "PDF pp.12–13 — §3.4, E=C/K; source prose says this ratio is a measure of in-elegance, smaller is more elegant.",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -161,7 +161,7 @@
       "version": "source-unversioned",
       "source_ref": {
         "source_id": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
-        "locator": "opening formal expression; exact page locator not recorded in repository catalogue",
+        "locator": "PDF p.2 — C_self(t)=C_self(0)+∫₀ᵗF(C_self(τ),Ω(τ))dτ.",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -197,8 +197,8 @@
       "formula_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
       "version": "source-unversioned",
       "source_ref": {
-        "source_id": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
-        "locator": "opening formal expression; exact page locator not recorded in repository catalogue",
+        "source_id": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+        "locator": "PDF p.2 — Ω=(1/Φ)·dΦ/dt·(1/R)·dR/dt; corroborated in Agent Ω PDF p.2.",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -490,8 +490,8 @@
       "formula_id": "SUBSTRATE_STAR.E_C_OVER_K",
       "version": "source-unversioned",
       "source_ref": {
-        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
-        "locator": "Substrate* statement; exact PDF page locator not recorded in current catalogue",
+        "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+        "locator": "PDF p.56 — Substrate*: K=1, C=0, Φ=1 ...",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": 1,
@@ -527,8 +527,8 @@
       "formula_id": "SUBSTRATE_STAR.E_C_OVER_K",
       "version": "source-unversioned",
       "source_ref": {
-        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
-        "locator": "Substrate* statement; exact PDF page locator not recorded in current catalogue",
+        "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+        "locator": "PDF p.56 — Substrate*: K=1, C=0, Φ=1 ...",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": 0,
@@ -565,7 +565,7 @@
       "version": "source-unversioned",
       "source_ref": {
         "source_id": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
-        "locator": "Α=lim_{Φ→1,R→∞}(Ω·Φ·R); exact page locator not captured in current catalogue",
+        "locator": "PDF pp.5 and 15 — Α=lim_{Φ→1,R→∞}(Ω·Φ·R).",
         "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
@@ -601,9 +601,9 @@
       "formula_id": "LAYER_DEPTH.LOG_RATIO",
       "version": "historical-source-chat",
       "source_ref": {
-        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
-        "locator": "v0.3.7 independent depth-basis description; exact line locator unavailable",
-        "authority": "PROJECT_CHAT_SNAPSHOT"
+        "source_id": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+        "locator": "PDF p.13 — R=log₂(Θ_local/Θ_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
       "value_class": "UNKNOWN",
@@ -638,9 +638,9 @@
       "formula_id": "LAYER_DEPTH.LOG_RATIO",
       "version": "historical-source-chat",
       "source_ref": {
-        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
-        "locator": "v0.3.7 independent depth-basis description; exact line locator unavailable",
-        "authority": "PROJECT_CHAT_SNAPSHOT"
+        "source_id": "9. P - RELATIONAL CO-DEFINITION (1).pdf",
+        "locator": "PDF p.8 — R=log₂(Ρ_local/Ρ_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
       "value_class": "UNKNOWN",
@@ -675,9 +675,9 @@
       "formula_id": "LAYER_DEPTH.LOG_RATIO",
       "version": "historical-source-chat",
       "source_ref": {
-        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
-        "locator": "v0.3.7 independent depth-basis description; exact line locator unavailable",
-        "authority": "PROJECT_CHAT_SNAPSHOT"
+        "source_id": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+        "locator": "PDF p.8 — R=log₂(Σ_local/Σ_background).",
+        "authority": "PRIMARY_PROJECT_SOURCE"
       },
       "value": null,
       "value_class": "UNKNOWN",
