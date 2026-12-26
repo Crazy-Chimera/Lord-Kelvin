@@ -28,6 +28,8 @@ jobs:
         run: python -m the_i.batch_processing --self-check
       - name: Execute deterministic formula fingerprint index validator
         run: python -m the_i.formula_fingerprint_index --collisions
+      - name: Execute formula collision review validator
+        run: python -m the_i.formula_collision_review --summary
       - name: Execute 490-row formula registry batch audit
         run: python -m the_i.formula_registry_batch_audit --self-check
       - name: Run standard-library test suite
