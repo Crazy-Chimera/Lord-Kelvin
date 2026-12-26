@@ -700,3 +700,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Agent Ω C_self is MIXED_FORMULA_BINDINGS because the cited PDF page contains both self-state integral and process-rate formula; the original formula ID matches one page formula but does not disambiguate the parameter's intended role.
 - RHO one-space source filename resolves through explicit manifest alias; generic LAYER_DEPTH.LOG_RATIO still differs from RHO.R_DEPTH.
 - CI updated to run the v0.3.52 crosswalk validator; latest exact commit must be checked.
+
+
+### v0.3.53 — Deterministic resumable batch processing (2026-12-26)
+- Added reusable ordered-record batch engine with input-plan fingerprint, processor ID, chunk-size binding, per-chunk input/output hashes, previous-chunk hash chain and checkpoint digest.
+- Cursor and chunk outputs are stored in one atomic replacement after flush/fsync. Interrupted processing resumes from the last committed chunk; changed inputs or processor contract are rejected.
+- Added six tests and a CI self-check. Processors must be pure or externally idempotent; local checkpoint atomicity cannot roll back third-party side effects.
+- No source equations, parameter values, profile semantics or THE I objective changed.
