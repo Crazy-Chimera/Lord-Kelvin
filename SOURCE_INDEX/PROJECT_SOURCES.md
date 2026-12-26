@@ -687,3 +687,8 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_candidate_review_queue.py` — 11-pair coverage, tier distribution, deterministic ordering and anti-semantic-promotion tests.
 - `reconstruction/reports/CANDIDATE_REVIEW_QUEUE_v0.3.66.md` — human review protocol and decision boundary.
 - `.github/workflows/reconstruction-ci.yml` — executes the review-queue validator.
+
+
+### v0.3.66 exact-HEAD CI #558
+- CI #558 (`51928136320`) passed on exact main HEAD `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: compileall and 301 tests passed.
+- Review-queue validator: 0 errors / 11 UNKNOWN; all 11 candidate pairs retained UNREVIEWED / NOT_AUTHORIZED.
