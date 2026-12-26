@@ -20,7 +20,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
  if x.get("source_manifest_document_count")!=len(manifest):errors.append({"code":"SOURCE_MANIFEST_COUNT_MISMATCH"})
  keys=[(r.get("profile_id"),r.get("namespace"),r.get("parameter_id")) for r in rows]
  if len(keys)!=len(set(keys)):errors.append({"code":"DUPLICATE_PARAMETER_BINDING"})
- counts={}
+ counts={k:0 for k in ("EXACT_FORMULA_BINDING_PRESENT","SOURCE_LOCATOR_FORMULA_ID_MISMATCH","SOURCE_LOCATED_FORMULA_UNBOUND","NO_EXACT_SOURCE_EVIDENCE","MIXED_FORMULA_BINDINGS")}
  for i,(r,p) in enumerate(zip(rows,params)):
   status=r.get("status");counts[status]=counts.get(status,0)+1;loc=f"bindings[{i}]"
   if (r.get("profile_id"),r.get("namespace"),r.get("parameter_id"),r.get("formula_id"))!=(p.get("profile_id"),p.get("namespace"),p.get("parameter_id"),p.get("formula_id")):errors.append({"code":"PARAMETER_BINDING_IDENTITY_MISMATCH","location":loc})
