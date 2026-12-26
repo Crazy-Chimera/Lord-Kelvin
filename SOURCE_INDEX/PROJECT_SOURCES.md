@@ -495,3 +495,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/batch_processing.py` — deterministic chunk-size boundary validation and correct zero-work accounting.
 - `reconstruction/tests/test_batch_processing.py` — tests for zero-chunk resume, complete checkpoint no-op, chunk boundary mutation and boolean arguments.
 - `reconstruction/reports/RESUMABLE_BATCH_PROCESSING_v0.3.53.md` — documents v0.3.54 hardening.
+
+
+## v0.3.55 — Formula registry batch audit
+- `reconstruction/the_i/formula_registry_batch_audit.py` — processes all 490 formula rows using deterministic resumable chunks and lexical-only profiling.
+- `reconstruction/tests/test_formula_registry_batch_audit.py` — 490-row order, pause/resume equivalence, checkpoint hash and lexical-only tests.
+- `reconstruction/reports/FORMULA_REGISTRY_BATCH_AUDIT_v0.3.55.md` — batch scope and interpretation limits.
+- `.github/workflows/reconstruction-ci.yml` — executes the full 490-row pause/resume self-check.
