@@ -735,3 +735,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Chunk size 25, 20 chunks; self-check pauses after 7 chunks / 175 records, resumes to 490 and compares output sequence and final checkpoint digest with a single-pass run.
 - Processor emits expression SHA-256 and lexical notation/operator counts only; output remains LEXICAL_ONLY / NOT_ASSESSED.
 - CI updated to run the complete 490-row pause/resume audit. No source equation or mathematical claim is changed.
+
+
+### v0.3.55 — verified execution
+- CI #293 (`51923943650`) passed on the code/workflow snapshot: 201 tests; all configured validators succeeded.
+- Formula fingerprint index: 494 formulas (490 primary + 4 supplemental), 469 unique normalized fingerprints, 24 literal collision groups containing 49 records; 1 cross-corpus collision (Agent Ω process-rate / Ω-layer OMEGA.RATE), 23 primary-only collision groups. All 494 semantic identities remain UNKNOWN.
+- Formula registry batch audit: 490 records, 25 per chunk, 20 chunks; paused at 175 after 7 chunks, resumed to 490. Plan and checkpoint hashes were stable against single-pass execution.
+- These are reproducibility and literal fingerprint checks only; no semantic equivalence, mathematical validity, dimensional validity or empirical truth is established.
