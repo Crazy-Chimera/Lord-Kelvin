@@ -110,3 +110,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/equation_registry.py` — 59 literal equation records across all eleven layer PDFs, with primary source filename and page locators.
 - `reconstruction/tests/test_equation_registry.py` — nine synthetic catalogue-integrity tests.
 - `SOURCE_RECOVERY/EQUATION_REGISTRY_VALIDATION_2026-12-26.md` — isolated validation result and limitations.
+
+
+## THE I v0.3.14 cross-layer equation coverage audit (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.14_CROSS_LAYER_EQUATION_COVERAGE_AND_CONSISTENCY_AUDIT.md` compares the v0.3.13 selected registry against Appendix B items 1–15 in the eight later-layer PDFs (ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ).
+- It records that the current registry includes Appendix B items 1–4 and 6 plus depth ratios, while items 5 and 7–15 remain untranscribed. It therefore must not be described as a complete Appendix B transcription.
+- It preserves the three separately printed evolution/growth/damping laws as unresolved source statements and distinguishes mathematical source references from runtime dependency edges.
+- Documentation-only audit; no runtime behavior, objective, API, or numeric aggregation changed. See the evolution ledger for commit provenance.
