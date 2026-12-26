@@ -960,3 +960,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Candidate source tuple delta validator: 0 structural errors / 11 semantic UNKNOWN; candidate review queue validator: 0 structural errors / 11 semantic UNKNOWN. Queue coverage: 11 pairs / 22 source tuples; tiers 1/2/5/3 for 2/3/4/5 differing fields.
 - All invoked reconstruction validators completed with 0 structural errors. UNKNOWN diagnostics remain explicitly unresolved; no mathematical, empirical or semantic equivalence is inferred.
 - The 490-row primary formula registry remains unchanged. No source equation, formula ID, canonical mapping, merge, deletion, or migration was modified.
+
+
+### v0.3.66 — verified execution
+- CI #558 (`51928136320`) passed on exact main commit `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: 301 tests, compileall and all configured validators succeeded.
+- Candidate review queue validator: 0 structural errors / 11 UNKNOWN semantic decisions; 11 pairs / 22 source tuples / 490-row registry.
+- Queue distribution: 2 differing fields (1 pair), 3 (2), 4 (5), 5 (3). The ordering is mechanical triage only; no canonical-ID or migration decision was made.
