@@ -1107,3 +1107,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Audited 10 manifest/taxonomy profile objects, 11 source-layer registry entries and 25 parameter bindings.
 - Added composite-key ownership validation, consumer-scope checks and explicit profile-to-layer relationship classifications. Preserved distinct namespaces for Agent Ω/Ω layer, PRIME targets, THE I external R and layer-local R; no cross-profile conversions approved.
 - Added mutation tests and CI invocation. This is structural interface/provenance validation only; uncovered layer equations and missing parameter contracts remain UNKNOWN.
+
+
+### v0.3.81 — Source-to-parameter coverage and formula interface audit (2026-12-26)
+- Compared 490 source equation rows across 11 layer PDFs with 25 profile parameter rows and 25 formula-binding review records.
+- 14 candidate aliases remain unapproved; 11 parameter bindings remain unresolved; no formula alias was approved. No-explicit-binding formula rows are reported without interpreting them as missing parameters.
+- Added source-manifest/page checks, regression tests and CI invocation. This is documentary interface coverage, not type, dimensional, mathematical or empirical validation.
