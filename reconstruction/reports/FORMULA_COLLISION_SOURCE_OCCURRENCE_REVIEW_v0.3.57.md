@@ -20,3 +20,9 @@ The multi-page groups include several body/Appendix B repetitions in Ψ and Θ. 
 
 ## Interpretation boundary
 A same-page collision is not proof of a duplicate registry row: multiple formulas may appear on one page, and the registry may preserve distinct source sections. Source-section metadata is now exposed to support manual review. Every group remains UNREVIEWED, semantic equivalence UNKNOWN, and merge decision NO_MERGE.
+
+
+## Executed CI evidence
+- CI run #349 (`51924688811`) passed with 220 tests; collision review validator: 0 errors and 24 UNKNOWN groups.
+- The source-occurrence classification regression tests confirmed 10 SAME_DOCUMENT_SAME_PAGE, 7 SAME_DOCUMENT_MULTI_PAGE and 7 CROSS_DOCUMENT groups.
+- Fingerprint membership now retains source family, namespace and source_section for each record. This supports later review but does not decide whether same-page rows are registry duplication or repeated source occurrences.
