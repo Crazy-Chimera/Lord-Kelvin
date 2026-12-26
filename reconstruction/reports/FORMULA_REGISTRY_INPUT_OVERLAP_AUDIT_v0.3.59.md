@@ -21,3 +21,9 @@ The validator checks formula IDs, literal expressions, source document/page, sou
 
 ## Interpretation boundary
 A source-module overlap and one physical page occurrence provide strong evidence of duplicated registry ingestion, but do not determine the intended conceptual catalogue. Manual approval is required before changing the 490-row baseline.
+
+
+## Executed CI evidence
+- CI #398 (`51925578833`) passed with 246 tests; input-overlap validator: 0 structural errors, 11 UNKNOWN manual-review findings, 11 overlap clusters, 22 registry records, 11 source-page occurrences, primary registry count unchanged at 490.
+- The validator confirmed the RHO module docstring conflict and exact formula/source-module matches for all 22 IDs.
+- This confirms code provenance and overlap; it does not authorize removal or merging.
