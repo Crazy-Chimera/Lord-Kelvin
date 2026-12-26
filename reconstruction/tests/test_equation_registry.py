@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_237_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 238)
+    def test_catalogue_contains_239_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 239)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -194,6 +194,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
 
     def test_phi_omega2_in_body_equations_have_source_locators(self):
         expected = {
+            "PHI_OMEGA2.REALITY_SYNTHESIS": (51, "§15.1.3"),
             "PHI_OMEGA2.QUANTUM_COLLAPSE_THRESHOLD": (13, "§3.1.3"),
             "PHI_OMEGA2.RESONANCE_DEPTH": (19, "§5.1.3"),
             "PHI_OMEGA2.GRAVITY_CURVATURE": (15, "§4.1.1"),
