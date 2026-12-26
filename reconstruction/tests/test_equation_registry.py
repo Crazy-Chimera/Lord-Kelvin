@@ -58,7 +58,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
             "SIGMA.GRAVITY_WAVE_SIGNATURE": (19, "§14.2.2"),
             "SIGMA.LENSING_PREDICTION": (19, "§14.2.3"),
             "SIGMA.MEDITATION": (19, "§14.3.1"),
-            "SIGMA.HEALING": (20, "§14.3.2"),
+            "SIGMA.HEALING": (19, "§14.3.2"),
             "SIGMA.CREATIVITY": (20, "§14.3.3"),
             "SIGMA.WHOLE_REALITY": (20, "§15.1.3"),
             "SIGMA.QUANTUM_STATE": (24, "Extended §3.1.1"),
