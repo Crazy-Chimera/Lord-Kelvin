@@ -200,3 +200,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Final local ZIP SHA-256: 38725b0e649e15ae6e7f84e8b449d31c288466927ec224141b006982a338643e.
 - Integrity verification: all package-file hashes passed; ZIP archive test passed; clean-room tests remained 14/14 and compileall passed.
 - The reconstruction's code contract remains unchanged: EXTERNAL + THETA + RHO + SIGMA only, because the historical v0.3.7 chat explicitly reports that narrower profile. The other source-defined R contexts are documented candidates, not silently added bases.
+
+
+## Eleven-layer measurement and dimensional audit — 2026-12-26
+- Added `ARCHITECTURE/THE_I_ELEVEN_LAYER_MEASUREMENT_AND_DIMENSION_AUDIT_2026-12-26.md` after inspecting the defining passages in all eleven uploaded layer PDFs.
+- The audit records each layer's source definition, stated measurement/range information, and missing units, normalization, calibration, or operational measurement contract.
+- Key dimensional questions preserved rather than repaired: Φ mutual-information density versus stated [0,1] range; Ω as a product of two relative time derivatives versus prose calling it a rate; cross-layer powered sums/products without declared commensurate normalization; Ω² accumulation integral versus decay ODE; Ρ/Σ/ΙΩΤΑ integral or relational definitions without complete operational measurement maps.
+- The eight local/background log-ratio formulas require positive compatible local/background measurements and consistent spatial/temporal supports; negative log-ratio values remain valid.
+- No numerical eleven-layer aggregation or empirical calibration is authorized by this audit. THE I's external-R objective boundary and the narrower historical v0.3.7 profile remain unchanged.
+- Commit: dd8f9a082b8c8820252649bd752ac1f87af948e6.
