@@ -11,10 +11,11 @@ from dataclasses import dataclass, replace
 from typing import Callable, Mapping, Sequence
 
 from .model import MetricInputs, ObjectiveResult, PathCandidate, Provenance
+from .metric_provider import MetricProviderOutput, validate_metric_output
 from .validation import evaluate_objective, fhat, khat
 
 
-MetricProvider = Callable[[tuple[str, ...]], MetricInputs]
+MetricProvider = Callable[[tuple[str, ...]], MetricInputs | MetricProviderOutput]
 StateGraph = Mapping[str, Sequence[str]]
 
 
@@ -87,7 +88,17 @@ def _score_candidate(
     elegance_thresholds: Mapping[str, float],
 ) -> tuple[ScoredCandidate | None, tuple[str, ...]]:
     try:
-        metrics = metric_provider(candidate.states)
+        supplied = metric_provider(candidate.states)
+        if isinstance(supplied, MetricProviderOutput):
+            evidence_errors = validate_metric_output(supplied, candidate.states)
+            if evidence_errors:
+                return None, evidence_errors
+            metrics = supplied.metrics
+        elif isinstance(supplied, MetricInputs):
+            # Legacy compatibility: these values carry no v0.3.3 audit envelope.
+            metrics = supplied
+        else:
+            return None, ("METRIC_PROVIDER_RETURN_TYPE_INVALID",)
         objective = evaluate_objective(metrics)
     except (TypeError, ValueError, OverflowError) as exc:
         reason = str(exc) or "METRIC_RECALCULATION_FAILED"
