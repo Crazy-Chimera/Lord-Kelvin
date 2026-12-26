@@ -223,3 +223,13 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Unified registry target: 456 records (422 + 34). Tests updated to assert 456 and all 34 Σ locators.
 - Source conflicts preserved: Σ integral/evolution derivative mismatch; ground/fundamentality tension; two consciousness definitions; R/Σ symbol overload; logarithm and dimensional gaps; underspecified field equation; initial singularity and incomplete quantum formalism.
 - Tests, compileall, full suite and CI were not run. Empirical predictions remain unvalidated.
+
+
+## THE I v0.3.27 — ΙΩΤΑ Unity source recovery (2026-12-26)
+- Primary source: `11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf` (59 physical pages).
+- `reconstruction/the_i/appendix_b_iota_source_rows.py` — 34 unique in-body source records with page/section locators. Existing core and extended Appendix B coverage was complete and not duplicated.
+- `ARCHITECTURE/THE_I_v0.3.27_IOTA_UNITY_SOURCE_RECOVERY.md` — source coverage, mathematical audit and interpretation boundaries.
+- `SOURCE_RECOVERY/IOTA_UNITY_VALIDATION_2026-12-26.md` — record counts, locator checks and validation limitations.
+- Unified registry target: 490 records (456 + 34). Tests updated to assert 490 and all 34 IOTA locators.
+- Preserved source conflicts: undefined integral domains/normalization; unity versus infinite-singularity language; multiple evolution laws; overloaded S; competing consciousness definitions; memory argument mismatch; initial singularity and incomplete field/quantum formalism.
+- Tests, compileall, full suite and CI were not run. Empirical predictions remain unvalidated.
