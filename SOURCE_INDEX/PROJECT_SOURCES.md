@@ -332,3 +332,15 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 
 
 - `reconstruction/reports/EXECUTABLE_VALIDATION_RESULT_v0.3.38_2026-12-26.md` — CI run #37 (51918095833): 87 tests passed; compileall and both validators executed; parameter validator returned 0 errors, 0 warnings and 91 UNKNOWN diagnostics; contract validator returned 0 errors and 10 declared-gap warnings plus 1 informational schema diagnostic.
+
+## v0.3.39 — Occurrence-level mathematical type audit
+- `reconstruction/the_i/occurrence_type_system.py` — source-located symbol occurrence catalog; syntactic roles are not semantic types.
+- `reconstruction/tests/test_occurrence_type_system.py` and `reconstruction/reports/OCCURRENCE_TYPE_SYSTEM_v0.3.39.md`.
+- CI run #46: 95 tests passed; 1,354 occurrence contracts remain UNKNOWN.
+
+## v0.3.40 — Formula-level contract reconstruction
+- `reconstruction/the_i/formula_contract_reconstruction.py` — formula-level source contracts and conservative syntactic inventory.
+- `reconstruction/tests/test_formula_contract_reconstruction.py` — coverage, unknown propagation, source fidelity, retained cross-formula tension and false-assertion rejection.
+- `reconstruction/reports/FORMULA_CONTRACT_RECONSTRUCTION_v0.3.40.md` — scope, contract fields, limitations and CI evidence.
+- `.github/workflows/reconstruction-ci.yml` — runs the formula contract validator.
+- CI run #53: 101 tests passed; 490 formula contracts, 0 structural errors, 490 UNKNOWN contracts. No dimensional or mathematical PASS is claimed.
