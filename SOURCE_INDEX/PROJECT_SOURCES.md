@@ -597,3 +597,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_registry_deduplication_proposal.py` — verifies 3/5/3 class counts and no destructive action.
 - `reconstruction/reports/FORMULA_REGISTRY_DEDUPLICATION_PROPOSAL_v0.3.60.md` — hypothetical impact and review guidance.
 - CI executes the proposal validator.
+
+
+## v0.3.61 — Duplicate registry review readiness
+- `reconstruction/the_i/duplicate_registry_review_matrix.py` — pairwise source/module/family/namespace/section review matrix, preserving v0.3.60 candidate classes.
+- `reconstruction/tests/test_duplicate_registry_review_matrix.py` — coverage, RHO docstring conflict, ΦΩ² metadata match, 3/5/3 class counts and no-decision tests.
+- `reconstruction/reports/DUPLICATE_REGISTRY_REVIEW_MATRIX_v0.3.61.md` — detailed review evidence and decision boundary.
+- `.github/workflows/reconstruction-ci.yml` — executes the review-readiness validator.
