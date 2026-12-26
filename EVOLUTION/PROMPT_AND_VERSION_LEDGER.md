@@ -1047,3 +1047,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Re-ran all 31 declared locator groups directly against the uploaded PDFs using `pdftotext 25.06.0` and the verifier's token-presence method.
 - Result: 31/31 groups matched required tokens across 11/11 primary layer PDFs; no incomplete groups and no missing PDFs.
 - Added machine-readable run evidence. This does not establish exact transcription, operator ordering or full 490-row concordance. CI tests the verifier with synthetic fixtures only.
+
+
+### v0.3.73 — Substrate* state and layer-ontology audit (2026-12-26)
+- Re-extracted all eleven primary layer PDFs; recorded explicit “not a separate entity/dimension/additional layer” claims for ΦΩ², Γ, Π, Θ, Ρ, Σ and ΙΩΤΑ.
+- Retained eleven-name catalogue but revised ontology guard: entries are named conceptual aspects, not proven independent dimensions. ΙΩΤΑ integral includes ten input variables Φ through Σ; Iota is a unifying meta-aspect/whole.
+- Recorded Ω Theory's Substrate* dual statement Ω=∞ and Ω=0 (p.32), alongside Ω=0 steady state (p.6) and Ω=∞ self-actualization (p.27). No resolution imposed.
+- Typed terminal function maxima Γ:C=1, Π:M=1, Θ:A=1 separately from global complexity C=0. Γ glossary's unqualified C=0 remains unresolved.
+- Added machine-readable audit, conservative validator, tests and CI step. No source formula or THE I objective changed.
