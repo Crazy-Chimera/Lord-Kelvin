@@ -48,12 +48,23 @@ def decide_profile_method(*, task_type: str | None, active_profile_id: str | Non
     if profile is None:
         out["reasons"].append("ACTIVE_PROFILE_NOT_IN_ELIGIBILITY_REGISTER")
         return out
+    if profile.get("object_kind") == "LIFECYCLE_MILESTONE":
+        out["analytic_status"] = "NOT_APPLICABLE"
+        out["reasons"].append("LIFECYCLE_MILESTONE_IS_NOT_AN_ACTIVE_PROFILE")
+        return out
+    if profile.get("object_kind") == "IDEAL_TERMINAL_STATE_CONCEPT":
+        out["analytic_status"] = "NOT_APPLICABLE"
+        out["reasons"].append("TERMINAL_STATE_CONCEPT_HAS_NO_AGENT_METHOD")
+        return out
     claim = next((m for m in profile.get("method_claims", []) if m.get("method_id") == method_id), None)
     if claim is None:
         out["reasons"].append("METHOD_NOT_REGISTERED_FOR_ACTIVE_PROFILE")
         return out
     evidence = claim.get("evidence_status")
-    if task_method_fit == "SUPPORTED" and evidence in ANALYTIC_EVIDENCE:
+    if evidence == "NOT_APPLICABLE":
+        out["analytic_status"] = "NOT_APPLICABLE"
+        out["reasons"].append("REGISTERED_METHOD_IS_NOT_APPLICABLE")
+    elif task_method_fit == "SUPPORTED" and evidence in ANALYTIC_EVIDENCE:
         out["analytic_status"] = "PROFILE_METHOD_ANALYTICALLY_ELIGIBLE"
         out["reasons"].append("FIT_ASSERTION_ACCEPTED_WITH_CALLER_SUPPLIED_EVIDENCE")
     elif task_method_fit == "INCOMPATIBLE":
