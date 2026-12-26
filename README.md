@@ -243,3 +243,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ### v0.3.57 verified CI
 - CI #349 (`51924688811`) passed with 220 tests; collision review validator 0 errors / 24 UNKNOWN groups.
 - Occurrence patterns: 10 same-document/same-page, 7 same-document/multi-page and 7 cross-document.
+
+
+## v0.3.58 — Collision source-section topology
+- Added `reconstruction/the_i/collision_section_audit.py`, tests and report.
+- Classifies the 24 exact-literal collision groups by source-section topology, appendix/non-appendix labels, family and namespace metadata.
+- Labels are derived only from source metadata; they do not prove semantic equivalence, duplicate error or derivation. All groups remain UNREVIEWED / UNKNOWN / NO_MERGE.
+- CI executes the source-section topology validator.
