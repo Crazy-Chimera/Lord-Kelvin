@@ -474,3 +474,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_parameter_source_evidence_crosswalk_v052.py` — checks RHO alias, Agent Ω mixed binding and no fuzzy filename matching.
 - `reconstruction/reports/PARAMETER_SOURCE_EVIDENCE_CROSSWALK_v0.3.52.md` — current crosswalk findings.
 - CI executes the v0.3.52 crosswalk validator separately from the v0.3.51 historical crosswalk.
+
+
+## v0.3.52 — Manifest-alias-aware parameter/source evidence reconciliation
+- `reconstruction/the_i/parameter_source_evidence_crosswalk_v0.3.52.json` — 19 bindings reconciled against 27 evidence rows with explicit manifest filename aliases.
+- `reconstruction/the_i/parameter_source_evidence_crosswalk_v052.py` — validates exact source/page/formula links against current parameter, evidence and source-manifest files.
+- `reconstruction/tests/test_parameter_source_evidence_crosswalk_v052.py` — alias, mismatch and UNKNOWN regression tests.
+- `reconstruction/reports/PARAMETER_SOURCE_EVIDENCE_CROSSWALK_v0.3.52.md` — current review queue and limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the alias-aware crosswalk validator.
