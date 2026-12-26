@@ -195,3 +195,12 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Unified registry count: 338. Appendix B entries already represented are not duplicated.
 - Source conflicts preserved: two C_Ψ definitions; distinct U argument lists in memory equations; multiple Ψ evolution laws; unresolved initial singularity and U-domain/normalization issues.
 - Tests were updated but not run; this is a source transcription increment, not empirical validation.
+
+
+## THE I v0.3.24 — Θ Autognosis source recovery (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.24_THETA_AUTOGNOSIS_SOURCE_RECOVERY.md` — scope, 41 new in-body source records, mathematical audit and unresolved source distinctions.
+- `SOURCE_RECOVERY/THETA_AUTOGNOSIS_VALIDATION_2026-12-26.md` — page coverage, counts and validation boundary.
+- `reconstruction/the_i/appendix_b_theta_source_rows.py` — 41 literal in-body source rows from the Θ PDF.
+- Unified registry count: 379. Existing Appendix B repetitions and the already-indexed Θ recursive-depth equation were not duplicated.
+- Preserved source conflicts: two C_Θ definitions; memory-function argument mismatch; multiple Θ dynamics; initial singularity; threshold and damping-law interpretation gaps.
+- Tests updated but not run; no empirical validation is claimed.
