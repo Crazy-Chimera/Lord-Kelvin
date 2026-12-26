@@ -280,3 +280,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Verifies formula IDs, layer, source document/page/section, expression fingerprints, PDF manifest hashes and pairwise collision membership.
 - These are high-priority review candidates only. All remain UNREVIEWED / UNKNOWN / NO_MERGE; no registry rows or IDs are removed or merged.
 - CI executes the candidate-matrix validator.
+
+
+## v0.3.59 — Registry source-module overlap audit
+- Traced all 11 same-page duplicate candidates to their registry input modules: 10 RHO pairs across appendix_b_extended_rows.py and appendix_b_rho_source_rows.py, plus one ΦΩ² depth pair across base _ROWS and PHI_OMEGA2_SOURCE_ROWS.
+- Found a direct docstring/data contradiction: the RHO source module says Appendix B duplicates are excluded, yet includes the same ten Appendix B formulas already in EXTENDED_ROWS.
+- Proposed remediation only; no rows removed. A hypothetical one-row-per-cluster dedup would reduce the primary catalogue from 490 to 479, but this is not applied.
