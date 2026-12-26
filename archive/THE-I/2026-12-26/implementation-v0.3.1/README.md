@@ -11,9 +11,10 @@ This package implements only the conservative, testable boundary of the v0.3.0 d
 - zero-cost reporting without epsilon clamping;
 - proposed `K̂` and explicitly configured `F̂` filters;
 - strict `J_I < ε_J` I² acceptance and an in-memory registry;
-- a proposed discrete `M` operator using graph-valid one-state shortcuts/substitutions, explicit metric recalculation, provenance lineage, and best-candidate ranking.
+- a proposed discrete `M` operator using graph-valid one-state shortcuts/substitutions, explicit metric recalculation, provenance lineage, and best-candidate ranking;
+- a v0.3.3 audited metric-provider contract with path fingerprints, methods/units, per-layer evidence, and stale-result rejection.
 
-It intentionally does **not** implement the geometry, path integrals, state-space metric, continuous variational derivatives, persistent storage or a convergence proof. The proposed `M` operator is a bounded graph-neighborhood prototype, not the recovered original operator. Metric values are inputs supplied by an upstream implementation; this package does not infer them.
+It intentionally does **not** implement the geometry, path integrals, state-space metric, continuous variational derivatives, persistent storage or a convergence proof. The proposed `M` operator is a bounded graph-neighborhood prototype, not the recovered original operator. Metric values are inputs supplied by an upstream implementation; this package does not infer them. v0.3.3 providers can return an audited `MetricProviderOutput`; legacy `MetricInputs` callbacks remain accepted for compatibility but do not carry the new audit envelope.
 
 ## Run tests
 
