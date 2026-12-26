@@ -57,6 +57,7 @@ def validate_checkpoint(checkpoint: dict, records: list, processor_id: str, chun
         start, end = chunk.get("start"), chunk.get("end")
         if chunk.get("index") != i or start != cursor or not isinstance(end, int) or end <= start or end > len(records):
             errors.append("CHUNK_RANGE_INVALID"); break
+        if end != min(start + chunk_size, len(records)): errors.append("CHUNK_SIZE_BOUNDARY_INVALID")
         if chunk.get("input_sha256") != sha256_json(records[start:end]): errors.append("CHUNK_INPUT_HASH_MISMATCH")
         chunk_outputs = outputs[start:end] if len(outputs) >= end else None
         if chunk_outputs is None or chunk.get("output_sha256") != sha256_json(chunk_outputs): errors.append("CHUNK_OUTPUT_HASH_MISMATCH")
@@ -75,8 +76,8 @@ def run_batch(records: Iterable[Any], processor: Callable[[Any], Any], *, proces
     """Process ordered JSON-compatible records; persist after each complete chunk."""
     items = list(records)
     if not isinstance(processor_id, str) or not processor_id: raise ValueError("processor_id must be a non-empty stable version identifier")
-    if not isinstance(chunk_size, int) or chunk_size < 1: raise ValueError("chunk_size must be a positive integer")
-    if max_chunks is not None and (not isinstance(max_chunks, int) or max_chunks < 0): raise ValueError("max_chunks must be non-negative or None")
+    if isinstance(chunk_size, bool) or not isinstance(chunk_size, int) or chunk_size < 1: raise ValueError("chunk_size must be a positive integer")
+    if max_chunks is not None and (isinstance(max_chunks, bool) or not isinstance(max_chunks, int) or max_chunks < 0): raise ValueError("max_chunks must be non-negative or None")
     path = Path(checkpoint_path)
     if path.exists():
         if not resume: raise FileExistsError(f"checkpoint already exists: {path}")
@@ -102,7 +103,7 @@ def run_batch(records: Iterable[Any], processor: Callable[[Any], Any], *, proces
     integrity = validate_checkpoint(checkpoint, items, processor_id, chunk_size)
     if not integrity["ok"]: raise RuntimeError("post-commit checkpoint validation failed")
     return {"complete": checkpoint["next_index"] == len(items), "processed_this_call": sum(
-        c["end"]-c["start"] for c in checkpoint["chunks"][-processed_chunks:]),
+        c["end"]-c["start"] for c in (checkpoint["chunks"][-processed_chunks:] if processed_chunks else [])),
         "next_index": checkpoint["next_index"], "record_count": len(items),
         "completed_chunks": len(checkpoint["chunks"]), "outputs": list(checkpoint["outputs"]),
         "checkpoint_sha256": checkpoint["checkpoint_sha256"], "integrity": integrity}
