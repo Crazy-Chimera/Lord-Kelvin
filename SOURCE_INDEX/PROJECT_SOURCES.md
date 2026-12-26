@@ -760,3 +760,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 
 ### v0.3.73 — Primary-layer PDF live evidence
 - `reconstruction/reports/PRIMARY_LAYER_PDF_LIVE_EVIDENCE_v0.3.73.json` — live execution evidence for 31/31 token-presence locator groups across all eleven primary layer PDFs, with physical page, role, required-token count and explicit limitations.
+
+
+### v0.3.73 — Substrate* state and layer-ontology audit
+- `reconstruction/the_i/substrate_ontology_layer_status_audit_v0.3.73.json` — 16 source claims, seven findings, layer ontology classifications and guarded candidate model.
+- `reconstruction/the_i/substrate_ontology_audit_validator.py` — ensures Iota remains a ten-input unifying meta-aspect, preserves Ω dual Substrate values and disallows unsupported 11D state-vector assertions.
+- `reconstruction/tests/test_substrate_ontology_audit.py` — regression tests.
+- `reconstruction/reports/SUBSTRATE_ONTOLOGY_LAYER_STATUS_AUDIT_v0.3.73.md` — source review of layer-status claims, Iota's ten-input integral, Ω=∞/0 and typed Substrate terminal conditions.
