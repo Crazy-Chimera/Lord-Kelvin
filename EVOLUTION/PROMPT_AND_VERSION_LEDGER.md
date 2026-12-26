@@ -458,3 +458,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - No source equations, equation registry, symbol bindings or runtime APIs changed.
 - No JSON/schema validation, tests, compileall, solver or empirical validation run.
 - See `ARCHITECTURE/AGENT_OMEGA_v0.3.32_PROFILE_MANIFEST_INTERFACE_SCHEMA.md` and `SOURCE_RECOVERY/PROFILE_MANIFEST_INTERFACE_AUDIT_2026-12-26.md`.
+
+
+### v0.3.33 — PROFILE DEPENDENCY GRAPH & ARTIFACT LIFECYCLE (2026-12-26)
+- Added proposal-only typed dependency/evidence graph for the v0.3.32 profile catalogue.
+- Added immutable artifact identity, provenance review, contract review, qualification, quarantine, rejection and supersession lifecycle proposal.
+- Added Agent Ω approval/version/rollback governance lifecycle, PRIME-Ω phase transition records and THE I candidate-evidence gates.
+- Edges describe conceptual/evidence dependencies only; they do not assert runtime providers or inter-profile APIs.
+- No source equations, equation registry, symbol binding decisions or runtime behavior changed.
+- No JSON/schema validation, graph analysis, tests, compileall, CI or empirical validation run.
+- See `ARCHITECTURE/AGENT_OMEGA_v0.3.33_PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE.md` and `SOURCE_RECOVERY/PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE_AUDIT_2026-12-26.md`.
