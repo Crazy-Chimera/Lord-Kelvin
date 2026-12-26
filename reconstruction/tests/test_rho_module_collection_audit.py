@@ -14,7 +14,7 @@ class RhoModuleCollectionAuditTests(unittest.TestCase):
   x=build_rho_module_collection_audit()
   self.assertEqual((x["formula_family_match_count"],x["namespace_match_count"],x["section_label_match_count"]),(4,5,0))
   self.assertEqual(sum(bool(r["metadata_differences"]) for r in x["records"]),10)
- def test_all_pairs_remain_unknown_and_unmerged(self):
+ def test_metadata_difference_counts_are_explicit(self):\n  x=build_rho_module_collection_audit()\n  self.assertEqual(x["metadata_difference_counts"],{"namespace":4,"source_section":10})\n def test_all_pairs_remain_unknown_and_unmerged(self):
   x=build_rho_module_collection_audit()
   self.assertTrue(all(r["semantic_equivalence"]=="UNKNOWN" and r["canonical_id"]=="UNKNOWN" and r["merge_decision"]=="NO_MERGE" for r in x["records"]))
  def test_validator_rejects_formula_id_mutation(self):
