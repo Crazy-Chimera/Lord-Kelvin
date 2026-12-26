@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_144_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 144)
+    def test_catalogue_contains_154_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 154)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -41,6 +41,29 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.pdf_page, page)
                 self.assertEqual(equation.source_section, section)
                 self.assertTrue(equation.expression)
+
+
+    def test_phi_in_body_equations_have_source_locators(self):
+        expected = {
+            "PHI.ACTION": (17, "§5.1"),
+            "PHI.STATIONARY_ACTION": (18, "§5.2"),
+            "PHI.EXTENDED_UNCERTAINTY": (18, "§5.3"),
+            "PHI.ENTROPY_COMPLEXITY": (19, "§5.4"),
+            "PHI.MASS": (21, "§6.3"),
+            "PHI.DISTANCE": (22, "§7.2"),
+            "PHI.SUBJECTIVE_TIME": (24, "§7.4"),
+            "PHI.INFORMATION_FORCE": (25, "§8.1"),
+            "PHI.BOOTSTRAP": (31, "§9.4"),
+            "PHI.SUBSTRATE_BOUNDARY": (31, "§10.1"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "PHI")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
 
     def test_registry_validator_is_clean(self):
         self.assertEqual(validate_equation_registry(), ())
