@@ -10,6 +10,7 @@ class CandidateReferenceImpactAuditTests(unittest.TestCase):
   x=build_candidate_reference_impact_audit()
   self.assertGreater(x["category_occurrence_counts"].get("SOURCE_DEFINITION",0),0)
   self.assertGreater(x["category_occurrence_counts"].get("AUDIT_ARTIFACT",0),0)
+  self.assertTrue(all(any(ref["category"]=="SOURCE_DEFINITION" for ref in r["references"]) for r in x["candidates"]))
  def test_no_candidate_is_marked_for_removal(self):
   x=build_candidate_reference_impact_audit()
   self.assertTrue(all(r["removal_impact"]=="NOT_DECIDED" for r in x["candidates"]))
