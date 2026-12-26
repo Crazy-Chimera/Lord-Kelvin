@@ -589,4 +589,6 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 ### v0.3.81 — Source-to-parameter coverage and formula interface audit
 - Compared the 490-row source equation registry and 11 primary layer PDFs with 25 profile-parameter records and 25 binding-review records.
 - Classified 14 candidate formula aliases as unapproved and 11 parameter bindings as unresolved; zero aliases approved. Formula rows without explicit parameter bindings remain unclassified semantically, not labelled missing.
-- Added source page/layer manifest checks, regression tests and CI invocation. No formula, objective or runtime changed.
+- Added source page/layer manifest checks, regression tests and CI invocation. No formula, objective or runtime changed.## Formula interface inventory v0.3.82
+
+A conservative inventory records literal LHS/RHS positions and lexical occurrences for all 490 source formula records. It does not infer semantic input/output signatures; interface contracts remain UNKNOWN and mathematical validity remains NOT_ASSESSED. See `reconstruction/reports/FORMULA_INTERFACE_INVENTORY_v0.3.82.md`.
