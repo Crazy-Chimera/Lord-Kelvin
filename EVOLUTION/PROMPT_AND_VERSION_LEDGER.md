@@ -365,3 +365,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved unresolved differences in the memory function argument lists, multiple Ψ evolution laws, the initial singularity, and the ambiguous superscript in the U denominator.
 - Added architecture and source-validation reports. Philosophical statements remain conceptual source claims; physics/consciousness/healing predictions remain unvalidated hypotheses.
 - Python tests, compileall and full suite were not run; no passing test or CI claim is made.
+
+
+### THE I v0.3.24 — Θ Autognosis source recovery (2026-12-26)
+- Inspected all 40 physical pages of `8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf`, including Appendices A–D.
+- Added 41 unique source-located in-body records in `reconstruction/the_i/appendix_b_theta_source_rows.py`; Appendix B repetitions and the already-catalogued recursive-depth relation were not duplicated.
+- Unified registry advanced from 338 to 379 records; `THETA_SOURCE_ROWS` is merged by `equation_registry.py`.
+- Tests now assert 379 records, all 41 Θ locators, and the distinct `C_Θ=Θ·A` and `C_Θ=I·A` definitions.
+- Preserved unresolved differences in memory function arguments, multiple Θ evolution laws, singular initial state, threshold relation and the damping-law sign/prose relationship.
+- Added architecture and source-validation reports. Philosophical statements remain conceptual source claims; physics/consciousness/healing predictions remain unvalidated hypotheses.
+- Python tests, compileall and full suite were not run; no passing test or CI claim is made.
