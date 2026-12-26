@@ -827,3 +827,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/source_parameter_coverage_audit.py` — compares source equation IDs/pages/layers against parameter records and candidate formula aliases.
 - `reconstruction/tests/test_source_parameter_coverage_audit.py` — tests source page bounds, duplicate IDs, candidate-locator integrity and unresolved binding policy.
 - `reconstruction/reports/SOURCE_TO_PARAMETER_COVERAGE_AUDIT_v0.3.81.md` — inventory, classifications, findings and limits.
+
+
+### v0.3.82 — Candidate formula alias source-page review
+- `reconstruction/the_i/candidate_formula_source_page_review_v0.3.82.json` — direct PDF-page excerpts and locator review for all 14 proposed aliases.
+- `reconstruction/the_i/candidate_formula_source_page_review_validator.py` — checks full alias coverage, exact formula/source/page concordance and unapproved status.
+- `reconstruction/tests/test_candidate_formula_source_page_review.py` — regression tests against missing/mismatched pages, IDs, excerpts and accidental approval.
+- `reconstruction/reports/CANDIDATE_FORMULA_SOURCE_PAGE_REVIEW_v0.3.82.md` — results and unresolved semantic issues.
