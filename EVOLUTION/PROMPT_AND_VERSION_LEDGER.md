@@ -728,3 +728,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI run #269 (`51923600948`) passed on `ab271ebe7260e6ad9ef543a36654a01cc994ad84`: 186 tests, compileall and all configured validators passed.
 - Parameter-source crosswalk: 19 bindings, 27 evidence records, 0 errors, 17 unresolved binding diagnostics; status counts 8 formula-ID mismatches, 2 exact source formula transcriptions, 6 source-located/formula-unbound, 3 no exact source evidence, 0 mixed.
 - Exact source transcription is not semantic or mathematical validation; unresolved binding diagnostics remain UNKNOWN.
+
+
+### v0.3.55 — Formula registry batch audit (2026-12-26)
+- Added `formula_registry_batch_audit.py`, tests and report; runs the deterministic batch engine over all 490 source formula records.
+- Chunk size 25, 20 chunks; self-check pauses after 7 chunks / 175 records, resumes to 490 and compares output sequence and final checkpoint digest with a single-pass run.
+- Processor emits expression SHA-256 and lexical notation/operator counts only; output remains LEXICAL_ONLY / NOT_ASSESSED.
+- CI updated to run the complete 490-row pause/resume audit. No source equation or mathematical claim is changed.
