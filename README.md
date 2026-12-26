@@ -369,3 +369,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 ### v0.3.62 latest exact-HEAD CI #493
 - CI #493 (`51927161314`) passed on exact main commit `599ef3a0e10ae8a7e628a76a96e3c7bdd2c233ca`: 275 tests, compileall and all configured validators succeeded.
 - Both v0.3.62 audits remain at 0 structural errors; candidate-reference impact 22 UNKNOWN, RHO locator crosswalk 10 UNKNOWN. The 490-row registry is unchanged.
+
+
+### v0.3.63 verified CI
+- CI #493 (`51927161314`) passed on exact main HEAD `599ef3a0e10ae8a7e628a76a96e3c7bdd2c233ca`: 275 tests, compileall and all configured validators succeeded.
+- Pairwise reference matrix: 11 pairs / 22 IDs / 189 references; 69 source-definition and 120 non-source-definition references; 0 errors / 11 UNKNOWN canonical-ID decisions.
+- 3/5/3 candidate classes preserved; no migration, alias, merge or deletion performed.
