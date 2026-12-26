@@ -9,6 +9,12 @@ def _scope(group):
   layers={m.get("layer") for m in group["members"]}
   return "CROSS_LAYER" if len(layers)>1 else "WITHIN_LAYER"
  return "SUPPLEMENTAL_CORPUS"
+def _occurrence_pattern(group):
+ docs={m["source_document"] for m in group["members"]}
+ locators={(m["source_document"],tuple(m["physical_pdf_pages"])) for m in group["members"]}
+ if len(docs)>1:return "CROSS_DOCUMENT"
+ if len(locators)>1:return "SAME_DOCUMENT_MULTI_PAGE"
+ return "SAME_DOCUMENT_SAME_PAGE"
 def build_formula_collision_review():
  index=build_formula_fingerprint_index()
  plan,_=source_plan();sources={r["record_key"]:r for r in plan}
@@ -21,13 +27,15 @@ def build_formula_collision_review():
    "source_documents":sorted({m["source_document"] for m in g["members"]}),
    "members":[{**m,"literal_expression":sources[m["record_key"]]["expression"],"normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in g["members"]],"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
    "merge_decision":"NO_MERGE","interpretation":"EXACT_LITERAL_STRING_DUPLICATE_ONLY"})
- counts={}
- for g in groups:counts[g["collision_scope"]]=counts.get(g["collision_scope"],0)+1
+ counts={};occurrence_counts={}
+ for g in groups:
+  counts[g["collision_scope"]]=counts.get(g["collision_scope"],0)+1
+  occurrence_counts[g["source_occurrence_pattern"]]=occurrence_counts.get(g["source_occurrence_pattern"],0)+1
  return {"schema_version":"agent-omega.formula-literal-collision-review/0.3.56",
   "status":"COLLISION_INVENTORY_ONLY","fingerprint_index_version":"0.3.55",
   "indexed_formula_count":index["indexed_formula_count"],"unique_fingerprint_count":index["unique_fingerprint_count"],
   "collision_group_count":len(groups),"collision_record_count":sum(g["member_count"] for g in groups),
-  "collision_scope_counts":dict(sorted(counts.items())),"batch_checkpoint_sha256":index["batch_checkpoint_sha256"],
+  "collision_scope_counts":dict(sorted(counts.items())),"source_occurrence_pattern_counts":dict(sorted(occurrence_counts.items())),"batch_checkpoint_sha256":index["batch_checkpoint_sha256"],
   "groups":groups,"policy":["Collision means exact normalized literal string after NFC and whitespace removal only.",
    "Collision scope is descriptive; it does not imply semantic equivalence, source duplication error or derivation.",
    "All records remain separate; no formula ID, source locator or corpus is merged.",
@@ -53,7 +61,10 @@ def validate_formula_collision_review(data=None):
   if g.get("corpora")!=src["corpora"]:errors.append({"code":"COLLISION_CORPUS_SET_MISMATCH","location":loc})
   layers=sorted({m.get("layer") for m in src["members"] if m.get("layer")})
   docs=sorted({m["source_document"] for m in src["members"]})
-  if g.get("layers")!=layers or g.get("source_documents")!=docs:errors.append({"code":"COLLISION_SOURCE_SUMMARY_MISMATCH","location":loc})
+  sections=sorted({m.get("source_section") for m in src["members"] if m.get("source_section")})
+  families=sorted({m.get("family") for m in src["members"] if m.get("family")})
+  if g.get("layers")!=layers or g.get("source_documents")!=docs or g.get("source_sections")!=sections or g.get("source_families")!=families:errors.append({"code":"COLLISION_SOURCE_SUMMARY_MISMATCH","location":loc})
+  if g.get("source_occurrence_pattern")!=_occurrence_pattern(src):errors.append({"code":"COLLISION_OCCURRENCE_PATTERN_MISMATCH","location":loc})
   if g.get("review_status")!="UNREVIEWED" or g.get("semantic_equivalence")!="UNKNOWN" or g.get("merge_decision")!="NO_MERGE":errors.append({"code":"COLLISION_OVERCLAIM_OR_MERGE","location":loc})
   if g.get("interpretation")!="EXACT_LITERAL_STRING_DUPLICATE_ONLY":errors.append({"code":"COLLISION_INTERPRETATION_OVERCLAIM","location":loc})
   counts[scope]=counts.get(scope,0)+1
@@ -61,13 +72,16 @@ def validate_formula_collision_review(data=None):
  if x.get("collision_group_count")!=len(rows):errors.append({"code":"COLLISION_GROUP_COUNT_MISMATCH"})
  if x.get("collision_record_count")!=sum(g.get("member_count",0) for g in rows):errors.append({"code":"COLLISION_RECORD_COUNT_MISMATCH"})
  if x.get("collision_scope_counts")!=dict(sorted(counts.items())):errors.append({"code":"COLLISION_SCOPE_COUNTS_MISMATCH"})
+ occurrence_counts={}
+ for g in rows:occurrence_counts[g["source_occurrence_pattern"]]=occurrence_counts.get(g["source_occurrence_pattern"],0)+1
+ if x.get("source_occurrence_pattern_counts")!=dict(sorted(occurrence_counts.items())):errors.append({"code":"COLLISION_OCCURRENCE_COUNTS_MISMATCH"})
  if x.get("indexed_formula_count")!=index["indexed_formula_count"] or x.get("unique_fingerprint_count")!=index["unique_fingerprint_count"]:errors.append({"code":"FINGERPRINT_INDEX_SUMMARY_MISMATCH"})
  if x.get("batch_checkpoint_sha256")!=index["batch_checkpoint_sha256"]:errors.append({"code":"BATCH_CHECKPOINT_MISMATCH"})
  if x.get("status")!="COLLISION_INVENTORY_ONLY":errors.append({"code":"FALSE_RESOLUTION_STATE"})
  return {"validator":"agent-omega.formula-literal-collision-review-validation/0.3.56","ok":not errors,
   "error_count":len(errors),"unknown_count":len(unknown),"collision_group_count":len(rows),
   "collision_record_count":sum(g.get("member_count",0) for g in rows),
-  "collision_scope_counts":dict(sorted(counts.items())),"diagnostics":errors+unknown,
+  "collision_scope_counts":dict(sorted(counts.items())),"source_occurrence_pattern_counts":dict(sorted(occurrence_counts.items())),"diagnostics":errors+unknown,
   "limitations":["Exact literal collision does not establish semantic or mathematical equivalence.","No formula is merged or corrected.","No dimensional or empirical validity is inferred."]}
 def main():
  p=argparse.ArgumentParser();p.add_argument("--json",action="store_true");p.add_argument("--summary",action="store_true");a=p.parse_args()
