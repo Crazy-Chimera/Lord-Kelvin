@@ -22,7 +22,7 @@ class SourceOccurrenceLocatorCatalogTests(unittest.TestCase):
 
     def test_cross_document_cautions_are_preserved(self):
         notes=" ".join(self.catalog["cross_document_findings"])
-        self.assertIn("not proven equivalent",notes)
+        self.assertIn("not normalized or proven equivalent",notes)
         self.assertIn("overloaded",notes)
 
     def test_catalog_declares_extraction_method_and_limits(self):
