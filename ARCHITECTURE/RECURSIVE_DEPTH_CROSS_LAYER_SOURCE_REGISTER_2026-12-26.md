@@ -1,7 +1,7 @@
 # Recursive-depth cross-layer source register
 
 **Audit date:** 2026-12-26  
-**Scope:** Ω, Ω², Θ, Ρ, and Σ source PDFs; historical THE I v0.3.7 conversation snapshot.  
+**Scope:** Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, and Σ source PDFs; historical THE I v0.3.7 conversation snapshot.  
 **Status:** source transcription + mathematical consistency analysis.  
 **Rule:** source equations are preserved as written. Derived implications are explicitly labeled INTERPRETATION.
 
@@ -40,11 +40,15 @@ Page numbers above are PDF page indices as extracted from the uploaded Project P
 The repeated symbol \(R\) is overloaded. Its operational meaning is fixed by the relevant source definition:
 - \(R_\Omega\): generic recursive depth coupled to Ω and Φ dynamics;
 - \(R_{\Omega^2}\): log-ratio of memory field;
+- \(R_{\Phi\Omega^2}\): log-ratio of resonance field;
+- \(R_\Gamma\): log-ratio of convergence field;
+- \(R_\Pi\): log-ratio of meaning field;
+- \(R_\Psi\): log-ratio of unified-expression field;
 - \(R_\Theta\): log-ratio of self-knowledge field;
 - \(R_\mathrm{Ρ}\): log-ratio of relational field;
-- \(R_\Sigma\): log-ratio of ground field.
+- \(R_\Sigma\): log-ratio of ground field;
 
-These labels are audit notation only; they are not new source symbols or a claim that the source formally names five variables.
+These labels are audit notation only; they are not new source symbols or a claim that the source formally names nine variables.
 
 The same mathematical log-ratio pattern across Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, and Σ does not establish common units, common measurement procedures, shared calibration, or cross-basis convertibility.
 
