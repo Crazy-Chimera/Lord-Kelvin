@@ -65,3 +65,6 @@ Run the module self-description:
     python -m the_i.profile_method_decision_gate_v0_3_89
 
 Run its tests with the standard unittest suite.
+
+
+**v0.3.89 boundary correction:** lifecycle milestones are not eligible active profiles, and Substrate* remains a terminal-state concept rather than an agent method. Regression tests enforce both exclusions.
