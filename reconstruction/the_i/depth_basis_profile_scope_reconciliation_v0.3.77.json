@@ -1,0 +1,171 @@
+{
+  "schema_version": "agent-omega.depth-basis-profile-scope-reconciliation/0.3.77",
+  "status": "SOURCE_COUNT_RECONCILED; HISTORICAL_PROFILE_SCOPE_UNCHANGED",
+  "source_set": {
+    "primary_layer_pdfs": 11,
+    "physical_pages": 463,
+    "canonical_aspects": [
+      "Φ",
+      "Ω",
+      "Ω²",
+      "ΦΩ²",
+      "Γ",
+      "Π",
+      "Ψ",
+      "Θ",
+      "Ρ",
+      "Σ",
+      "ΙΩΤΑ"
+    ]
+  },
+  "depth_map": [
+    {
+      "layer": "Φ",
+      "kind": "CONCEPTUAL_RECURSIVE_DEPTH",
+      "locator": "p.37",
+      "expression": "R = number of nested self-model layers",
+      "chat_v037_scope": "NOT_IN_REPORTED_RUNTIME_PROFILE"
+    },
+    {
+      "layer": "Ω",
+      "kind": "PROCESS_CONTROLLED_DEPTH_FUNCTION_AND_ODE",
+      "locator": "pp.3,7,17",
+      "expression": "R(Ω)=R₀+α·ln(1+Ω/Ω₀); dR/dt=α·Ω·(R_max−R)",
+      "chat_v037_scope": "NOT_A_PARALLEL_LOG_RATIO_BASIS; DO_NOT_BIND_TO_OBJECTIVE_R"
+    },
+    {
+      "layer": "Ω²",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "pp.13,26,48",
+      "expression": "R=log₂(Ω²_local/Ω²_background)",
+      "chat_v037_scope": "SOURCE_DISCOVERED_CANDIDATE_NOT_REPORTED_IN_V0_3_7"
+    },
+    {
+      "layer": "ΦΩ²",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.19",
+      "expression": "R=log₂((ΦΩ²)_local/(ΦΩ²)_background)",
+      "chat_v037_scope": "SOURCE_DISCOVERED_CANDIDATE_NOT_REPORTED_IN_V0_3_7"
+    },
+    {
+      "layer": "Γ",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.18",
+      "expression": "R=log₂(Γ_local/Γ_background)",
+      "chat_v037_scope": "SOURCE_DISCOVERED_CANDIDATE_NOT_REPORTED_IN_V0_3_7"
+    },
+    {
+      "layer": "Π",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.8",
+      "expression": "R=log₂(Π_local/Π_background)",
+      "chat_v037_scope": "SOURCE_DISCOVERED_CANDIDATE_NOT_REPORTED_IN_V0_3_7"
+    },
+    {
+      "layer": "Ψ",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.9",
+      "expression": "R=log₂(Ψ_local/Ψ_background)",
+      "chat_v037_scope": "SOURCE_DISCOVERED_CANDIDATE_NOT_REPORTED_IN_V0_3_7"
+    },
+    {
+      "layer": "Θ",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.13",
+      "expression": "R=log₂(Θ_local/Θ_background)",
+      "chat_v037_scope": "REPORTED_PARALLEL_DIAGNOSTIC_BASIS"
+    },
+    {
+      "layer": "Ρ",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.8",
+      "expression": "R=log₂(Ρ_local/Ρ_background)",
+      "chat_v037_scope": "REPORTED_PARALLEL_DIAGNOSTIC_BASIS"
+    },
+    {
+      "layer": "Σ",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.8",
+      "expression": "R=log₂(Σ_local/Σ_background)",
+      "chat_v037_scope": "REPORTED_PARALLEL_DIAGNOSTIC_BASIS"
+    },
+    {
+      "layer": "ΙΩΤΑ",
+      "kind": "LOCAL_BACKGROUND_LOG_RATIO",
+      "locator": "p.18",
+      "expression": "R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background)",
+      "chat_v037_scope": "SOURCE_DISCOVERED_CANDIDATE_NOT_REPORTED_IN_V0_3_7"
+    }
+  ],
+  "counts": {
+    "canonical_aspects": 11,
+    "conceptual_depth_definitions": 1,
+    "process_controlled_depth_models": 1,
+    "local_background_log_ratio_definitions": 9,
+    "v037_reported_parallel_diagnostic_bases": 3,
+    "additional_local_background_candidates_not_in_v037_report": 6
+  },
+  "historical_the_i_boundary": {
+    "objective_depth_input": "EXTERNAL_R_ONLY",
+    "objective": "J_I[γ]=L[γ]·(1/D[γ])·E_total[γ]",
+    "admissibility": "D>0",
+    "separate_diagnostic_bases": [
+      "Θ",
+      "Ρ",
+      "Σ"
+    ],
+    "prohibitions": [
+      "No averaging of Θ/Ρ/Σ",
+      "No imputation",
+      "No automatic conversion",
+      "No substitution of layer-specific R for external objective R",
+      "Do not silently expand v0.3.7 to all nine log-ratio definitions"
+    ]
+  },
+  "findings": [
+    {
+      "id": "DR-01",
+      "severity": "HIGH",
+      "finding": "The depth coverage matrix counted eight local/background log-ratio definitions but omitted the ΙΩΤΑ ratio documented at ΙΩΤΑ PDF p.18 and in the full eleven-layer depth map. The correct count in the current primary source set is nine."
+    },
+    {
+      "id": "DR-02",
+      "severity": "HIGH",
+      "finding": "The five-candidate expansion summary is also incomplete: six source-discovered log-ratio candidates are outside the three bases explicitly named in the historical v0.3.7 chat (Ω², ΦΩ², Γ, Π, Ψ, ΙΩΤΑ)."
+    },
+    {
+      "id": "DR-03",
+      "severity": "HIGH",
+      "finding": "The nine same-shaped log ratios are distinct layer-local constructs. Shared syntax does not establish common measurement scale, calibration, units, independence or interchangeability."
+    },
+    {
+      "id": "DR-04",
+      "severity": "HIGH",
+      "finding": "The historical v0.3.7 chat explicitly reports Θ/Ρ/Σ as diagnostic bases and external R as the only objective depth input. The six other log-ratio definitions must not be retroactively attributed to v0.3.7."
+    },
+    {
+      "id": "DR-05",
+      "severity": "MEDIUM",
+      "finding": "Φ's nested-self-model depth is conceptual, and Ω's R(Ω)/growth ODE is a separate process-controlled model; neither should be counted as one of the nine local/background log-ratio definitions."
+    },
+    {
+      "id": "DR-06",
+      "severity": "MEDIUM",
+      "finding": "The ΙΩΤΑ source layer registry description that calls its integral an integration of the 'eleven-layer system' is too broad: its defining integral has ten input aspects Φ through Σ, while ΙΩΤΑ is described as the whole/meta-aspect."
+    }
+  ],
+  "required_policy": [
+    "Keep eleven canonical source aspects in the catalogue.",
+    "Count nine primary-source local/background log-ratio definitions, not eight.",
+    "Keep Φ conceptual depth and Ω process-controlled depth as separate kinds.",
+    "Keep the v0.3.7 reported diagnostic subset exactly Θ, Ρ and Σ.",
+    "Keep external R as the sole depth input to the original THE I objective.",
+    "Do not promote the six additional candidates into historical v0.3.7 runtime scope.",
+    "Treat ΙΩΤΑ as a ten-input unifying meta-aspect; do not describe its defining integral as eleven peer inputs."
+  ],
+  "limitations": [
+    "The historical chat source is a curated backup and selected snapshots, not a complete verbatim transcript.",
+    "The original THE I v0.3.7 source ZIP is not recovered.",
+    "This is a documentary count and scope audit, not a mathematical or empirical validation."
+  ]
+}
