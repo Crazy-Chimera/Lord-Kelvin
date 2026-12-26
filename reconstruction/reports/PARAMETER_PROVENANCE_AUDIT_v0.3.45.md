@@ -21,3 +21,10 @@ The validator checks registry coverage, exact binding status vocabulary, no fals
 
 ## Next action
 Create explicit, reviewed cross-corpus formula aliases with source locators and version identity, without overwriting original formula IDs. Then independently verify aliases against source documents and historical chat snapshots.
+
+
+## Executed CI evidence
+- CI run #99 (`51921400337`) passed on the code/workflow snapshot: 124 tests passed; compileall and all configured validators succeeded.
+- Parameter provenance validator: 19 audit rows, 0 structural errors, 92 UNKNOWN contract diagnostics, 19 unresolved exact formula-ID bindings, 6 glyph-collision groups.
+- CI run #101 (`51921423932`) passed on documentation-updated HEAD `10a550d735dc638eff54c888ce3ca9ddfdfea61d`.
+- These are structural/software checks only. They do not resolve any of the 19 formula bindings or establish mathematical validity.
