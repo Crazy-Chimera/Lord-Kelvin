@@ -27,3 +27,9 @@ Nine named labels match the source heading topic. Item 15 is a topic-label varia
 This crosswalk shows that the numeric and named labels point to the same numbered Appendix B item and literal expression. It reduces the chance that the two source-section strings denote two different physical sections. It does not erase the remaining family/namespace differences, decide whether formula IDs should be aliases, or resolve intended catalogue cardinality.
 
 The RHO source module still contradicts its own docstring by containing these ten Appendix B rows while stating such duplicates are excluded. All rows remain UNREVIEWED / UNKNOWN / NO_MERGE. The primary registry remains 490.
+
+
+## Executed CI evidence
+- CI run #471 (`51926722550`) passed on exact commit `fd8eb918996240b42af3042ae4eefe7018ccce91`: 269 tests and all configured validators succeeded.
+- Crosswalk validator: 10 pairs / 20 registry records / 10 source-page occurrences; 9 TOPIC_LABEL_MATCH and 1 TOPIC_LABEL_VARIANT; 0 errors / 10 UNKNOWN semantic decisions.
+- This confirms locator crosswalk consistency, not formula equivalence or canonical-ID intent.
