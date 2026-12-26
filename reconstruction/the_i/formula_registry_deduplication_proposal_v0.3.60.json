@@ -1,0 +1,367 @@
+{
+  "schema_version": "agent-omega.formula-registry-deduplication-proposal/0.3.60",
+  "status": "NON_DESTRUCTIVE_REVIEW_PROPOSAL",
+  "primary_registry_count_before": 490,
+  "exact_structural_candidate_count": 3,
+  "semantic_alias_candidate_count": 5,
+  "label_or_construct_conflict_candidate_count": 3,
+  "candidate_pair_count": 11,
+  "potential_reduction_if_exact_structural_only": 3,
+  "potential_reduction_if_all_pairs": 11,
+  "projected_primary_count_exact_structural_only": 487,
+  "projected_primary_count_all_pairs": 479,
+  "classification_counts": {
+    "SEMANTIC_ALIAS_CANDIDATE": 5,
+    "LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE": 3,
+    "EXACT_STRUCTURAL_DUPLICATE_CANDIDATE": 3
+  },
+  "records": [
+    {
+      "cluster_id": "RHO-P22-DARK-ENERGY",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "Λ(Ρ) = Λ₀ · exp(-ξ·Ρ)",
+      "normalized_expression_sha256": "098ddd3f3e6c5a6ab52e67b28d78f0a350d5c4fff9a11f06afde5d06db0508be",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.DARK_ENERGY_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "DARK_ENERGY_EXPRESSION",
+          "namespace": "RHO_DARK_ENERGY",
+          "source_section": "Appendix B / 11"
+        },
+        {
+          "formula_id": "RHO.DARK_ENERGY",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "DARK_ENERGY_EXPRESSION",
+          "namespace": "RHO_COSMOLOGY",
+          "source_section": "Appendix B / DARK_ENERGY"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "SEMANTIC_ALIAS_CANDIDATE",
+      "recommendation": "Resolve namespace/family intent before deciding whether one record is an alias or a distinct construct.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-SPECTRUM",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "R_n = R₀ · exp(-n·α) · cos(n·ω·t)",
+      "normalized_expression_sha256": "0ba456297d454ca5244166acd713b9ffa409725836d5feefb7d925482f5b374a",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.SPECTRUM_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "SPECTRUM",
+          "namespace": "RHO_SPECTRUM",
+          "source_section": "Appendix B / 7"
+        },
+        {
+          "formula_id": "RHO.SPECTRUM",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "RELATIONAL_SPECTRUM",
+          "namespace": "RHO_SPECTRUM",
+          "source_section": "Appendix B / SPECTRUM"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "SEMANTIC_ALIAS_CANDIDATE",
+      "recommendation": "Resolve namespace/family intent before deciding whether one record is an alias or a distinct construct.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-BELL",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "S_Bell(Ρ) = S_Bell⁰ · (1 + κ·Ρ)",
+      "normalized_expression_sha256": "28823617eeb774956b51f19a13b5fa03fc00df9f22e3e2497af4b7ed7c2558c6",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.BELL_VIOLATION",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "BELL_EXPRESSION",
+          "namespace": "RHO_BELL",
+          "source_section": "Appendix B / 13"
+        },
+        {
+          "formula_id": "RHO.BELL",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "BELL_RELATIONAL_PREDICTION",
+          "namespace": "RHO_EXPERIMENT",
+          "source_section": "Appendix B / BELL"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE",
+      "recommendation": "Keep both records until source meaning and label intent are reviewed; do not merge by expression alone.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-COHERENCE",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "τ_coh(Ρ) = τ_coh⁰ · exp(Ρ/Ρ₀)",
+      "normalized_expression_sha256": "6ca3066225069d85ae8c0752f246dde3c1732063502d2838b52d71198f06b59f",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.COHERENCE_TIME",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "COHERENCE_TIME_EXPRESSION",
+          "namespace": "RHO_COHERENCE",
+          "source_section": "Appendix B / 14"
+        },
+        {
+          "formula_id": "RHO.COHERENCE",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "COHERENCE_TIME_PREDICTION",
+          "namespace": "RHO_EXPERIMENT",
+          "source_section": "Appendix B / COHERENCE"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE",
+      "recommendation": "Keep both records until source meaning and label intent are reviewed; do not merge by expression alone.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-INFORMATION",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "I = log₂(R)",
+      "normalized_expression_sha256": "7b9080ded96d47acc31efcc0e9d4e7bd3ffe133a054cd1e9177fa57c1f8e6f72",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.INFORMATION_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "INFORMATION_EXPRESSION",
+          "namespace": "RHO_INFORMATION",
+          "source_section": "Appendix B / 9"
+        },
+        {
+          "formula_id": "RHO.INFORMATION",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "INFORMATION_RELATION",
+          "namespace": "RHO_INFORMATION",
+          "source_section": "Appendix B / INFORMATION"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "SEMANTIC_ALIAS_CANDIDATE",
+      "recommendation": "Resolve namespace/family intent before deciding whether one record is an alias or a distinct construct.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-DAMPING",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "dΡ/dt = -λ·Ρ · (1 - R/R_critical)",
+      "normalized_expression_sha256": "82f779b5161be12ec11b9a827e4702a6433fc53bdeb3d06b16b862a0b135a668",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.DAMPING_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "FIELD_DAMPING",
+          "namespace": "RHO_FIELD",
+          "source_section": "Appendix B / 5"
+        },
+        {
+          "formula_id": "RHO.DAMPING",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "FIELD_DAMPING",
+          "namespace": "RHO_FIELD",
+          "source_section": "Appendix B / DAMPING"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "EXACT_STRUCTURAL_DUPLICATE_CANDIDATE",
+      "recommendation": "Review canonical record plus explicit legacy alias; do not delete without approval.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-CONSCIOUSNESS",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "C_Ρ = Ρ · R",
+      "normalized_expression_sha256": "99ba026a3b2d89de9000b3c09517f26601ebf6981650a5409c8b9e3a2db8ab7e",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.CONSCIOUSNESS_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "CONSCIOUSNESS_EXPRESSION",
+          "namespace": "RHO_CONSCIOUSNESS",
+          "source_section": "Appendix B / 10"
+        },
+        {
+          "formula_id": "RHO.CONSCIOUSNESS",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "CONSCIOUSNESS_EXPRESSION",
+          "namespace": "RHO_CONSCIOUSNESS",
+          "source_section": "Appendix B / CONSCIOUSNESS"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "EXACT_STRUCTURAL_DUPLICATE_CANDIDATE",
+      "recommendation": "Review canonical record plus explicit legacy alias; do not delete without approval.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-CONSCIOUSNESS-EFFECT",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "ΔP = η · C_Ρ · (δΡ/δt)",
+      "normalized_expression_sha256": "9b126feff36b54434b0c6c4eb3d5d70d48dcb809079ac99bb6e0af8c58cfeaa7",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.CONSCIOUSNESS_EFFECT",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "CONSCIOUSNESS_EFFECT",
+          "namespace": "RHO_CONSCIOUSNESS_EFFECT",
+          "source_section": "Appendix B / 15"
+        },
+        {
+          "formula_id": "RHO.MEASUREMENT_EFFECT",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "OBSERVER_EFFECT",
+          "namespace": "RHO_EXPERIMENT",
+          "source_section": "Appendix B / MEASUREMENT_EFFECT"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE",
+      "recommendation": "Keep both records until source meaning and label intent are reviewed; do not merge by expression alone.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-FREQUENCY",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "ω₀ = (Ρ · R) / ℏ",
+      "normalized_expression_sha256": "bbebdc44a3928a63c1e1593ebe1574e90a87b043eff42b7017f7ce3ad23bc3f3",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.FREQUENCY_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "FREQUENCY",
+          "namespace": "RHO_FREQUENCY",
+          "source_section": "Appendix B / 8"
+        },
+        {
+          "formula_id": "RHO.FREQUENCY",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "FUNDAMENTAL_FREQUENCY",
+          "namespace": "RHO_FREQUENCY",
+          "source_section": "Appendix B / FREQUENCY"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "SEMANTIC_ALIAS_CANDIDATE",
+      "recommendation": "Resolve namespace/family intent before deciding whether one record is an alias or a distinct construct.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "RHO-P22-EXPANSION",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "(ȧ/a) = H₀ · √( Ρ/Ρ₀ + (1 - Ρ/Ρ₀)·(a₀/a)³ )",
+      "normalized_expression_sha256": "dca8d77839be0c7864736e3d36b7233a5241f2d66e418bb7ffe59a715b568150",
+      "formula_origins": [
+        {
+          "formula_id": "RHO.EXPANSION_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "EXPANSION_EXPRESSION",
+          "namespace": "RHO_EXPANSION",
+          "source_section": "Appendix B / 12"
+        },
+        {
+          "formula_id": "RHO.EXPANSION",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "EXPANSION_EXPRESSION",
+          "namespace": "RHO_COSMOLOGY",
+          "source_section": "Appendix B / EXPANSION"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "SEMANTIC_ALIAS_CANDIDATE",
+      "recommendation": "Resolve namespace/family intent before deciding whether one record is an alias or a distinct construct.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    },
+    {
+      "cluster_id": "PHI-OMEGA2-P19-DEPTH",
+      "source_document": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_pdf_page": 19,
+      "literal_expression": "R = log₂(ΦΩ²_local / ΦΩ²_background)",
+      "normalized_expression_sha256": "ecbf21ada02706180ada1a8629db00596c90d0ce8180deca87d1b907a7486b7a",
+      "formula_origins": [
+        {
+          "formula_id": "PHI_OMEGA2.R_DEPTH",
+          "source_module": "reconstruction/the_i/equation_registry.py",
+          "module_collection": "_ROWS",
+          "formula_family": "DEPTH_RATIO",
+          "namespace": "PHI_OMEGA2_DEPTH",
+          "source_section": "§5.1.3"
+        },
+        {
+          "formula_id": "PHI_OMEGA2.RESONANCE_DEPTH",
+          "source_module": "reconstruction/the_i/appendix_b_phi_omega2_source_rows.py",
+          "module_collection": "PHI_OMEGA2_SOURCE_ROWS",
+          "formula_family": "DEPTH_RATIO",
+          "namespace": "PHI_OMEGA2_DEPTH",
+          "source_section": "§5.1.3"
+        }
+      ],
+      "source_page_occurrence_count": 1,
+      "registry_record_count": 2,
+      "classification": "EXACT_STRUCTURAL_DUPLICATE_CANDIDATE",
+      "recommendation": "Review canonical record plus explicit legacy alias; do not delete without approval.",
+      "decision_status": "UNRESOLVED_NO_CHANGE",
+      "action_applied": false
+    }
+  ],
+  "policies": [
+    "Classification uses formula-family and namespace equality plus shared source page and literal expression; it is a syntactic metadata heuristic, not semantic adjudication.",
+    "Exact structural duplicate candidates still require human approval; no row is deleted or merged.",
+    "Semantic alias candidates and label/construct conflicts must not be merged based on literal expression alone.",
+    "Projected counts are hypothetical only; the 490-row primary registry remains unchanged."
+  ]
+}
