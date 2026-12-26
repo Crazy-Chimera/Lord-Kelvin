@@ -20,3 +20,12 @@ Every output is marked LEXICAL_ONLY and mathematical validity NOT_ASSESSED.
 
 ## Interpretation boundary
 This validates deterministic batching, source-order preservation and checkpoint integrity over the full 490-row registry. It does not parse formulas completely, infer types or units, solve equations, validate derivations or assert empirical truth.
+
+
+## Executed result
+- CI #293 (`51923943650`) processed 490 inputs and produced 490 ordered outputs.
+- Pause after 7 chunks at index 175; resume to index 490; 20 chunks total.
+- Output order, unique formula IDs, source locator coverage, lexical-only status, pause/resume equivalence and deterministic checkpoint hash all passed.
+- Plan SHA-256: `a4526b76e8e45b5d80c4c07a85d297bfef68941db713daa12b383b1c5d7cf6eb`.
+- Checkpoint SHA-256: `4215e0ee49517cff6460f02cfafdd0da5ac89945cd583877efbef2e9fa4525da`.
+- The batch validator reported 0 errors. This verifies deterministic processing and source-order coverage, not mathematical validity.
