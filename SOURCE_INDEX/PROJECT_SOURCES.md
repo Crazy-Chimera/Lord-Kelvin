@@ -108,5 +108,5 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 ## THE I v0.3.13 source equation registry (2026-12-26)
 - `ARCHITECTURE/THE_I_v0.3.13_SOURCE_EQUATION_REGISTRY.md` — scope, equation transcription policy, symbol namespaces, and unresolved source conflicts.
 - `reconstruction/the_i/equation_registry.py` — 59 literal equation records across all eleven layer PDFs, with primary source filename and page locators.
-- `reconstruction/tests/test_equation_registry.py` — eight synthetic catalogue-integrity tests.
+- `reconstruction/tests/test_equation_registry.py` — nine synthetic catalogue-integrity tests.
 - `SOURCE_RECOVERY/EQUATION_REGISTRY_VALIDATION_2026-12-26.md` — isolated validation result and limitations.
