@@ -507,3 +507,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 ### v0.3.55 executed validation
 - CI #293 (`51923943650`): 201 tests passed; formula fingerprint validator 0 errors / 494 UNKNOWN; formula batch validator 0 errors, 490 rows / 20 chunks.
 - Fingerprint result: 469 unique normalized strings, 24 collision groups containing 49 records, 1 cross-corpus collision candidate.
+
+
+## v0.3.55 — Deterministic formula fingerprint index
+- `reconstruction/the_i/formula_fingerprint_index.py` — deterministic raw and normalized expression fingerprints for 490 primary and four supplemental formula records; groups exact literal collisions using resumable chunks.
+- `reconstruction/tests/test_formula_fingerprint_index.py` — corpus coverage, cross-corpus collision, pause/resume determinism and anti-identity tests.
+- `reconstruction/reports/FORMULA_FINGERPRINT_INDEX_v0.3.55.md` — results: 494 indexed, 469 unique fingerprints, 24 collision groups (49 records), 23 primary-only and one cross-corpus.
+- CI #293 (`51923943650`) passed with 201 tests and 0 fingerprint-validator errors.
