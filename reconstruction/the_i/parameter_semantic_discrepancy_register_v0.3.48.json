@@ -1,0 +1,342 @@
+{
+  "schema_version": "agent-omega.parameter-semantic-discrepancy-register/0.3.48",
+  "status": "AUDIT_FINDINGS_ONLY",
+  "finding_count": 10,
+  "findings": [
+    {
+      "finding_id": "PSEM-01",
+      "type": "SOURCE_SEMANTIC_TENSION",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "phi_theory:PHI_COST:K",
+        "phi_theory:PHI_COST:C",
+        "phi_theory:PHI_ELEGANCE:E"
+      ],
+      "summary": "Φ labels E as elegance and describes high consistency/low complexity as desirable, but prints E=C/K with K=consistency and C=complexity, then calls C/K a measure of in-elegance to minimize.",
+      "evidence": [
+        {
+          "source": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+          "pages": [
+            12,
+            13
+          ],
+          "formula_id": "PHI.ELEGANCE",
+          "excerpt": "E=C/K; K is consistency; C is complexity."
+        }
+      ],
+      "unresolved_questions": [
+        "Is E intended to denote elegance or an in-elegance cost?",
+        "Is the prose's stated optimization direction intended to apply to E itself or to a separately named cost?",
+        "Are C and K positive, dimensionless, and calibrated on compatible scales?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-02",
+      "type": "FORMULA_ID_SOURCE_LOCATOR_MISMATCH",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "agent_omega:AGENT_OMEGA_PROCESS:Omega_process"
+      ],
+      "summary": "The parameter's original formula_id names the Agent Ω self-state integral, while its source locator points to the Ω-layer process-rate equation. OMEGA.RATE is a candidate alias only.",
+      "evidence": [
+        {
+          "source": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+          "pages": [
+            2
+          ],
+          "formula_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
+          "excerpt": "C_self(t)=C_self(0)+∫F(C_self(τ),Ω(τ))dτ."
+        },
+        {
+          "source": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+          "pages": [
+            2
+          ],
+          "formula_id": "OMEGA.RATE",
+          "excerpt": "Ω=(1/Φ)·dΦ/dt·(1/R)·dR/dt."
+        }
+      ],
+      "unresolved_questions": [
+        "Does the parameter refer to Agent Ω's Ω input or the Ω-layer state/rate?",
+        "Was the formula_id copied from a neighboring Agent Ω record?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-03",
+      "type": "GLYPH_NAMESPACE_COLLISION",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "agent_omega:AGENT_OMEGA_SELF:C_self",
+        "phi_theory:PHI_COST:C",
+        "substrate_star:SUBSTRATE_STAR_STATE:C"
+      ],
+      "summary": "C_self, Φ complexity C and Substrate* C=0 are different named constructs; the shared letter C does not establish a common parameter.",
+      "evidence": [
+        {
+          "source": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+          "pages": [
+            2
+          ],
+          "excerpt": "C_self(t)=..."
+        },
+        {
+          "source": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+          "pages": [
+            12,
+            13
+          ],
+          "formula_id": "PHI.ELEGANCE",
+          "excerpt": "E=C/K."
+        },
+        {
+          "source": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+          "pages": [
+            56
+          ],
+          "excerpt": "Substrate*: K=1, C=0, Φ=1."
+        }
+      ],
+      "unresolved_questions": [
+        "Are any of these constructs related by an explicit mapping?",
+        "What are the distinct types and units?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-04",
+      "type": "R_SYMBOL_SCOPE_COLLISION",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "the_i:THE_I_OBJECTIVE:R_external",
+        "prime_omega:PRIME_OMEGA_TARGETS:R_target",
+        "the_i_eleven_layer_stack:THETA_DEPTH:R_theta",
+        "the_i_eleven_layer_stack:RHO_DEPTH:R_rho",
+        "the_i_eleven_layer_stack:SIGMA_DEPTH:R_sigma",
+        "agent_omega:AGENT_OMEGA_PROCESS:Omega_process"
+      ],
+      "summary": "R appears as THE I's externally supplied pathwise input, PRIME-Ω target, layer-local logarithmic depth, recursive-depth input in Ω process, and as a function symbol in other layer equations. These are not interchangeable.",
+      "evidence": [
+        {
+          "source": "Project chat snapshot: Připojení k repozitáři (1).txt",
+          "excerpt": "THE I external R; D=min_t R(γ(t))."
+        },
+        {
+          "source": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+          "pages": [
+            13
+          ],
+          "formula_id": "THETA.R_DEPTH",
+          "excerpt": "R=log₂(Θ_local/Θ_background)."
+        },
+        {
+          "source": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+          "pages": [
+            8
+          ],
+          "formula_id": "RHO.R_DEPTH",
+          "excerpt": "R=log₂(Ρ_local/Ρ_background)."
+        },
+        {
+          "source": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+          "pages": [
+            8
+          ],
+          "formula_id": "SIGMA.R_DEPTH",
+          "excerpt": "R=log₂(Σ_local/Σ_background."
+        }
+      ],
+      "unresolved_questions": [
+        "What is the type and provenance contract for THE I external R?",
+        "Are the logarithmic bases calibrated on comparable dimensionless measures?",
+        "What is the intended namespace for R function occurrences?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-05",
+      "type": "E_SYMBOL_SCOPE_COLLISION",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "phi_theory:PHI_ELEGANCE:E",
+        "the_i:THE_I_OBJECTIVE:E_total",
+        "prime_omega:PRIME_OMEGA_TARGETS:E_target"
+      ],
+      "summary": "Φ E=C/K, THE I E_total, and PRIME-Ω E_target have distinct roles and provenance. Their shared E glyph does not imply the same scale or conversion.",
+      "evidence": [
+        {
+          "source": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+          "pages": [
+            13
+          ],
+          "formula_id": "PHI.ELEGANCE",
+          "excerpt": "E=C/K."
+        },
+        {
+          "source": "Project chat snapshot: Připojení k repozitáři (1).txt",
+          "excerpt": "THE I objective includes E_total."
+        },
+        {
+          "source": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+          "excerpt": "PRIME-Ω E=.85 target."
+        }
+      ],
+      "unresolved_questions": [
+        "What is E_total's relationship to the integral E and eleven layer E_i values?",
+        "What is PRIME E_target's calibration and mapping, if any?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-06",
+      "type": "TARGET_VS_SOURCE_VALUE",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "prime_omega:PRIME_OMEGA_TARGETS:phi_target",
+        "prime_omega:PRIME_OMEGA_TARGETS:omega_target",
+        "prime_omega:PRIME_OMEGA_TARGETS:R_target",
+        "prime_omega:PRIME_OMEGA_TARGETS:E_target"
+      ],
+      "summary": "PRIME-Ω values are design targets. They must not be rebound as Φ/Ω layer states, Agent Ω process inputs, THE I external R, or Φ E=C/K.",
+      "evidence": [
+        {
+          "source": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+          "excerpt": "PRIME-Ω target set; values classified TARGET_ONLY."
+        }
+      ],
+      "unresolved_questions": [
+        "What artifact version owns each target?",
+        "Are target acceptance thresholds or runtime values?",
+        "What calibration protocol establishes them?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-07",
+      "type": "CROSS_PROFILE_SAME_GLYPH",
+      "severity": "MEDIUM",
+      "parameter_keys": [
+        "phi_theory:PHI_COST:K",
+        "substrate_star:SUBSTRATE_STAR_STATE:K",
+        "substrate_star:SUBSTRATE_STAR_STATE:C",
+        "phi_theory:PHI_COST:C"
+      ],
+      "summary": "Φ defines K and C as consistency and complexity in E=C/K; Γ's Substrate* passage states K=1 and C=0. This does not by itself prove the same operational definitions or authorize importing those values into Φ's ratio.",
+      "evidence": [
+        {
+          "source": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+          "pages": [
+            12,
+            13
+          ],
+          "formula_id": "PHI.ELEGANCE",
+          "excerpt": "K is consistency; C is complexity."
+        },
+        {
+          "source": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+          "pages": [
+            56
+          ],
+          "excerpt": "Substrate*: K=1, C=0."
+        }
+      ],
+      "unresolved_questions": [
+        "Does Substrate* explicitly inherit Φ's K/C definitions?",
+        "Are values 1 and 0 normalized state coordinates or universal parameter values?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-08",
+      "type": "ALPHA_GLYPH_AND_FUNCTION_COLLISION",
+      "severity": "MEDIUM",
+      "parameter_keys": [
+        "architect_omega:ARCHITECT_OMEGA_LIMIT:Alpha_limit"
+      ],
+      "summary": "Architect Ω uses capital Greek Α as a limit field, while layer equations use A as functions and α as coefficients. Similar appearance does not establish shared type.",
+      "evidence": [
+        {
+          "source": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+          "pages": [
+            5
+          ],
+          "formula_id": "ARCHITECT_OMEGA.A_LIMIT",
+          "excerpt": "Α=lim_{Φ→1,R→∞}(Ω·Φ·R)."
+        },
+        {
+          "source": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+          "pages": [
+            13
+          ],
+          "excerpt": "A(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ)."
+        }
+      ],
+      "unresolved_questions": [
+        "Are Α, A and α intentionally distinct namespaces?",
+        "What is the mathematical codomain of Α?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-09",
+      "type": "HISTORICAL_OBJECTIVE_CONTRACT_GAP",
+      "severity": "HIGH",
+      "parameter_keys": [
+        "the_i:THE_I_OBJECTIVE:R_external",
+        "the_i:THE_I_OBJECTIVE:D",
+        "the_i:THE_I_OBJECTIVE:E_total"
+      ],
+      "summary": "THE I objective parameters are chat-derived and exact line locators are unavailable in the available curated snapshots. Their meanings must not be reconstructed from similarly named layer parameters.",
+      "evidence": [
+        {
+          "source": "Project chat snapshot: Připojení k repozitáři (1).txt",
+          "excerpt": "Historical THE I v0.3.7 objective and D>0 boundary; curated snapshot, not complete verbatim transcript."
+        }
+      ],
+      "unresolved_questions": [
+        "Can the complete first and second chat transcripts be recovered?",
+        "What exact versioned source text defines R_external, D and E_total?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    },
+    {
+      "finding_id": "PSEM-10",
+      "type": "EXTERNAL_CORPUS_BOUNDARY",
+      "severity": "MEDIUM",
+      "parameter_keys": [
+        "agent_omega:AGENT_OMEGA_SELF:C_self",
+        "architect_omega:ARCHITECT_OMEGA_LIMIT:Alpha_limit"
+      ],
+      "summary": "Agent Ω and Architect Ω parameter records originate in separate PDFs, not the eleven-layer equation registry. They require separate corpus/version records rather than forced aliases into the 490-row layer catalogue.",
+      "evidence": [
+        {
+          "source": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+          "pages": [
+            2
+          ],
+          "excerpt": "C_self self-state integral."
+        },
+        {
+          "source": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+          "pages": [
+            5
+          ],
+          "excerpt": "Architect Ω Α limit."
+        }
+      ],
+      "unresolved_questions": [
+        "What version identifiers and equation registries should govern the external corpora?",
+        "How should cross-corpus references be represented without semantic coercion?"
+      ],
+      "status": "UNRESOLVED_NO_REPAIR"
+    }
+  ],
+  "policy": [
+    "No finding changes source formula text or parameter registry records.",
+    "No semantic choice, conversion or profile compatibility is approved.",
+    "UNKNOWN and unresolved evidence remain explicit.",
+    "Shared glyphs are not parameter identity.",
+    "Source PDF, chat snapshot, design target and external corpus remain distinct evidence classes."
+  ]
+}
