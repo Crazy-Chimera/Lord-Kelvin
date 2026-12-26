@@ -734,3 +734,7 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_source_pdf_snapshot_verification.py` — synthetic exact-match, byte-change and missing-file tests.
 - `reconstruction/reports/SOURCE_PDF_SNAPSHOT_VERIFICATION_v0.3.69.md` — observed verification: 14/14 PDFs match all four fields; 685 pages; 1,030,481 extracted characters; Poppler 25.06.0.
 - This does not yet verify all 490 formula strings against their individual PDF pages.
+
+
+#### v0.3.69 CI #607
+- CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: compileall and 318 tests passed. CI did not have access to the uploaded PDF bytes.
