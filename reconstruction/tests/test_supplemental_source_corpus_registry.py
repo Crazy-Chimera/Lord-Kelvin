@@ -22,7 +22,7 @@ class SupplementalSourceCorpusTests(unittest.TestCase):
   from the_i.supplemental_source_corpus_registry import BASE
   d=json.loads(BASE.read_text());d["records"][-1]["record_kind"]="FORMULA"
   d["formula_record_count"]=5;d["state_assertion_count"]=0
-  self.assertTrue(validate_supplemental_source_corpus(d)["ok"])
+  self.assertFalse(validate_supplemental_source_corpus(d)["ok"])
  def test_invalid_page_rejected(self):
   import json
   from the_i.supplemental_source_corpus_registry import BASE
