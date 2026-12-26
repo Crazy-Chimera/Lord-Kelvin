@@ -90,3 +90,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.12_LAYER_INPUT_ADMISSIBILITY_GATE.md` defines a proposed two-stage contract: source-backed registry validity versus numerical admissibility.
 - It specifies source/equation/measurement/dependency record fields, independent status vocabularies, BLOCKED reason codes, and 12 future acceptance tests.
 - All eleven layers remain blocked for numeric aggregation pending measurement, dimensional, provenance, and dependency requirements. Documentation-only; no runtime code or objective formula changed.
+
+
+## THE I v0.3.12 validator implementation (2026-12-26)
+- `reconstruction/the_i/layer_admissibility.py` implements a clean-room two-stage validator: source-backed registry validity and numeric admissibility.
+- `reconstruction/tests/test_layer_admissibility.py` adds 13 synthetic tests. Isolated run: 13/13 passed; compileall passed. Not a full repository test run.
+- Validator reports structured block reasons and does not compute layer values, repair source equations, change THE I objective, or claim compatibility with the unrecovered v0.3.7 baseline.
