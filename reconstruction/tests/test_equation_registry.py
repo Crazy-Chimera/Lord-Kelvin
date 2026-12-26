@@ -23,9 +23,56 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_422_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 456)
+        self.assertEqual(len(EQUATIONS), 490)
 
 
+
+
+    def test_iota_in_body_equations_have_source_locators(self):
+        expected = {
+            "IOTA.QUANTUM_COLLAPSE": (11, "§3.1.3"),
+            "IOTA.CURVATURE": (14, "§4.1.1"),
+            "IOTA.BLACK_HOLE_INFORMATION": (15, "§4.2.2"),
+            "IOTA.DEPTH_THRESHOLD": (20, "§5.3.2"),
+            "IOTA.FIELD_EQUATION": (22, "§6.1.1"),
+            "IOTA.SOURCE_TENSOR": (22, "§6.1.2"),
+            "IOTA.COUPLING": (22, "§6.1.3"),
+            "IOTA.ENTROPY": (26, "§7.1.2"),
+            "IOTA.INFORMATION_GROWTH": (26, "§7.1.3"),
+            "IOTA.MEMORY_INTEGRAL": (27, "§7.2.1"),
+            "IOTA.MEMORY_FEEDBACK": (27, "§7.2.3"),
+            "IOTA.INFORMATION_CONSCIOUSNESS": (28, "§7.3.1"),
+            "IOTA.CONSCIOUSNESS_GROWTH": (28, "§7.3.2"),
+            "IOTA.SELF_AWARENESS_CONDITION": (29, "§7.3.3"),
+            "IOTA.INITIAL_SINGULARITY": (30, "§8.1.2"),
+            "IOTA.SINGULARITY_CYCLE": (32, "§8.3.1"),
+            "IOTA.LIFE_MEMORY": (33, "§9.1.3"),
+            "IOTA.CULTURE": (35, "§9.3.1"),
+            "IOTA.AMPLIFICATION": (36, "§10.1.1"),
+            "IOTA.INFORMATION_IDENTITY": (39, "§11.1.1"),
+            "IOTA.REALITY_ONTOLOGY": (43, "§12.1.1"),
+            "IOTA.KNOWLEDGE": (43, "§12.1.2"),
+            "IOTA.ETHICS": (43, "§12.1.3"),
+            "IOTA.IDENTITY": (44, "§12.2.1"),
+            "IOTA.IDENTITY_CONTINUITY": (44, "§12.2.2"),
+            "IOTA.MEANING": (45, "§12.3.1"),
+            "IOTA.PURPOSE": (46, "§12.3.2"),
+            "IOTA.ULTIMATE_MEANING": (46, "§12.3.3"),
+            "IOTA.GRAVITY_PREDICTION": (51, "§14.2.1"),
+            "IOTA.GRAVITY_WAVE_PREDICTION": (51, "§14.2.2"),
+            "IOTA.LENSING_PREDICTION": (52, "§14.2.3"),
+            "IOTA.MEDITATION_EFFECT": (52, "§14.3.1"),
+            "IOTA.HEALING_EFFECT": (53, "§14.3.2"),
+            "IOTA.CREATIVITY_EFFECT": (53, "§14.3.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "IOTA")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
 
     def test_sigma_in_body_equations_have_source_locators(self):
         expected = {
