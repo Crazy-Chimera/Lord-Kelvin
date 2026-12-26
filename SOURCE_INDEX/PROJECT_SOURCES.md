@@ -489,3 +489,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_batch_processing.py` — six integrity and recovery tests.
 - `reconstruction/reports/RESUMABLE_BATCH_PROCESSING_v0.3.53.md` — commit model, operating constraints and limitations.
 - `.github/workflows/reconstruction-ci.yml` — runs the batch self-check.
+
+
+## v0.3.54 — Resumable batch edge-case hardening
+- `reconstruction/the_i/batch_processing.py` — deterministic chunk-size boundary validation and correct zero-work accounting.
+- `reconstruction/tests/test_batch_processing.py` — tests for zero-chunk resume, complete checkpoint no-op, chunk boundary mutation and boolean arguments.
+- `reconstruction/reports/RESUMABLE_BATCH_PROCESSING_v0.3.53.md` — documents v0.3.54 hardening.
