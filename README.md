@@ -446,3 +446,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 ### v0.3.66 exact latest HEAD CI #565
 - CI #565 (`51928252926`) passed on exact main HEAD `85a216cd6e2aa5efaa68228a9ddafe6487f281a9`: Python 3.11 compileall, 301 tests and all configured validators passed.
 - The mechanical review queue reports 0 structural errors / 11 UNKNOWN; T1=1, T2=2, T3=5, T4=3. No semantic/canonical/migration decision was made.
+
+
+### v0.3.67 — Registry import and assembly audit
+- Added `reconstruction/the_i/registry_import_assembly_audit.py`, tests and report.
+- Reconstructs the 14-source-collection `_ALL_ROWS` concatenation order and compares imported row tuples with `EQUATIONS` and `EQUATIONS_BY_ID`.
+- Reports collection counts/offsets/layer distributions and groups repeated formula IDs, exact tuples and source-occurrence signatures without inferring semantic equivalence or author intent.
+- CI executes the conservative assembly validator. Primary registry is required to remain 490; no rows or IDs are modified.
