@@ -715,3 +715,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 #### v0.3.67 reference impact baseline refresh
 - Candidate formula-ID literal references: 197 total = 69 source-definition + 108 audit-artifact + 20 test-fixture occurrences. The eight-occurrence increase over the old 189 baseline comes from newly added repository audit artifacts; no runtime binding changed.
 - Test baseline refreshed to 197 / 69 / 128. CI #586 passed on code HEAD `b19834e963182c13a0cca1296eaa8402fb92dba8`: 308 tests, compileall and all configured validators passed.
+
+
+### v0.3.68 — Row-level registry provenance manifest
+- `reconstruction/the_i/registry_row_provenance_manifest.py` — reconstructs 490 row-level provenance records from literal AST tuples and checks the live runtime `SourceEquation` mapping.
+- `reconstruction/tests/test_registry_row_provenance_manifest.py` — 490-row coverage, ordered offsets, source locators, tuple hashes, runtime match and anti-overclaim tests.
+- `reconstruction/reports/REGISTRY_ROW_PROVENANCE_MANIFEST_v0.3.68.md` — schema, method and validation boundary.
+- `.github/workflows/reconstruction-ci.yml` — runs the v0.3.68 validator.
