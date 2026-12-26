@@ -105,8 +105,9 @@ from .appendix_b_omega_source_rows import OMEGA_SOURCE_ROWS
 from .appendix_b_omega2_source_rows import OMEGA2_SOURCE_ROWS
 from .appendix_b_phi_omega2_source_rows import PHI_OMEGA2_SOURCE_ROWS
 from .appendix_b_gamma_source_rows import GAMMA_SOURCE_ROWS
+from .appendix_b_pi_source_rows import PI_SOURCE_ROWS
 
-_ALL_ROWS = _ROWS + EXTENDED_ROWS + OMEGA2_APPENDIX_ROWS + PHI_SOURCE_ROWS + OMEGA_SOURCE_ROWS + OMEGA2_SOURCE_ROWS + PHI_OMEGA2_SOURCE_ROWS + GAMMA_SOURCE_ROWS
+_ALL_ROWS = _ROWS + EXTENDED_ROWS + OMEGA2_APPENDIX_ROWS + PHI_SOURCE_ROWS + OMEGA_SOURCE_ROWS + OMEGA2_SOURCE_ROWS + PHI_OMEGA2_SOURCE_ROWS + GAMMA_SOURCE_ROWS + PI_SOURCE_ROWS
 
 EQUATIONS: Tuple[SourceEquation, ...] = tuple(
     SourceEquation(
