@@ -1,7 +1,7 @@
 """Review exact literal collision groups without merging source records v0.3.56."""
 from __future__ import annotations
 import argparse,json
-from .formula_fingerprint_index import build_formula_fingerprint_index
+from .formula_fingerprint_index import build_formula_fingerprint_index,source_plan,normalize_expression
 def _scope(group):
  corpora=set(group["corpora"])
  if len(corpora)>1:return "CROSS_CORPUS"
@@ -11,6 +11,7 @@ def _scope(group):
  return "SUPPLEMENTAL_CORPUS"
 def build_formula_collision_review():
  index=build_formula_fingerprint_index()
+ plan,_=source_plan();sources={r["record_key"]:r for r in plan}
  groups=[]
  for g in index["collision_groups"]:
   scope=_scope(g)
@@ -18,7 +19,7 @@ def build_formula_collision_review():
    "collision_scope":scope,"member_count":g["member_count"],"corpora":g["corpora"],
    "layers":sorted({m.get("layer") for m in g["members"] if m.get("layer")}),
    "source_documents":sorted({m["source_document"] for m in g["members"]}),
-   "members":g["members"],"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
+   "members":[{**m,"literal_expression":sources[m["record_key"]]["expression"],"normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in g["members"]],"review_status":"UNREVIEWED","semantic_equivalence":"UNKNOWN",
    "merge_decision":"NO_MERGE","interpretation":"EXACT_LITERAL_STRING_DUPLICATE_ONLY"})
  counts={}
  for g in groups:counts[g["collision_scope"]]=counts.get(g["collision_scope"],0)+1
@@ -33,7 +34,7 @@ def build_formula_collision_review():
    "Review status remains UNREVIEWED and semantic equivalence remains UNKNOWN."]}
 def validate_formula_collision_review(data=None):
  x=data if data is not None else build_formula_collision_review()
- index=build_formula_fingerprint_index();expected={g["normalized_expression_sha256"]:g for g in index["collision_groups"]}
+ index=build_formula_fingerprint_index();expected={g["normalized_expression_sha256"]:g for g in index["collision_groups"]};plan,_=source_plan();sources={r["record_key"]:r for r in plan}
  rows=x.get("groups",[]);errors=[];unknown=[];ids=[g.get("collision_id") for g in rows]
  if len(ids)!=len(set(ids)):errors.append({"code":"DUPLICATE_COLLISION_ID"})
  if set(ids)!=set(expected):errors.append({"code":"COLLISION_GROUP_COVERAGE_MISMATCH"})
@@ -42,7 +43,11 @@ def validate_formula_collision_review(data=None):
   loc=f"groups[{i}]";src=expected.get(g.get("collision_id"))
   if not src:errors.append({"code":"UNKNOWN_COLLISION_GROUP","location":loc});continue
   if g.get("normalized_expression_sha256")!=g.get("collision_id"):errors.append({"code":"COLLISION_HASH_ID_MISMATCH","location":loc})
-  if g.get("members")!=src["members"] or g.get("member_count")!=src["member_count"]:errors.append({"code":"COLLISION_MEMBER_SET_MISMATCH","location":loc})
+  enriched=[{**m,"literal_expression":sources[m["record_key"]]["expression"],"normalized_expression":normalize_expression(sources[m["record_key"]]["expression"])} for m in src["members"]]
+  if g.get("members")!=enriched or g.get("member_count")!=src["member_count"]:errors.append({"code":"COLLISION_MEMBER_SET_MISMATCH","location":loc})
+  for m in g.get("members",[]):
+   source=sources.get(m.get("record_key"))
+   if not source or m.get("literal_expression")!=source["expression"] or m.get("normalized_expression")!=normalize_expression(source["expression"]):errors.append({"code":"COLLISION_LITERAL_SOURCE_CONTEXT_MISMATCH","location":loc,"record_key":m.get("record_key")})
   scope=_scope(src)
   if g.get("collision_scope")!=scope:errors.append({"code":"COLLISION_SCOPE_MISMATCH","location":loc})
   if g.get("corpora")!=src["corpora"]:errors.append({"code":"COLLISION_CORPUS_SET_MISMATCH","location":loc})
