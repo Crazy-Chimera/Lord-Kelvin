@@ -22,3 +22,8 @@ The scan counts literal text references, not executable dependency reachability.
 - CI run #471 (`51926722550`) passed on exact commit `fd8eb918996240b42af3042ae4eefe7018ccce91`: 269 tests, compileall and all configured validators succeeded.
 - Candidate reference validator: 22 candidate formula IDs, 189 literal/local-ID occurrences across 11 referenced files; 232 repository text files scanned. Category counts: 100 AUDIT_ARTIFACT, 69 SOURCE_DEFINITION, 20 TEST_FIXTURE. No PROFILE_OR_RUNTIME_BINDING or DOCUMENTATION occurrence was observed in this scan.
 - Validator: 0 errors / 22 UNKNOWN removal decisions. The absence of profile/runtime literal hits does not prove there are no dynamic or indirect runtime dependencies.
+
+
+### Exact-HEAD CI #486
+- CI #486 (`51927028405`) passed on exact main commit `4fbf46aac97f24deaac145ab9b7a70e8783a037e`: 275 tests; candidate-reference validator 0 errors / 22 UNKNOWN.
+- The current scan covers 235 text files, 11 referenced files and 189 occurrences across 22 candidate IDs (100 audit-artifact, 69 source-definition, 20 test-fixture).
