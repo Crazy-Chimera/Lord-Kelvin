@@ -16,9 +16,9 @@ from .equation_registry import EQUATIONS
 TOKENS = ("ΙΩΤΑ", "ΦΩ²", "Ω²", "Φ", "Ω", "Γ", "Π", "Ψ", "Θ", "Ρ", "Σ",
           "Α", "R", "C", "S", "I", "A", "M", "P", "D", "E", "K", "V",
           "U", "F", "J", "L", "T", "G", "c", "η", "λ", "α", "β", "γ")
-TOKEN_RE = re.compile(r"(?<![\\w])(?:" + "|".join(re.escape(x) for x in sorted(TOKENS, key=len, reverse=True)) + r")(?![\\w])")
-FUNCTION_RE = re.compile(r"([A-Za-zΑ-Ωα-ω_][\\wΑ-Ωα-ω²]*)\\s*\\(([^()]*)\\)")
-DERIVATIVE_RE = re.compile(r"^(?:d|∂)\\s*\\(?\\s*([^()/]+?)\\s*\\)?\\s*/\\s*d[tτ]$")
+TOKEN_RE = re.compile(r"(?<![\w])(?:" + "|".join(re.escape(x) for x in sorted(TOKENS, key=len, reverse=True)) + r")(?![\w])")
+FUNCTION_RE = re.compile(r"([A-Za-zΑ-Ωα-ω_][\wΑ-Ωα-ω²]*)\s*\(([^()]*)\)")
+DERIVATIVE_RE = re.compile(r"^(?:d|∂)\s*\(?\s*([^()/]+?)\s*\)?\s*/\s*d[tτ]$")
 RELATIONS = ("⟷", "⇔", "⇒", "≥", "≤", ">", "<", "=")
 
 
@@ -33,11 +33,11 @@ def split_relation(expression: str):
 def lhs_role(lhs: str) -> str:
     if DERIVATIVE_RE.fullmatch(lhs):
         return "DERIVATIVE_TARGET_CANDIDATE"
-    if re.fullmatch(r"[A-Za-zΑ-Ωα-ω_][\\wΑ-Ωα-ω²]*\\s*\\([^()]*\\)", lhs):
+    if re.fullmatch(r"[A-Za-zΑ-Ωα-ω_][\wΑ-Ωα-ω²]*\s*\([^()]*\)", lhs):
         return "FUNCTION_DEFINITION_CANDIDATE"
     if lhs and any(op in lhs for op in ("⟷", "⇔", "⇒", "≥", "≤", ">", "<")):
         return "RELATIONAL_EXPRESSION"
-    if re.fullmatch(r"[\\wΑ-Ωα-ω²]+", lhs):
+    if re.fullmatch(r"[\wΑ-Ωα-ω²]+", lhs):
         return "SCALAR_TARGET_CANDIDATE"
     return "UNRESOLVED_LEFT_EXPRESSION"
 
@@ -67,7 +67,7 @@ def _formula_row(eq):
             "right_side_symbol_occurrences": TOKEN_RE.findall(rhs),
             "right_side_function_applications": functions,
             "integral_sign_count": rhs.count("∫"),
-            "differential_measure_tokens": re.findall(r"d\\s*([A-Za-zΑ-Ωα-ω²]+)", rhs),
+            "differential_measure_tokens": re.findall(r"d\s*([A-Za-zΑ-Ωα-ω²]+)", rhs),
         },
         "semantic_contract": {
             "inputs": "UNKNOWN",
