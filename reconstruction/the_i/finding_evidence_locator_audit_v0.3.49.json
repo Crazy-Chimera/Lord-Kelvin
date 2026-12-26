@@ -99,7 +99,7 @@
       "completeness": "AUDIT_SUMMARY_NOT_PRIMARY_SOURCE"
     }
   ],
-  "evidence_record_count": 26,
+  "evidence_record_count": 27,
   "records": [
     {
       "evidence_id": "PSEM01-PHI-EQUATION",
@@ -180,6 +180,22 @@
       "locator_status": "PHYSICAL_PAGE_LOCATED",
       "excerpt_review_status": "LOCAL_SOURCE_PAGE_REVIEWED",
       "note": "Parameter record points to this source page while retaining the Agent Ω self-integral formula ID."
+    },
+    {
+      "evidence_id": "PSEM02-AGENT-OMEGA-RATE",
+      "finding_id": "PSEM-02",
+      "source_kind": "PRIMARY_PDF",
+      "source_document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "physical_pdf_page": 2,
+      "pdf_sha256": "a80e70304583ffd2f3528c60e593037fa8ffaf350a5042a760e69a7443cd5a25",
+      "page_text_sha256": "701cd004604c0a52f07a7251f1c191204124f2d6b8c6dea5cf51892694f95881",
+      "excerpt": "Ω = (1/Φ)·dΦ/dt · (1/R)·dR/dt",
+      "excerpt_kind": "LITERAL_FORMULA",
+      "formula_id": "AGENT_OMEGA.OMEGA_PROCESS_RATE",
+      "formula_registry_status": "EXTERNAL_CORPUS_FORMULA",
+      "locator_status": "PHYSICAL_PAGE_LOCATED",
+      "excerpt_review_status": "LOCAL_SOURCE_PAGE_REVIEWED",
+      "note": "Agent Ω source page contains a second, separate formula in addition to the C_self integral. Its literal expression matches the Ω-layer OMEGA.RATE, but source-corpus identity remains unestablished."
     },
     {
       "evidence_id": "PSEM03-AGENT-CSELF",
