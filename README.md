@@ -511,3 +511,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 #### v0.3.71 verified CI #621
 - CI #621 (`51933257594`) passed on commit `ba1fd2cbec1464c9e499029b8d1aa96ea2b14e2c`: Python 3.11 compileall and 322 tests passed, including v0.3.70 synthetic tests.
 - CI did not access session-uploaded PDFs; the 31/31 primary-layer page-token check is a separate observed session result.
+
+
+### v0.3.72 — Substrate* and C-symbol namespace audit
+- Re-read supplemental Φ Theory, Agent Ω, Architect Ω and Γ source PDFs. Confirmed distinct C constructs: Γ convergence function C, complexity C in Φ/Agent Ω/Architect Ω, and Agent Ω C_self.
+- Found a Γ source ambiguity: physical p.4 states C=1 at Substrate in the convergence-function context; glossary p.56 states unqualified C=0. Retained as unresolved source tension rather than choosing an interpretation.
+- Added machine-readable claim ledger, conservative validator, tests and report. No source equation or runtime profile was changed.
