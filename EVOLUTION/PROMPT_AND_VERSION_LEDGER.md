@@ -495,3 +495,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - No source equations, objective behavior, parameter values or runtime APIs changed. No claim of mathematical/empirical qualification.
 
 - Executable CI follow-up: first run exposed an optional-row-note IndexError; the next run exposed missing namespace metadata and seven colliding RHO Appendix B suffixes. Corrected metadata/ID handling without changing source mathematical expressions. Final Reconstruction CI run #6 (run ID 51916586388, commit 791a5c45fa43f6b7fc579a401a9650a70f15ac96) succeeded: CPython 3.11.18, compileall passed, 74 unittest tests passed, validator CLI smoke check passed. Full provenance and failed-run details: SOURCE_RECOVERY/RECONSTRUCTION_CI_EXECUTION_2026-12-26.md.
+
+
+### v0.3.36 — Executable validation completed (2026-12-26)
+- GitHub Actions Reconstruction CI run #11, run ID 51916737388, executed commit fe387d8a5918fa7a2019d689c2c5a4903e739727; final conclusion success.
+- CPython 3.11.18 setup passed; compileall passed; unittest discovery passed: 74 tests, 0 failures, 0 errors.
+- Crucially, CI was corrected from an initial --help smoke check to an actual repository invocation: `python -m the_i.contract_validation_engine --json`.
+- Actual engine output: ok=true, 0 errors, 10 PROFILE_OPEN_GAPS warnings, 1 SCHEMA_NOT_EXECUTED informational diagnostic. Ten warnings correspond to the ten manifest profile records. Schema was parsed as JSON but no Draft 2020-12 validator was executed.
+- Added SOURCE_RECOVERY/EXECUTABLE_VALIDATION_RESULT_v0.3.36_2026-12-26.md. This Python execution agrees in headline counts with the independent JavaScript v0.3.35 baseline; the two reports retain distinct provenance.
+- No symbolic equation solver, formula evaluator, dimensional checker over all 490 equations, or empirical validation was run. Profile parameter semantics and cross-profile conversion remain partially UNKNOWN.
