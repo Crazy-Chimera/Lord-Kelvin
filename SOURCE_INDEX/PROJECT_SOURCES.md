@@ -554,3 +554,7 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/formula_collision_review.py` — classifies same-page, multi-page and cross-document occurrence patterns.
 - `reconstruction/tests/test_formula_collision_review.py` — verifies RHO same-page and PSI body/appendix multi-page examples.
 - `reconstruction/reports/FORMULA_COLLISION_SOURCE_OCCURRENCE_REVIEW_v0.3.57.md` — occurrence-pattern interpretation boundaries.
+
+
+### v0.3.57 validation
+- CI #349 (`51924688811`): 220 tests passed; collision review 0 errors / 24 UNKNOWN groups; occurrence classification tests passed for 10 same-page, 7 multi-page and 7 cross-document groups.
