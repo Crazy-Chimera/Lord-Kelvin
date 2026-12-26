@@ -40,3 +40,6 @@ The default root is inferred from the module location. The validator reads the f
 ## Validation boundary
 
 The synthetic test suite covers duplicate profile IDs, dangling/duplicate graph edges, invalid lifecycle targets, malformed envelope metadata, THE I D/R gates, independent empty depth collections, Agent Ω authorization, and PRIME phase ordering. Test execution and CI status must be reported separately from this design description. No empirical validation is implied.
+
+
+The repository baseline artifact is recorded at `reconstruction/reports/contract_validation_baseline_v0.3.35.json`. It is a read-only structural audit over the four pinned GitHub JSON inputs, not output from executing the Python engine. The integration regression test now runs `validate_repository` against the checked-out repository and expects zero structural errors plus the ten declared open-gap warnings. Actual Python test execution remains unclaimed until CI or a local run records it.
