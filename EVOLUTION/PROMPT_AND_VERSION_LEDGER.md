@@ -912,7 +912,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 
 ### v0.3.64 — RHO module-collection membership audit (2026-12-26)
 - Added a direct import-level audit of `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`.
-- Ten identical literal Ρ Appendix B expressions are present in each collection: 20 registry rows for ten source-page occurrences. Family labels match 4/10, namespaces 5/10, section labels 0/10.
+- Ten identical literal Ρ Appendix B expressions are present in each collection: 20 registry rows for ten source-page occurrences. Family labels match 10/10, namespaces 6/10, section labels 0/10.
 - The `appendix_b_rho_source_rows.py` docstring says Appendix B duplicates are intentionally excluded while its tuple contains ten Appendix B rows. The contradiction is explicit; intended canonical collection remains UNKNOWN.
 - All ten pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / NO_MERGE. The 490-row primary registry is unchanged.
 - CI integration added; exact latest run must be checked before claiming validation.
