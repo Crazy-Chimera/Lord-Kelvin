@@ -1,0 +1,165 @@
+{
+  "schema_version": "agent-omega.the-i-layer-elegance-evidence-coverage/0.3.76",
+  "status": "SOURCE_COVERAGE_AUDIT; E_COMPONENT_BINDINGS_MOSTLY_UNRECOVERED",
+  "evidence_scope": {
+    "primary_layer_pdfs": 11,
+    "physical_pages": 463,
+    "locator_catalog": "reconstruction/the_i/source_occurrence_locator_catalog_v0.3.38.json",
+    "chat_basis": "BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md",
+    "chat_completeness": "CURATED_BACKUP_NOT_VERBATIM_FULL_TRANSCRIPT"
+  },
+  "chat_recorded_vector": [
+    "E_Φ",
+    "E_Ω",
+    "E_Ω²",
+    "E_ΦΩ²",
+    "E_Γ",
+    "E_Π",
+    "E_Ψ",
+    "E_Θ",
+    "E_Ρ",
+    "E_Σ",
+    "E_ΙΩΤΑ"
+  ],
+  "components": [
+    {
+      "component": "E_PHI",
+      "layer": "Φ",
+      "pdf": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "locator": "pp.12–13",
+      "source_formula": "E=C/K",
+      "binding_status": "EXPLICIT_E_FORMULA; SUBSCRIPTED_E_PHI_BINDING_NOT_EXPLICIT",
+      "notes": "C and K domains/scales unknown; E described as in-elegance ratio."
+    },
+    {
+      "component": "E_OMEGA",
+      "layer": "Ω",
+      "pdf": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "locator": "p.2; p.17",
+      "source_formula": "Ω=(1/Φ)·(dΦ/dt)·(1/R)·(dR/dt); R(Ω)=R₀+α·ln(1+Ω/Ω₀)",
+      "binding_status": "NO_E_OMEGA_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "Process and depth equations are not automatically an elegance component."
+    },
+    {
+      "component": "E_OMEGA2",
+      "layer": "Ω²",
+      "pdf": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "locator": "p.13; pp.18,22",
+      "source_formula": "R=log₂(Ω²_local/Ω²_background); dΩ²/dt=Φ·Ω−λ·Ω²; dΩ²_life/dt=Φ_life·Ω_life",
+      "binding_status": "NO_E_OMEGA2_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "Depth and memory evolution are not definitions of E_Ω²."
+    },
+    {
+      "component": "E_PHI_OMEGA2",
+      "layer": "ΦΩ²",
+      "pdf": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "locator": "p.19; pp.27,32",
+      "source_formula": "R=log₂(ΦΩ²_local/ΦΩ²_background); dΩ²/dt=Φ·Ω·R(Φ,Ω,Ω²)",
+      "binding_status": "NO_E_PHI_OMEGA2_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "R depth and R resonance function are distinct bindings."
+    },
+    {
+      "component": "E_GAMMA",
+      "layer": "Γ",
+      "pdf": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "locator": "p.18; pp.27,33",
+      "source_formula": "R=log₂(Γ_local/Γ_background); dΩ²/dt=Φ·Ω·C(Φ,Ω,Ω²,ΦΩ²)",
+      "binding_status": "NO_E_GAMMA_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "C(…) is convergence function, not the C in E=C/K."
+    },
+    {
+      "component": "E_PI",
+      "layer": "Π",
+      "pdf": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "locator": "p.8; pp.12,14",
+      "source_formula": "R=log₂(Π_local/Π_background); dΩ²/dt=Φ·Ω·M(Φ,Ω,Ω²,ΦΩ²,Γ)",
+      "binding_status": "NO_E_PI_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "M(…) is meaning function; no mapping to E_Π."
+    },
+    {
+      "component": "E_PSI",
+      "layer": "Ψ",
+      "pdf": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "locator": "p.9; pp.13,15",
+      "source_formula": "R=log₂(Ψ_local/Ψ_background); dΩ²/dt=Φ·Ω·U(Φ,Ω,Ω²,ΦΩ²,Γ,Π)",
+      "binding_status": "NO_E_PSI_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "U(…) is expression/harmony function; no mapping to E_Ψ."
+    },
+    {
+      "component": "E_THETA",
+      "layer": "Θ",
+      "pdf": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "locator": "p.13; pp.19,23",
+      "source_formula": "R=log₂(Θ_local/Θ_background); dΩ²/dt=Φ·Ω·A(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ)",
+      "binding_status": "NO_E_THETA_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "A(…) is autognostic function; distinct from Architect Α."
+    },
+    {
+      "component": "E_RHO",
+      "layer": "Ρ",
+      "pdf": "9. P - RELATIONAL CO-DEFINITION (1).pdf",
+      "locator": "p.8; pp.11,13",
+      "source_formula": "R=log₂(Ρ_local/Ρ_background); dΩ²/dt=Φ·Ω·R",
+      "binding_status": "NO_E_RHO_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "Depth R and relational evolution multiplier R are not a defined E_Ρ."
+    },
+    {
+      "component": "E_SIGMA",
+      "layer": "Σ",
+      "pdf": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "locator": "p.8; pp.11,13",
+      "source_formula": "R=log₂(Σ_local/Σ_background); dΩ²/dt=Φ·Ω·Σ; Σ=∫Ρ dΡ",
+      "binding_status": "NO_E_SIGMA_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "Σ as layer, integral and multiplier are separate occurrences; no E_Σ formula."
+    },
+    {
+      "component": "E_IOTA",
+      "layer": "ΙΩΤΑ",
+      "pdf": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "locator": "p.18; pp.27,33",
+      "source_formula": "R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background); dΩ²/dt=Φ·Ω·S(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ,Θ,Ρ,Σ)",
+      "binding_status": "NO_E_IOTA_BINDING_IN_CURRENT_LOCATOR_CATALOGUE",
+      "notes": "S(…) is unity function; ΙΩΤΑ is also described as whole/meta-aspect with ten inputs."
+    }
+  ],
+  "findings": [
+    {
+      "id": "EC-01",
+      "severity": "HIGH",
+      "finding": "The curated THE I backup records an eleven-component E vector, but the source locator and parameter registries only explicitly locate E=C/K in Φ. A source formula for each of the other ten E_i bindings has not been recovered in the current audited catalogue."
+    },
+    {
+      "id": "EC-02",
+      "severity": "HIGH",
+      "finding": "Layer-specific R definitions and evolution multipliers/functions do not by themselves define E_i. Reusing these formulas as elegance components would be an unsupported conversion."
+    },
+    {
+      "id": "EC-03",
+      "severity": "HIGH",
+      "finding": "The explicit Φ formula E=C/K is described as an in-elegance ratio, but its binding to the vector element E_Φ and its pathwise aggregation semantics are not fully specified."
+    },
+    {
+      "id": "EC-04",
+      "severity": "HIGH",
+      "finding": "E_ΙΩΤΑ has no explicit recovered component formula in the current locator catalogue, while ΙΩΤΑ's source expression is a ten-input unifying integral. Its relation to the ten other E_i remains unknown."
+    },
+    {
+      "id": "EC-05",
+      "severity": "MEDIUM",
+      "finding": "The historical eleven-component vector is chat-backed design evidence, not an implementation proof. The v0.3.7 bundle is absent."
+    },
+    {
+      "id": "EC-06",
+      "severity": "MEDIUM",
+      "finding": "No layer-specific E_i unit, domain, normalization, calibration, zero policy or negative policy is established by this crosswalk."
+    }
+  ],
+  "required_policy": [
+    "Keep the eleven chat-recorded E_i identifiers as source-backed design records.",
+    "Do not fill missing E_i formulas using layer R, memory evolution, convergence, meaning, expression, autognosis, relational or unity functions.",
+    "Mark only Φ E=C/K as an explicitly located E formula; do not overstate the E_Φ binding.",
+    "Treat all other E_i formulas as NOT_RECOVERED_IN_CURRENT_AUDITED_CATALOGUE, not as proven absent from every source text.",
+    "Do not compute the geometric mean or E_total from this coverage table.",
+    "Keep source formulas, chat proposals and interpretations in separate evidence classes."
+  ]
+}
