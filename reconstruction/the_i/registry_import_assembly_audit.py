@@ -47,7 +47,7 @@ def _groups(rows,keyfn):
   "count":len(v),"origins":[{"collection":r["collection"],"module":r["module"],
    "formula_id":r["formula_id"],"collection_index":r["collection_index"]} for r in v]}
   for k,v in sorted(groups.items(),key=lambda x:str(x[0])) if len(v)>1]
-def build_registry_import_assembly_audit():
+def _compact_groups(groups):\n return [{"key":g["key"],"count":g["count"],"collections":sorted({o["collection"] for o in g["origins"]}),\n  "formula_ids":sorted({o["formula_id"] for o in g["origins"]})} for g in groups]\ndef build_registry_import_assembly_audit():
  rows=[];collections=[]
  for name,module,values in COLLECTIONS:
   start=len(rows);local=[_row_dict(tuple(r),i,name,module) for i,r in enumerate(values)]
@@ -91,7 +91,7 @@ def validate_registry_import_assembly_audit(data=None):
   "registry_validator_issues","duplicate_formula_id_group_count","duplicate_formula_id_groups",
   "exact_tuple_duplicate_group_count","exact_tuple_duplicate_groups",
   "source_occurrence_multi_collection_group_count","source_occurrence_multi_collection_groups",
-  "source_signature_multi_collection_group_count","source_signature_multi_collection_groups","primary_registry_expected_count")
+  "source_signature_multi_collection_group_count","source_signature_multi_collection_groups","source_occurrence_multi_collection_summaries",\n  "source_signature_multi_collection_summaries","primary_registry_expected_count")
  for field in scalar:
   if x.get(field)!=expected.get(field):errors.append({"code":"ASSEMBLY_AUDIT_RECOMPUTATION_MISMATCH","field":field})
  if x.get("status")!="IMPORT_AND_LITERAL_ROW_ASSEMBLY_ONLY":errors.append({"code":"FALSE_SEMANTIC_STATUS"})
