@@ -44,3 +44,5 @@ jobs:
         run: python -m the_i.parameter_provenance_audit --json
       - name: Execute formula binding reconciliation validator
         run: python -m the_i.formula_binding_reconciliation --json
+      - name: Execute source-page binding evidence validator
+        run: python -m the_i.source_page_binding_audit --json
