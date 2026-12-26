@@ -7,10 +7,10 @@
   "binding_count": 19,
   "status_counts": {
     "SOURCE_LOCATOR_FORMULA_ID_MISMATCH": 8,
-    "MIXED_FORMULA_BINDINGS": 1,
+    "MIXED_FORMULA_BINDINGS": 0,
     "NO_EXACT_SOURCE_EVIDENCE": 3,
     "SOURCE_LOCATED_FORMULA_UNBOUND": 6,
-    "EXACT_FORMULA_BINDING_PRESENT": 1
+    "EXACT_FORMULA_BINDING_PRESENT": 2
   },
   "bindings": [
     {
@@ -129,15 +129,13 @@
       "page": 2,
       "evidence_ids": [
         "PSEM02-AGENT-SELF-INTEGRAL",
-        "PSEM02-AGENT-OMEGA-RATE",
         "PSEM03-AGENT-CSELF",
         "PSEM10-AGENT-CSELF"
       ],
       "evidence_formula_ids": [
-        "AGENT_OMEGA.OMEGA_PROCESS_RATE",
         "AGENT_OMEGA.SELF_STATE_INTEGRAL"
       ],
-      "status": "MIXED_FORMULA_BINDINGS",
+      "status": "EXACT_FORMULA_BINDING_PRESENT",
       "semantic_status": "UNKNOWN",
       "validation_state": "SOURCE_TRANSCRIBED"
     },
@@ -163,7 +161,18 @@
       ],
       "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
       "semantic_status": "UNKNOWN",
-      "validation_state": "SOURCE_TRANSCRIBED"
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "corroborating_evidence_ids": [
+        "PSEM02-AGENT-OMEGA-RATE"
+      ],
+      "corroborating_formula_ids": [
+        "AGENT_OMEGA.OMEGA_PROCESS_RATE"
+      ],
+      "corroborating_relation_status": "LITERAL_MATCH_CANDIDATE_ONLY",
+      "candidate_formula_ids": [
+        "AGENT_OMEGA.OMEGA_PROCESS_RATE",
+        "OMEGA.RATE"
+      ]
     },
     {
       "binding_index": 6,
