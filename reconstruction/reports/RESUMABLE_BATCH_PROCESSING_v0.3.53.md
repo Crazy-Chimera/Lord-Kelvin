@@ -21,3 +21,10 @@ Provide reusable batch primitives so long-running reconstruction work can pause 
 
 ## Validation
 Six tests cover pause/resume equivalence, interrupted chunks, input drift, processor/chunk drift, tamper detection and empty input. CI runs a built-in pause/resume self-check.
+
+
+## v0.3.54 hardening
+- Fixed processed_this_call reporting when max_chunks=0 or when resuming an already-complete checkpoint; it now reports zero records processed during that call.
+- Checkpoint validation now enforces the deterministic chunk-size boundary, not only contiguous ranges and hashes.
+- Boolean values are rejected for chunk_size and max_chunks even though bool is a Python int subtype.
+- Added regression tests for zero-chunk calls, already-complete resume, chunk boundary mutation and boolean arguments.
