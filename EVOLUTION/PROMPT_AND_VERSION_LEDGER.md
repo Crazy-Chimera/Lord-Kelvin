@@ -908,3 +908,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #493 (`51927161314`) passed on exact main HEAD `599ef3a0e10ae8a7e628a76a96e3c7bdd2c233ca`: 275 tests, compileall and all configured validators passed.
 - Pairwise matrix validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 IDs / 189 references; 69 source-definition and 120 non-source-definition occurrences.
 - Candidate classes remain 3 exact structural / 5 semantic alias / 3 label-construct conflicts. No canonical-ID decision or registry migration was made.
+
+
+### v0.3.64 — RHO module-collection membership audit (2026-12-26)
+- Added a direct import-level audit of `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`.
+- Ten identical literal Ρ Appendix B expressions are present in each collection: 20 registry rows for ten source-page occurrences. Family labels match 10/10, namespaces 6/10, section labels 0/10.
+- The `appendix_b_rho_source_rows.py` docstring says Appendix B duplicates are intentionally excluded while its tuple contains ten Appendix B rows. The contradiction is explicit; intended canonical collection remains UNKNOWN.
+- All ten pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / NO_MERGE. The 490-row primary registry is unchanged.
+- CI integration added; exact latest run must be checked before claiming validation.
