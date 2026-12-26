@@ -1176,3 +1176,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved Ω² integral/ODE/life-law distinctions, the Σ definition/evolution tension, Ρ summation namespace and external/layer/PRIME R separation; ΙΩΤΑ remains ten-input.
 - Types, units, domains, codomains, well-posedness and executable transition semantics remain UNKNOWN/NOT_ASSESSED. No source formula, objective, profile conversion or runtime behavior changed.
 - Added regression tests, report, source index and CI invocation. Exact-HEAD CI result must be verified before claiming success.
+
+
+### v0.3.86 — Mathematical operator and well-posedness evidence audit (2026-12-26)
+- Added lexical operator occurrence inventory across all canonical equation-registry source records.
+- Captures literal spans and contexts for integrals, logarithms, derivatives, partial derivatives, gradient/divergence, d'Alembertian, summation glyphs, roots, divisions, powers and limits.
+- Separates derivative-notation slashes from ordinary division candidates; denominator and logarithm argument fragments are review evidence only.
+- Records exact source IDs, layers, namespaces, PDFs, physical pages, sections and verbatim expressions.
+- Operator contracts, types, domains, codomains, denominator conditions, log domains, integral measure/bounds and regularity remain UNKNOWN; existence, uniqueness, stability, dimensional consistency and mathematical validity remain NOT_ASSESSED.
+- Preserves Ω² and Σ source distinctions, Ρ's summation glyph, ΙΩΤΑ's meta-aspect role and distinct R namespaces. No source formula or runtime behavior changed.
+- Added tests, report, source index and CI invocation. CI result pending exact-HEAD verification.
