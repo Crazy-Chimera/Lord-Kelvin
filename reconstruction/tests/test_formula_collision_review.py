@@ -1,0 +1,28 @@
+import unittest
+from the_i.formula_collision_review import build_formula_collision_review,validate_formula_collision_review
+class FormulaCollisionReviewTests(unittest.TestCase):
+ def test_all_literal_collision_groups_are_covered(self):
+  x=build_formula_collision_review();r=validate_formula_collision_review(x)
+  self.assertTrue(r["ok"],r["diagnostics"])
+  self.assertEqual(r["collision_group_count"],24)
+  self.assertEqual(r["collision_record_count"],49)
+ def test_one_cross_corpus_group_remains_unmerged(self):
+  x=build_formula_collision_review()
+  cross=[g for g in x["groups"] if g["collision_scope"]=="CROSS_CORPUS"]
+  self.assertEqual(len(cross),1)
+  ids={m["formula_id"] for m in cross[0]["members"]}
+  self.assertIn("OMEGA.RATE",ids);self.assertIn("AGENT_OMEGA.OMEGA_PROCESS_RATE",ids)
+  self.assertEqual(cross[0]["merge_decision"],"NO_MERGE")
+ def test_all_groups_remain_unreviewed_and_unknown(self):
+  x=build_formula_collision_review()
+  self.assertTrue(all(g["review_status"]=="UNREVIEWED" and g["semantic_equivalence"]=="UNKNOWN" for g in x["groups"]))
+ def test_validator_rejects_merge(self):
+  x=build_formula_collision_review();x["groups"][0]["merge_decision"]="MERGE"
+  self.assertFalse(validate_formula_collision_review(x)["ok"])
+ def test_validator_rejects_semantic_equivalence_claim(self):
+  x=build_formula_collision_review();x["groups"][0]["semantic_equivalence"]="EQUIVALENT"
+  self.assertFalse(validate_formula_collision_review(x)["ok"])
+ def test_validator_rejects_member_tampering(self):
+  x=build_formula_collision_review();x["groups"][0]["members"].pop()
+  self.assertFalse(validate_formula_collision_review(x)["ok"])
+if __name__=="__main__":unittest.main()
