@@ -846,3 +846,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/layer_transition_evidence_audit.py` — 121-pair source relationship matrix, input/co-definition distinction and local evolution inventory.
 - `reconstruction/tests/test_layer_transition_evidence_audit.py` — matrix coverage, IOTA ten-input, mutual Rho and anti-causal-promotion tests.
 - `reconstruction/reports/LAYER_TRANSITION_EVIDENCE_AUDIT_v0.3.84.md` — source evidence classes, transition boundary and limitations.
+
+
+### v0.3.85 — Formal state-transition contract reconstruction
+- `reconstruction/the_i/formal_state_transition_contracts.py` — source-literal derivative/evolution candidate inventory, conservative condition-candidate crosswalk and namespace-aware parameter proposal overlap.
+- `reconstruction/tests/test_formal_state_transition_contracts.py` — provenance, no-fabricated-condition, namespace and anti-executable-transition regression tests.
+- `reconstruction/reports/FORMAL_STATE_TRANSITION_CONTRACTS_v0.3.85.md` — method, preservation constraints and limitations.
