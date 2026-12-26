@@ -26,3 +26,10 @@ PDF SHA-256 fingerprints were calculated from uploaded PDF bytes. Physical page 
 - Repository compatibility audit is a secondary analysis artifact, not the original PRIME-Ω source.
 - Hash and locator consistency does not prove that the interpretation of a source is correct.
 - All semantic findings remain unresolved; UNKNOWN is not PASS.
+
+
+## v0.3.50 integration correction
+- Architect Ω evidence rows now reference the external formula ID `ARCHITECT_OMEGA.A_LIMIT` from the supplemental source corpus registry.
+- The Substrate* `K=1, C=0` passage is classified as literal prose/state assertion, not a formula.
+- The validator now cross-checks its source inventory against the canonical 14-document source manifest and validates external formula IDs against the supplemental corpus registry.
+- The chat snapshot remains explicitly secondary/curated; the validator's UNKNOWN diagnostics remain intentional.
