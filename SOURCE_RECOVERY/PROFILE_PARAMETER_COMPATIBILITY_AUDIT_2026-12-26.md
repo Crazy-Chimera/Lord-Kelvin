@@ -95,3 +95,16 @@ Build a proposal-only parameter registry and validator that checks ownership, so
 ## 8. Validation boundary
 
 This is a source-aware consistency audit based on available artifacts. It does not claim that all first/second-chat messages were recovered, that target values are empirically calibrated, that formulas are physically valid, or that all cross-profile mappings are executable.
+
+
+## 9. Registry metadata correction discovered by executable CI
+
+The first CI runs exposed a registry-construction defect: some source-row tuples had no dedicated namespace field, and seven RHO Appendix B rows reused suffixes already used by RHO in-body rows. The registry also assumed every row had an optional note at index 7.
+
+Corrections applied before the successful run:
+- optional notes are now handled safely;
+- missing namespace metadata on affected PHI and OMEGA rows is filled with deterministic code taxonomy labels derived from layer and equation family. These are repository classification labels, not source-defined namespaces;
+- seven colliding RHO Appendix B suffixes are disambiguated with _APPENDIX_B, preserving both source records and their locators;
+- no mathematical expression or source formula was rewritten.
+
+Successful CI run #6 then compiled the package and ran all 74 tests successfully. See SOURCE_RECOVERY/RECONSTRUCTION_CI_EXECUTION_2026-12-26.md. This verifies software structural behavior only.
