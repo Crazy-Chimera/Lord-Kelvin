@@ -36,4 +36,8 @@ Add a deterministic decision boundary between the source-aware eligibility regis
 
 ## Validation
 
-Eight unit tests cover missing inputs, evidence requirements, supported analytical eligibility, unknown methods, partial implementation, explicit Φ-Ř³ fallback, caller-supplied depth mode, and invalid depth labels. CI is the authoritative execution result; no test result is claimed until the workflow completes.
+Ten unit tests cover missing inputs, evidence requirements, supported analytical eligibility, unknown methods, partial implementation, explicit Φ-Ř³ fallback, caller-supplied depth mode, invalid depth labels, and the exclusion of lifecycle milestones and terminal-state concepts from active method selection. CI is the authoritative execution result; no test result is claimed until the workflow completes.
+
+
+## v0.3.89.1 boundary correction
+Lifecycle milestones are rejected as active method profiles even when their evidence status is historical/specification/plan-only. Substrate* is rejected as a terminal-state concept without an agent method. This closes a false-positive path in the initial gate.
