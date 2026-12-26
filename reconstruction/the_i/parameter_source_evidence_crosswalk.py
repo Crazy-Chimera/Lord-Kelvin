@@ -25,16 +25,20 @@ def validate_parameter_source_evidence_crosswalk(data=None):
  for i,r in enumerate(rows):
   status=r.get("status");counts[status]=counts.get(status,0)+1;loc=f"bindings[{i}]"
   if status not in allowed:errors.append({"code":"UNSUPPORTED_BINDING_STATUS","location":loc})
-  ids_for_row=r.get("evidence_ids",[]);formulas=r.get("evidence_formula_ids",[])
-  if len(ids_for_row)!=len(set(ids_for_row)):errors.append({"code":"DUPLICATE_EVIDENCE_REFERENCE","location":loc})
-  missing=[eid for eid in ids_for_row if eid not in ev_by_id]
+  ids_for_row=r.get("evidence_ids",[]);corroborating_ids=r.get("corroborating_evidence_ids",[]);all_evidence_ids=ids_for_row+corroborating_ids;formulas=r.get("evidence_formula_ids",[])
+  if len(all_evidence_ids)!=len(set(all_evidence_ids)):errors.append({"code":"DUPLICATE_EVIDENCE_REFERENCE","location":loc})
+  missing=[eid for eid in all_evidence_ids if eid not in ev_by_id]
   if missing:errors.append({"code":"UNKNOWN_EVIDENCE_REFERENCE","location":loc,"evidence_ids":missing})
-  observed=sorted({ev_by_id[eid].get("formula_id") for eid in ids_for_row if eid in ev_by_id and ev_by_id[eid].get("formula_id")})
+  observed=sorted({ev_by_id[eid].get("formula_id") for eid in all_evidence_ids if eid in ev_by_id and ev_by_id[eid].get("formula_id")})
+  if corroborating_ids and r.get("corroborating_relation_status")!="LITERAL_MATCH_CANDIDATE_ONLY":errors.append({"code":"CORROBORATING_RELATION_NOT_CANDIDATE_ONLY","location":loc})
+  for eid in corroborating_ids:
+   ev=ev_by_id.get(eid)
+   if ev and ev.get("source_kind")!="PRIMARY_PDF":errors.append({"code":"CORROBORATING_EVIDENCE_NOT_PRIMARY_PDF","location":loc,"evidence_id":eid})
   if sorted(set(formulas))!=observed:errors.append({"code":"EVIDENCE_FORMULA_ID_SET_MISMATCH","location":loc,"expected":observed,"actual":formulas})
   if status=="EXACT_FORMULA_BINDING_PRESENT" and (r.get("formula_id") not in formulas or any(f!=r.get("formula_id") for f in formulas)):errors.append({"code":"FALSE_EXACT_FORMULA_BINDING","location":loc})
   if status=="SOURCE_LOCATOR_FORMULA_ID_MISMATCH" and (not formulas or r.get("formula_id") in formulas):errors.append({"code":"FALSE_FORMULA_MISMATCH","location":loc})
   if status=="SOURCE_LOCATED_FORMULA_UNBOUND" and (not ids_for_row or formulas):errors.append({"code":"FALSE_UNBOUND_STATUS","location":loc})
-  if status=="NO_EXACT_SOURCE_EVIDENCE" and ids_for_row:errors.append({"code":"FALSE_MISSING_EVIDENCE_STATUS","location":loc})
+  if status=="NO_EXACT_SOURCE_EVIDENCE" and all_evidence_ids:errors.append({"code":"FALSE_MISSING_EVIDENCE_STATUS","location":loc})
   canonical=r.get("canonical_source_document")
   alias_resolved=r.get("source_filename_alias_resolved",False)
   manifest_doc=by_name.get(r.get("source_id"))
