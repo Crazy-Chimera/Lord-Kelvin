@@ -269,3 +269,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Distinguished source-expression references from directed runtime dependencies and preserved Ρ mutual co-definition and all established symbol namespaces/conflicts.
 - No runtime code, objective, API, numerical aggregation, or historical v0.3.7 contract changed. No full repository test suite or CI run was performed.
 - Architecture audit commit: f78f4efe167010131b5648d4be14427aec1040fb.
+
+
+### THE I v0.3.15 — extended Appendix B equation registry (2026-12-26)
+- Added 80 literal records for Appendix B items 5 and 7–15 across ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, and ΙΩΤΑ. Combined with the original 59 records, the unified registry now contains 139 records.
+- Added `reconstruction/the_i/appendix_b_extended_rows.py` and merged its rows into `reconstruction/the_i/equation_registry.py`; preserved existing IDs and source namespaces.
+- Updated `reconstruction/tests/test_equation_registry.py` to assert the 139-record count, ten new equation families for each of the eight layers, and locator presence.
+- Directly inspected the corresponding source PDF pages. Structural source-data check: 80/80 rows parse to the expected tuple shape, 80 unique IDs, all eight layers have items 5 and 7–15, no malformed rows detected.
+- Python unit tests, full repository tests, and CI were not run. Validation report: `SOURCE_RECOVERY/EXTENDED_APPENDIX_B_REGISTRY_VALIDATION_2026-12-26.md`.
+- Coverage is complete for the numbered 1–15 Appendix B sequence in those eight PDFs only. Φ, Ω, and Ω² and equation-like material outside these sequences remain for later source recovery.
+- No objective, API, numerical aggregation, or historical v0.3.7 compatibility behavior changed.
+- Architecture commit: adbb88c0293ecc320c54ee9ec5d7586e54069474; validation report commit: b8cb9f6c27610353b5afaefd4c2d270da0d628aa.
