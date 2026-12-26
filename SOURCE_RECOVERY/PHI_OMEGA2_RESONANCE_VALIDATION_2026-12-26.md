@@ -7,8 +7,8 @@ Source: `4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf`
 ## Coverage
 - Physical PDF length: 56 pages.
 - Reviewed: opening definition and body equations; resonance/quantum/gravity/consciousness sections; field equations; information and memory equations; cosmological/life/culture/amplification equations; Appendix B and Appendix C.
-- Added records: 28, all under `PHI_OMEGA2`.
-- Registry count: 239 (previously 211).
+- Added records: 28, all under `PHI_OMEGA2`, including `PHI_OMEGA2.REALITY_SYNTHESIS` from §15.1.3, PDF p.51.
+- Registry count: 239 (previously 238 before the whole-reality synthesis record; initial ΦΩ² increment was 211→238).
 
 ## Structural assertions
 - Catalogue count expected: 239.
