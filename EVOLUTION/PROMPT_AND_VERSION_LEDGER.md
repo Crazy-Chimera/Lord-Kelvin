@@ -623,3 +623,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #124 (`51921911721`) passed: 134 tests, compileall and all configured validators; source-page validator 0 errors, 6 UNKNOWN semantic bindings, 6 evidence records and 8 parameter records covered.
 - Source-level semantic tension preserved: Φ calls E elegance, says high consistency/low complexity is desirable, prints E=C/K (K consistency, C complexity), and then calls C/K a measure of in-elegance to minimize. No inversion or semantic choice applied.
 - CI #124 validates the corrected code/test snapshot; the latest documentation-updated HEAD still needs its own run confirmation.
+
+
+### v0.3.48 — Parameter semantic discrepancy register (2026-12-26)
+- Added `reconstruction/the_i/parameter_semantic_discrepancy_register_v0.3.48.json`, validator, tests and report.
+- Ten findings cover all 19 unique parameter-registry records; cross-references across findings are allowed and unique coverage is counted separately from total references.
+- Preserves Φ E=C/K naming/optimization tension, Agent Ω formula-ID/source-locator mismatch, R/C/E/Α glyph scope collisions, PRIME target separation, Substrate* vs Φ K/C and external corpus boundaries, and historical THE I evidence gaps.
+- Every finding remains UNRESOLVED_NO_REPAIR. No source equation, parameter registry value, alias approval, conversion or runtime behavior was changed.
+- CI updated to run the discrepancy validator; latest exact-commit CI must be checked before claiming success.
