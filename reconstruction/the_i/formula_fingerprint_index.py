@@ -107,6 +107,8 @@ def main():
  x=build_formula_fingerprint_index(pause_after_chunks=a.pause_after_chunks);v=validate_formula_fingerprint_index(x)
  result={k:v for k,v in x.items() if k not in {"records","collision_groups"}}
  result["validation"]=v
- print(json.dumps(result if a.summary else {"index":x,"validation":v},ensure_ascii=False,indent=2))
+ if a.collisions:
+  result["collision_groups"]=x["collision_groups"]
+ print(json.dumps(result if (a.summary or a.collisions) else {"index":x,"validation":v},ensure_ascii=False,indent=2))
  raise SystemExit(0 if v["ok"] else 1)
 if __name__=="__main__":main()
