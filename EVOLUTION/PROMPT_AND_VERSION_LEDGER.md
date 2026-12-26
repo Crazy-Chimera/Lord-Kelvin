@@ -707,3 +707,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Cursor and chunk outputs are stored in one atomic replacement after flush/fsync. Interrupted processing resumes from the last committed chunk; changed inputs or processor contract are rejected.
 - Added six tests and a CI self-check. Processors must be pure or externally idempotent; local checkpoint atomicity cannot roll back third-party side effects.
 - No source equations, parameter values, profile semantics or THE I objective changed.
+
+
+### v0.3.52 — Direct-vs-corroborating evidence correction
+- C_self is EXACT_FORMULA_BINDING_PRESENT for AGENT_OMEGA.SELF_STATE_INTEGRAL because the parameter locator cites that exact formula. The separate Ω process-rate formula on the same page is not treated as a direct C_self binding.
+- The Agent Ω process-rate occurrence is retained as separate corroborating evidence for Omega_process, with relation LITERAL_MATCH_CANDIDATE_ONLY.
+- Crosswalk validator now validates declared direct evidence IDs against the exact source/page and corroborating IDs separately; it no longer assumes every excerpt on a cited PDF page belongs to every parameter on that page.
+- v0.3.52 counts: 8 formula-ID mismatches, 2 exact bindings, 6 source-located formula-unbound, 3 no exact evidence, 0 mixed.
