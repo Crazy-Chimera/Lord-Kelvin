@@ -94,7 +94,9 @@ def validate_registry_import_assembly_audit(data=None):
   "registry_validator_issues","duplicate_formula_id_group_count","duplicate_formula_id_groups",
   "exact_tuple_duplicate_group_count","exact_tuple_duplicate_groups",
   "source_occurrence_multi_collection_group_count","source_occurrence_multi_collection_groups",
-  "source_signature_multi_collection_group_count","source_signature_multi_collection_groups","source_occurrence_multi_collection_summaries",\n  "source_signature_multi_collection_summaries","primary_registry_expected_count")
+  "source_signature_multi_collection_group_count","source_signature_multi_collection_groups",
+  "source_occurrence_multi_collection_summaries","source_signature_multi_collection_summaries",
+  "primary_registry_expected_count")
  for field in scalar:
   if x.get(field)!=expected.get(field):errors.append({"code":"ASSEMBLY_AUDIT_RECOMPUTATION_MISMATCH","field":field})
  if x.get("status")!="IMPORT_AND_LITERAL_ROW_ASSEMBLY_ONLY":errors.append({"code":"FALSE_SEMANTIC_STATUS"})
