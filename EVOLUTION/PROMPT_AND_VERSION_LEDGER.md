@@ -631,3 +631,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserves Φ E=C/K naming/optimization tension, Agent Ω formula-ID/source-locator mismatch, R/C/E/Α glyph scope collisions, PRIME target separation, Substrate* vs Φ K/C and external corpus boundaries, and historical THE I evidence gaps.
 - Every finding remains UNRESOLVED_NO_REPAIR. No source equation, parameter registry value, alias approval, conversion or runtime behavior was changed.
 - CI updated to run the discrepancy validator; latest exact-commit CI must be checked before claiming success.
+
+
+### v0.3.48 — verified CI evidence
+- CI run #141 (`51922172223`) passed on HEAD `8460456eac81e895567865983d38d70a78fbec06`: 138 tests, compileall and all configured validators succeeded.
+- Discrepancy validator: 10 findings, 0 errors, 10 UNKNOWN findings, 19 unique parameter records covered across 31 references.
+- Structural coverage does not resolve the underlying source semantics or prove a mathematical contradiction.
