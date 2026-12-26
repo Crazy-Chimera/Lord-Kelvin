@@ -118,7 +118,7 @@ EQUATIONS: Tuple[SourceEquation, ...] = tuple(
     SourceEquation(
         equation_id=f"{row[0]}.{row[1]}", layer_id=row[0], family=row[2],
         expression=row[3], source_document=DOCS[row[0]], pdf_page=row[4],
-        source_section=row[5], namespace=row[6], notes=(row[7],) if row[7] else (),
+        source_section=row[5], namespace=row[6], notes=(row[7],) if len(row) > 7 and row[7] else (),
     ) for row in _ALL_ROWS
 )
 EQUATIONS_BY_ID = {equation.equation_id: equation for equation in EQUATIONS}
