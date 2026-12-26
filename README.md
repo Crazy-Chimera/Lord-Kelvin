@@ -147,3 +147,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Preserves separate source IDs, corpora and namespaces. The exact match is candidate-only and semantic identity remains UNKNOWN; the Γ Substrate* state assertion is excluded from formula matching.
 - Clarifies PSEM-02: the Agent Ω PDF p.2 itself contains both the self-state integral and the Ω process-rate formula, so the intended Ω parameter binding remains ambiguous between the Agent Ω process-rate record and the Ω-layer OMEGA.RATE record. No parameter record is rewritten.
 - CI executes the concordance validator.
+
+
+## v0.3.52 — Source filename alias and crosswalk hardening
+- Added an explicit one-space filename alias for the RHO PDF source ID while retaining the canonical two-space filename and original parameter record.
+- Reconciled RHO depth evidence: its source page is now located and its generic formula ID remains explicitly mismatched with RHO.R_DEPTH.
+- Strengthened the parameter-source crosswalk to validate evidence IDs/formula IDs, canonical filenames, explicit aliases and physical page ranges.
+- The crosswalk status counts are now 8 formula-ID mismatches, 2 exact bindings, 3 without exact source evidence and 6 source-located but formula-unbound.
