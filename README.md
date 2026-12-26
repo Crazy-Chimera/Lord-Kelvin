@@ -390,3 +390,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - AST-maps all 22 candidate formula IDs to their literal source tuples and verifies the registry's `LAYER.LOCAL_KEY` ID construction.
 - Preserves tuple line, local key, family, namespace, section and source note. All 11 pairs remain canonical UNKNOWN / migration NOT_AUTHORIZED; registry remains 490.
 - CI executes the source-row identity validator.
+
+
+### v0.3.65 — Candidate source tuple field-delta audit
+- Added `reconstruction/the_i/candidate_source_tuple_delta_audit.py`, tests and report.
+- Compares eight literal tuple fields across all 11 candidate pairs, preserving both values and exact difference flags.
+- Source-field differences are not semantic judgments. All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED; registry remains 490.
+- CI executes the delta validator.
