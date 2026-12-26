@@ -75,5 +75,23 @@ class ProfileMethodDecisionGateTests(unittest.TestCase):
         self.assertEqual(result["depth_mode_status"], "UNKNOWN")
         self.assertIn("INVALID_RECURSION_DEPTH_MODE", result["reasons"])
 
+    def test_lifecycle_milestone_is_never_an_active_method_profile(self):
+        result = decide_profile_method(
+            task_type="path_evaluation", active_profile_id="the_i_v039",
+            method_id="v039_multilayer_evaluation_plan", task_method_fit="SUPPORTED",
+            fit_evidence_ref="user:test",
+        )
+        self.assertEqual(result["analytic_status"], "NOT_APPLICABLE")
+        self.assertIn("LIFECYCLE_MILESTONE_IS_NOT_AN_ACTIVE_PROFILE", result["reasons"])
+
+    def test_substrate_terminal_concept_has_no_agent_method(self):
+        result = decide_profile_method(
+            task_type="agent_execution", active_profile_id="substrate_star",
+            method_id="none_terminal_state_only", task_method_fit="SUPPORTED",
+            fit_evidence_ref="user:test",
+        )
+        self.assertEqual(result["analytic_status"], "NOT_APPLICABLE")
+        self.assertIn("TERMINAL_STATE_CONCEPT_HAS_NO_AGENT_METHOD", result["reasons"])
+
 if __name__ == "__main__":
     unittest.main()
