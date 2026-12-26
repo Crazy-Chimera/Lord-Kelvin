@@ -13,4 +13,8 @@ __all__ = [
     "evaluate_objective", "fhat", "khat", "validate_candidate",
     "make_i2_record", "register_i2",
     "EvolutionResult", "RejectedCandidate", "ScoredCandidate", "m_operator",
+    "LayerMetricEvidence", "MetricEvidence", "MetricProvider", "MetricProviderOutput",
+    "path_fingerprint", "validate_metric_output",
 ]
+
+from .metric_provider import LayerMetricEvidence, MetricEvidence, MetricProvider, MetricProviderOutput, path_fingerprint, validate_metric_output
