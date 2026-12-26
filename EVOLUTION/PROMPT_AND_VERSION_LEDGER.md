@@ -587,3 +587,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Audits all 19 parameter registry records against the 490 literal equation records by exact formula ID, preserving unresolved bindings rather than using fuzzy matching.
 - Separates source authority/locator quality, SOURCE_VALUE/TARGET/UNKNOWN classes, literal glyph matches, declared dependencies, missing contract fields and conversion approval.
 - No mathematical derivation, unit compatibility, parameter identity, cross-profile conversion or empirical validity is inferred. CI updated to run the new validator; latest HEAD CI must be checked before claiming success.
+
+
+### v0.3.45 — verified CI evidence
+- CI run #99 (`51921400337`) passed: 124 tests, compileall and all validators; provenance validator reported 19 rows, 0 errors, 92 UNKNOWN diagnostics, 19 unresolved exact formula-ID bindings and 6 glyph-collision groups.
+- CI run #101 (`51921423932`) passed on documentation-updated HEAD `10a550d735dc638eff54c888ce3ca9ddfdfea61d`.
+- The 19 unresolved bindings are not interpreted as missing source formulae; they show the current parameter registry formula IDs do not yet map exactly to the 490-row equation registry.
