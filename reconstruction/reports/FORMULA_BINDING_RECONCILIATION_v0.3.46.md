@@ -28,3 +28,9 @@ Validator checks complete 19-record coverage, exact candidate target IDs, source
 
 ## Next gate
 Review each candidate against the cited source page and original parameter record. External corpora require separate versioned source equation records without pretending they are part of the eleven-layer PDF registry.
+
+
+## Executed CI evidence
+- CI run #108 (`51921611363`) passed: 128 tests, compileall and all configured validators; the binding proposal validator reported 19 records, 0 errors, 8 candidate aliases, 11 unresolved records and 19 UNKNOWN review diagnostics.
+- CI run #111 (`51921636238`) passed on the documentation-updated HEAD `41ec4c44cc6ea9dc468ddb8ab2597c9754df389b`.
+- These checks establish structural integrity only. No candidate alias has been approved or promoted to an executable binding.
