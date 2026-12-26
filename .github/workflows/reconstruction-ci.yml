@@ -66,5 +66,7 @@ jobs:
         run: python -m the_i.supplemental_source_corpus_registry --json
       - name: Execute source document manifest validator
         run: python -m the_i.source_document_manifest --json
+      - name: Execute source byte integrity audit (bytes unavailable in CI remain UNKNOWN)
+        run: python -m the_i.source_byte_integrity_audit --json
       - name: Execute cross-corpus formula concordance validator
         run: python -m the_i.cross_corpus_formula_concordance --json
