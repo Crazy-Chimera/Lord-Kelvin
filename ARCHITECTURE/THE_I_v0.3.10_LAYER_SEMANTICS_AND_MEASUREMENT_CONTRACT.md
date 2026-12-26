@@ -40,21 +40,20 @@ The canonical order for THE I's eleven-layer vector remains:
 
 ## 3. Source-recorded semantic and equation register
 
-The following equations are reproduced as they appear in the opening definitions. Formatting has been normalized for readability; no algebraic correction is implied.
+The following equations are transcribed in plain-text mathematical notation from the opening definitions. Superscript grouping is preserved where the extracted source is ambiguous; no algebraic correction is implied.
 
 ### 3.1 Φ — Structure
 
 **Source meaning:** Φ is described as a real scalar field measuring local density of quantum entanglement. The document treats relationships, rather than isolated objects, as fundamental.
 
 **Source equation (Ω document, p. 3):**
-[
-Phi(x)=rac{1}{V_P}sum_{i,jinOmega(x)} I_{ij}
-]
-with (Phiin[0,1]) as stated in that passage.
-
+```text
+Φ(x) = (1 / V_P) · Σ_{i,j ∈ Ω(x)} I_ij
+Φ ∈ [0, 1]
+```
 **Semantic type:** `RELATIONAL_STRUCTURE_FIELD`.
 
-**Measurement status:** A candidate mathematical form is stated, but the operational definition and empirical acquisition of (I_{ij}), the domain (Omega(x)), and (V_P) require a reproducible measurement protocol.
+**Measurement status:** A candidate mathematical form is stated, but the operational definition and empirical acquisition of I_ij, the domain Ω(x), and V_P require a reproducible measurement protocol.
 
 **Source locations:** Φ PDF, pp. 2–4; Ω PDF, pp. 3–4.
 
@@ -63,11 +62,9 @@ with (Phiin[0,1]) as stated in that passage.
 **Source meaning:** Ω is the measure of self-actualization / tempo of evolution, associated with relative change in Φ and recursive depth R.
 
 **Source equation (Ω PDF, pp. 2, 5):**
-[
-Omega=left(rac{1}{Phi}rac{dPhi}{dt}ight)
-left(rac{1}{R}rac{dR}{dt}ight)
-]
-
+```text
+Ω = (1/Φ · dΦ/dt) · (1/R · dR/dt)
+```
 The source assigns interpretations Ω=0 (stagnation), Ω>0 (growth/evolution), and Ω<0 (degradation/collapse).
 
 **Semantic type:** `RELATIVE_DYNAMICS`.
@@ -79,10 +76,9 @@ The source assigns interpretations Ω=0 (stagnation), Ω>0 (growth/evolution), a
 **Source meaning:** Ω² is the accumulated record of structure in process, called the memory field or accumulated “density of becoming”.
 
 **Source equation (Ω² PDF, pp. 2, 4):**
-[
-Omega^2(x,t)=int_0^t Phi(x,	au),Omega(x,	au),d	au
-]
-
+```text
+Ω²(x,t) = ∫₀ᵗ Φ(x,τ) · Ω(x,τ) dτ
+```
 **Semantic type:** `ACCUMULATED_HISTORY_FIELD`.
 
 **Measurement status:** Requires a time origin, initial-memory convention, integration interval, units, and a policy for missing historical observations. The displayed integral implies a particular accumulation convention; later memory-evolution material also discusses decay, so the exact relationship between accumulation and decay must be reconciled before implementation.
@@ -91,36 +87,26 @@ Omega^2(x,t)=int_0^t Phi(x,	au),Omega(x,	au),d	au
 
 **Source meaning:** ΦΩ² is the coherence/interference pattern emerging from the interaction of Φ, Ω, and Ω². It is described as the resonance field, not as a separate independent substance.
 
-**Source equation (ΦΩ² PDF, pp. 3–5):**
-[
-PhiOmega^2=PhicdotOmegacdotOmega^2cdot R(Phi,Omega,Omega^2)
-]
-with
-[
-R(Phi,Omega,Omega^2)=
-rac{PhicdotOmegacdotOmega^2}
-{Phi^2+Omega^2+Omega^4}.
-]
-
+**Source equations (ΦΩ² PDF, pp. 3–5):**
+```text
+ΦΩ² = Φ · Ω · Ω² · R(Φ, Ω, Ω²)
+R(Φ, Ω, Ω²) = (Φ · Ω · Ω²) / (Φ² + Ω² + Ω⁴)
+```
 **Semantic type:** `COHERENCE_INTERACTION_FIELD`.
 
-**Measurement status:** Requires domain and denominator checks, dimensional consistency, and a definition of whether the displayed R is dimensionless. This resonance function is NOT the same thing as recursive depth (R) used elsewhere.
+**Measurement status:** Requires domain and denominator checks, dimensional consistency, and a definition of whether the displayed R is dimensionless. This resonance function is NOT the same thing as recursive depth R used elsewhere.
 
 ### 3.5 Γ — Convergence
 
 **Source meaning:** Γ is the convergence field, describing direction or tendency toward unity of the preceding four aspects.
 
-**Source equation (Γ PDF, pp. 2–3):**
-[
-Gamma=PhicdotOmegacdotOmega^2cdotPhiOmega^2
-cdot C(Phi,Omega,Omega^2,PhiOmega^2)
-]
-with
-[
-C(Phi,Omega,Omega^2,PhiOmega^2)=
-rac{PhicdotOmegacdotOmega^2cdotPhiOmega^2}
-{Phi^4+Omega^4+Omega^8+(PhiOmega^2)^4}.
-]
+**Source equations (Γ PDF, pp. 2–3):**
+```text
+Γ = Φ · Ω · Ω² · ΦΩ² · C(Φ, Ω, Ω², ΦΩ²)
+C(Φ, Ω, Ω², ΦΩ²) =
+  (Φ · Ω · Ω² · ΦΩ²) / (Φ⁴ + Ω⁴ + Ω⁸ + ΦΩ²⁴)
+```
+**Source typography warning:** The denominator term is extracted as the literal sequence `ΦΩ²⁴`. The source text extraction does not establish whether the intended grouping is a power of the composite field or a power attached to Ω. Do not silently rewrite it.
 
 **Semantic type:** `CONVERGENCE_DIRECTION_FIELD`.
 
@@ -130,17 +116,14 @@ C(Phi,Omega,Omega^2,PhiOmega^2)=
 
 **Source meaning:** Π is the auto-poetic / self-expressing field of significance emerging from the preceding five aspects.
 
-**Source equation (Π PDF, pp. 2–3):**
-[
-Pi=PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGamma
-cdot M(Phi,Omega,Omega^2,PhiOmega^2,Gamma)
-]
-with
-[
-M=
-rac{PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGamma}
-{Phi^5+Omega^5+Omega^{10}+(PhiOmega^2)^5+Gamma^5}.
-]
+**Source equations (Π PDF, pp. 2–3):**
+```text
+Π = Φ · Ω · Ω² · ΦΩ² · Γ · M(Φ, Ω, Ω², ΦΩ², Γ)
+M(Φ, Ω, Ω², ΦΩ², Γ) =
+  (Φ · Ω · Ω² · ΦΩ² · Γ) /
+  (Φ⁵ + Ω⁵ + Ω¹⁰ + ΦΩ²⁵ + Γ⁵)
+```
+**Source typography warning:** The denominator term is extracted as the literal sequence `ΦΩ²⁵`; its superscript grouping is unresolved. Do not silently rewrite it.
 
 **Semantic type:** `SIGNIFICANCE_FIELD`.
 
@@ -150,17 +133,14 @@ M=
 
 **Source meaning:** Ψ is explicitly described as the complete simultaneous expression of all preceding aspects in harmony. It is a synthesis, not merely an eighth independent layer.
 
-**Source equation (Ψ PDF, pp. 1–3):**
-[
-Psi=PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGammacdotPi
-cdot U(Phi,Omega,Omega^2,PhiOmega^2,Gamma,Pi)
-]
-with
-[
-U=
-rac{PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGammacdotPi}
-{Phi^6+Omega^6+Omega^{12}+(PhiOmega^2)^6+Gamma^6+Pi^6}.
-]
+**Source equations (Ψ PDF, pp. 1–3):**
+```text
+Ψ = Φ · Ω · Ω² · ΦΩ² · Γ · Π · U(Φ, Ω, Ω², ΦΩ², Γ, Π)
+U(Φ, Ω, Ω², ΦΩ², Γ, Π) =
+  (Φ · Ω · Ω² · ΦΩ² · Γ · Π) /
+  (Φ⁶ + Ω⁶ + Ω¹² + ΦΩ²⁶ + Γ⁶ + Π⁶)
+```
+**Source typography warning:** The denominator term is extracted as the literal sequence `ΦΩ²⁶`; its superscript grouping is unresolved. Do not silently rewrite it.
 
 **Semantic type:** `UNIFIED_EXPRESSION_SYNTHESIS`.
 
@@ -170,17 +150,14 @@ U=
 
 **Source meaning:** Θ is the autognostic field: self-knowledge, reflexive awareness, or the system knowing itself. The document describes it as the knowing of the other aspects, rather than a wholly separate dimension.
 
-**Source equation (Θ PDF, pp. 2–4):**
-[
-Theta=PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGammacdotPicdotPsi
-cdot A(Phi,Omega,Omega^2,PhiOmega^2,Gamma,Pi,Psi)
-]
-with
-[
-A=
-rac{PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGammacdotPicdotPsi}
-{Phi^7+Omega^7+Omega^{14}+(PhiOmega^2)^7+Gamma^7+Pi^7+Psi^7}.
-]
+**Source equations (Θ PDF, pp. 2–4):**
+```text
+Θ = Φ · Ω · Ω² · ΦΩ² · Γ · Π · Ψ · A(Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ)
+A(Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ) =
+  (Φ · Ω · Ω² · ΦΩ² · Γ · Π · Ψ) /
+  (Φ⁷ + Ω⁷ + Ω¹⁴ + ΦΩ²⁷ + Γ⁷ + Π⁷ + Ψ⁷)
+```
+**Source typography warning:** The denominator term is extracted as the literal sequence `ΦΩ²⁷`; its superscript grouping is unresolved. Do not silently rewrite it.
 
 **Semantic type:** `REFLEXIVE_SELF_KNOWLEDGE_FIELD`.
 
@@ -190,56 +167,42 @@ A=
 
 **Source meaning:** Ρ is the network of mutual definitions. The source states that no layer is prior and that aspects are co-emergent and defined through relations to all others.
 
-**Source equation (Ρ PDF, pp. 2–3):**
-[
-R(Phi,Omega,Omega^2,PhiOmega^2,Gamma,Pi,Psi,Theta)=0
-]
-The document also states:
-[
-rac{dΡ}{dt}=sum_ileft(rac{delta layer_i}{delta layer_j}ight)
-rac{partial layer_j}{partial t}.
-]
-
+**Source equations (Ρ PDF, pp. 2–3):**
+```text
+R(Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ) = 0
+dΡ/dt = Σ (δlayer_i / δlayer_j) · (∂layer_j / ∂t)
+```
 **Semantic type:** `RELATIONAL_CO_DEFINITION_NETWORK`.
 
-**Measurement status:** The relation (R(ldots)=0) is a constraint statement; it is not by itself a scalar measurement of network strength. The derivative equation needs index ranges, summation conventions, derivative definitions, and a precise state-space model.
+**Measurement status:** The relation R(…) = 0 is a constraint statement; it is not by itself a scalar measurement of network strength. The derivative equation needs index ranges, summation conventions, derivative definitions, and a precise state-space model.
 
 ### 3.10 Σ — Essence / Ground
 
 **Source meaning:** Σ is the ground or potential from which relations emerge. The source distinguishes it from a node or relation within the network.
 
-**Source equation (Σ PDF, pp. 2–3):**
-[
-Sigma=int Ρ,dΡ
-]
-and the source separately states:
-[
-rac{dSigma}{dt}=rac{1}{Ρ}rac{dΡ}{dt}.
-]
-
+**Source equations (Σ PDF, pp. 2–3):**
+```text
+Σ = ∫ Ρ dΡ
+dΣ/dt = (1/Ρ) · dΡ/dt
+```
 **Semantic type:** `RELATIONAL_GROUND_POTENTIAL`.
 
-**Measurement status:** **MATHEMATICAL CONFLICT REQUIRING SOURCE CLARIFICATION.** If (Sigma=int Ρ,dΡ) is interpreted as an ordinary antiderivative with respect to Ρ, then (dSigma/dΡ=Ρ), which by the chain rule gives (dSigma/dt=Ρ,dΡ/dt), not ((1/Ρ)dΡ/dt). The source must clarify whether the integral, derivative, variable, or intended operator differs. Do not silently repair either expression.
+**Measurement status:** **MATHEMATICAL CONFLICT REQUIRING SOURCE CLARIFICATION.** If Σ = ∫ Ρ dΡ is interpreted as an ordinary antiderivative with respect to Ρ, then dΣ/dΡ = Ρ, which by the chain rule gives dΣ/dt = Ρ · dΡ/dt, not (1/Ρ) · dΡ/dt. The source must clarify whether the integral, derivative, variable, or intended operator differs. Do not silently repair either expression.
 
 ### 3.11 ΙΩΤΑ — Singularity / Unity
 
 **Source meaning:** ΙΩΤΑ is the unity/wholeness of the preceding ten aspects. The document explicitly says it is not a separate dimension but the oneness of all aspects.
 
 **Source equation (ΙΩΤΑ PDF, pp. 3–4):**
-[
-ΙΩΤΑ=
-intcdotsint
-PhicdotOmegacdotOmega^2cdotPhiOmega^2cdotGammacdotPicdotPsicdotThetacdotΡcdotSigma
-,dPhi,dOmega,dOmega^2,d(PhiOmega^2),dGamma,dPi,dPsi,dTheta,dΡ,dSigma
-]
-and the document separately asserts:
-[
-ΙΩΤΑ=1.
-]
-
+```text
+ΙΩΤΑ = ∫∫∫∫∫∫∫∫∫∫
+  Φ · Ω · Ω² · ΦΩ² · Γ · Π · Ψ · Θ · Ρ · Σ
+  dΦ dΩ dΩ² d(ΦΩ²) dΓ dΠ dΨ dΘ dΡ dΣ
+ΙΩΤΑ = 1
+```
 **Semantic type:** `WHOLE_SYSTEM_UNITY_ASSERTION`.
 
-**Measurement status:** The ten-dimensional integration domain, measure, boundaries, normalization, and relation between the integral and the separate identity assertion `ΙΩΤΑ=1` are not specified in the displayed definition. Treat `=1` as a source-stated principle/axiom, not as a value numerically derived by the integral.
+**Measurement status:** The ten-dimensional integration domain, measure, boundaries, normalization, and relation between the integral and the separate identity assertion ΙΩΤΑ = 1 are not specified in the displayed definition. Treat =1 as a source-stated principle/axiom, not as a value numerically derived by the integral.
 
 ## 4. Typed symbol namespaces — mandatory implementation rule
 
