@@ -54,3 +54,17 @@ Run the source-aware method eligibility register:
     python -m the_i.profile_method_eligibility_audit
 
 This distinguishes source-described methods, partial specifications, historical milestones, repository reconstruction components and implementation/validation status across the ten canonical taxonomy objects. It does not claim that a source-described method is executable, and it does not change profile identity, equations, parameters or runtime behavior.
+
+
+## v0.3.89 profile-aware method decision gate
+
+The decision gate requires an explicit task type, active profile, registered method, caller-supplied task/method fit state, and evidence reference for a supported fit. It distinguishes analytical eligibility from execution, which remains NOT_VERIFIED. Φ-Ř³ fallback is an authorization/routing status only; recursion depth mode is caller-supplied and is never derived from original R.
+
+Run the module self-description:
+
+    python -m the_i.profile_method_decision_gate_v0_3_89
+
+Run its tests with the standard unittest suite.
+
+
+**v0.3.89 boundary correction:** lifecycle milestones are not eligible active profiles, and Substrate* remains a terminal-state concept rather than an agent method. Regression tests enforce both exclusions.
