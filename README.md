@@ -220,3 +220,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Added a structured review of 24 literal collision groups (49 formula records), with scope labels and no-merge/UNKNOWN safeguards.
 - Added an opt-in source-byte verifier: local mounted PDFs matched the 14 manifest SHA-256 values; missing bytes in CI remain UNKNOWN, not a match.
 - CI now runs the collision review validator and the source-byte verifier (which reports unavailable bytes without failing structural CI).
+
+
+### v0.3.56 verified CI result
+- CI #320 (`51924267046`) passed with 210 tests and all configured validators.
+- Collision scope: 17 within-layer, 6 cross-layer, 1 cross-corpus (24 groups / 49 records); all 24 remain UNKNOWN and unmerged.
+- Source-byte verifier in CI: 14 unavailable / UNKNOWN, 0 mismatches; local mounted PDF check separately matched 14/14 manifest hashes.
