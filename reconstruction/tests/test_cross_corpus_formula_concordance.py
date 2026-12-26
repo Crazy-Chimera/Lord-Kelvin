@@ -32,4 +32,9 @@ class CrossCorpusFormulaConcordanceTests(unittest.TestCase):
   d=build_cross_corpus_formula_concordance()
   d["formula_records"][0]["candidate_matches"]=[{"formula_id":"PHI.DEF"}]
   self.assertFalse(validate_cross_corpus_formula_concordance(d)["ok"])
+ def test_validator_rejects_candidate_page_mutation(self):
+  d=build_cross_corpus_formula_concordance()
+  row=next(x for x in d["formula_records"] if x["candidate_matches"])
+  row["candidate_matches"][0]["physical_pdf_page"]=999
+  self.assertFalse(validate_cross_corpus_formula_concordance(d)["ok"])
 if __name__=="__main__":unittest.main()
