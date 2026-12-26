@@ -358,3 +358,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Joins all 11 candidate pairs with the v0.3.60 3/5/3 class and v0.3.62 reference counts, source-definition paths, file overlap and reference kinds.
 - Matrix preserves 189 occurrences: 69 source-definition and 120 non-source-definition references. Every pair remains canonical UNKNOWN / migration NOT_AUTHORIZED.
 - CI executes the pairwise matrix validator. No registry rows or IDs are changed.
+
+
+### v0.3.62 exact-HEAD CI #486
+- CI #486 (`51927028405`) passed on exact main commit `4fbf46aac97f24deaac145ab9b7a70e8783a037e`: 275 tests and all configured validators succeeded.
+- Candidate reference scan: 235 files scanned, 11 referenced, 189 occurrences / 22 IDs; 0 errors / 22 UNKNOWN removal decisions.
+- RHO locator crosswalk: 10 pairs / 20 registry records / 10 source-page occurrences; 0 errors / 10 UNKNOWN; 9 topic matches / 1 wording variant.
