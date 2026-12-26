@@ -75,3 +75,20 @@ def test_i2_strict_threshold_and_registry():
 def test_epsilon_must_be_explicit():
     with pytest.raises(ValueError, match="EPSILON_NOT_CONFIGURED"):
         make_i2_record(candidate(), evaluate_objective(metrics()), None)
+
+def test_khat_checks_serialized_path_endpoints_and_negative_costs():
+    c = candidate()
+    bad_path = PathCandidate(
+        candidate_id=c.candidate_id, start_state=c.start_state, end_state=c.end_state,
+        states=("X", "B"), metric_ref=c.metric_ref, layer_costs=c.layer_costs,
+        model_version=c.model_version, provenance=c.provenance,
+    )
+    assert "ENDPOINT_MISMATCH" in khat(bad_path, "A", "B").reason_codes
+    negative = {k: 1.0 for k in CANONICAL_LAYERS}
+    negative["Ρ"] = -1.0
+    bad_cost = PathCandidate(
+        candidate_id=c.candidate_id, start_state=c.start_state, end_state=c.end_state,
+        states=c.states, metric_ref=c.metric_ref, layer_costs=negative,
+        model_version=c.model_version, provenance=c.provenance,
+    )
+    assert "NEGATIVE_LAYER_COST" in khat(bad_cost, "A", "B").reason_codes
