@@ -238,3 +238,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Fingerprint members now preserve source family, namespace and source-section locators.
 - Collision review distinguishes 10 same-document/same-page groups, 7 same-document/multi-page groups and 7 cross-document groups.
 - Same-page collisions are review candidates, not assumed duplicate rows; body/Appendix B repetitions and cross-document literal matches remain distinct.
+
+
+### v0.3.57 verified CI
+- CI #349 (`51924688811`) passed with 220 tests; collision review validator 0 errors / 24 UNKNOWN groups.
+- Occurrence patterns: 10 same-document/same-page, 7 same-document/multi-page and 7 cross-document.
