@@ -191,5 +191,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Ω² additionally states R_total=R+R_memory; R_memory is described as memory of past recursive states but lacks a recovered operational definition.
 - IZO-Φ v6.0 Part V/§7.7 states dΩ²/dt=Φ·Ω·R. The detailed Ω² PDF separately states dΩ²/dt=Φ·Ω−λ·Ω². This is a prompt-vs-layer-source discrepancy in addition to the Ω² plain-integral-vs-decay-ODE consistency issue. Keep source namespaces separate.
 - Updated ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md and SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md; updated the source dossier and prompt reference.
-- Refreshed local recovery ZIP with the expanded audit. SHA-256: 6a61859f47efeb55aec1016e601d3c04c1865c4a8730bec7e47018dd45caf2ba.
+- Refreshed local recovery ZIP with the expanded audit. SHA-256: 38725b0e649e15ae6e7f84e8b449d31c288466927ec224141b006982a338643e.
 - Relevant commits: cross-layer table expansion 0d1107fc2786d0576f8119accd47ee8be2b732e1; full namespace map aec46c639ce413b168864f6da8fea8f51e04943b; Ω depth coverage 5ac89169587ef5d4c5f4d7e6520ee1c4b070e8a5; source dossier update 1cdb4eb717fe5083eef9da8f28c374cdaca91e69; prompt block repair 57c4887ab82bcedb8148437637b1d16245c5fb05; source-index update a348653a18afae9a43c7480f145620cc0a2552ee.
+
+
+### Final source-recovery package refresh (2026-12-26)
+- Added the full cross-layer recursive-depth register to the local ZIP, including Ω's dynamic R function/ODE, all eight layer-local log-ratio formulas, Ρ/Σ feedback laws, Ω² accumulation/decay mismatch, R_total/R_memory, and the IZO-Φ v6.0 prompt's distinct dΩ²/dt=ΦΩR equation.
+- Final local ZIP SHA-256: 38725b0e649e15ae6e7f84e8b449d31c288466927ec224141b006982a338643e.
+- Integrity verification: all package-file hashes passed; ZIP archive test passed; clean-room tests remained 14/14 and compileall passed.
+- The reconstruction's code contract remains unchanged: EXTERNAL + THETA + RHO + SIGMA only, because the historical v0.3.7 chat explicitly reports that narrower profile. The other source-defined R contexts are documented candidates, not silently added bases.
