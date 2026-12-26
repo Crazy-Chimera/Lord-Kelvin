@@ -309,4 +309,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ### v0.3.60 verified CI
 - CI #418 (`51925865489`) passed with 257 tests; dedup proposal validator 0 errors / 11 UNKNOWN decisions.
 - Candidate classes: 3 exact structural, 5 semantic alias, 3 label/construct conflict. No rows were removed; primary registry remains 490.
-\n\n### v0.3.61 verified CI\n- CI #431 (`51926024361`) passed with 258 tests and all configured validators.\n- Review matrix: 11 candidate clusters / 22 registry rows, 0 structural errors, 11 UNKNOWN manual-review findings; classes 3 exact structural, 5 semantic alias, 3 label/construct conflict.\n- Primary registry remains 490; no rows merged, deleted or re-keyed.\n
+
+
+### v0.3.61 verified CI
+- CI #431 (`51926024361`) passed with 258 tests and all configured validators.
+- Review matrix: 11 candidate clusters / 22 registry rows, 0 structural errors, 11 UNKNOWN manual-review findings; classes 3 exact structural, 5 semantic alias, 3 label/construct conflict.
+- Primary registry remains 490; no rows merged, deleted or re-keyed.
