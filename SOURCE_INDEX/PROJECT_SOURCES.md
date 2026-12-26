@@ -767,3 +767,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/substrate_ontology_audit_validator.py` — ensures Iota remains a ten-input unifying meta-aspect, preserves Ω dual Substrate values and disallows unsupported 11D state-vector assertions.
 - `reconstruction/tests/test_substrate_ontology_audit.py` — regression tests.
 - `reconstruction/reports/SUBSTRATE_ONTOLOGY_LAYER_STATUS_AUDIT_v0.3.73.md` — source review of layer-status claims, Iota's ten-input integral, Ω=∞/0 and typed Substrate terminal conditions.
+
+
+### v0.3.74 — Canonical profile/object taxonomy
+- `reconstruction/the_i/canonical_profile_object_taxonomy_v0.3.74.json` — ten-row legacy-ID crosswalk with canonical object classes and runtime maturity.
+- `reconstruction/the_i/canonical_profile_object_taxonomy_validator.py` — prevents lifecycle milestones, source-layer catalogue and Substrate* target from being misclassified as executable profiles.
+- `reconstruction/tests/test_canonical_profile_object_taxonomy.py` — taxonomy regression tests.
+- `reconstruction/reports/CANONICAL_PROFILE_OBJECT_TAXONOMY_v0.3.74.md` — classification rationale and source-authority rules.
