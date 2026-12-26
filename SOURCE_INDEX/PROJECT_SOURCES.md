@@ -321,3 +321,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/profile_parameter_validation_engine.py` — conservative standard-library validator; unknown contracts remain UNKNOWN rather than PASS.
 - `reconstruction/tests/test_profile_parameter_validation_engine.py` — synthetic tests for duplicate keys, namespace separation, versioning, unknowns, target status and conversion evidence.
 - `reconstruction/reports/PROFILE_PARAMETER_REGISTRY_v0.3.37.md` — scope, provenance limitations and next gaps.
+
+
+## v0.3.38 — Primary source occurrence locator audit
+- `reconstruction/the_i/source_occurrence_locator_catalog_v0.3.38.json` — 11-layer catalog of PDF physical page locators for layer definitions/depth formulas and evolution equations.
+- `reconstruction/reports/SOURCE_OCCURRENCE_LOCATOR_AUDIT_v0.3.38.md` — cross-layer findings, overloaded-symbol cautions and extraction limits.
+- `reconstruction/tests/test_source_occurrence_locator_catalog.py` — regression tests for 11-layer coverage, physical page locators and retained cautions.
+- `reconstruction/the_i/profile_parameter_registry_proposal.json` — corrected primary source file/page references for the parameters where direct PDF evidence exists; chat-derived THE I and PRIME targets remain separately attributed.
+- `.github/workflows/reconstruction-ci.yml` — additionally executes the profile parameter validation engine CLI. New run pending.
