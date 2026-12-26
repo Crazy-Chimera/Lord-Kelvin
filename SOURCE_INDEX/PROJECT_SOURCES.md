@@ -631,3 +631,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - CI #471 (`51926722550`): 269 tests passed; candidate-reference validator 0 errors / 22 UNKNOWN; 22 formula IDs, 189 occurrences, 11 referenced files, 232 scanned files.
 - Category counts: 100 AUDIT_ARTIFACT, 69 SOURCE_DEFINITION, 20 TEST_FIXTURE. No literal profile/runtime binding or documentation occurrence found; indirect dependencies remain unassessed.
 - RHO locator crosswalk validator: 0 errors / 10 UNKNOWN; 10 clusters, 20 registry rows, 10 page occurrences; topic labels 9 match / 1 variant.
+
+
+### v0.3.62 exact-HEAD validation
+- CI #477 (`51926874674`) passed on exact main commit `a62900795fe9ff5104c2e0d46a26df3c49ed062b`: 269 tests and all configured validators passed.
+- Candidate reference impact: 0 errors / 22 UNKNOWN; 22 IDs, 189 occurrences, 11 referenced files / 232 scanned.
+- RHO locator crosswalk: 0 errors / 10 UNKNOWN; 10 clusters, 20 registry records, 10 page occurrences; 9 topic matches / 1 variant.
