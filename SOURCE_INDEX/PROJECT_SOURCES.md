@@ -436,3 +436,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_source_document_manifest.py` — document count, page-boundary, hash-format and corpus-role tests.
 - `reconstruction/reports/SOURCE_DOCUMENT_MANIFEST_v0.3.50.md` — inventory and CI limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the source-document manifest validator.
+
+
+## v0.3.49 — Finding evidence locator audit
+- `reconstruction/the_i/finding_evidence_locator_audit_v0.3.49.json` — 26 source evidence records linked to all 10 semantic discrepancy findings.
+- `reconstruction/the_i/finding_evidence_locator_audit.py` — validates physical PDF page/hash metadata, chat/repository evidence classes, internal/external formula IDs and source manifest alignment.
+- `reconstruction/tests/test_finding_evidence_locator_audit.py` — traceability, formula-ID and page-boundary regression tests.
+- `reconstruction/reports/FINDING_EVIDENCE_LOCATOR_AUDIT_v0.3.49.md` — evidence coverage and limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the evidence locator validator.
