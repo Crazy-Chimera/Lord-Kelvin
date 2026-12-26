@@ -9,25 +9,23 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from collections import Counter
-from pathlib import Path
 from typing import Dict, List
 
 from .equation_registry import EQUATIONS
 
 TOKENS = ("ΙΩΤΑ", "ΦΩ²", "Ω²", "Φ", "Ω", "Γ", "Π", "Ψ", "Θ", "Ρ", "Σ", "Α",
           "R", "C", "S", "I", "A", "M", "P", "D", "E")
-TOKEN_RE = re.compile(r"(?<![\\w])(?:" + "|".join(re.escape(x) for x in TOKENS) + r")(?![\\w])")
+TOKEN_RE = re.compile(r"(?<![\w])(?:" + "|".join(re.escape(x) for x in TOKENS) + r")(?![\w])")
 
 # These are explicit syntactic descriptions, not claims about the source's ontology.
 def _candidate_role(expr: str, glyph: str, start: int, end: int, family: str, namespace: str) -> str:
     left = expr[max(0, start - 24):start]
     right = expr[end:min(len(expr), end + 24)]
-    if re.match(r"\\s*\\(", right):
+    if re.match(r"\s*\(", right):
         return "FUNCTION_APPLICATION_CANDIDATE"
-    if re.search(r"d\\s*$", left) and re.match(r"/dt", right):
+    if re.search(r"d\s*$", left) and re.match(r"/dt", right):
         return "DIFFERENTIAL_TARGET_CANDIDATE"
-    if glyph == "Σ" and re.match(r"\\s*\\(", right) is None and "Σ (" in expr and family == "FIELD_DYNAMICS":
+    if glyph == "Σ" and re.match(r"\s*\(", right) is None and "Σ (" in expr and family == "FIELD_DYNAMICS":
         return "SUMMATION_OPERATOR_CANDIDATE"
     if glyph == "R" and "log₂" in expr[:start] and "=" in expr[:start]:
         return "LOG_RATIO_RESULT_CANDIDATE"
