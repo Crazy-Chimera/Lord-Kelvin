@@ -16,7 +16,7 @@ Consolidates parameter-identity and source-semantics conflicts exposed by v0.3.4
 10. Agent Ω and Architect Ω remain external source corpora, not forced into the eleven-layer registry.
 
 ## Coverage
-All 19 parameter records appear in the discrepancy register. Findings may reference the same parameter in more than one context only where the validator's coverage policy permits; each parameter is assigned one primary coverage slot in this version.
+All 19 unique parameter records are covered. A parameter may be cross-referenced by multiple findings when its glyph or role participates in more than one discrepancy; the validator reports unique coverage separately from total references.
 
 ## Interpretation boundary
 These are audit findings and open questions, not all proven mathematical contradictions. No formula is corrected, inverted, normalized, aliased or promoted. The register does not approve unit compatibility, parameter identity, source authority promotion or profile conversion.
