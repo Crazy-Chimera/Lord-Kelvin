@@ -444,3 +444,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_finding_evidence_locator_audit.py` — traceability, formula-ID and page-boundary regression tests.
 - `reconstruction/reports/FINDING_EVIDENCE_LOCATOR_AUDIT_v0.3.49.md` — evidence coverage and limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the evidence locator validator.
+
+
+## v0.3.51 — Parameter-to-source evidence binding crosswalk
+- `reconstruction/the_i/parameter_source_evidence_crosswalk_v0.3.51.json` — exact-source/page/formula crosswalk for 19 parameter bindings.
+- `reconstruction/the_i/parameter_source_evidence_crosswalk.py` — conservative crosswalk validator; unresolved bindings remain UNKNOWN.
+- `reconstruction/tests/test_parameter_source_evidence_crosswalk.py` — tests for mismatch preservation and false PASS prevention.
+- `reconstruction/reports/PARAMETER_SOURCE_EVIDENCE_CROSSWALK_v0.3.51.md` — results and review queue.
+- `.github/workflows/reconstruction-ci.yml` — executes the crosswalk validator.
