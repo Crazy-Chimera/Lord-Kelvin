@@ -1,0 +1,335 @@
+{
+  "schema_version": "agent-omega.primary-layer-pdf-live-evidence/0.3.73",
+  "execution_date": "2026-12-26",
+  "execution_environment": "Current conversation runtime with uploaded source PDFs mounted at /mnt/data",
+  "toolchain": {
+    "pdftotext": "25.06.0",
+    "method": "pdftotext -f N -l N -layout; whitespace and typographic minus/dash/multiplication normalization; required literal token presence"
+  },
+  "summary": {
+    "primary_layer_pdf_count": 11,
+    "locator_group_count": 31,
+    "token_presence_complete": 31,
+    "incomplete": 0,
+    "missing_source_files": 0,
+    "exact_transcription_proof": false,
+    "all_490_registry_rows_checked": false
+  },
+  "locator_results": [
+    {
+      "document_id": "PHI",
+      "filename": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_page": 10,
+      "formula_role": "FIELD_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PHI",
+      "filename": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_page": 12,
+      "formula_role": "ELEGANCE_RATIO",
+      "required_token_count": 3,
+      "matched_token_count": 3,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "OMEGA",
+      "filename": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "physical_page": 2,
+      "formula_role": "PROCESS_EQUATION",
+      "required_token_count": 5,
+      "matched_token_count": 5,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "OMEGA",
+      "filename": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "physical_page": 17,
+      "formula_role": "DEPTH_EVOLUTION",
+      "required_token_count": 3,
+      "matched_token_count": 3,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "OMEGA2",
+      "filename": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "physical_page": 13,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "OMEGA2",
+      "filename": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "physical_page": 22,
+      "formula_role": "GENERAL_MEMORY_ODE",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "OMEGA2",
+      "filename": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "physical_page": 18,
+      "formula_role": "LIFE_MEMORY_LAW",
+      "required_token_count": 3,
+      "matched_token_count": 3,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PHI_OMEGA2",
+      "filename": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_page": 19,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PHI_OMEGA2",
+      "filename": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_page": 27,
+      "formula_role": "RESONANCE_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PHI_OMEGA2",
+      "filename": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_page": 32,
+      "formula_role": "LIFE_RESONANCE_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "GAMMA",
+      "filename": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_page": 18,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "GAMMA",
+      "filename": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_page": 27,
+      "formula_role": "CONVERGENCE_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "GAMMA",
+      "filename": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_page": 33,
+      "formula_role": "LIFE_CONVERGENCE_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PI",
+      "filename": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "physical_page": 8,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PI",
+      "filename": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "physical_page": 12,
+      "formula_role": "MEANING_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PI",
+      "filename": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "physical_page": 14,
+      "formula_role": "LIFE_MEANING_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PSI",
+      "filename": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "physical_page": 9,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PSI",
+      "filename": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "physical_page": 13,
+      "formula_role": "EXPRESSION_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "PSI",
+      "filename": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "physical_page": 15,
+      "formula_role": "LIFE_EXPRESSION_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "THETA",
+      "filename": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_page": 13,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "THETA",
+      "filename": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_page": 19,
+      "formula_role": "AUTOGNOSIS_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "THETA",
+      "filename": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_page": 23,
+      "formula_role": "LIFE_AUTOGNOSIS_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "RHO",
+      "filename": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_page": 8,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "RHO",
+      "filename": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_page": 11,
+      "formula_role": "RELATIONAL_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "RHO",
+      "filename": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_page": 13,
+      "formula_role": "LIFE_RELATIONAL_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "SIGMA",
+      "filename": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_page": 8,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "SIGMA",
+      "filename": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_page": 11,
+      "formula_role": "ESSENCE_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "SIGMA",
+      "filename": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_page": 13,
+      "formula_role": "LIFE_ESSENCE_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "IOTA",
+      "filename": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "physical_page": 18,
+      "formula_role": "DEPTH_DEFINITION",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "IOTA",
+      "filename": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "physical_page": 27,
+      "formula_role": "UNITY_MEMORY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    },
+    {
+      "document_id": "IOTA",
+      "filename": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "physical_page": 33,
+      "formula_role": "LIFE_UNITY_LAW",
+      "required_token_count": 4,
+      "matched_token_count": 4,
+      "missing_tokens": [],
+      "status": "TOKEN_PRESENCE_MATCH"
+    }
+  ],
+  "limitations": [
+    "This records token presence, not exact equation transcription or operator-order verification.",
+    "This is not a full concordance of all 490 equation registry rows.",
+    "Uploaded PDF bytes are not available to GitHub Actions; CI validates the verifier and synthetic fixtures, not this live PDF run."
+  ]
+}
