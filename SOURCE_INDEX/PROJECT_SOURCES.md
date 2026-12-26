@@ -71,3 +71,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Ω² also defines R_total=R+R_memory. Its operational R_memory contract is unresolved.
 - See ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md and SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md. No additional layer basis was silently added to the v0.3.7 reconstruction.
 - IZO-Φ v6.0 Part V/§7.7 states dΩ²/dt=Φ·Ω·R, distinct from the detailed Ω² PDF's dΩ²/dt=Φ·Ω−λ·Ω²; keep these prompt/source namespaces separate.
+
+
+## Eleven-layer measurement and dimensional audit (2026-12-26)
+- `ARCHITECTURE/THE_I_ELEVEN_LAYER_MEASUREMENT_AND_DIMENSION_AUDIT_2026-12-26.md` records source definitions and measurement/dimensional gaps for Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, and ΙΩΤΑ.
+- It distinguishes stated ranges and conceptual meanings from operational measurement procedures, units, calibration, and normalization that the PDFs do not consistently supply.
+- It flags dimensional questions in Ω's rate equation and in cross-layer products/powered sums, and preserves the Ω² accumulation/decay discrepancy.
+- This is a documentary audit, not a physical validation or authorization to aggregate layer values. THE I's external-R objective contract is unchanged.
