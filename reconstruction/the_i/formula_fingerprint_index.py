@@ -103,7 +103,7 @@ def validate_formula_fingerprint_index(data=None):
   "batch_completed_chunks":x.get("batch_completed_chunks"),"diagnostics":errors+unknown,
   "limitations":["Hashes are exact-string fingerprints, not proof of semantic equivalence.","Source PDF hashes are maintained in the source manifest; this index does not re-hash PDF bytes.","No mathematical, dimensional or empirical validation is performed."]}
 def main():
- p=argparse.ArgumentParser();p.add_argument("--json",action="store_true");p.add_argument("--summary",action="store_true");p.add_argument("--pause-after-chunks",type=int);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument("--json",action="store_true");p.add_argument("--summary",action="store_true");p.add_argument("--collisions",action="store_true");p.add_argument("--pause-after-chunks",type=int);a=p.parse_args()
  x=build_formula_fingerprint_index(pause_after_chunks=a.pause_after_chunks);v=validate_formula_fingerprint_index(x)
  result={k:v for k,v in x.items() if k not in {"records","collision_groups"}}
  result["validation"]=v
