@@ -1,0 +1,190 @@
+{
+  "schema_version": "agent-omega.artifact-lifecycle/0.3.33",
+  "status": "PROPOSAL_ONLY",
+  "artifact_identity": {
+    "required_fields": [
+      "artifact_id",
+      "profile_id",
+      "artifact_kind",
+      "source_ref",
+      "content_hash",
+      "created_at",
+      "payload_schema",
+      "payload",
+      "uncertainties"
+    ],
+    "immutability": "Payload and source identity are immutable after capture. Corrections create a new artifact with supersedes_artifact_id; they do not overwrite history."
+  },
+  "states": [
+    {
+      "state": "DRAFT",
+      "meaning": "Locally composed, not yet source/provenance checked.",
+      "may_transition_to": [
+        "CAPTURED",
+        "REJECTED"
+      ]
+    },
+    {
+      "state": "CAPTURED",
+      "meaning": "Artifact persisted with stable ID, source reference and content hash.",
+      "may_transition_to": [
+        "PROVENANCE_REVIEWED",
+        "QUARANTINED",
+        "REJECTED"
+      ]
+    },
+    {
+      "state": "PROVENANCE_REVIEWED",
+      "meaning": "Source locator and content hash checked; source authority classified.",
+      "may_transition_to": [
+        "CONTRACT_REVIEWED",
+        "QUARANTINED",
+        "REJECTED"
+      ]
+    },
+    {
+      "state": "CONTRACT_REVIEWED",
+      "meaning": "Payload shape and profile-specific preconditions reviewed.",
+      "may_transition_to": [
+        "SYNTHETICALLY_TESTED",
+        "QUALIFIED",
+        "QUARANTINED",
+        "REJECTED"
+      ]
+    },
+    {
+      "state": "SYNTHETICALLY_TESTED",
+      "meaning": "Passed declared synthetic checks; this is not empirical validation.",
+      "may_transition_to": [
+        "QUALIFIED",
+        "QUARANTINED",
+        "REJECTED"
+      ]
+    },
+    {
+      "state": "QUALIFIED",
+      "meaning": "Eligible for explicitly permitted downstream use with uncertainty labels.",
+      "may_transition_to": [
+        "SUPERSEDED",
+        "QUARANTINED"
+      ]
+    },
+    {
+      "state": "QUARANTINED",
+      "meaning": "Blocked pending discrepancy resolution; downstream use prohibited.",
+      "may_transition_to": [
+        "PROVENANCE_REVIEWED",
+        "CONTRACT_REVIEWED",
+        "REJECTED"
+      ]
+    },
+    {
+      "state": "SUPERSEDED",
+      "meaning": "A newer artifact replaces this artifact for future use; historical record retained.",
+      "may_transition_to": []
+    },
+    {
+      "state": "REJECTED",
+      "meaning": "Rejected with reason; retained as audit evidence.",
+      "may_transition_to": []
+    }
+  ],
+  "transition_record_required": [
+    "transition_id",
+    "artifact_id",
+    "from_state",
+    "to_state",
+    "actor_or_process",
+    "occurred_at",
+    "reason",
+    "evidence_refs",
+    "content_hash"
+  ],
+  "validation_levels": [
+    {
+      "level": "SOURCE_TRANSCRIBED",
+      "claim": "Literal content captured with locator; not independently verified."
+    },
+    {
+      "level": "SOURCE_REVIEWED",
+      "claim": "Transcription/provenance reviewed; not mathematical validation."
+    },
+    {
+      "level": "STRUCTURALLY_VALIDATED",
+      "claim": "Schema/shape checks passed; no semantic truth claim."
+    },
+    {
+      "level": "SYNTHETICALLY_TESTED",
+      "claim": "Declared synthetic tests passed; not empirical validation."
+    },
+    {
+      "level": "EMPIRICALLY_VALIDATED",
+      "claim": "Requires separately documented empirical protocol, data and reproducible result; never inferred from schema or unit tests."
+    }
+  ],
+  "lifecycle_rules": [
+    "No state promotion without a transition record.",
+    "Source quotations and source equations are preserved as immutable payloads.",
+    "Interpretations and proposals must carry distinct artifact_kind values.",
+    "Unknown fields remain explicit unknowns; no default imputation.",
+    "A content hash identifies bytes, not truth.",
+    "A schema-valid artifact is not automatically QUALIFIED.",
+    "Cross-profile use requires an allowlisted edge and a compatible reviewed interface contract.",
+    "Any failed provenance, schema or precondition check moves the artifact to QUARANTINED or REJECTED.",
+    "Agent Ω rule proposals require a separate human/authorized approval artifact before execution; artifact qualification alone is not approval.",
+    "PRIME phase transition must cite input and output artifacts and retain phase order P→R→I→M→E unless a source-backed amendment explicitly changes it.",
+    "THE I candidate evaluation is blocked when D≤0 or required R provenance is absent; missing optional Θ/Ρ/Σ evidence remains missing, not fabricated.",
+    "Empirical validation is a distinct evidence claim and cannot be assigned by workflow status alone."
+  ],
+  "special_lifecycles": {
+    "agent_omega_rule": {
+      "states": [
+        "PROPOSED",
+        "REVIEW_PENDING",
+        "APPROVED",
+        "REJECTED",
+        "EXECUTED",
+        "ROLLED_BACK"
+      ],
+      "execution_gate": "APPROVED plus immutable approved_rule_version and authorization record",
+      "rollback": "New compensating event; never erase execution history."
+    },
+    "prime_omega_phase": {
+      "ordered_phases": [
+        "P",
+        "R",
+        "I",
+        "M",
+        "E"
+      ],
+      "transition_artifact_fields": [
+        "phase_from",
+        "phase_to",
+        "input_artifact_ids",
+        "output_artifact_ids",
+        "source_ref",
+        "transition_reason"
+      ],
+      "missing_phase_content": "Unknown; do not infer missing phase equations."
+    },
+    "the_i_candidate": {
+      "required": [
+        "path_id",
+        "D>0",
+        "R_evidence.source_ref"
+      ],
+      "independent_evidence_sets": [
+        "Θ",
+        "Ρ",
+        "Σ"
+      ],
+      "blocked_conditions": [
+        "D<=0",
+        "missing R provenance",
+        "incompatible or unreviewed interface"
+      ],
+      "result": "Qualified evaluation artifact with assumptions, missing evidence and uncertainty list."
+    }
+  },
+  "validation": "NOT_RUN"
+}
