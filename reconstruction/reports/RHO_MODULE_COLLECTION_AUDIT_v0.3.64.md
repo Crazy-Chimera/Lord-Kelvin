@@ -14,9 +14,10 @@ This is a source-code documentation/data contradiction. It does not reveal which
 
 ## Pairwise metadata
 Across the ten expression pairs:
-- formula family matches: 10;
-- namespace matches: 6;
-- source-section label matches: 0 (numeric labels in `EXTENDED_ROWS` versus named labels in `RHO_SOURCE_ROWS`);
+- formula family matches: 4 (6 differ);
+- namespace matches: 5 (5 differ);
+- source-section label matches: 0 (all ten use numeric labels in `EXTENDED_ROWS` versus named labels in `RHO_SOURCE_ROWS`).
+- metadata difference counts: `formula_family=6`, `namespace=5`, `source_section=10`.
 - all ten pairs have exact expression matches and same source document/page.
 The detailed matrix retains both formula IDs, collection names, family, namespace and section label.
 
