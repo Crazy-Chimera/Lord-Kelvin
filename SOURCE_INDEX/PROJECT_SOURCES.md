@@ -178,3 +178,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.21_GAMMA_CONVERGENCE_SOURCE_RECOVERY.md` — 58-page source coverage, deduplication, mathematical consistency audit, and compatibility boundaries.
 - `SOURCE_RECOVERY/GAMMA_CONVERGENCE_VALIDATION_2026-12-26.md` — 27-record locator checklist, structural test scope, unresolved issues, and unexecuted-test disclosure.
 - Unified equation registry target: 266 records (239 + 27). Γ layer total: 43 records. No empirical validation or runtime change is claimed.
+
+
+## Π — Auto-Poetic Reality (2026-12-26)
+- Primary source: `6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf` (26 pages).
+- `reconstruction/the_i/appendix_b_pi_source_rows.py` — 33 unique main-text equations/formal statements, with page and section locators.
+- `ARCHITECTURE/THE_I_v0.3.22_PI_MEANING_SOURCE_RECOVERY.md` — coverage, deduplication, source ambiguities, and compatibility boundary.
+- `SOURCE_RECOVERY/PI_MEANING_VALIDATION_2026-12-26.md` — source locator checklist and validation limitations.
+- Unified registry target: 299 records; Π layer: 49 records. Appendix B repetitions were not duplicated. Automated tests/CI remain unexecuted.
