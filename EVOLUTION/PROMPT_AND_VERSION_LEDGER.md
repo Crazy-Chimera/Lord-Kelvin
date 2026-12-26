@@ -158,3 +158,15 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - This is a source-coverage discrepancy, not permission to change the historical v0.3.7 API. The clean-room reconstruction remains limited to EXTERNAL + THETA + RHO + SIGMA because that is the explicit v0.3.7 chat-reported contract. The five other bases are documented as candidates in SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md and are not implemented.
 - Updated the local recovery ZIP to include the supplemental depth-coverage audit. New ZIP SHA-256: 8d4cdf7ed8c842306c1d5cd2539c7a1b72827e9f09002f6aa394424108e639a8.
 - Coverage matrix commit: 342308b120fcda754cc9ec7e845c1b5a9a2a921f; dossier extension commit: de5ce1bede455c63b9394b5636ba40030de15c93; reconstruction-scope README commit: 4c264848ffbeb5530b2826fb13a8491aca110cc1; source-index update commit: fe8baa862f87443783894741187b7dd2ddeb51a7.
+
+
+### Cross-layer recursive-depth source audit (2026-12-26)
+- Inspected the actual PDF text/page positions for Ω, Ω², Θ, Ρ, and Σ rather than relying only on chat summaries.
+- Confirmed the source uses R in at least five distinct layer-local contexts: Ω generic recursive depth; Ω² memory-depth log ratio; Θ self-knowledge log ratio; Ρ relational log ratio and Ρ-driven growth ODE; Σ ground log ratio and Σ-driven growth ODE.
+- Ω source (PDF p.17) contains both (R(Omega)=R_0+alphaln(1+Omega/Omega_0)) and (dR/dt=alphaOmega(R_{max}-R)), alongside (Omega=(1/Phi)(dPhi/dt)(1/R)(dR/dt)). Differentiating the first formula gives a chain-rule condition; the jointly implied Ω evolution equation is derived interpretation, not a source equation.
+- Ω² source contains (R=log_2(Omega^2_{local}/Omega^2_{background})) (PDF pp.13, 26, 48), in addition to the already recovered memory accumulation and writing/decay equations.
+- Θ source p.13 defines its own self-knowledge depth ratio; no matching (dR_Theta/dt) law was located in the reviewed passages. Do not copy the Ρ/Σ growth law into Θ.
+- Ρ source p.8 defines its local/background depth ratio and pp.10/22 give (dR/dt=gamma Ρ(1-R/R_{max})). Σ source p.8 defines its ground depth ratio and pp.10/22 give (dR/dt=gamma Σ(1-R/R_{max})). Identical equation shape does not imply semantic or measurement equivalence.
+- Added (ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md), including source equation register, derivative consistency checks, domain constraints, and implementation consequences.
+- Implementation boundary unchanged: THE I's reconstructed EXTERNAL/THETA/RHO/SIGMA profile remains separate; Ω and Ω² must not be added as objective bases without an approved schema extension. No layer-local R is substituted for external objective R.
+- Re-ran the clean-room reconstruction: 14/14 synthetic unit tests passed; compileall passed; source recovery ZIP integrity test passed. ZIP SHA-256 remains df603cbb5610aaf9d633e5759b8322044b919a37304bebd2bc4b5fd9c61ed54e (this archive predates the new cross-layer register; a refreshed package is pending).
