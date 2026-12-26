@@ -131,3 +131,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Added `finding_evidence_locator_audit_v0.3.49.json`, validator, tests and report to trace all 10 semantic discrepancy findings to 26 evidence records: 21 primary-PDF page excerpts and 5 chat/repository summaries.
 - Architect Ω evidence now resolves to the supplemental corpus record `ARCHITECT_OMEGA.A_LIMIT`; Substrate* K/C prose is not misclassified as a formula.
 - The validator cross-checks internal IDs, external corpus IDs and source-document metadata against the canonical manifest. Semantic conclusions remain UNKNOWN.
+
+
+## v0.3.51 — Parameter-to-source evidence binding crosswalk
+- Added `reconstruction/the_i/parameter_source_evidence_crosswalk_v0.3.51.json`, validator, tests and report.
+- Reconciles all 19 parameter bindings against the 26 evidence records using exact source document, physical page and formula identifier as separate dimensions.
+- Current classifications: 2 exact formula bindings, 7 formula-ID mismatches, 6 located-but-formula-unbound records, and 4 without exact source evidence. These are traceability statuses, not semantic verdicts.
+- Exposes the Agent Ω `Omega_process` row's source-page/formula-ID mismatch without rewriting the parameter registry.
+- CI executes the new crosswalk validator.
