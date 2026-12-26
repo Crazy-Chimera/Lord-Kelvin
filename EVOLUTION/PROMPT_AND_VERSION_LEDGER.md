@@ -1101,3 +1101,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added six source-discovered layer-local depth parameter rows to the existing Θ/Ρ/Σ rows, yielding nine distinct source-bound layer depth constructs.
 - Only Θ/Ρ/Σ remain historical v0.3.7 THE I diagnostics. Six further source candidates remain stack-local. `R_external` remains a separate THE I objective parameter.
 - Added validator, tests and CI step to enforce source PDF/page binding, consumer scope and external-R boundary. This does not imply calibration or mathematical equivalence.
+
+
+### v0.3.80 — Cross-profile parameter ownership and interface audit (2026-12-26)
+- Audited 10 manifest/taxonomy profile objects, 11 source-layer registry entries and 25 parameter bindings.
+- Added composite-key ownership validation, consumer-scope checks and explicit profile-to-layer relationship classifications. Preserved distinct namespaces for Agent Ω/Ω layer, PRIME targets, THE I external R and layer-local R; no cross-profile conversions approved.
+- Added mutation tests and CI invocation. This is structural interface/provenance validation only; uncovered layer equations and missing parameter contracts remain UNKNOWN.
