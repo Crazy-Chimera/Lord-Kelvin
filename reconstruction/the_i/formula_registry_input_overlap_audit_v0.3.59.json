@@ -1,0 +1,338 @@
+{
+  "schema_version": "agent-omega.formula-registry-input-overlap-audit/0.3.59",
+  "status": "SOURCE_MODULE_OVERLAP_CONFIRMED_NO_MERGE",
+  "primary_equation_registry_count": 490,
+  "overlap_cluster_count": 11,
+  "overlapping_registry_record_count": 22,
+  "source_page_occurrence_count": 11,
+  "rho_module_docstring_claim": "Appendix B duplicates are intentionally excluded.",
+  "rho_module_docstring_conflict": true,
+  "composition_path": "equation_registry._ALL_ROWS concatenates _ROWS + EXTENDED_ROWS + ... + PHI_OMEGA2_SOURCE_ROWS + ... + RHO_SOURCE_ROWS + ...",
+  "records": [
+    {
+      "cluster_id": "RHO-P22-DARK-ENERGY",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "Λ(Ρ) = Λ₀ · exp(-ξ·Ρ)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.DARK_ENERGY_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "DARK_ENERGY_EXPRESSION",
+          "namespace": "RHO_DARK_ENERGY",
+          "source_section": "Appendix B / 11"
+        },
+        {
+          "formula_id": "RHO.DARK_ENERGY",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "DARK_ENERGY_EXPRESSION",
+          "namespace": "RHO_COSMOLOGY",
+          "source_section": "Appendix B / DARK_ENERGY"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-SPECTRUM",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "R_n = R₀ · exp(-n·α) · cos(n·ω·t)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.SPECTRUM_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "SPECTRUM",
+          "namespace": "RHO_SPECTRUM",
+          "source_section": "Appendix B / 7"
+        },
+        {
+          "formula_id": "RHO.SPECTRUM",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "RELATIONAL_SPECTRUM",
+          "namespace": "RHO_SPECTRUM",
+          "source_section": "Appendix B / SPECTRUM"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-BELL",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "S_Bell(Ρ) = S_Bell⁰ · (1 + κ·Ρ)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.BELL_VIOLATION",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "BELL_EXPRESSION",
+          "namespace": "RHO_BELL",
+          "source_section": "Appendix B / 13"
+        },
+        {
+          "formula_id": "RHO.BELL",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "BELL_RELATIONAL_PREDICTION",
+          "namespace": "RHO_EXPERIMENT",
+          "source_section": "Appendix B / BELL"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-COHERENCE",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "τ_coh(Ρ) = τ_coh⁰ · exp(Ρ/Ρ₀)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.COHERENCE_TIME",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "COHERENCE_TIME_EXPRESSION",
+          "namespace": "RHO_COHERENCE",
+          "source_section": "Appendix B / 14"
+        },
+        {
+          "formula_id": "RHO.COHERENCE",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "COHERENCE_TIME_PREDICTION",
+          "namespace": "RHO_EXPERIMENT",
+          "source_section": "Appendix B / COHERENCE"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-INFORMATION",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "I = log₂(R)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.INFORMATION_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "INFORMATION_EXPRESSION",
+          "namespace": "RHO_INFORMATION",
+          "source_section": "Appendix B / 9"
+        },
+        {
+          "formula_id": "RHO.INFORMATION",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "INFORMATION_RELATION",
+          "namespace": "RHO_INFORMATION",
+          "source_section": "Appendix B / INFORMATION"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-DAMPING",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "dΡ/dt = -λ·Ρ · (1 - R/R_critical)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.DAMPING_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "FIELD_DAMPING",
+          "namespace": "RHO_FIELD",
+          "source_section": "Appendix B / 5"
+        },
+        {
+          "formula_id": "RHO.DAMPING",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "FIELD_DAMPING",
+          "namespace": "RHO_FIELD",
+          "source_section": "Appendix B / DAMPING"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-CONSCIOUSNESS",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "C_Ρ = Ρ · R",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.CONSCIOUSNESS_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "CONSCIOUSNESS_EXPRESSION",
+          "namespace": "RHO_CONSCIOUSNESS",
+          "source_section": "Appendix B / 10"
+        },
+        {
+          "formula_id": "RHO.CONSCIOUSNESS",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "CONSCIOUSNESS_EXPRESSION",
+          "namespace": "RHO_CONSCIOUSNESS",
+          "source_section": "Appendix B / CONSCIOUSNESS"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-CONSCIOUSNESS-EFFECT",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "ΔP = η · C_Ρ · (δΡ/δt)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.CONSCIOUSNESS_EFFECT",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "CONSCIOUSNESS_EFFECT",
+          "namespace": "RHO_CONSCIOUSNESS_EFFECT",
+          "source_section": "Appendix B / 15"
+        },
+        {
+          "formula_id": "RHO.MEASUREMENT_EFFECT",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "OBSERVER_EFFECT",
+          "namespace": "RHO_EXPERIMENT",
+          "source_section": "Appendix B / MEASUREMENT_EFFECT"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-FREQUENCY",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "ω₀ = (Ρ · R) / ℏ",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.FREQUENCY_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "FREQUENCY",
+          "namespace": "RHO_FREQUENCY",
+          "source_section": "Appendix B / 8"
+        },
+        {
+          "formula_id": "RHO.FREQUENCY",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "FUNDAMENTAL_FREQUENCY",
+          "namespace": "RHO_FREQUENCY",
+          "source_section": "Appendix B / FREQUENCY"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "RHO-P22-EXPANSION",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "literal_expression": "(ȧ/a) = H₀ · √( Ρ/Ρ₀ + (1 - Ρ/Ρ₀)·(a₀/a)³ )",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "RHO.EXPANSION_APPENDIX_B",
+          "source_module": "reconstruction/the_i/appendix_b_extended_rows.py",
+          "module_collection": "EXTENDED_ROWS",
+          "formula_family": "EXPANSION_EXPRESSION",
+          "namespace": "RHO_EXPANSION",
+          "source_section": "Appendix B / 12"
+        },
+        {
+          "formula_id": "RHO.EXPANSION",
+          "source_module": "reconstruction/the_i/appendix_b_rho_source_rows.py",
+          "module_collection": "RHO_SOURCE_ROWS",
+          "formula_family": "EXPANSION_EXPRESSION",
+          "namespace": "RHO_COSMOLOGY",
+          "source_section": "Appendix B / EXPANSION"
+        }
+      ],
+      "overlap_class": "EXTENDED_ROWS_PLUS_LAYER_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_RHO_APPENDIX_B_DUPLICATION_ACROSS_EXTENDED_AND_RHO_MODULES"
+    },
+    {
+      "cluster_id": "PHI-OMEGA2-P19-DEPTH",
+      "source_document": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_pdf_page": 19,
+      "literal_expression": "R = log₂(ΦΩ²_local / ΦΩ²_background)",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1,
+      "formula_origins": [
+        {
+          "formula_id": "PHI_OMEGA2.R_DEPTH",
+          "source_module": "reconstruction/the_i/equation_registry.py",
+          "module_collection": "_ROWS",
+          "formula_family": "DEPTH_RATIO",
+          "namespace": "PHI_OMEGA2_DEPTH",
+          "source_section": "§5.1.3"
+        },
+        {
+          "formula_id": "PHI_OMEGA2.RESONANCE_DEPTH",
+          "source_module": "reconstruction/the_i/appendix_b_phi_omega2_source_rows.py",
+          "module_collection": "PHI_OMEGA2_SOURCE_ROWS",
+          "formula_family": "DEPTH_RATIO",
+          "namespace": "PHI_OMEGA2_DEPTH",
+          "source_section": "§5.1.3"
+        }
+      ],
+      "overlap_class": "BASE_ROWS_PLUS_SUPPLEMENTAL_SOURCE_ROWS",
+      "review_status": "UNRESOLVED_NO_CHANGE",
+      "remediation_candidate": "REVIEW_BASE_ROW_VS_LAYER_SOURCE_ROW"
+    }
+  ],
+  "policies": [
+    "A source-module overlap is a code-provenance finding, not permission to delete or merge a formula.",
+    "The RHO source-row module docstring says Appendix B duplicates are excluded, while its source rows include ten Appendix B formula entries also present in EXTENDED_ROWS.",
+    "The PHIΩ² depth pair is present once in base _ROWS and once in PHI_OMEGA2_SOURCE_ROWS at the same source locator.",
+    "All source rows and formula IDs remain unchanged; remediation remains a proposal only."
+  ]
+}
