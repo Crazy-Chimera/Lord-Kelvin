@@ -19,3 +19,7 @@ The stdlib validator checks node/edge counts, unique IDs, endpoints, allowed edg
 
 ## Non-goals
 No source PDF re-extraction, equation rewrite, objective/runtime modification, symbolic calculus, unit inference, dimensional proof, empirical validation, or profile conversion.
+
+
+## v0.3.43 refinement — edge sparsity and namespace scope
+The lexical graph was tightened after CI exposed a dense candidate graph. Literal-symbol edges now require an explicit scalar/derivative left-hand state and are restricted to the same source layer. Function-input edges target only same-layer function-definition left sides. Derivative/integral candidates are similarly layer-scoped. Identical edge records are deduplicated. This is a conservative false-positive reduction, not a proof of dependency. The graph remains source-literal and all edge semantics remain unresolved.
