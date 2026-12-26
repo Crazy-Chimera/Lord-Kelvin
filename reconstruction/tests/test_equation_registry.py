@@ -23,7 +23,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_237_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 237)
+        self.assertEqual(len(EQUATIONS), 238)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -196,7 +196,6 @@ class SourceEquationRegistryTests(unittest.TestCase):
         expected = {
             "PHI_OMEGA2.QUANTUM_COLLAPSE_THRESHOLD": (13, "§3.1.3"),
             "PHI_OMEGA2.RESONANCE_DEPTH": (19, "§5.1.3"),
-            "PHI_OMEGA2.QUANTUM_COLLAPSE_THRESHOLD": (13, "§3.1.3"),
             "PHI_OMEGA2.GRAVITY_CURVATURE": (15, "§4.1.1"),
             "PHI_OMEGA2.BLACK_HOLE_INFORMATION": (16, "§4.2.2"),
             "PHI_OMEGA2.SELF_AWARENESS_THRESHOLD": (21, "§5.3.2"),
