@@ -396,3 +396,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved unresolved issues: integral/evolution derivative mismatch; Σ as both ground and allegedly non-fundamental aspect; two consciousness definitions; overloaded R and Σ notation; logarithm domains/dimensions; underspecified field equation; initial singularity; incomplete quantum-state and collapse formalism.
 - Added architecture and source-validation records. Gravity, Bell, coherence, observer, meditation, healing and creativity effects remain unvalidated source predictions/proposals.
 - No objective, external-R contract, runtime behavior or numerical aggregation changed. Python tests, compileall, full suite and CI were not run.
+
+
+### THE I v0.3.27 — ΙΩΤΑ Unity source recovery (2026-12-26)
+- Inspected all 59 physical pages of `11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf`, including the mathematical chapters and Appendices A–D.
+- Existing core and extended Appendix B rows already represented all 15 Appendix B equations; repeated Appendix B formulas were not duplicated.
+- Added 34 unique in-body records in `reconstruction/the_i/appendix_b_iota_source_rows.py`, with physical page and section locators.
+- Unified registry target advances from 456 to 490; `IOTA_SOURCE_ROWS` is merged by `equation_registry.py`.
+- Tests now assert 490 records and include locators for all 34 IOTA additions.
+- Preserved unresolved issues: undefined tenfold integration domains/measures/normalization; unity value 1 versus “infinite singularity”; multiple incompatible/unreconciled evolution laws; overloaded S; two consciousness definitions; inconsistent memory-function argument lists; singular initial condition; incomplete field and quantum-collapse formalism.
+- Added architecture and source-validation records. Bell, coherence, observer, gravity, lensing, meditation, healing and creativity effects remain unvalidated source predictions/proposals.
+- No objective, API, runtime behavior, numerical aggregation or physical interpretation changed. Python tests, compileall, full suite and CI were not run.
