@@ -80,6 +80,8 @@ jobs:
         run: python -m the_i.occurrence_type_system --json
       - name: Execute formula contract validator
         run: python -m the_i.formula_contract_reconstruction --json
+      - name: Execute formula interface inventory validator
+        run: python -m the_i.formula_interface_inventory --json
       - name: Execute source-to-parameter coverage audit
         run: python -m the_i.source_parameter_coverage_audit
       - name: Execute cross-formula dependency graph validator
