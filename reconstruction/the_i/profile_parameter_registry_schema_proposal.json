@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lord-kelvin.invalid/schemas/profile-parameter-registry-v0.3.37.json",
+  "title": "Agent Omega profile parameter registry proposal",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "status",
+    "authority_policy",
+    "key_fields",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "agent-omega.profile-parameter-registry/0.3.37"
+    },
+    "status": {
+      "const": "PROPOSAL_ONLY"
+    },
+    "authority_policy": {
+      "type": "string"
+    },
+    "key_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "profile_id",
+          "namespace",
+          "parameter_id",
+          "glyph",
+          "formula_id",
+          "version",
+          "source_ref",
+          "value",
+          "value_class",
+          "units",
+          "domain",
+          "codomain",
+          "normalization",
+          "calibration",
+          "allowed_consumer_profiles",
+          "derivation_dependencies",
+          "missing_policy",
+          "zero_policy",
+          "negative_policy",
+          "non_finite_policy",
+          "conversion",
+          "validation_state",
+          "semantic_status"
+        ],
+        "properties": {
+          "profile_id": {
+            "type": "string"
+          },
+          "namespace": {
+            "type": "string"
+          },
+          "parameter_id": {
+            "type": "string"
+          },
+          "glyph": {
+            "type": "string"
+          },
+          "formula_id": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "locator",
+              "authority"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "locator": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "authority": {
+                "enum": [
+                  "PRIMARY_PROJECT_SOURCE",
+                  "PROJECT_CHAT_SNAPSHOT",
+                  "REPOSITORY_ARTIFACT",
+                  "MODEL_INTERPRETATION",
+                  "PROPOSAL"
+                ]
+              }
+            }
+          },
+          "value": {},
+          "value_class": {
+            "enum": [
+              "SOURCE_VALUE",
+              "TARGET",
+              "OBSERVATION",
+              "DERIVED",
+              "PLACEHOLDER",
+              "UNKNOWN"
+            ]
+          },
+          "units": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "domain": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "codomain": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "normalization": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "calibration": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "allowed_consumer_profiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "derivation_dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "missing_policy": {
+            "type": "string"
+          },
+          "zero_policy": {
+            "type": "string"
+          },
+          "negative_policy": {
+            "type": "string"
+          },
+          "non_finite_policy": {
+            "type": "string"
+          },
+          "conversion": {
+            "type": "object",
+            "required": [
+              "approved",
+              "evidence_refs"
+            ],
+            "properties": {
+              "approved": {
+                "type": "boolean"
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "validation_state": {
+            "type": "string"
+          },
+          "semantic_status": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
