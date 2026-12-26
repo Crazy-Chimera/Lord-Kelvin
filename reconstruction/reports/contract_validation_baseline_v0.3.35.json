@@ -1,0 +1,102 @@
+{
+  "baseline": "v0.3.35",
+  "generated_at": "2026-12-26",
+  "inputs": [
+    {
+      "path": "reconstruction/the_i/profile_manifest_proposal.json",
+      "blob_sha": "c6da0b7387a27665d95c4c25211a5a506f7019cf"
+    },
+    {
+      "path": "reconstruction/the_i/interface_schema_proposal.json",
+      "blob_sha": "be41908e3955994434a1fa8fd7ec5882dc7c29f5"
+    },
+    {
+      "path": "reconstruction/the_i/profile_dependency_graph_proposal.json",
+      "blob_sha": "6ba49e88a6124457a4a80b494e7bc545b1f21863"
+    },
+    {
+      "path": "reconstruction/the_i/artifact_lifecycle_proposal.json",
+      "blob_sha": "880e6371d4ba84f769697fcfb2e03fe6b4249fe2"
+    }
+  ],
+  "profile_count": 10,
+  "graph_node_count": 19,
+  "graph_edge_count": 12,
+  "lifecycle_state_count": 9,
+  "checks_performed": [
+    "JSON parse",
+    "profile identifier uniqueness",
+    "required profile/interface fields",
+    "input/output record shape",
+    "graph node uniqueness",
+    "graph edge endpoint integrity",
+    "graph edge uniqueness",
+    "profile node coverage",
+    "lifecycle state uniqueness",
+    "lifecycle transition target integrity",
+    "JSON Schema draft marker"
+  ],
+  "result": {
+    "structural_errors": 0,
+    "proposal_warnings": 10,
+    "informational": 1,
+    "status": "PASS_WITH_PROPOSAL_WARNINGS"
+  },
+  "diagnostics": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[0].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[1].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[2].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[3].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[4].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[5].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[6].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[7].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[8].open_gaps"
+      },
+      {
+        "code": "PROFILE_OPEN_GAPS",
+        "location": "profile_manifest.profiles[9].open_gaps"
+      }
+    ],
+    "infos": [
+      {
+        "code": "SCHEMA_NOT_EXECUTED",
+        "location": "interface_schema_proposal.json"
+      }
+    ]
+  },
+  "limitations": [
+    "This baseline was calculated by a separate read-only structural audit over GitHub-fetched JSON, not by executing the Python validation engine.",
+    "No full JSON Schema validator was run.",
+    "Evidence-envelope, Agent Ω event, THE I candidate and PRIME transition validators are covered by synthetic unit-test code but were not executed here.",
+    "A passing structural baseline is not source truth, mathematical validity, qualification or empirical validation."
+  ]
+}
