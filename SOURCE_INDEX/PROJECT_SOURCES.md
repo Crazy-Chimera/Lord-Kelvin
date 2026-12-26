@@ -240,3 +240,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `SOURCE_RECOVERY/CROSS_LAYER_INTEGRATION_AUDIT_2026-12-26.md` — typed-symbol collision audit, evolution/memory/consciousness comparison, dimensional gaps and Substrate* boundary.
 - Baseline unified equation registry: 490 source-located records. No source transcription or runtime changes in this iteration.
 - Typed symbol names and global state-space formulation are proposal-only; no empirical validity is asserted.
+
+
+## THE I v0.3.29 — Formal Contracts & Dimensional Analysis (2026-12-26)
+- ARCHITECTURE/THE_I_v0.3.29_FORMAL_CONTRACTS_DIMENSIONAL_ANALYSIS.md — formal equation contract schema and conditional dimensional checks across eleven layers.
+- SOURCE_RECOVERY/FORMAL_CONTRACTS_DIMENSIONAL_AUDIT_2026-12-26.md — prioritized D-01 to D-12 findings and per-layer contract matrix.
+- Registry baseline remains 490 source records. This is documentation-only; source expressions and runtime behavior are unchanged.
