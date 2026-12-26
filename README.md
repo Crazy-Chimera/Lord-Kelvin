@@ -339,3 +339,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Ten numeric Appendix B labels are crosswalked to named source-section labels on Ρ PDF physical page 22, using the numbered heading and exact literal expression.
 - Nine topic labels match; “Consciousness Effect” vs `MEASUREMENT_EFFECT` is a wording variant. This resolves locator correspondence only, not formula identity or intended canonical IDs.
 - All candidate pairs remain unreviewed and unmerged; the 490-row registry is unchanged. CI runs both v0.3.62 audits.
+
+
+### v0.3.62 verified CI
+- CI #471 (`51926722550`) passed on `fd8eb918996240b42af3042ae4eefe7018ccce91`: 269 tests, compileall and all configured validators succeeded.
+- Candidate reference scan: 232 text files scanned; 22 candidate IDs; 189 occurrences in 11 referenced files (100 audit-artifact, 69 source-definition, 20 test-fixture). 0 errors / 22 UNKNOWN removal decisions.
+- RHO Appendix B crosswalk: 10 pairs / 20 registry records / 10 page occurrences; 9 topic-label matches and 1 wording variant; 0 errors / 10 semantic UNKNOWN.
+- No deletion, aliasing or merge was performed; primary registry remains 490.
