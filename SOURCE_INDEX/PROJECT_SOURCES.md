@@ -668,3 +668,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_candidate_source_row_identity_audit.py` — coverage, ID construction, local-key distinction and anti-migration tests.
 - `reconstruction/reports/CANDIDATE_SOURCE_ROW_IDENTITY_AUDIT_v0.3.64.md` — method, findings and limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the source-row identity validator.
+
+
+### v0.3.65 — Candidate source tuple field-delta audit
+- `reconstruction/the_i/candidate_source_tuple_delta_audit.py` — compares layer key, local key, family, literal expression, PDF page, source section, namespace and source note across the 11 candidate pairs.
+- `reconstruction/tests/test_candidate_source_tuple_delta_audit.py` — exact delta flags, pair coverage and anti-canonicalization tests.
+- `reconstruction/reports/CANDIDATE_SOURCE_TUPLE_DELTA_AUDIT_v0.3.65.md` — method and interpretation boundary.
+- `.github/workflows/reconstruction-ci.yml` — executes the delta validator.
