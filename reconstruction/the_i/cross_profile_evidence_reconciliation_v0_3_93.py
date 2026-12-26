@@ -127,7 +127,7 @@ def audit_cross_profile_reconciliation(
         package_refs = _refs(links.get(field))
         if contract_refs is None or package_refs is None:
             errors.append(f"INVALID_REFERENCE_SHAPE:{field}")
-        elif contract_refs and sorted(contract_refs) != sorted(package_refs):
+        elif (contract_value is not None or links.get(field) is not None) and sorted(contract_refs) != sorted(package_refs):
             errors.append(error_code)
 
     return {
