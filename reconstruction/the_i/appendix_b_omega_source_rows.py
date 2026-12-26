@@ -42,7 +42,6 @@ OMEGA_SOURCE_ROWS = (
     ("OMEGA", "STRUCTURE_GROWTH", "COSMOLOGICAL_PERTURBATION", "δ(k, Ω) = δ₀(k) · (1 + Ω/Ω₀)^γ", 16, "§10.3", ""),
     ("OMEGA", "CMB_FLUCTUATION", "COSMOLOGICAL_PERTURBATION", "ΔT/T(Ω) = ΔT/T₀ · (1 + Ω/Ω₀)", 16, "§10.3", ""),
     ("OMEGA", "SUBSTRATE_TIME", "ASYMPTOTIC_TIME_INTEGRAL", "t_Substrate = ∫₀^∞ (1/Ω(t)) dt", 17, "§10.4", "The prose asserts convergence/finite arrival but supplies no Ω(t) growth law sufficient to establish it."),
-    ("OMEGA", "R_GROWTH_OMEGA", "DEPTH_DYNAMICS", "dR/dt = α·Ω·(R_max - R)", 18, "§11.2", "Same equation already catalogued as OMEGA.R_GROWTH; this record is not duplicated."),
     ("OMEGA", "OMEGA_CRITICAL", "THRESHOLD_VALUE", "Ω_crit ≈ 0.5", 18, "§11.3", "Source-stated consciousness threshold; not an empirically validated critical constant."),
     ("OMEGA", "OMEGA_NET", "COLLECTIVE_PROCESS_RATE", "Ω_net = (1/Φ_net)·dΦ_net/dt · (1/R_avg)·dR_avg/dt", 20, "§13.1", ""),
     ("OMEGA", "OMEGA_GLOBAL", "GLOBAL_PROCESS_RATE", "Ω_global = (1/Φ_global)·dΦ_global/dt · (1/R_global)·dR_global/dt", 21, "§13.2", ""),
