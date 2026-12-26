@@ -125,3 +125,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.15_EXTENDED_APPENDIX_B_EQUATION_REGISTRY.md` documents scope, page locators, counts, and interpretation boundaries.
 - `SOURCE_RECOVERY/EXTENDED_APPENDIX_B_REGISTRY_VALIDATION_2026-12-26.md` records structural validation. Python unit tests and CI were not run.
 - The 15-item Appendix B sequences are now represented for the eight named later-layer PDFs; this is not exhaustive transcription of all mathematical content in the eleven source PDFs.
+
+
+## THE I v0.3.16 — Ω² Appendix B completion (2026-12-26)
+- `reconstruction/the_i/appendix_b_omega2_rows.py` — five literal Ω² Appendix B records for items 4, 5, and 8–10.
+- `ARCHITECTURE/THE_I_v0.3.16_OMEGA2_APPENDIX_B_COMPLETION_AND_CORE_LAYER_AUDIT.md` — completion scope and direct equation-page survey of Φ, Ω, and Ω².
+- `SOURCE_RECOVERY/OMEGA2_APPENDIX_B_COMPLETION_VALIDATION_2026-12-26.md` — source locators, structural checks, and test limitations.
+- The unified equation catalogue contains 144 rows. Ω² Appendix B items 1–10 are represented; Φ and Ω remain partial catalogues, and in-body equations in all three PDFs remain to be transcribed. Python tests and CI were not run for v0.3.16.
