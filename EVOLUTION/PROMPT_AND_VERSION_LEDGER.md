@@ -289,3 +289,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Directly surveyed formula-bearing pages in the Φ, Ω, and Ω² PDFs. The audit identifies substantial further in-body formula material in all three; it was not bulk-added and remains a follow-up source-transcription task.
 - Architecture: `ARCHITECTURE/THE_I_v0.3.16_OMEGA2_APPENDIX_B_COMPLETION_AND_CORE_LAYER_AUDIT.md`. Validation: `SOURCE_RECOVERY/OMEGA2_APPENDIX_B_COMPLETION_VALIDATION_2026-12-26.md`.
 - No equation repair, empirical validation, objective/API change, numerical aggregation, or historical v0.3.7 compatibility claim.
+
+
+### THE I v0.3.17 — Φ in-body equation source recovery (2026-12-26)
+- Added ten literal in-body Φ source records: action functional, stationary-action condition, extended uncertainty expression, entropy-complexity inequality, mass relation, emergent-distance relation, subjective-time relation, information-force relation, bootstrap relation, and Substrate* boundary conditions.
+- Added `reconstruction/the_i/appendix_b_phi_rows.py`; integrated `PHI_SOURCE_ROWS` into the unified registry. Count increased from 144 to 154 (Φ: 13, Ω: 3, Ω²: 10, eight later layers: 16 each).
+- Updated equation-registry test source to assert 154 records and validate the ten Φ IDs and source locators. Tests were not executed; no full test suite or CI run.
+- Architecture: `ARCHITECTURE/THE_I_v0.3.17_PHI_IN_BODY_EQUATION_SOURCE_RECOVERY.md`. Validation: `SOURCE_RECOVERY/PHI_IN_BODY_EQUATION_VALIDATION_2026-12-26.md`.
+- Expressions remain source statements, not mathematically or empirically validated laws. No objective/API/runtime behavior or historical v0.3.7 contract changed.
