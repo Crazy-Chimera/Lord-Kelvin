@@ -696,3 +696,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 
 ### v0.3.66 latest exact-HEAD CI #565
 - CI #565 (`51928252926`) passed on exact main HEAD `85a216cd6e2aa5efaa68228a9ddafe6487f281a9`: compileall and 301 tests passed; all configured validators succeeded.
+
+
+### v0.3.67 — Registry import and assembly audit
+- `reconstruction/the_i/registry_import_assembly_audit.py` — live tuple import, AST-derived `_ALL_ROWS` order, collection offsets, layer counts, duplicate-ID/exact-tuple/source-signature groups and separate runtime dictionary cardinality.
+- `reconstruction/tests/test_registry_import_assembly_audit.py` — assembly order, cardinality, contiguous offsets, recomputation and anti-semantic-resolution tests.
+- `reconstruction/reports/REGISTRY_IMPORT_ASSEMBLY_AUDIT_v0.3.67.md` — method and evidence boundary.
+- `.github/workflows/reconstruction-ci.yml` — executes the v0.3.67 validator.
