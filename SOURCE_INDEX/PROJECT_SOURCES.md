@@ -364,3 +364,8 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Updated `reconstruction/the_i/cross_formula_dependency_graph.py` to constrain literal, function, derivative and integral candidate edges by explicit source-layer/state evidence.
 - Updated `reconstruction/tests/test_cross_formula_dependency_graph.py` with sparsity and namespace-boundary regression checks.
 - Updated `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md` with the refinement history.
+
+
+## v0.3.43 — verified CI result
+- Reconstruction CI run #82 (`51920766991`) passed on `35319f4280b36bf09eff8aba7e513f1cea22166e`: 113 tests, compileall and all validators passed.
+- Graph: 490 nodes, 1,704 candidate edges, 0 structural errors, 1,704 UNKNOWN edge semantics. Matrix: 490 formula rows, 0 structural errors, 490 UNKNOWN mathematical contracts.
