@@ -33,3 +33,8 @@ The RHO source module still contradicts its own docstring by containing these te
 - CI run #471 (`51926722550`) passed on exact commit `fd8eb918996240b42af3042ae4eefe7018ccce91`: 269 tests and all configured validators succeeded.
 - Crosswalk validator: 10 pairs / 20 registry records / 10 source-page occurrences; 9 TOPIC_LABEL_MATCH and 1 TOPIC_LABEL_VARIANT; 0 errors / 10 UNKNOWN semantic decisions.
 - This confirms locator crosswalk consistency, not formula equivalence or canonical-ID intent.
+
+
+### Exact-HEAD CI #486
+- CI #486 (`51927028405`) passed on exact main commit `4fbf46aac97f24deaac145ab9b7a70e8783a037e`: 275 tests; crosswalk validator 0 errors / 10 UNKNOWN.
+- Crosswalk remains 10 clusters / 20 registry records / 10 source-page occurrences; topic labels 9 match / 1 variant.
