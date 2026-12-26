@@ -1,0 +1,124 @@
+{
+  "schema_version": "agent-omega.source-occurrence-locator-catalog/0.3.38",
+  "status": "SOURCE_TEXT_LOCATOR_AUDIT",
+  "extraction_method": "pdftotext -layout; PDF physical page numbering from extracted page breaks; formula snippets copied from page text, not mathematically normalized.",
+  "source_documents": [
+    {
+      "layer": "Φ",
+      "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_pages": 56,
+      "field_or_layer_definition": "Φ = (1/V) · Σ I(A:B)",
+      "definition_locator": "p.10",
+      "memory_or_evolution_equations": "E=C/K",
+      "evolution_locator": "pp.12–13",
+      "binding_notes": "No source-local/background logarithmic R definition identified in this extraction."
+    },
+    {
+      "layer": "Ω",
+      "source_id": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "physical_pdf_pages": 34,
+      "field_or_layer_definition": "Ω = (1/Φ)·dΦ/dt · (1/R)·dR/dt",
+      "definition_locator": "p.2; repeated p.5",
+      "memory_or_evolution_equations": "R(Ω)=R₀+α·ln(1+Ω/Ω₀)",
+      "evolution_locator": "p.17",
+      "binding_notes": "R is used as recursive depth; not the same binding as PRIME target R or THE I external R without a mapping."
+    },
+    {
+      "layer": "Ω²",
+      "source_id": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "physical_pdf_pages": 49,
+      "field_or_layer_definition": "R = log₂(Ω²_local / Ω²_background)",
+      "definition_locator": "p.13; repeated p.26 and p.48",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω − λ·Ω²; dΩ²_life/dt = Φ_life·Ω_life",
+      "evolution_locator": "p.22; p.18",
+      "binding_notes": "Two memory evolution laws are both retained; source does not establish their equivalence."
+    },
+    {
+      "layer": "ΦΩ²",
+      "source_id": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_pdf_pages": 56,
+      "field_or_layer_definition": "R = log₂(ΦΩ²_local / ΦΩ²_background)",
+      "definition_locator": "p.19",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·R(Φ,Ω,Ω²); dΩ²_life/dt = Φ_life·Ω_life·R(Φ,Ω,Ω²)",
+      "evolution_locator": "p.27; p.32",
+      "binding_notes": "R is a resonance function in this formula and a depth symbol in the logarithmic expression; do not assume same type."
+    },
+    {
+      "layer": "Γ",
+      "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_pdf_pages": 58,
+      "field_or_layer_definition": "R = log₂(Γ_local / Γ_background)",
+      "definition_locator": "p.18",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·C(Φ,Ω,Ω²,ΦΩ²); dΩ²_life/dt = Φ_life·Ω_life·C(Φ,Ω,Ω²,ΦΩ²)",
+      "evolution_locator": "p.27; p.33",
+      "binding_notes": "C(…) here is a convergence function; keep distinct from complexity C in E=C/K."
+    },
+    {
+      "layer": "Π",
+      "source_id": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "physical_pdf_pages": 26,
+      "field_or_layer_definition": "R = log₂(Π_local / Π_background)",
+      "definition_locator": "p.8",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·M(Φ,Ω,Ω²,ΦΩ²,Γ); dΩ²_life/dt = Φ_life·Ω_life·M(Φ,Ω,Ω²,ΦΩ²,Γ)",
+      "evolution_locator": "p.12; p.14",
+      "binding_notes": "M(…) is a meaning function; no cross-profile conversion is recorded."
+    },
+    {
+      "layer": "Ψ",
+      "source_id": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "physical_pdf_pages": 27,
+      "field_or_layer_definition": "R = log₂(Ψ_local / Ψ_background)",
+      "definition_locator": "p.9",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·U(Φ,Ω,Ω²,ΦΩ²,Γ,Π); dΩ²_life/dt = Φ_life·Ω_life·U(Φ,Ω,Ω²,ΦΩ²,Γ,Π)",
+      "evolution_locator": "p.13; p.15",
+      "binding_notes": "U(…) is an expression/harmony function."
+    },
+    {
+      "layer": "Θ",
+      "source_id": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_pdf_pages": 40,
+      "field_or_layer_definition": "R = log₂(Θ_local / Θ_background)",
+      "definition_locator": "p.13",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·A(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ); dΩ²_life/dt = Φ_life·Ω_life·A(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ)",
+      "evolution_locator": "p.19; p.23",
+      "binding_notes": "A(…) is an autognostic function; distinct from Architect Alpha Α."
+    },
+    {
+      "layer": "Ρ",
+      "source_id": "9. P - RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_pages": 29,
+      "field_or_layer_definition": "R = log₂(Ρ_local / Ρ_background)",
+      "definition_locator": "p.8",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·R; dΩ²_life/dt = Φ_life·Ω_life·R",
+      "evolution_locator": "p.11; p.13",
+      "binding_notes": "R is overloaded: local/background depth and relational evolution multiplier. Type identity unresolved."
+    },
+    {
+      "layer": "Σ",
+      "source_id": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_pdf_pages": 29,
+      "field_or_layer_definition": "R = log₂(Σ_local / Σ_background)",
+      "definition_locator": "p.8",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·Σ; dΩ²_life/dt = Φ_life·Ω_life·Σ",
+      "evolution_locator": "p.11; p.13",
+      "binding_notes": "Σ appears as layer, multiplicative evolution factor and depth basis; role must be typed per occurrence."
+    },
+    {
+      "layer": "ΙΩΤΑ",
+      "source_id": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "physical_pdf_pages": 59,
+      "field_or_layer_definition": "R = log₂(ΙΩΤΑ_local / ΙΩΤΑ_background)",
+      "definition_locator": "p.18",
+      "memory_or_evolution_equations": "dΩ²/dt = Φ·Ω·S(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ,Θ,Ρ,Σ); dΩ²_life/dt = Φ_life·Ω_life·S(Φ,Ω,Ω²,ΦΩ²,Γ,Π,Ψ,Θ,Ρ,Σ)",
+      "evolution_locator": "p.27; p.33",
+      "binding_notes": "S(…) is a unity function; keep distinct from entropy S, state S and other source uses."
+    }
+  ],
+  "cross_document_findings": [
+    "All nine non-Φ/Ω layer PDFs from Ω² through ΙΩΤΑ include a local/background logarithmic R expression, but the measured numerator differs by layer.",
+    "Φ's field definition and Ω's process equation do not yield a common source-local/background R binding in this extraction.",
+    "Ω², ΦΩ², Γ, Π, Ψ and Θ provide function-valued evolution multipliers; Ρ and Σ use direct R and Σ multipliers respectively. These forms are not normalized or proven equivalent.",
+    "Glyph reuse is material: R appears as depth and as evolution function/multiplier; C appears as complexity and convergence function; A and Α are different symbols/functions; S is overloaded.",
+    "Document page locators identify where text occurs, not evidence that the equations are empirically or dimensionally valid."
+  ]
+}
