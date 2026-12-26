@@ -691,3 +691,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Crosswalk validator now checks evidence IDs and formula-ID sets against the finding evidence index, canonical/alias source document identity against the manifest, and physical page ranges.
 - Crosswalk counts: 8 formula-ID mismatches, 2 exact formula bindings, 3 with no exact source evidence, 6 source-located formula-unbound.
 - No formula or parameter identity was automatically resolved. CI run on the latest exact commit must be checked before claiming success.
+
+
+### v0.3.52 — Manifest-alias-aware parameter source crosswalk (2026-12-26)
+- Added `parameter_source_evidence_crosswalk_v0.3.52.json`, `parameter_source_evidence_crosswalk_v052.py` and regression tests.
+- Crosswalk uses all 27 evidence records, 19 parameter records and 14-document manifest; only explicit filename aliases are accepted.
+- Counts: 8 SOURCE_LOCATOR_FORMULA_ID_MISMATCH, 1 MIXED_FORMULA_BINDINGS, 1 EXACT_FORMULA_BINDING_PRESENT, 6 SOURCE_LOCATED_FORMULA_UNBOUND and 3 NO_EXACT_SOURCE_EVIDENCE.
+- Agent Ω C_self is MIXED_FORMULA_BINDINGS because the cited PDF page contains both self-state integral and process-rate formula; the original formula ID matches one page formula but does not disambiguate the parameter's intended role.
+- RHO one-space source filename resolves through explicit manifest alias; generic LAYER_DEPTH.LOG_RATIO still differs from RHO.R_DEPTH.
+- CI updated to run the v0.3.52 crosswalk validator; latest exact commit must be checked.
