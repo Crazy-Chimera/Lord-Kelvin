@@ -616,4 +616,13 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 
 
 Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workflow steps succeeded; review-readiness validator 0 errors / 11 UNKNOWN.
-\n\n## v0.3.62 — Duplicate candidate source-reference and locator audits\n- `reconstruction/the_i/candidate_reference_impact_audit.py` — indexes 22 candidate formula-ID text references by file, line, hash and category; no removal decision.\n- `reconstruction/tests/test_candidate_reference_impact_audit.py` — coverage and anti-removal tests.\n- `reconstruction/reports/CANDIDATE_REFERENCE_IMPACT_AUDIT_v0.3.62.md` — describes literal reference scope and limitations.\n- `reconstruction/the_i/rho_appendix_locator_crosswalk.py` — crosswalks ten Ρ Appendix B numeric/named source-section locator pairs against the PDF page occurrence index.\n- `reconstruction/tests/test_rho_appendix_locator_crosswalk.py` and `reconstruction/reports/RHO_APPENDIX_LOCATOR_CROSSWALK_v0.3.62.md` — crosswalk tests and source interpretation.\n- CI executes both v0.3.62 audits.\n
+
+
+## v0.3.62 — Duplicate candidate source-reference and locator audits
+- `reconstruction/the_i/candidate_reference_impact_audit.py` — indexes 22 candidate formula-ID text references by file, line, hash and category; no removal decision.
+- `reconstruction/tests/test_candidate_reference_impact_audit.py` — coverage and anti-removal tests.\n- `reconstruction/reports/CANDIDATE_REFERENCE_IMPACT_AUDIT_v0.3.62.md` — describes literal reference scope and limitations.\n- `reconstruction/the_i/rho_appendix_locator_crosswalk.py` — crosswalks ten Ρ Appendix B numeric/named source-section locator pairs against the PDF page occurrence index.\n- `reconstruction/tests/test_rho_appendix_locator_crosswalk.py` and `reconstruction/reports/RHO_APPENDIX_LOCATOR_CROSSWALK_v0.3.62.md` — crosswalk tests and source interpretation.\n- CI executes both v0.3.62 audits.\n
+
+### v0.3.62 validation
+- CI #471 (`51926722550`): 269 tests passed; candidate-reference validator 0 errors / 22 UNKNOWN; 22 formula IDs, 189 occurrences, 11 referenced files, 232 scanned files.
+- Category counts: 100 AUDIT_ARTIFACT, 69 SOURCE_DEFINITION, 20 TEST_FIXTURE. No literal profile/runtime binding or documentation occurrence found; indirect dependencies remain unassessed.
+- RHO locator crosswalk validator: 0 errors / 10 UNKNOWN; 10 clusters, 20 registry rows, 10 page occurrences; topic labels 9 match / 1 variant.
