@@ -453,3 +453,11 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Reconstructs the 14-source-collection `_ALL_ROWS` concatenation order and compares imported row tuples with `EQUATIONS` and `EQUATIONS_BY_ID`.
 - Reports collection counts/offsets/layer distributions and groups repeated formula IDs, exact tuples and source-occurrence signatures without inferring semantic equivalence or author intent.
 - CI executes the conservative assembly validator. Primary registry is required to remain 490; no rows or IDs are modified.
+
+
+#### v0.3.67 observed assembly findings
+- The 14 collections contribute 490 rows in this order: `_ROWS` 59, `EXTENDED_ROWS` 80, `OMEGA2_APPENDIX_ROWS` 5, `PHI_SOURCE_ROWS` 10, `OMEGA_SOURCE_ROWS` 40, `OMEGA2_SOURCE_ROWS` 17, `PHI_OMEGA2_SOURCE_ROWS` 28, `GAMMA_SOURCE_ROWS` 27, `PI_SOURCE_ROWS` 33, `PSI_SOURCE_ROWS` 39, `THETA_SOURCE_ROWS` 41, `RHO_SOURCE_ROWS` 43, `SIGMA_SOURCE_ROWS` 34, `IOTA_SOURCE_ROWS` 34.
+- `EQUATIONS` and `EQUATIONS_BY_ID` both contain 490 entries; registry validation issues 0; repeated formula-ID groups 0; exact tuple duplicate groups 0.
+- 11 repeated layer/expression/page signatures exist: 10 Ρ Appendix B rows across `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`, plus one ΦΩ² depth ratio across `_ROWS` and `PHI_OMEGA2_SOURCE_ROWS`. Only the ΦΩ² pair also shares its source-section label.
+- These are distinct qualified IDs and distinct tuples, not duplicate-ID collisions. Semantic intent remains UNKNOWN.
+- CI #581 (`51930173198`) passed on code snapshot `52ccd4aabe1290966297036d5ab3f2f48ac10f28`: 308 tests and compileall passed; validator 0 errors / 11 UNKNOWN.
