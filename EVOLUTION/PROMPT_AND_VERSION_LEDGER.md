@@ -121,3 +121,15 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - No source equation was changed, no implementation was written, and no tests or numerical experiments were run.
 - v0.3.11 audit file blob SHA: `48c5699156f65c527b1afb3fe17092fc35589ac9`.
 - v0.3.10 semantics contract updated for the summation/essence Σ collision; blob SHA: `2431453e2d06e71b3c856470d183a01a4cf37848`.
+
+
+### THE I v0.3.11 — objective semantics and layer dependency audit (2026-12-26)
+- Reviewed the Φ source at printed pages 12–14. Section 3.4 explicitly clarifies that (E=C/K) is a measure of in-elegance/cost: lower is more elegant, and the ideal is (C=0, K=1, E=0). THE I's minimization direction is consistent with this cost interpretation. Preserve the symbol (E), but label it COST / IN_ELEGANCE in interfaces and reports.
+- Compared the archived THE I formula register and technical contract. The standalone THE I prompt is still not present as a primary-source file; preserve SOURCE-RECORDED vs RETRIEVED provenance.
+- Mapped the source-defined dependencies: ΦΩ² depends on Φ/Ω/Ω²; Γ on the preceding four; Π on the preceding five; Ψ on the preceding six; Θ on the preceding seven. Ρ is mutual co-definition, Σ is described as ground/potential, and ΙΩΤΑ as unity of the ten preceding aspects.
+- Consequence: the eleven-slot vector does not establish eleven independent or commensurable measurements. A geometric mean may double-count derived dependencies and mix fields, dynamics, constraints, ground and unity constructs. Preserve the formula but block production numeric aggregation pending an explicit dependency-aware measurement/aggregation contract.
+- Confirmed Ω² defines an accumulation integral and later describes decay via λΩ², but the inspected passages do not provide a complete writing-plus-decay evolution equation. Do not invent one as source.
+- Reconfirmed the Σ mismatch: (Sigma=int Ρ,dΡ) and (dSigma/dt=(1/Ρ)dΡ/dt) are inconsistent under the ordinary chain rule. Both source statements remain preserved pending clarification.
+- Recorded OCR superscript ambiguity in extracted Γ/Π/Ψ/Θ denominator terms; require page-rendering verification or author-confirmed transcription before parsing.
+- Added `ARCHITECTURE/THE_I_v0.3.11_OBJECTIVE_SEMANTICS_AND_LAYER_DEPENDENCY_AUDIT.md`.
+- v0.3.11 is documentation/audit only. No software or tests were run. Verified audit commit: `c54ff916d3046a7120be821d1e20e1241084ee3c`; file blob SHA: `479c0650d7d4ce315ab2c1d17cc2076f59e6b834`.
