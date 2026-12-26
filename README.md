@@ -429,3 +429,8 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - CI #558 passed on main HEAD `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: Python 3.11 compileall and 301 tests passed.
 - Candidate source tuple delta and review queue validators: 0 structural errors each; 11 semantic decisions remain UNKNOWN in each audit.
 - The 490-row primary registry is unchanged; no formula IDs or source rows were merged or migrated.
+
+
+### v0.3.66 verified CI
+- CI #558 (`51928136320`) passed on exact main commit `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: 301 tests, compileall and all configured validators succeeded.
+- Candidate review queue validator: 0 errors / 11 UNKNOWN. Review tiers: 2 field differences (1 pair), 3 (2), 4 (5), 5 (3). No canonicalization or migration.
