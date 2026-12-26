@@ -480,7 +480,12 @@
       "conversion": {
         "approved": false,
         "evidence_refs": []
-      }
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "TARGET_ONLY",
+      "notes": [
+        "PRIME-Ω design target; not THE I path integral E, E_total, eleven E_i aggregate, or Substrate* E=0."
+      ]
     },
     {
       "profile_id": "substrate_star",
