@@ -7,13 +7,7 @@
 
 ## 1. Executive finding
 
-The project sources do not define one globally interchangeable recursive-depth variable \(R\). They use the symbol \(R\) in several layer-specific ways:
-
-1. Ω: a generic recursive-depth variable coupled to the relative growth of Φ and R, with \(R=f(\Omega)\) and a separate growth ODE.
-2. Ω²: a memory-depth log ratio based on local/background Ω².
-3. Θ: a self-knowledge-depth log ratio.
-4. Ρ: a relational-depth log ratio plus a Ρ-controlled depth-growth ODE.
-5. Σ: a groundedness-depth log ratio plus a Σ-controlled depth-growth ODE.
+The project sources do not define one globally interchangeable recursive-depth variable \\(R\\). They use the symbol \\(R\\) in at least nine layer-specific contexts: one Ω-controlled recursive-depth function/dynamics and eight field-specific local/background log-ratio definitions (Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ). Ρ and Σ also have their own field-controlled depth-growth ODEs.
 
 The historical THE I v0.3.7 chat explicitly keeps Θ, Ρ, and Σ as separate evidence bases and says externally supplied R is the only depth input admitted to the original THE I objective. The source register therefore distinguishes **layer-local R definitions** from **THE I external objective R**.
 
@@ -27,6 +21,10 @@ The historical THE I v0.3.7 chat explicitly keeps Θ, Ρ, and Σ as separate evi
 | Ω² | \(\Omega^2(x,t)=\int_0^t\Phi(x,\tau)\Omega(x,\tau)d\tau\) | 2, 4, 21, 47 | Memory accumulation definition. |
 | Ω² | \(d\Omega^2/dt=\Phi\Omega-\lambda\Omega^2\) | 22, 48 | Memory writing/decay equation. |
 | Ω² | \(R=\log_2(\Omega^2_{\rm local}/\Omega^2_{\rm background})\) | 13, 26, 48 | Memory/consciousness depth threshold. |
+| ΦΩ² | \(R=\log_2((\Phi\Omega^2)_{local}/(\Phi\Omega^2)_{background})\) | §5.1.3 | Resonance/self-resonance depth. |
+| Γ | \(R=\log_2(\Gamma_{local}/\Gamma_{background})\) | §5.1.3 | Convergence/self-convergence depth. |
+| Π | \(R=\log_2(\Pi_{local}/\Pi_{background})\) | §5.1.3 | Meaning/significance depth. |
+| Ψ | \(R=\log_2(\Psi_{local}/\Psi_{background})\) | §5.1.3 | Unified-expression depth. |
 | Θ | \(R=\log_2(\Theta_{\rm local}/\Theta_{\rm background})\) | 13 | Depth of self-knowledge / consciousness. |
 | Ρ | \(R=\log_2(\mathrm{Ρ}_{\rm local}/\mathrm{Ρ}_{\rm background})\) | 8 | Depth of relationality. |
 | Ρ | \(dR/dt=\gamma\mathrm{Ρ}(1-R/R_{\max})\) | 10, 22 | Ρ-controlled recursive-depth feedback. |
@@ -37,7 +35,7 @@ Page numbers above are PDF page indices as extracted from the uploaded Project P
 
 ## 3. Distinctions that must remain explicit
 
-### 3.1 Five layer-local meanings do not become one metric by symbol reuse
+### 3.1 Nine layer-local meanings do not become one metric by symbol reuse
 
 The repeated symbol \(R\) is overloaded. Its operational meaning is fixed by the relevant source definition:
 - \(R_\Omega\): generic recursive depth coupled to Ω and Φ dynamics;
@@ -48,7 +46,7 @@ The repeated symbol \(R\) is overloaded. Its operational meaning is fixed by the
 
 These labels are audit notation only; they are not new source symbols or a claim that the source formally names five variables.
 
-The same mathematical log-ratio pattern in Ω², Θ, Ρ, and Σ does not establish common units, common measurement procedures, shared calibration, or cross-basis convertibility.
+The same mathematical log-ratio pattern across Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, and Σ does not establish common units, common measurement procedures, shared calibration, or cross-basis convertibility.
 
 ### 3.2 THE I external R is a separate evidence contract
 
@@ -188,7 +186,7 @@ For Ω²:
 ## 6. Implementation consequences
 
 1. Keep EXTERNAL, THETA, RHO, and SIGMA as separate bases in the reconstructed THE I depth profile.
-2. Do not silently add OMEGA or OMEGA2 as THE I objective bases. They are additional source-local R definitions and require a separately approved schema extension.
+2. Do not silently add OMEGA, OMEGA2, PHI_OMEGA2, GAMMA, PI, or PSI as THE I objective bases. They are additional source-local R definitions and require a separately approved schema extension.
 3. Preserve signed log-ratio results.
 4. Reject nonpositive local/background values for log-ratio calculations.
 5. Never infer external objective R from any layer-local R.
