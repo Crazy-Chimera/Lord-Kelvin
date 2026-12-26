@@ -62,7 +62,8 @@ def validate_parameter_source_evidence_crosswalk(data=None):
   if status=="NO_EXACT_SOURCE_EVIDENCE" and direct:errors.append({"code":"FALSE_NO_EVIDENCE","location":loc})
   if status not in {"EXACT_FORMULA_BINDING_PRESENT","SOURCE_LOCATOR_FORMULA_ID_MISMATCH","SOURCE_LOCATED_FORMULA_UNBOUND","NO_EXACT_SOURCE_EVIDENCE","MIXED_FORMULA_BINDINGS"}:errors.append({"code":"UNSUPPORTED_BINDING_STATUS","location":loc})
   if status!="EXACT_FORMULA_BINDING_PRESENT":unknown.append({"code":"PARAMETER_SOURCE_BINDING_NOT_RESOLVED","location":loc,"status":status})
- if x.get("status_counts")!=counts:errors.append({"code":"STATUS_COUNT_MISMATCH"})
+ declared_counts=x.get("status_counts",{})
+ if any(declared_counts.get(k,0)!=v for k,v in counts.items()) or any(k not in counts and v!=0 for k,v in declared_counts.items()):errors.append({"code":"STATUS_COUNT_MISMATCH"})
  if x.get("status")!="BINDING_RECONCILIATION_ONLY":errors.append({"code":"FALSE_RESOLUTION_STATE"})
  return {"validator":"agent-omega.parameter-source-evidence-crosswalk-validation/0.3.52","ok":not errors,"error_count":len(errors),"unknown_count":len(unknown),"binding_count":len(rows),"evidence_record_count":len(evidence),"status_counts":counts,"filename_alias_binding_count":sum(bool(r.get("filename_alias_used")) for r in rows),"corroborating_binding_count":sum(bool(r.get("corroborating_evidence_ids")) for r in rows),"diagnostics":errors+unknown,"limitations":["Evidence links are curated by parameter/formula role; same-page presence alone does not attach every formula to every parameter.","Explicit filename aliases establish a documented locator equivalence only; they do not establish formula semantic identity.","Exact source/page/formula traceability does not establish mathematical or empirical validity."]}
 def main():
