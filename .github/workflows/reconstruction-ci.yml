@@ -100,6 +100,8 @@ jobs:
         run: python -m the_i.method_decision_traceability_v0_3_90
       - name: Execute profile-aware method execution contract v0.3.91
         run: python -m the_i.profile_method_execution_contract_v0_3_91
+      - name: Execute execution evidence integrity audit v0.3.92
+        run: python -m the_i.execution_evidence_integrity_audit_v0_3_92
       - name: Execute source-to-parameter coverage audit
         run: python -m the_i.source_parameter_coverage_audit
       - name: Execute candidate formula source-page review
