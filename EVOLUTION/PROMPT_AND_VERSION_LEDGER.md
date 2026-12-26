@@ -280,3 +280,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Coverage is complete for the numbered 1–15 Appendix B sequence in those eight PDFs only. Φ, Ω, and Ω² and equation-like material outside these sequences remain for later source recovery.
 - No objective, API, numerical aggregation, or historical v0.3.7 compatibility behavior changed.
 - Architecture commit: adbb88c0293ecc320c54ee9ec5d7586e54069474; validation report commit: b8cb9f6c27610353b5afaefd4c2d270da0d628aa.
+
+
+### THE I v0.3.16 — Ω² Appendix B completion and first-three-layer source audit (2026-12-26)
+- Added five literal Ω² source records for Appendix B items 4, 5, and 8–10; items 1–3 and 6–7 were already represented. The numbered Ω² Appendix B sequence 1–10 is now catalogued.
+- Added `reconstruction/the_i/appendix_b_omega2_rows.py` and integrated it into `reconstruction/the_i/equation_registry.py`. Unified catalogue count: 144 (Φ 3, Ω 3, Ω² 10, eight later layers 16 each).
+- Updated equation-registry test source to assert 144 records and validate the five new IDs and locators. Tests were not executed; no full repository test or CI run.
+- Directly surveyed formula-bearing pages in the Φ, Ω, and Ω² PDFs. The audit identifies substantial further in-body formula material in all three; it was not bulk-added and remains a follow-up source-transcription task.
+- Architecture: `ARCHITECTURE/THE_I_v0.3.16_OMEGA2_APPENDIX_B_COMPLETION_AND_CORE_LAYER_AUDIT.md`. Validation: `SOURCE_RECOVERY/OMEGA2_APPENDIX_B_COMPLETION_VALIDATION_2026-12-26.md`.
+- No equation repair, empirical validation, objective/API change, numerical aggregation, or historical v0.3.7 compatibility claim.
