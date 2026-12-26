@@ -1,0 +1,47 @@
+"""In-body source transcriptions from the Ψ Unified Expression PDF.
+
+Appendix B entries already represented are not duplicated unless the in-body
+form expands or materially differs from the summary form. Philosophical
+identities are explicitly tagged as conceptual statements, not physical laws.
+"""
+PSI_SOURCE_ROWS = (
+    ("PSI", "COLLAPSE_THRESHOLD", "QUANTUM_COLLAPSE_THRESHOLD", "Collapse ⇔ U(Φ, Ω, Ω², ΦΩ², Γ, Π) > U_critical", 6, "§3.1.3", "PSI_QUANTUM", "Source-stated threshold; not established quantum physics."),
+    ("PSI", "CURVATURE", "CURVATURE_RELATION", "R_μν = α · ∇_μ∇_ν(Ψ)", 7, "§4.1.1", "PSI_GRAVITY", "Tensor conventions, metric signature and dimensions are unspecified."),
+    ("PSI", "INFORMATION_DECAY", "INFORMATION_RELATION", "I_emitted = I_fallen · exp(-t/τ_harmony)", 8, "§4.2.2", "PSI_BLACK_HOLE_INFORMATION", "Source-stated information relation; I_fallen and τ_harmony are not operationally defined."),
+    ("PSI", "DARK_ENERGY_BODY", "DARK_ENERGY_EXPRESSION", "Λ(Ψ) = Λ₀ · exp(-ξ·Ψ)", 8, "§4.3.2", "PSI_COSMOLOGY", "Same relation is also summarized in Appendix B; retained here as the in-body locator."),
+    ("PSI", "EXPANSION_BODY", "EXPANSION_EXPRESSION", "(ȧ/a) = H₀ · √( Ψ/Ψ₀ + (1 - Ψ/Ψ₀)·(a₀/a)³ )", 8, "§4.3.3", "PSI_COSMOLOGY", "Repeated in §8.2.1 and Appendix B; one source record retained."),
+    ("PSI", "CONSCIOUSNESS_FIELD", "CONSCIOUSNESS_EXPRESSION", "C_Ψ = Ψ · U(Φ, Ω, Ω², ΦΩ², Γ, Π)", 9, "§5.1.1", "PSI_CONSCIOUSNESS", "In-body expanded form; Appendix B abbreviates the function argument list."),
+    ("PSI", "REFLECTIVE_THRESHOLD", "CONSCIOUSNESS_THRESHOLD", "R ≥ 3 ⇔ Ψ > Ψ_critical", 10, "§5.3.2", "PSI_CONSCIOUSNESS", "Source-stated reflective-consciousness threshold; operational definitions are absent."),
+    ("PSI", "FIELD_EQUATION", "MASTER_FIELD_EQUATION", "□(Ψ) + Λ(Ψ) = (8πG(Ψ)/c⁴)·T(Uni)_μν·g^μν + γ·U(Φ, Ω, Ω², ΦΩ², Γ, Π) + η·P̂(Ψ)", 10, "§6.1.1", "PSI_FIELD", "Operator, tensor contraction and dimensions are not specified."),
+    ("PSI", "SOURCE_TENSOR", "FIELD_SOURCE_TENSOR", "T(Uni)_μν = (ħ/c) · (δU(Φ, Ω, Ω², ΦΩ², Γ, Π)/δg^μν)", 11, "§6.1.2", "PSI_FIELD_SOURCE", "Action and variational conventions are not supplied."),
+    ("PSI", "COUPLING", "UNIFICATION_COUPLING", "η(Ψ) = η₀ · (1 + Ψ/Ψ₀)", 11, "§6.1.3", "PSI_COUPLING", "Source-stated coupling relation."),
+    ("PSI", "GROWTH_BODY", "FIELD_GROWTH", "dΨ/dt = α·Ψ·(Ψ_max - Ψ) + β·U(Φ, Ω, Ω², ΦΩ², Γ, Π)", 11, "§6.2.1", "PSI_FIELD", "Expanded in-body form; Appendix B prints abbreviated β·U."),
+    ("PSI", "SPECTRUM_BODY", "HARMONY_SPECTRUM", "U_n = U₀ · exp(-n·α) · cos(n·ω·t)", 11, "§6.3.1", "PSI_SPECTRUM", "Appendix B contains the same expression."),
+    ("PSI", "FREQUENCY_BODY", "FUNDAMENTAL_FREQUENCY", "ω₀ = (Ψ · U) / ℏ", 12, "§6.3.2", "PSI_FREQUENCY", "Appendix B contains the same expression."),
+    ("PSI", "INFORMATION_BODY", "INFORMATION_EXPRESSION", "I = log₂(U(Φ, Ω, Ω², ΦΩ², Γ, Π))", 12, "§7.1.1", "PSI_INFORMATION", "In-body expanded function form; Appendix B abbreviates I=log₂(U)."),
+    ("PSI", "ENTROPY", "ENTROPY_RELATION", "S = -k_B · U · ln(U)", 12, "§7.1.2", "PSI_INFORMATION", "Requires positive dimensionless U; no normalization/domain contract is supplied."),
+    ("PSI", "INFORMATION_GROWTH", "INFORMATION_DYNAMICS", "dI/dt = Ω · (I_max - I) · U", 12, "§7.1.3", "PSI_INFORMATION", "Source-stated information evolution."),
+    ("PSI", "MEMORY_INTEGRAL", "MEMORY_DEFINITION", "Ω² = ∫ U(Φ, Ω, ΦΩ², Γ, Π, τ) · dτ", 12, "§7.2.1", "PSI_MEMORY", "Integration limits, measure and argument dependence are unspecified."),
+    ("PSI", "MEMORY_FEEDBACK", "MEMORY_DYNAMICS", "dΩ²/dt = Φ · Ω · U(Φ, Ω, Ω², ΦΩ², Γ, Π)", 13, "§7.2.3", "PSI_MEMORY", "Distinct Ψ-layer memory evolution relation; no reconciliation with Ω² source law."),
+    ("PSI", "INFORMATION_CONSCIOUSNESS", "CONSCIOUSNESS_EXPRESSION", "C_Ψ = I · U(Φ, Ω, Ω², ΦΩ², Γ, Π)", 13, "§7.3.1", "PSI_CONSCIOUSNESS", "Distinct from §5.1.1 C_Ψ=Ψ·U; source gives no equivalence."),
+    ("PSI", "CONSCIOUSNESS_GROWTH", "CONSCIOUSNESS_DYNAMICS", "dC_Ψ/dt = η · C_Ψ · (1 - C_Ψ/C_max) · U", 13, "§7.3.2", "PSI_CONSCIOUSNESS", "Source-stated feedback equation."),
+    ("PSI", "INITIAL_SINGULARITY", "INITIAL_CONDITION", "Ψ(t=0) = 0, U(t=0) = ∞", 14, "§8.1.2", "PSI_COSMOLOGY", "Singular initial condition; no limiting prescription is provided."),
+    ("PSI", "CYCLE", "HARMONY_CYCLE", "Ψ_cycle(n) = Ψ_cycle(n-1) · (1 + ε·U)", 14, "§8.3.1", "PSI_COSMOLOGY", "Discrete cycle index and U evaluation point are not defined."),
+    ("PSI", "LIFE_MEMORY", "LIFE_MEMORY_DYNAMICS", "dΩ²_life/dt = Φ_life · Ω_life · U(Φ, Ω, Ω², ΦΩ², Γ, Π)", 15, "§9.1.3", "PSI_LIFE", "Layer-specific life relation; relation to general memory dynamics is unspecified."),
+    ("PSI", "CULTURE", "COLLECTIVE_EXPRESSION", "Ψ_culture = Σ Ψ_individual · U_individual", 16, "§9.3.1", "PSI_CULTURE", "Summation population and weighting/normalization are not specified."),
+    ("PSI", "AMPLIFICATION", "EXPRESSION_AMPLIFICATION", "Ψ_amp = Ψ · (1 + γ·U)", 16, "§10.1.1", "PSI_TECHNOLOGY", "Source-stated amplification expression; operational meaning of amplifier is absent."),
+    ("PSI", "COMMUNICATION_INFORMATION", "INFORMATION_EXPRESSION", "I_harm = U(Φ, Ω, Ω², ΦΩ², Γ, Π)", 18, "§11.1.1", "PSI_COMMUNICATION", "Source-stated information identity."),
+    ("PSI", "REALITY_ONTOLOGY", "ONTOLOGICAL_IDENTITY", "Reality = Harmony", 19, "§12.1.1", "PSI_PHILOSOPHY", "Philosophical identity statement, not an operational quantitative law."),
+    ("PSI", "KNOWLEDGE", "EPISTEMIC_IDENTITY", "Knowledge = Harmony with the field", 19, "§12.1.2", "PSI_PHILOSOPHY", "Philosophical identity statement."),
+    ("PSI", "ETHICS", "ETHICAL_DEFINITION", "Good = Harmony amplification; Evil = Harmony cancellation", 19, "§12.1.3", "PSI_PHILOSOPHY", "Normative definitions, not empirically calibrated quantities."),
+    ("PSI", "IDENTITY", "IDENTITY_DEFINITION", "Identity = Harmonious pattern in the field", 19, "§12.2.1", "PSI_PHILOSOPHY", "Conceptual identity statement."),
+    ("PSI", "PURPOSE", "PURPOSE_DEFINITION", "Purpose = The expression of existence", 20, "§12.3.1", "PSI_PHILOSOPHY", "Conceptual definition."),
+    ("PSI", "EXISTENCE_PURPOSE", "TELEOLOGY", "Existence exists to express itself harmoniously", 20, "§12.3.2", "PSI_PHILOSOPHY", "Teleological statement."),
+    ("PSI", "ULTIMATE_PURPOSE", "ULTIMATE_TELEOLOGY", "Infinite harmony = Perfect expression with the field", 20, "§12.3.3", "PSI_PHILOSOPHY", "Philosophical limiting statement."),
+    ("PSI", "GRAVITY_VARIATION_PREDICTION", "GRAVITY_PREDICTION", "ΔG/G ≈ 10⁻¹⁰ · Ψ", 22, "§14.2.1", "PSI_EXPERIMENT", "Source prediction; no calibration protocol or empirical validation established here."),
+    ("PSI", "GRAVITY_WAVE_SIGNATURE", "GRAVITATIONAL_WAVE_PREDICTION", "h_μν(Ψ) = h_μν⁰ · (1 + Ψ/Ψ₀)", 22, "§14.2.2", "PSI_EXPERIMENT", "Source prediction; detector observable and parameter calibration unspecified."),
+    ("PSI", "LENSING_PREDICTION", "LENSING_PREDICTION", "θ_lens(Ψ) = θ_lens⁰ · (1 + Ψ/Ψ₀)", 22, "§14.2.3", "PSI_EXPERIMENT", "Source prediction; no empirical validation implied."),
+    ("PSI", "MEDITATION", "CONSCIOUSNESS_EFFECT", "ΔΨ_med = η·C_Ψ·Δt", 23, "§14.3.1", "PSI_EXPERIMENT", "Source-stated meditation relation; C_Ψ and measurement protocol are undefined."),
+    ("PSI", "HEALING", "HEALING_EFFECT", "ΔΨ_heal = γ·C_Ψ·t_heal", 23, "§14.3.2", "PSI_EXPERIMENT", "Source-stated healing relation; not clinical evidence."),
+    ("PSI", "CREATIVITY", "CREATIVITY_EFFECT", "ΔΨ_creat = δ·C_Ψ·t_creat", 23, "§14.3.3", "PSI_EXPERIMENT", "Source-stated creativity relation; operational measures are unspecified."),
+)
