@@ -604,3 +604,7 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_duplicate_registry_review_matrix.py` — coverage, RHO docstring conflict, ΦΩ² metadata match, 3/5/3 class counts and no-decision tests.
 - `reconstruction/reports/DUPLICATE_REGISTRY_REVIEW_MATRIX_v0.3.61.md` — detailed review evidence and decision boundary.
 - `.github/workflows/reconstruction-ci.yml` — executes the review-readiness validator.
+
+
+### v0.3.60 validation
+- CI #418 (`51925865489`): 257 tests passed; deduplication proposal validator 0 errors / 11 UNKNOWN; classification 3/5/3; primary registry 490.
