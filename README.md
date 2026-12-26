@@ -186,3 +186,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Fixed processed_this_call for zero-chunk and already-complete resume calls.
 - Enforced exact chunk boundaries in checkpoint validation and rejected bool for integer sizing arguments.
 - Added regression tests for zero work, tampered chunk boundaries and bool arguments.
+
+
+## v0.3.55 — Formula registry batch audit
+- Applied deterministic resumable batching to all 490 formula registry rows with chunk size 25 (20 expected chunks).
+- The self-check pauses after 7 chunks / 175 records, resumes to 490, and compares outputs and final checkpoint hashes against a single-pass run.
+- Outputs are lexical profiles only: expression SHA-256, character/operator/notation counts; mathematical validity remains NOT_ASSESSED.
+- CI runs the full 490-row pause/resume self-check.
