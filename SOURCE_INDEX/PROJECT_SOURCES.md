@@ -802,3 +802,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/profile_manifest_taxonomy_concordance_validator.py` — checks manifest/taxonomy IDs, object classes, alias, milestone and layer catalogue boundaries.
 - `reconstruction/tests/test_profile_manifest_taxonomy_concordance.py` — regression tests for class, alias and eleven-layer membership drift.
 - `reconstruction/reports/PROFILE_MANIFEST_TAXONOMY_CONCORDANCE_v0.3.78.md` — object-class reconciliation and scope limitations.
+
+
+### v0.3.79 — Layer-depth parameter ownership and THE I consumer scope
+- `reconstruction/the_i/profile_parameter_registry_proposal.json` — 25 records, including nine layer-local depth bases; only Θ/Ρ/Σ are also declared THE I diagnostic consumers.
+- `reconstruction/the_i/profile_depth_parameter_scope_validator.py` — enforces ownership, consumers, and separation from THE I external R and PRIME-Ω R target.
+- `reconstruction/tests/test_profile_depth_parameter_scope.py` — regression tests for scope and binding drift.
+- `reconstruction/reports/PROFILE_DEPTH_PARAMETER_SCOPE_v0.3.79.md` — rationale and source/chat reconciliation.
