@@ -369,3 +369,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 ## v0.3.43 — verified CI result
 - Reconstruction CI run #82 (`51920766991`) passed on `35319f4280b36bf09eff8aba7e513f1cea22166e`: 113 tests, compileall and all validators passed.
 - Graph: 490 nodes, 1,704 candidate edges, 0 structural errors, 1,704 UNKNOWN edge semantics. Matrix: 490 formula rows, 0 structural errors, 490 UNKNOWN mathematical contracts.
+
+
+## v0.3.44 — Evolution-law contrast register
+- `reconstruction/the_i/evolution_contrast_register.py` — source-located inventory of evolution, growth, depth-dynamics and feedback formula variations.
+- `reconstruction/tests/test_evolution_contrast_register.py` — source coverage and unresolved-semantics regression tests.
+- `reconstruction/reports/EVOLUTION_LAW_CONTRAST_REGISTER_v0.3.44.md` — describes grouping and interpretation boundaries.
+- `.github/workflows/reconstruction-ci.yml` — executes the contrast validator.
