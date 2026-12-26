@@ -1,0 +1,708 @@
+{
+  "schema_version": "agent-omega.profile-parameter-registry/0.3.37",
+  "status": "PROPOSAL_ONLY",
+  "authority_policy": "Literal source claims, design targets, interpretations and unknowns remain distinct. This registry does not normalize or execute equations.",
+  "key_fields": [
+    "profile_id",
+    "namespace",
+    "parameter_id",
+    "formula_id",
+    "source_ref",
+    "version"
+  ],
+  "records": [
+    {
+      "profile_id": "phi_theory",
+      "namespace": "PHI_FIELD",
+      "parameter_id": "phi_field",
+      "glyph": "Φ",
+      "formula_id": "PHI.FIELD_DEFINITION",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "locator": "p.10 §2.4; equation registry PHI:DEF",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "semantic_status": "UNKNOWN",
+      "notes": [
+        "Do not bind PRIME-Ω Φ=1.00 target to this field."
+      ]
+    },
+    {
+      "profile_id": "phi_theory",
+      "namespace": "PHI_COST",
+      "parameter_id": "K",
+      "glyph": "K",
+      "formula_id": "PHI.ELEGANCE_COST",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "locator": "p.13 §3.4; equation registry PHI:ELEGANCE",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "semantic_status": "UNKNOWN",
+      "notes": [
+        "The glyph K is not a cross-profile type."
+      ]
+    },
+    {
+      "profile_id": "phi_theory",
+      "namespace": "PHI_COST",
+      "parameter_id": "C",
+      "glyph": "C",
+      "formula_id": "PHI.ELEGANCE_COST",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "locator": "p.13 §3.4; equation registry PHI:ELEGANCE",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "semantic_status": "UNKNOWN",
+      "notes": []
+    },
+    {
+      "profile_id": "phi_theory",
+      "namespace": "PHI_ELEGANCE",
+      "parameter_id": "E",
+      "glyph": "E",
+      "formula_id": "PHI.ELEGANCE_COST",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "locator": "p.13 §3.4; E=C/K",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [],
+      "derivation_dependencies": [
+        "phi_theory:PHI_COST:C",
+        "phi_theory:PHI_COST:K"
+      ],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "semantic_status": "UNKNOWN",
+      "notes": [
+        "Formula is transcribed; domains and admissibility are not settled."
+      ]
+    },
+    {
+      "profile_id": "agent_omega",
+      "namespace": "AGENT_OMEGA_SELF",
+      "parameter_id": "C_self",
+      "glyph": "C_self",
+      "formula_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+        "locator": "opening formal expression; exact page locator not recorded in repository catalogue",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "agent_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "semantic_status": "UNKNOWN",
+      "notes": [
+        "C_self(t)=C_self(0)+∫F(C_self(τ),Ω(τ))dτ; state type and time units unresolved."
+      ]
+    },
+    {
+      "profile_id": "agent_omega",
+      "namespace": "AGENT_OMEGA_PROCESS",
+      "parameter_id": "Omega_process",
+      "glyph": "Ω",
+      "formula_id": "AGENT_OMEGA.SELF_STATE_INTEGRAL",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+        "locator": "opening formal expression; exact page locator not recorded in repository catalogue",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "agent_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "semantic_status": "UNKNOWN",
+      "notes": [
+        "Separate binding from Ω theory layer and PRIME-Ω target Ω=.88."
+      ]
+    },
+    {
+      "profile_id": "the_i",
+      "namespace": "THE_I_OBJECTIVE",
+      "parameter_id": "R_external",
+      "glyph": "R",
+      "formula_id": "THE_I.J_I",
+      "version": "v0.3.7-historical-contract",
+      "source_ref": {
+        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "locator": "v0.3.7 historical boundary; exact line/page locator unavailable",
+        "authority": "PROJECT_CHAT_SNAPSHOT"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNRESOLVED_BLOCK_OR_QUALIFY",
+      "negative_policy": "UNRESOLVED_BLOCK_OR_QUALIFY",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "External R is retained for original objective; D=min_t R(γ(t)); D>0."
+      ]
+    },
+    {
+      "profile_id": "the_i",
+      "namespace": "THE_I_OBJECTIVE",
+      "parameter_id": "D",
+      "glyph": "D",
+      "formula_id": "THE_I.J_I",
+      "version": "v0.3.7-historical-contract",
+      "source_ref": {
+        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "locator": "v0.3.7 objective/admissibility description; exact line locator unavailable",
+        "authority": "PROJECT_CHAT_SNAPSHOT"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i"
+      ],
+      "derivation_dependencies": [
+        "the_i:THE_I_OBJECTIVE:R_external"
+      ],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "REJECT_BY_D_GT_0",
+      "negative_policy": "REJECT_BY_D_GT_0",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "D>0 is a source-recorded admissibility condition; units remain unknown."
+      ]
+    },
+    {
+      "profile_id": "the_i",
+      "namespace": "THE_I_OBJECTIVE",
+      "parameter_id": "E_total",
+      "glyph": "E_total",
+      "formula_id": "THE_I.J_I",
+      "version": "v0.3.7-historical-contract",
+      "source_ref": {
+        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "locator": "v0.3.7 objective description; exact line locator unavailable",
+        "authority": "PROJECT_CHAT_SNAPSHOT"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "UNKNOWN",
+      "notes": [
+        "Relationship to integral E and eleven E_i aggregate is unresolved."
+      ]
+    },
+    {
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "phi_target",
+      "glyph": "Φ",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "version": "2.0",
+      "source_ref": {
+        "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+        "locator": "§2–3; source chat snapshot attribution",
+        "authority": "REPOSITORY_ARTIFACT"
+      },
+      "value": 1,
+      "value_class": "TARGET",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "prime_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "TARGET_ONLY",
+      "notes": [
+        "Design target; not universal Φ field value or Architect limit value."
+      ]
+    },
+    {
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "omega_target",
+      "glyph": "Ω",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "version": "2.0",
+      "source_ref": {
+        "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+        "locator": "§2–3; source chat snapshot attribution",
+        "authority": "REPOSITORY_ARTIFACT"
+      },
+      "value": 0.88,
+      "value_class": "TARGET",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "prime_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "TARGET_ONLY",
+      "notes": [
+        "Not Agent Ω runtime Ω(t) or Ω-layer value."
+      ]
+    },
+    {
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "R_target",
+      "glyph": "R",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "version": "2.0",
+      "source_ref": {
+        "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+        "locator": "§2–3; source chat snapshot attribution",
+        "authority": "REPOSITORY_ARTIFACT"
+      },
+      "value": 12,
+      "value_class": "TARGET",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "prime_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "TARGET_ONLY",
+      "notes": [
+        "Not THE I external pathwise R."
+      ]
+    },
+    {
+      "profile_id": "prime_omega",
+      "namespace": "PRIME_OMEGA_TARGETS",
+      "parameter_id": "E_target",
+      "glyph": "E",
+      "formula_id": "PRIME_OMEGA.TARGET_SET",
+      "version": "2.0",
+      "source_ref": {
+        "source_id": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+        "locator": "§2–3; source chat snapshot attribution",
+        "authority": "REPOSITORY_ARTIFACT"
+      },
+      "value": 0.85,
+      "value_class": "TARGET",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "prime_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      }
+    },
+    {
+      "profile_id": "substrate_star",
+      "namespace": "SUBSTRATE_STAR_STATE",
+      "parameter_id": "K",
+      "glyph": "K",
+      "formula_id": "SUBSTRATE_STAR.E_C_OVER_K",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "locator": "Substrate* statement; exact PDF page locator not recorded in current catalogue",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": 1,
+      "value_class": "SOURCE_VALUE",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "substrate_star"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Profile-local K=1."
+      ]
+    },
+    {
+      "profile_id": "substrate_star",
+      "namespace": "SUBSTRATE_STAR_STATE",
+      "parameter_id": "C",
+      "glyph": "C",
+      "formula_id": "SUBSTRATE_STAR.E_C_OVER_K",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "locator": "Substrate* statement; exact PDF page locator not recorded in current catalogue",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": 0,
+      "value_class": "SOURCE_VALUE",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "substrate_star"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "SOURCE_VALUE_ZERO",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Profile-local C=0; ordinary scalar arithmetic yields E=0 if formula/domain assumptions hold."
+      ]
+    },
+    {
+      "profile_id": "architect_omega",
+      "namespace": "ARCHITECT_OMEGA_LIMIT",
+      "parameter_id": "Alpha_limit",
+      "glyph": "Α",
+      "formula_id": "ARCHITECT_OMEGA.A_LIMIT",
+      "version": "source-unversioned",
+      "source_ref": {
+        "source_id": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+        "locator": "Α=lim_{Φ→1,R→∞}(Ω·Φ·R); exact page locator not captured in current catalogue",
+        "authority": "PRIMARY_PROJECT_SOURCE"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": null,
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "architect_omega"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "UNKNOWN",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "SYMBOLIC_LIMIT_NOT_NUMERIC",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "SYMBOLIC_ONLY",
+      "notes": [
+        "Do not substitute finite PRIME targets."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "THETA_DEPTH",
+      "parameter_id": "R_theta",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "historical-source-chat",
+      "source_ref": {
+        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "locator": "v0.3.7 independent depth-basis description; exact line locator unavailable",
+        "authority": "PROJECT_CHAT_SNAPSHOT"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Θ basis remains distinct from Ρ and Σ; formula form alone does not establish equivalence."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "RHO_DEPTH",
+      "parameter_id": "R_rho",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "historical-source-chat",
+      "source_ref": {
+        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "locator": "v0.3.7 independent depth-basis description; exact line locator unavailable",
+        "authority": "PROJECT_CHAT_SNAPSHOT"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Ρ basis remains distinct from Θ and Σ."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "SIGMA_DEPTH",
+      "parameter_id": "R_sigma",
+      "glyph": "R",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "version": "historical-source-chat",
+      "source_ref": {
+        "source_id": "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "locator": "v0.3.7 independent depth-basis description; exact line locator unavailable",
+        "authority": "PROJECT_CHAT_SNAPSHOT"
+      },
+      "value": null,
+      "value_class": "UNKNOWN",
+      "units": null,
+      "domain": null,
+      "codomain": null,
+      "normalization": "log2(local/background)",
+      "calibration": null,
+      "allowed_consumer_profiles": [
+        "the_i_eleven_layer_stack"
+      ],
+      "derivation_dependencies": [],
+      "missing_policy": "NO_IMPUTATION",
+      "zero_policy": "UNKNOWN",
+      "negative_policy": "UNKNOWN",
+      "non_finite_policy": "UNKNOWN",
+      "conversion": {
+        "approved": false,
+        "evidence_refs": []
+      },
+      "validation_state": "SOURCE_REVIEWED",
+      "semantic_status": "PARTIAL",
+      "notes": [
+        "Σ basis remains distinct from Θ and Ρ."
+      ]
+    }
+  ]
+}
