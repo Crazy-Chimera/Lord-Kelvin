@@ -65,3 +65,16 @@ This backup is an append-only continuation and does not replace the earlier snap
 - THE I v0.3.7 source bundle or original Python source tree is still absent from the repository snapshot.
 - Therefore v0.3.8 remains a specification, not an implementation. The prior 51-test result remains a historical conversation report and was not rerun in this continuation.
 - Next technical gate: recover the exact v0.3.7 source artifact; then implement v0.3.8 against it with provenance-aware R validation and regression tests.
+
+
+## Deep source recovery and clean-room reconstruction — 2026-12-26
+
+- Available evidence re-audited: 14 uploaded Project PDFs, three chat text snapshots, the IZO-Φ v6.0 prompt reference in the Library, THE I archive documents, and the current GitHub tree.
+- The three chat snapshots are not a complete export of every Project chat. The original standalone THE I prompt and original THE_I_v0.3.7_bundle.zip/Python tree remain unrecovered.
+- The IZO-Φ v6.0 prompt is a separate 37-page default communication prompt, not THE I. Its shorthand layer equations differ from the detailed layer PDFs and are kept in a separate namespace.
+- Confirmed source depth definitions: Θ log-ratio on PDF p.13; Ρ log-ratio on p.8; Σ log-ratio on p.8. The historical v0.3.7 chat says these remain separate evidence bases and only external R feeds the original THE I objective.
+- The Ω² source contains both the plain accumulation integral and the writing/decay ODE. Earlier audit text that said the ODE was absent has been corrected. Their mathematical relationship remains unresolved.
+- Created a 15 MB local source recovery ZIP with 14 byte-identical PDFs, three byte-identical chat snapshots, source dossier, IZO prompt reference extract, clean-room implementation, tests, and checksums. SHA-256: df603cbb5610aaf9d633e5759b8322044b919a37304bebd2bc4b5fd9c61ed54e.
+- Added clean-room implementation 0.3.7-reconstruction.1 to reconstruction/. It preserves separate EXTERNAL/THETA/RHO/SIGMA bases and external-R-only objective depth. It is not original source and has no original compatibility claim.
+- Local tests: 14/14 passed; compileall passed. These tests are synthetic and do not rerun the historical 51-test v0.3.7 suite.
+- Original source recovery remains the next gate before any v0.3.8 compatibility claim.
