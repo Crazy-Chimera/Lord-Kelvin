@@ -667,3 +667,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Architect Ω Alpha evidence is bound to `ARCHITECT_OMEGA.A_LIMIT`; Substrate* K/C is classified as literal prose/state assertion, not a formula.
 - PDF page and file hashes are metadata only in CI because source PDF bytes are not committed. Chat snapshots remain curated, not full verbatim transcripts. All semantic interpretation remains UNKNOWN.
 - CI updated to run the evidence locator validator; latest exact-commit CI must be checked before claiming success.
+
+
+### v0.3.51 — Parameter-to-source evidence binding crosswalk (2026-12-26)
+- Added exact source/page/formula crosswalk for all 19 parameter registry rows, using the 26 v0.3.49 evidence records.
+- Classifications: 2 exact formula bindings, 7 source-locator/formula-ID mismatches, 6 source-located but formula-unbound rows, 4 without exact source evidence. No semantic equivalence is inferred from shared glyphs or generic identifiers.
+- Concrete discrepancy retained: Agent Ω Omega_process cites the Ω process PDF p.2 while carrying AGENT_OMEGA.SELF_STATE_INTEGRAL; the page evidence identifies OMEGA.RATE.
+- Φ field/elegance and Θ/Σ depth bindings use differing registry/evidence IDs; Ρ depth lacks an exact evidence row under the current source filename. Historical THE I chat bindings and PRIME target bindings remain incompletely sourced.
+- Added validator, tests, report and CI step. No source equation, parameter value, THE I objective or runtime behavior changed.
