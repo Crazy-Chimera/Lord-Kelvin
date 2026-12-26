@@ -358,3 +358,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_consistency_matrix.py` — exact registry coverage, source locator, unresolved contract and regression checks.
 - `reconstruction/reports/CROSS_LAYER_CONSISTENCY_MATRIX_v0.3.42.md` — scope, preserved cross-layer distinctions and evidence limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes dependency graph and consistency matrix validators.
+
+
+## v0.3.43 — Dependency graph scope refinement
+- Updated `reconstruction/the_i/cross_formula_dependency_graph.py` to constrain literal, function, derivative and integral candidate edges by explicit source-layer/state evidence.
+- Updated `reconstruction/tests/test_cross_formula_dependency_graph.py` with sparsity and namespace-boundary regression checks.
+- Updated `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md` with the refinement history.
