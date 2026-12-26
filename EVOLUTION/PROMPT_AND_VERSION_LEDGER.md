@@ -1243,3 +1243,10 @@ Follow-up review found that historical/specification/plan evidence labels could 
 - No source equations, profile parameters, namespaces, profile identities, objectives or runtime behavior changed. Exact-HEAD CI result is pending.
 
 - Post-CI consistency review added an explicit required `recursion_depth_mode_basis` field (including when mode is null), required analytical eligibility before an execution attempt, and closed nested JSON Schema objects to unknown fields. Added two regression tests; CI rerun required for the revised HEAD.
+
+
+### v0.3.92 — Execution Evidence Integrity Audit (2026-12-26)
+- Added evidence-package JSON Schema, structural/referential audit module, ten regression tests and audit report.
+- Checks duplicate evidence IDs, required metadata, SHA-256 syntax, dangling contract references, evidence-kind mismatches and caller-declared separation between execution and independent-validation evidence.
+- Does not retrieve artifacts, recompute hashes, authenticate evidence producers, or establish evidence truth/sufficiency. These are explicitly reported as `NOT_PERFORMED`.
+- No source equations, profile parameters, namespaces, profile identities, execution runtime or permissions changed. Exact-HEAD CI result pending.
