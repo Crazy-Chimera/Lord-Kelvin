@@ -19,7 +19,7 @@ class DuplicateRegistryReviewMatrixTests(unittest.TestCase):
   x=build_duplicate_registry_review_matrix()
   r=next(r for r in x["clusters"] if r["review_signal"].startswith("PHI_OMEGA2_"))
   self.assertTrue(r["formula_family_match"] and r["namespace_match"] and r["source_section_match"])
- def test_every_candidate_remains_unresolved(self):
+ def test_v0360_deduplication_classes_are_preserved(self):\n  x=build_duplicate_registry_review_matrix()\n  self.assertEqual(x["deduplication_classification_counts"],{"EXACT_STRUCTURAL_DUPLICATE_CANDIDATE":3,"LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE":3,"SEMANTIC_ALIAS_CANDIDATE":5})\n def test_every_candidate_remains_unresolved(self):
   x=build_duplicate_registry_review_matrix()
   self.assertTrue(all(r["review_status"]=="UNREVIEWED" and r["semantic_equivalence"]=="UNKNOWN" and r["merge_decision"]=="NO_MERGE" for r in x["clusters"]))
  def test_validator_rejects_canonical_decision(self):
