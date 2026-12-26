@@ -260,3 +260,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Isolated local validation: 59 records, 11/11 layer coverage, empty registry-issue tuple, 9/9 tests passed, compileall passed. Not full repository testing or CI; no empirical validation or v0.3.7 compatibility claim.
 - Validation report: `SOURCE_RECOVERY/EQUATION_REGISTRY_VALIDATION_2026-12-26.md`.
 - No objective, API, or numeric aggregation behavior changed.
+
+
+### THE I v0.3.14 — cross-layer equation coverage and consistency audit (2026-12-26)
+- Added `ARCHITECTURE/THE_I_v0.3.14_CROSS_LAYER_EQUATION_COVERAGE_AND_CONSISTENCY_AUDIT.md` after direct inspection of the Appendix B mathematical summaries in the eight later-layer PDFs (ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ).
+- Confirmed that each of those eight summaries presents numbered Core Equations 1–15, while the v0.3.13 registry currently records the depth-ratio statement plus Appendix B items 1–4 and 6. Items 5 and 7–15 remain intentionally untranscribed; the registry is a selected catalogue, not a complete Appendix B transcription.
+- Flagged that items 3, 4, and 5 state separate derivative laws for the same layer field; source material does not specify whether they are alternatives, regimes, or additive terms. No canonical equation was selected.
+- Distinguished source-expression references from directed runtime dependencies and preserved Ρ mutual co-definition and all established symbol namespaces/conflicts.
+- No runtime code, objective, API, numerical aggregation, or historical v0.3.7 contract changed. No full repository test suite or CI run was performed.
+- Architecture audit commit: f78f4efe167010131b5648d4be14427aec1040fb.
