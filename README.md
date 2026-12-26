@@ -267,3 +267,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ### v0.3.58 verified CI
 - CI #372 (`51925173647`) passed with 235 tests; source-occurrence validator 0 errors / 11 UNKNOWN manual-review findings.
 - 11 clusters: 22 registry IDs map to 11 locally extracted source-page occurrences; no rows were merged or removed.
+
+
+### v0.3.59 verified CI
+- CI #371 (`51925168860`) passed with 235 tests and all validators.
+- 26 pairwise provenance records: 1 cross-corpus, 7 cross-layer, 7 same-document/different-page, 10 same-page/different-section, 1 same-source-context. All remain semantic UNKNOWN / NO_MERGE.
