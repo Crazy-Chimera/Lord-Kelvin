@@ -68,6 +68,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
   if status!=computed:errors.append({"code":"BINDING_STATUS_MISMATCH","location":loc,"expected":computed,"actual":status})
   if status not in allowed:errors.append({"code":"UNSUPPORTED_BINDING_STATUS","location":loc})
   if status!="EXACT_FORMULA_BINDING_PRESENT":unknown.append({"code":"PARAMETER_SOURCE_BINDING_NOT_RESOLVED","location":loc,"status":status})
+ for status_name in allowed:counts.setdefault(status_name,0)
  if x.get("status_counts")!=counts:errors.append({"code":"STATUS_COUNT_MISMATCH"})
  if x.get("status")!="BINDING_RECONCILIATION_ONLY":errors.append({"code":"FALSE_RESOLUTION_STATE"})
  return {"validator":"agent-omega.parameter-source-evidence-crosswalk-validation/0.3.52","ok":not errors,"error_count":len(errors),"unknown_count":len(unknown),"binding_count":len(rows),"evidence_record_count":len(evidence),"status_counts":counts,"filename_alias_binding_count":sum(bool(r.get("source_filename_alias_resolved")) for r in rows),"diagnostics":errors+unknown,"limitations":["Direct and corroborating source evidence are kept separate.","Explicit filename aliases resolve spelling only; they do not establish formula semantic identity.","Exact source/page/formula traceability does not establish mathematical or empirical validity."]}
