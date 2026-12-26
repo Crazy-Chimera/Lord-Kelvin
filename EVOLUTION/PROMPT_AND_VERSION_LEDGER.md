@@ -217,3 +217,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The reviewed layer PDFs do not establish eleven independently measured `C_i,K_i` pairs. Similar symbols/functions in other layers are not evidence of per-layer computational complexity and consistency measures.
 - The recorded THE I geometric mean `E_total=(∏E_i)^(1/11)` remains blocked pending component definitions, common normalization/units, missing/zero/negative handling, and authentication against the missing standalone THE I prompt.
 - No implementation or objective change was made. Commit: d347baab41ebcd9825e83416183dcfd5f952ce58.
+
+
+## THE I v0.3.12 — Layer input admissibility gate — 2026-12-26
+- Added `ARCHITECTURE/THE_I_v0.3.12_LAYER_INPUT_ADMISSIBILITY_GATE.md` as a documentation-only proposed implementation contract.
+- Separates registry validity from numeric admissibility: source-backed semantic records may be stored even when they are not ready for numerical evaluation.
+- Defines typed source/equation/measurement/dependency fields, independent status vocabularies, a two-stage gate, stable BLOCKED reason codes, and 12 specification-level acceptance cases.
+- Initial assessment keeps all eleven source layers blocked for numeric aggregation; it does not change any source equation or THE I objective.
+- The next safe code increment is a synthetic-fixture-tested validator for Gate 1 and Gate 2 reason reporting, not a layer-value evaluator.
+- No v0.3.7 compatibility claim; the original baseline remains unrecovered.
+- Commit: 25abce7f740e1011fd77efd5ee5863f5dd6b5b99.
