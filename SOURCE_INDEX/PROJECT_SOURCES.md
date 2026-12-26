@@ -329,3 +329,6 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_source_occurrence_locator_catalog.py` — regression tests for 11-layer coverage, physical page locators and retained cautions.
 - `reconstruction/the_i/profile_parameter_registry_proposal.json` — corrected primary source file/page references for the parameters where direct PDF evidence exists; chat-derived THE I and PRIME targets remain separately attributed.
 - `.github/workflows/reconstruction-ci.yml` — additionally executes the profile parameter validation engine CLI. New run pending.
+
+
+- `reconstruction/reports/EXECUTABLE_VALIDATION_RESULT_v0.3.38_2026-12-26.md` — CI run #37 (51918095833): 87 tests passed; compileall and both validators executed; parameter validator returned 0 errors, 0 warnings and 91 UNKNOWN diagnostics; contract validator returned 0 errors and 10 declared-gap warnings plus 1 informational schema diagnostic.
