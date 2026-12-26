@@ -21,3 +21,7 @@ This was a local runtime verification. The PDFs are not added to the repository;
 
 ## Tests
 Three unit tests cover exact match, mismatch rejection, and missing-byte UNKNOWN handling.
+
+
+## CI result
+CI #320 (`51924267046`) ran without source_dir because the repository runner does not contain the uploaded PDFs: 0 matches, 14 unavailable, 0 mismatches, 14 UNKNOWN. This is expected and does not contradict the local 14/14 hash match performed against the mounted uploaded files in the conversation runtime.
