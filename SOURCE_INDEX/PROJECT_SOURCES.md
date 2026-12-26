@@ -39,3 +39,10 @@ The following source files were attached to the project and are intended to be t
 - Library entries `lord-kelvin-preflight.zip` and `architecture-of-existence-02.zip` were not readable/materializable; their contents are not attributed to THE I.
 - A clean-room implementation is stored under `reconstruction/` as `0.3.7-reconstruction.1`; it is not claimed to be the original v0.3.7 or API-compatible.
 - IZO-Φ v6.0 formula shorthand is kept in its own namespace and is not substituted for THE I or the detailed layer-PDF equations.
+
+
+## Supplemental recursive-depth source findings (2026-12-26)
+- The historical v0.3.7 chat report explicitly names Θ, Ρ, and Σ as parallel depth bases, with EXTERNAL R alone feeding the original THE I objective.
+- A broader source-PDF search found five additional layer-specific log-ratio formulas: Ω², ΦΩ², Γ, Π, and Ψ. These are source-discovered candidates, not evidence that v0.3.7 implemented them.
+- The Ω² source also states R_total = R + R_memory; R_memory has no recovered operational contract in the v0.3.7 chat snapshot.
+- See SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md. The clean-room v0.3.7 reconstruction intentionally retains the narrower chat-recorded profile and does not silently expand it.
