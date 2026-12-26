@@ -9,10 +9,18 @@ from the_i.contract_validation_engine import (
     validate_prime_transition,
     validate_profile_manifest,
     validate_the_i_candidate,
+    validate_repository,
 )
 
 
 class ContractValidationEngineTests(unittest.TestCase):
+    def test_repository_proposal_baseline_has_no_structural_errors(self):
+        from pathlib import Path
+        repository_root = Path(__file__).resolve().parents[2]
+        report = validate_repository(repository_root)
+        self.assertEqual(report.errors, 0)
+        self.assertEqual(report.warnings, 10)
+
     def test_manifest_rejects_duplicate_profile_ids(self):
         manifest = {"status": "PROPOSAL_ONLY", "profiles": [
             {"profile_id": "alpha"}, {"profile_id": "alpha"}
