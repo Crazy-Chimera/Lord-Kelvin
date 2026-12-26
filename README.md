@@ -262,3 +262,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Verified 11 same-page clusters: 22 formula registry IDs point to 11 extracted literal occurrences (10 clusters on Rho p.22, 1 on ΦΩ² p.19).
 - Each expression occurs once in the normalized extracted page text; records remain high-priority duplicate-entry candidates, not automatically deleted or merged.
 - CI validates source hashes, page ranges and candidate metadata; PDF bytes are not in the runner, so local source-page occurrence counts remain provenance evidence rather than CI re-extraction.
+
+
+### v0.3.58 verified CI
+- CI #372 (`51925173647`) passed with 235 tests; source-occurrence validator 0 errors / 11 UNKNOWN manual-review findings.
+- 11 clusters: 22 registry IDs map to 11 locally extracted source-page occurrences; no rows were merged or removed.
