@@ -4,7 +4,7 @@ class ParameterSourceEvidenceCrosswalkTests(unittest.TestCase):
  def test_crosswalk_covers_all_parameter_records(self):
   r=validate_parameter_source_evidence_crosswalk()
   self.assertTrue(r["ok"],r["diagnostics"])
-  self.assertEqual(r["binding_count"],19)
+  self.assertEqual(r["binding_count"],25)
  def test_known_agent_omega_formula_locator_mismatch_is_preserved(self):
   d=build_parameter_source_evidence_crosswalk()
   r=next(x for x in d["bindings"] if x["profile_id"]=="agent_omega" and x["parameter_id"]=="Omega_process")
