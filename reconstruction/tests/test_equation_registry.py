@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_239_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 239)
+    def test_catalogue_contains_266_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 266)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -237,5 +237,52 @@ class SourceEquationRegistryTests(unittest.TestCase):
         information_definition = EQUATIONS_BY_ID["PHI_OMEGA2.CONSCIOUS_INFORMATION"]
         self.assertIn("ΦΩ²", field_definition.expression)
         self.assertIn("I · R", information_definition.expression)
+        self.assertNotEqual(field_definition.expression, information_definition.expression)
+
+
+    def test_gamma_in_body_source_records_have_exact_locators(self):
+        expected = {
+            "GAMMA.COLLAPSE_THRESHOLD": (10, "§3.1.3"),
+            "GAMMA.CURVATURE": (13, "§4.1.1"),
+            "GAMMA.INFORMATION_DECAY": (15, "§4.2.2"),
+            "GAMMA.REFLECTIVE_THRESHOLD": (20, "§5.3.2"),
+            "GAMMA.FIELD_EQUATION": (21, "§6.1.1"),
+            "GAMMA.SOURCE_TENSOR": (21, "§6.1.2"),
+            "GAMMA.COUPLING": (22, "§6.1.3"),
+            "GAMMA.ENTROPY": (25, "§7.1.2"),
+            "GAMMA.INFORMATION_GROWTH": (26, "§7.1.3"),
+            "GAMMA.MEMORY_INTEGRAL": (26, "§7.2.1"),
+            "GAMMA.MEMORY_FEEDBACK": (27, "§7.2.3"),
+            "GAMMA.INFORMATION_CONSCIOUSNESS": (27, "§7.3.1"),
+            "GAMMA.CONSCIOUSNESS_GROWTH": (28, "§7.3.2"),
+            "GAMMA.SELF_AWARENESS_CONDITION": (28, "§7.3.3"),
+            "GAMMA.INITIAL_SINGULARITY": (29, "§8.1.2"),
+            "GAMMA.CYCLE": (31, "§8.3.1"),
+            "GAMMA.LIFE_MEMORY": (33, "§9.1.3"),
+            "GAMMA.CULTURE": (34, "§9.3.1"),
+            "GAMMA.AMPLIFICATION": (36, "§10.1.1"),
+            "GAMMA.COMMUNICATION_INFORMATION": (39, "§11.1.1"),
+            "GAMMA.REALITY_ONTOLOGY": (42, "§12.1.1"),
+            "GAMMA.KNOWLEDGE": (43, "§12.1.2"),
+            "GAMMA.ETHICS": (43, "§12.1.3"),
+            "GAMMA.IDENTITY": (43, "§12.2.1"),
+            "GAMMA.MEANING": (45, "§12.3.1"),
+            "GAMMA.PURPOSE": (45, "§12.3.2"),
+            "GAMMA.ULTIMATE_UNITY": (45, "§12.3.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "GAMMA")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_gamma_keeps_competing_consciousness_definitions_distinct(self):
+        field_definition = EQUATIONS_BY_ID["GAMMA.CONSCIOUSNESS"]
+        information_definition = EQUATIONS_BY_ID["GAMMA.INFORMATION_CONSCIOUSNESS"]
+        self.assertIn("Γ · C", field_definition.expression)
+        self.assertIn("I · C", information_definition.expression)
         self.assertNotEqual(field_definition.expression, information_definition.expression)
 
