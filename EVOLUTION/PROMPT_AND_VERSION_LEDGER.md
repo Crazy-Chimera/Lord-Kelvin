@@ -468,3 +468,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - No source equations, equation registry, symbol binding decisions or runtime behavior changed.
 - No JSON/schema validation, graph analysis, tests, compileall, CI or empirical validation run.
 - See `ARCHITECTURE/AGENT_OMEGA_v0.3.33_PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE.md` and `SOURCE_RECOVERY/PROFILE_DEPENDENCY_ARTIFACT_LIFECYCLE_AUDIT_2026-12-26.md`.
+
+
+### v0.3.34 — CONTRACT VALIDATION ENGINE (2026-12-26)
+- Added `reconstruction/the_i/contract_validation_engine.py`, a deterministic standard-library structural validator for the profile manifest, interface proposal, dependency graph, lifecycle, evidence envelopes, THE I candidate gates, Agent Ω execution authorization and PRIME-Ω phase order.
+- Added `reconstruction/tests/test_contract_validation_engine.py` with synthetic tests for duplicate IDs/edges, dangling references, lifecycle targets, envelope metadata, D>0 and external R provenance, independent Θ/Ρ/Σ sets, Agent Ω authorization and PRIME transition order.
+- Added `ARCHITECTURE/AGENT_OMEGA_v0.3.34_CONTRACT_VALIDATION_ENGINE.md` and `SOURCE_RECOVERY/CONTRACT_VALIDATION_ENGINE_AUDIT_2026-12-26.md`.
+- The engine does not implement full Draft 2020-12 validation, execute formulas or payload expressions, infer symbol meanings, calculate THE I scores, approve rules or assert empirical validity. Unknown source semantics remain warnings.
+- Test execution and CI are reported separately below/after execution; code presence is not treated as a passing test.
