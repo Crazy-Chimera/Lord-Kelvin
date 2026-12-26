@@ -351,3 +351,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 ### v0.3.62 exact-HEAD verification
 - CI #477 (`51926874674`) passed on exact main commit `a62900795fe9ff5104c2e0d46a26df3c49ed062b`: 269 tests, compileall and all configured validators succeeded.
 - Both v0.3.62 audits report 0 structural errors; candidate-reference impact remains 22 UNKNOWN removal decisions and RHO locator crosswalk remains 10 UNKNOWN canonical-ID decisions.
+
+
+## v0.3.63 — Pairwise duplicate-candidate reference impact
+- Added `reconstruction/the_i/duplicate_candidate_pair_reference_matrix.py`, tests and report.
+- Joins all 11 candidate pairs with the v0.3.60 3/5/3 class and v0.3.62 reference counts, source-definition paths, file overlap and reference kinds.
+- Matrix preserves 189 occurrences: 69 source-definition and 120 non-source-definition references. Every pair remains canonical UNKNOWN / migration NOT_AUTHORIZED.
+- CI executes the pairwise matrix validator. No registry rows or IDs are changed.
