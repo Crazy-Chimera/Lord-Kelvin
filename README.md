@@ -517,3 +517,8 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Re-read supplemental Φ Theory, Agent Ω, Architect Ω and Γ source PDFs. Confirmed distinct C constructs: Γ convergence function C, complexity C in Φ/Agent Ω/Architect Ω, and Agent Ω C_self.
 - Found a Γ source ambiguity: physical p.4 states C=1 at Substrate in the convergence-function context; glossary p.56 states unqualified C=0. Retained as unresolved source tension rather than choosing an interpretation.
 - Added machine-readable claim ledger, conservative validator, tests and report. No source equation or runtime profile was changed.
+
+
+### v0.3.73 — Primary-layer PDF live evidence
+- Recorded the live 31/31 primary-layer PDF locator token-presence run as machine-readable evidence, including all 31 physical page locators, tool version and limitations.
+- Direct execution used the 11 uploaded primary-layer PDFs in the session runtime. It is not a full transcription check of all 490 equations; GitHub CI only tests the verifier synthetically because uploaded PDFs are not repository assets.
