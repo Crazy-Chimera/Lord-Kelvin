@@ -15,3 +15,10 @@ The Agent Ω process-rate formula and the Ω-layer OMEGA.RATE formula are a sing
 
 ## Review boundary
 Every group is UNREVIEWED, semantic equivalence is UNKNOWN, and merge decision is NO_MERGE. The register is a review queue, not a finding that the source contains duplicate errors. Mathematical, dimensional and empirical validity are not assessed.
+
+
+## Executed classification and CI
+- 24 collision groups contain 49 formula records.
+- Scope: 17 WITHIN_LAYER, 6 CROSS_LAYER, 1 CROSS_CORPUS, 0 SUPPLEMENTAL_CORPUS-only groups.
+- CI #320 (`51924267046`) passed with 210 tests; collision review validator: 0 errors, 24 UNKNOWN semantic groups.
+- The 6 cross-layer groups and 17 within-layer groups are literal duplicate candidates only; they may reflect repeated definitions, shared notation or source structure. No merge is performed.
