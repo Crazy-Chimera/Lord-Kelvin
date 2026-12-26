@@ -78,3 +78,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - It distinguishes stated ranges and conceptual meanings from operational measurement procedures, units, calibration, and normalization that the PDFs do not consistently supply.
 - It flags dimensional questions in Ω's rate equation and in cross-layer products/powered sums, and preserves the Ω² accumulation/decay discrepancy.
 - This is a documentary audit, not a physical validation or authorization to aggregate layer values. THE I's external-R objective contract is unchanged.
+
+
+## Eleven-layer elegance aggregation audit (2026-12-26)
+- `ARCHITECTURE/THE_I_ELEVEN_LAYER_ELEGANCE_AGGREGATION_AUDIT_2026-12-26.md` compares the Φ source's `E=C/K` with the archived THE I per-layer elegance and geometric-mean formulas.
+- The Φ source describes C/K as in-elegance to be minimized. The layer PDFs do not establish eleven calibrated `C_i,K_i` pairs or a common scale for aggregation.
+- The geometric-mean objective remains blocked pending definitions, units/normalization, zero/negative/missing-value rules, and primary-prompt authentication. No code or objective change is implied.
