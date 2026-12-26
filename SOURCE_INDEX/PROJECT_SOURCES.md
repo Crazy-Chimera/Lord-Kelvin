@@ -233,3 +233,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - Unified registry target: 490 records (456 + 34). Tests updated to assert 490 and all 34 IOTA locators.
 - Preserved source conflicts: undefined integral domains/normalization; unity versus infinite-singularity language; multiple evolution laws; overloaded S; competing consciousness definitions; memory argument mismatch; initial singularity and incomplete field/quantum formalism.
 - Tests, compileall, full suite and CI were not run. Empirical predictions remain unvalidated.
+
+
+## THE I v0.3.28 — Cross-Layer Synthesis (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.28_CROSS_LAYER_SYNTHESIS.md` — integration architecture proposal across the eleven source layers.
+- `SOURCE_RECOVERY/CROSS_LAYER_INTEGRATION_AUDIT_2026-12-26.md` — typed-symbol collision audit, evolution/memory/consciousness comparison, dimensional gaps and Substrate* boundary.
+- Baseline unified equation registry: 490 source-located records. No source transcription or runtime changes in this iteration.
+- Typed symbol names and global state-space formulation are proposal-only; no empirical validity is asserted.
