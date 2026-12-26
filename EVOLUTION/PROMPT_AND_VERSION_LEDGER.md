@@ -651,3 +651,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 ### v0.3.49 — verified CI evidence
 - CI run #150 (`51922375949`) passed: 143 tests, compileall and all configured validators; supplemental corpus validator 0 errors, 5 UNKNOWN, 3 corpora, 5 records (4 formula records, 1 state assertion).
 - The Substrate* glossary assertion is explicitly prevented from being promoted into a formula. Primary 490-row registry remains unchanged.
+
+
+### v0.3.50 — Source document integrity manifest (2026-12-26)
+- Added a manifest for 14 uploaded PDFs spanning 685 physical pages, recording SHA-256, page count, extracted character count, nonempty page count and Poppler 25.06.0 extraction method.
+- Corpus roles: 11 primary layer PDFs, 2 external supplemental PDFs (Agent Ω, Architect Ω), and `Phi.pdf` as an unmapped additional reference.
+- Added validator, tests and report. Validator checks all 490 equation source locators and all supplemental-corpus page locators against the manifest.
+- PDFs are not stored in the repository; CI checks manifest metadata and page ranges but does not re-hash PDF bytes. `Phi.pdf` is not equated with the Φ layer source.
+- CI updated to run the manifest validator; latest exact-commit CI must be checked before claiming success.
