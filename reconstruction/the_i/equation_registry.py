@@ -98,12 +98,16 @@ _ROWS = (
 ("IOTA","FEEDBACK","FUNCTION_FEEDBACK","dS/dt = γ·ΙΩΤΑ · (1 - S/S_max)",58,"Appendix B / 6","IOTA_SINGULARITY_FUNCTION","S is the singularity function, not entropy."),
 )
 
+from .appendix_b_extended_rows import EXTENDED_ROWS
+
+_ALL_ROWS = _ROWS + EXTENDED_ROWS
+
 EQUATIONS: Tuple[SourceEquation, ...] = tuple(
     SourceEquation(
         equation_id=f"{row[0]}.{row[1]}", layer_id=row[0], family=row[2],
         expression=row[3], source_document=DOCS[row[0]], pdf_page=row[4],
         source_section=row[5], namespace=row[6], notes=(row[7],) if row[7] else (),
-    ) for row in _ROWS
+    ) for row in _ALL_ROWS
 )
 EQUATIONS_BY_ID = {equation.equation_id: equation for equation in EQUATIONS}
 EXPECTED_LAYERS = frozenset(DOCS)
