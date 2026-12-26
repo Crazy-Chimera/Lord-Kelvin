@@ -430,7 +430,7 @@
       "pdf_sha256": "1f0a98f61237dd5132c9ca7e7ad6a2003fad82fbee19d3df9dc12483a403e4d5",
       "page_text_sha256": "548f6e4c11785ccad9693a58aead7ba97f2321cb391c0aa474e2e690dd0d790c",
       "excerpt": "K=1, C=0",
-      "excerpt_kind": "LITERAL_FORMULA",
+      "excerpt_kind": "LITERAL_PROSE",
       "formula_id": null,
       "formula_registry_status": "NO_FORMULA_ID",
       "locator_status": "PHYSICAL_PAGE_LOCATED",
