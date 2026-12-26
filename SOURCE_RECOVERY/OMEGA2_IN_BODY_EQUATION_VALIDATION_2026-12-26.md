@@ -10,8 +10,8 @@ Primary source: `3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).
 - Theory and appendices: pp.1–48.
 - Final author/signature page: p.49.
 - Formula-bearing passages reviewed in context: pp.1–33 and Appendix A/B pp.47–48.
-- New main-text records: 16.
-- Unified registry target: 210 records (previously 194).
+- New main-text records: 17.
+- Unified registry target: 211 records (previously 194).
 
 ## Representative source locations
 
@@ -24,7 +24,7 @@ The already-catalogued Appendix A/B expressions were not re-added merely because
 ## Structural assertions committed
 
 - Registry total expected to equal 210.
-- Sixteen Ω² IDs are checked for layer, PDF page, section, expression, and namespace.
+- Seventeen Ω² IDs are checked for layer, PDF page, section, expression, and namespace.
 - The general memory ODE and life-specific accumulation law are asserted to remain separate.
 
 ## Not executed
