@@ -1010,3 +1010,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Actual mounted-corpus execution: 14/14 PDFs match the v0.3.50 manifest on all four fields; 0 mismatches; 0 missing/ambiguous files; 685 pages; 1,030,481 extracted characters. Poppler 25.06.0.
 - Source PDFs are not stored in the repository; CI tests the verifier synthetically but cannot reproduce this uploaded-file check from checkout.
 - Boundary: exact snapshot integrity is verified; formula-by-formula textual presence on all 490 declared pages remains a separate task. No formula, source transcription, equation semantics or runtime behavior changed.
+
+
+#### v0.3.69 — CI verification
+- CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: Python 3.11 compileall and 318 standard-library tests passed.
+- The 14-file PDF snapshot check is an observed session-runtime result; CI ran the synthetic verifier tests because PDF bytes are not committed to the repository.
