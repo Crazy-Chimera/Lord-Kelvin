@@ -11,21 +11,20 @@ from pathlib import Path
 
 from .equation_registry import EQUATIONS
 from .formula_interface_inventory import build_formula_interface_inventory
-from .profile_parameter_registry_proposal import REGISTRY_PATH if False else None
 
 PARAMETER_REGISTRY_PATH = Path(__file__).with_name("profile_parameter_registry_proposal.json")
 DERIVATIVE_RE = re.compile(
-    r"^(?:d|∂)\\s*\\(?\\s*(.+?)\\s*\\)?\\s*/\\s*(?:d|∂)\\s*([tτ])$"
+    r"^(?:d|∂)\s*\(?\s*(.+?)\s*\)?\s*/\s*(?:d|∂)\s*([tτ])$"
 )
 INITIAL_CONDITION_RE = re.compile(
-    r"(?:\\bt\\s*=\\s*0\\b|\\bt₀\\b|\\bt_0\\b|"
-    r"\\b\\w+\\s*\\|\\s*t\\s*=\\s*0|"
-    r"\\b(?:initial|boundary)\\s+condition\\b|"
-    r"\\b\\w+\\s*\\(\\s*0\\s*\\))",
+    r"(?:\bt\s*=\s*0\b|\bt₀\b|\bt_0\b|"
+    r"\b\w+\s*\|\s*t\s*=\s*0|"
+    r"\b(?:initial|boundary)\s+condition\b|"
+    r"\b\w+\s*\(\s*0\s*\))",
     re.IGNORECASE,
 )
 TOKEN_RE = re.compile(
-    r"(?<![\\w])(?:ΙΩΤΑ|ΦΩ²|Ω²|Φ|Ω|Γ|Π|Ψ|Θ|Ρ|Σ|Α|R|C|S|I|A|M|P|D|E|K|V|U|F|J|L|T|G|c|η|λ|α|β|γ)(?![\\w])"
+    r"(?<![\w])(?:ΙΩΤΑ|ΦΩ²|Ω²|Φ|Ω|Γ|Π|Ψ|Θ|Ρ|Σ|Α|R|C|S|I|A|M|P|D|E|K|V|U|F|J|L|T|G|c|η|λ|α|β|γ)(?![\w])"
 )
 EVOLUTION_FAMILIES = {
     "PROCESS_RATE", "FIELD_DYNAMICS", "FIELD_GROWTH", "DEPTH_DYNAMICS",
