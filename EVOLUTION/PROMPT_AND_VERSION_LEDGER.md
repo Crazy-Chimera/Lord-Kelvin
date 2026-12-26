@@ -1128,3 +1128,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Inspected physical PDF pages for all 14 v0.3.81 candidate aliases; confirmed 14 locator matches to 12 source equation rows.
 - Kept 0 bindings approved. Flagged Φ elegance polarity and Agent Ω process formula-ID/parameter-role ambiguity; retained nine layer-local depth bases as distinct.
 - Added page-review JSON, validator, mutation tests, report and CI invocation. Page support is not semantic or executable binding approval.
+
+
+### v0.3.83 — Source-aspect ontology and state-space reconstruction (2026-12-26)
+- Composed the existing v0.3.73 ontology audit, v0.3.74 profile-object taxonomy and v0.3.82 formula-interface inventory without duplicating or overwriting their source claims.
+- Added deterministic family-based candidate classification for all 490 source formula records; every record retains literal expression, source PDF/page/section and namespace.
+- Kept 11 named source aspects in source order; ΙΩΤΑ remains a unifying meta-aspect with ten displayed integral inputs Φ through Σ, not an eleventh peer input.
+- Reconciled ten profile objects: six conceptual/system objects, one source-aspect catalogue and three THE I lifecycle milestones.
+- Explicitly left resolved state variables=0, independent coordinates=0 and causal edges=0; state vector is NOT_INSTANTIATED and dimensionality UNKNOWN.
+- Added validator and mutation tests to reject unsupported state-variable, causality and independence promotion. Existing source tensions (Ω², Σ, Ρ/Σ, Substrate*, namespace distinctions) remain unchanged.
+- No source equation, formula ID, runtime objective, profile conversion or runtime behavior was changed. Full first/second chat transcripts and original THE I v0.3.7 bundle remain unavailable.
+- CI invocation added; exact-HEAD result must be verified before claiming success.
