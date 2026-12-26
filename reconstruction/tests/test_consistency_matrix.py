@@ -17,7 +17,7 @@ class ConsistencyMatrixTests(unittest.TestCase):
     def test_profile_and_depth_separation_policies_are_preserved(self):
         matrix=build_consistency_matrix()
         policies=matrix["special_case_policies"]
-        self.assertIn("not equated",policies["THE_I_external_R"])
+        self.assertIn("not equated",policies["THE_I_EXTERNAL_R"])
         self.assertIn("independent",policies["DEPTH_BASES"])
     def test_validator_rejects_resolved_units(self):
         matrix=build_consistency_matrix()
