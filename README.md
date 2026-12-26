@@ -86,3 +86,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Covers all 19 parameter records with 8 source-locator-supported candidate aliases and 11 explicitly unresolved records. No alias is approved; original parameter formula IDs remain unchanged.
 - Candidate aliases are exact source-document/page matches only. External corpora, historical chat contracts, PRIME targets and Substrate* source formulas not in the 490-row registry remain separate.
 - CI executes the proposal validator; this is structural review support, not semantic or mathematical validation.
+
+
+## v0.3.47 — Source-page binding evidence audit
+- Added `reconstruction/the_i/source_page_binding_evidence_v0.3.47.json`, `source_page_binding_audit.py`, tests and report.
+- Corroborates 8 candidate parameter records across 6 source formula excerpts using exact physical PDF pages, SHA-256 fingerprints, formula excerpt correspondence and literal glyph presence.
+- All aliases remain unapproved. The Ω Agent parameter formula-ID/source-locator discrepancy remains explicit; Θ/Ρ/Σ depth bases remain distinct.
+- CI runs the source-page evidence validator. Evidence metadata is checked; source PDF bytes are not independently re-hashed in CI because PDFs are not stored in the repository.
