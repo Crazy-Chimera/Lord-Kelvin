@@ -821,3 +821,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/profile_interface_ownership_audit.py` — checks profile/parameter ownership, allowed consumers and profile-to-layer interface boundaries.
 - `reconstruction/tests/test_profile_interface_ownership_audit.py` — regression tests for namespace/owner drift, historical depth promotion, target misuse and glyph conflation.
 - `reconstruction/reports/PROFILE_INTERFACE_OWNERSHIP_AUDIT_v0.3.80.md` — ownership matrix, findings and remaining UNKNOWN items.
+
+
+### v0.3.81 — Source-to-parameter coverage and formula interface audit
+- `reconstruction/the_i/source_parameter_coverage_audit.py` — compares source equation IDs/pages/layers against parameter records and candidate formula aliases.
+- `reconstruction/tests/test_source_parameter_coverage_audit.py` — tests source page bounds, duplicate IDs, candidate-locator integrity and unresolved binding policy.
+- `reconstruction/reports/SOURCE_TO_PARAMETER_COVERAGE_AUDIT_v0.3.81.md` — inventory, classifications, findings and limits.
