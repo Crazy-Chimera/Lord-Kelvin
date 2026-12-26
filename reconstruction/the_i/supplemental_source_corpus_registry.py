@@ -15,6 +15,7 @@ def validate_supplemental_source_corpus(data=None):
   loc=f"records[{i}]"
   if r.get("corpus_id") not in corpus_ids:errors.append({"code":"UNKNOWN_CORPUS","location":loc})
   if r.get("record_kind") not in ALLOWED_KINDS:errors.append({"code":"INVALID_RECORD_KIND","location":loc})
+  if r.get("source_record_id")=="GAMMA.SUBSTRATE_STAR_STATE" and r.get("record_kind")!="STATE_ASSERTION":errors.append({"code":"STATE_ASSERTION_PROMOTED_TO_FORMULA","location":loc})
   if not r.get("source_document") or not r.get("literal_expression"):errors.append({"code":"SOURCE_TEXT_OR_DOCUMENT_MISSING","location":loc})
   if not r.get("physical_pdf_pages") or any(not isinstance(p,int) or p<1 for p in r["physical_pdf_pages"]):errors.append({"code":"INVALID_PHYSICAL_PAGE","location":loc})
   if not re.fullmatch(r"[0-9a-f]{64}",r.get("pdf_sha256","")):errors.append({"code":"INVALID_PDF_SHA256","location":loc})
