@@ -896,3 +896,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved 189 total occurrences: 69 source-definition and 120 non-source-definition. These are textual references, not executable dependency edges.
 - Every pair remains UNREVIEWED / canonical UNKNOWN / migration NOT_AUTHORIZED. No formula IDs or registry rows were changed.
 - CI executes the new validator; exact latest run must be checked before claiming validation.
+
+
+### v0.3.62 — exact-HEAD CI #486
+- CI #486 (`51927028405`) passed on exact main commit `4fbf46aac97f24deaac145ab9b7a70e8783a037e`: 275 tests, compileall and all configured validators passed.
+- Candidate reference audit: 0 errors / 22 UNKNOWN; 235 scanned files, 11 referenced files, 189 occurrences across 22 candidate IDs.
+- RHO locator crosswalk: 0 errors / 10 UNKNOWN; 10 clusters / 20 registry records / 10 source-page occurrences; 9 topic matches / 1 wording variant.
