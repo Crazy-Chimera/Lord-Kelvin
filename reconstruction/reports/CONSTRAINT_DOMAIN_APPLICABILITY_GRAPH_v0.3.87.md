@@ -28,3 +28,14 @@ The module validator checks source literal/provenance fidelity, edge scope, edge
 
 ## Status
 Source-literal candidate graph only. Mathematical binding count: 0. Domain applicability resolutions: 0. Satisfiability and domain satisfaction: NOT_ASSESSED.
+
+
+## Measured registry projection
+Exact CI execution on the recorded v0.3.87 source snapshot produced:
+- 490 source formula records;
+- 29 inequality-like constraint formula records;
+- 317 operator-obligation formula records;
+- 362 candidate edges: 12 same-formula, 318 same-layer overlap, and 32 same-namespace overlap;
+- 0 resolved applicability claims and 0 resolved mathematical bindings.
+
+These are lexical inventory counts, not counts of valid mathematical constraints or satisfied domains.
