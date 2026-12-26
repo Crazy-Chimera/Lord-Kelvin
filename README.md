@@ -506,3 +506,8 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Clarified `Phi.pdf` as a supplemental 2024 reference; the 2026 56-page Φ PDF is the primary layer source. Clarified Latin P vs Greek Ρ vs PRIME phase P.
 - Kept THE I external R separate from layer-local R and PRIME target R=12; retained Θ/Ρ/Σ as independent optional bases and the unresolved E/E_total/eleven-component aggregate relation.
 - Added machine-readable crosswalk and full report. No source equations or runtime objective changed.
+
+
+#### v0.3.71 verified CI #621
+- CI #621 (`51933257594`) passed on commit `ba1fd2cbec1464c9e499029b8d1aa96ea2b14e2c`: Python 3.11 compileall and 322 tests passed, including v0.3.70 synthetic tests.
+- CI did not access session-uploaded PDFs; the 31/31 primary-layer page-token check is a separate observed session result.
