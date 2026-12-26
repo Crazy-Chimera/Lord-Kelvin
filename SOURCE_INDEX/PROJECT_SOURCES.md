@@ -661,3 +661,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_rho_module_collection_audit.py` — collection counts, metadata matches, unresolved decision state and mutation guards.
 - `reconstruction/reports/RHO_MODULE_COLLECTION_AUDIT_v0.3.64.md` — ten-pair audit and review boundary.
 - `.github/workflows/reconstruction-ci.yml` — runs the v0.3.64 validator.
+
+
+## v0.3.64 — Candidate source-row identity audit
+- `reconstruction/the_i/candidate_source_row_identity_audit.py` — AST extraction and exact source tuple matching for 22 candidate formula IDs.
+- `reconstruction/tests/test_candidate_source_row_identity_audit.py` — coverage, ID construction, local-key distinction and anti-migration tests.
+- `reconstruction/reports/CANDIDATE_SOURCE_ROW_IDENTITY_AUDIT_v0.3.64.md` — method, findings and limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the source-row identity validator.
