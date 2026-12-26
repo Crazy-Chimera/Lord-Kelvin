@@ -815,3 +815,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/depth_parameter_source_scope_validator.py` — reconciles nine depth parameter rows with primary source locators and historical THE I consumer scope.
 - `reconstruction/tests/test_depth_parameter_source_scope.py` — mutation tests for source binding, three diagnostic bases, six unpromoted candidates and external objective R.
 - `reconstruction/reports/DEPTH_PARAMETER_SOURCE_SCOPE_v0.3.79.md` — documentary reconciliation and limitations.
+
+
+### v0.3.80 — Cross-profile parameter ownership and interface audit
+- `reconstruction/the_i/profile_interface_ownership_audit.py` — checks profile/parameter ownership, allowed consumers and profile-to-layer interface boundaries.
+- `reconstruction/tests/test_profile_interface_ownership_audit.py` — regression tests for namespace/owner drift, historical depth promotion, target misuse and glyph conflation.
+- `reconstruction/reports/PROFILE_INTERFACE_OWNERSHIP_AUDIT_v0.3.80.md` — ownership matrix, findings and remaining UNKNOWN items.
