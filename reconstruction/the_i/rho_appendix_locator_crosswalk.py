@@ -36,12 +36,12 @@ def build_rho_appendix_locator_crosswalk():
    "physical_pdf_page":c["physical_pdf_page"],"source_page_occurrence_count":c["source_page_occurrence_count"],
    "numeric_source_section":numeric["source_section"],"named_source_section":named["source_section"],
    "appendix_item_number":n,"appendix_item_heading":heading,"named_locator_topic":topic,
-   "named_locator_matches_heading":named["source_section"].endswith(topic),
+   "source_heading_slug":re.sub(r"[^A-Z0-9]+","_",heading.upper()).strip("_"),\n   "named_locator_matches_heading":topic in re.sub(r"[^A-Z0-9]+","_",heading.upper()).strip("_"),
    "source_page_raw_sha256":page["source_page_raw_sha256"],
    "source_page_normalized_sha256":page["source_page_normalized_sha256"],
    "source_pdf_sha256":page["source_pdf_sha256"],
    "locator_alignment":"SAME_NUMBERED_APPENDIX_ITEM_AND_LITERAL_EXPRESSION",
-   "topic_label_status":"TOPIC_LABEL_MATCH" if named["source_section"].endswith(topic) else "TOPIC_LABEL_VARIANT",
+   "topic_label_status":"TOPIC_LABEL_MATCH" if topic in re.sub(r"[^A-Z0-9]+","_",heading.upper()).strip("_") else "TOPIC_LABEL_VARIANT",
    "semantic_equivalence":"UNKNOWN","review_status":"UNREVIEWED","merge_decision":"NO_MERGE"})
  rows.sort(key=lambda r:r["appendix_item_number"])
  counts={}
