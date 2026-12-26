@@ -227,3 +227,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The next safe code increment is a synthetic-fixture-tested validator for Gate 1 and Gate 2 reason reporting, not a layer-value evaluator.
 - No v0.3.7 compatibility claim; the original baseline remains unrecovered.
 - Commit: 25abce7f740e1011fd77efd5ee5863f5dd6b5b99.
+
+
+## v0.3.12 validator implementation — 2026-12-26
+- Added clean-room module `reconstruction/the_i/layer_admissibility.py` implementing the two-stage registry-validity and numeric-admissibility gates specified in v0.3.12.
+- Added `reconstruction/tests/test_layer_admissibility.py` with 13 synthetic unit tests covering registry metadata, unresolved/conflicted equations, missing calibration, dependency readiness, deterministic uncertainty exception, non-finite/out-of-domain values, and multi-reason blocking.
+- Local isolated test run: 13/13 passed; `compileall` passed. This is not a full repository test-suite run and does not validate any theory-layer measurement.
+- The validator does not calculate layer values, change equations, alter the THE I objective, or claim v0.3.7 compatibility.
+- Code commits: a6fd5fa5256a65a32991b296dfcd398a8047826f; 1fa49b70a8e128f53f35cade846c5ed569dc02f6.
