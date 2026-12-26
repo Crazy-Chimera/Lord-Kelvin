@@ -938,3 +938,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - 11 pairs / 22 rows: differing fields across pairs — layer key 0, local key 11, formula family 6, literal expression 0, PDF page 0, source section 10, namespace 5, source note 11.
 - Pairwise number of differing fields: 2 fields (1 pair), 3 (2 pairs), 4 (5 pairs), 5 (3 pairs). All pairs differ in local key and source note; expression and page match.
 - These findings preserve source-row distinctions and do not resolve semantic equivalence, canonical IDs or migration.
+
+
+### v0.3.65 — verified execution
+- CI #543 (`51927954855`) passed on exact main HEAD `2ea4413117457fa46bc18202200fdfa84a6c2b23`: Python 3.11 compileall and 295 tests passed.
+- Source tuple delta validator: 0 structural errors / 11 UNKNOWN; 11 candidate pairs / 22 source tuples. Differences: local key 11, family 6, section 10, namespace 5, source note 11; layer key, literal expression and PDF page 0. Pairwise difference distribution: 2 fields (1), 3 (2), 4 (5), 5 (3).
+- Existing validators also executed successfully; open UNKNOWN diagnostics remain unresolved. The 490-row primary registry is unchanged.
