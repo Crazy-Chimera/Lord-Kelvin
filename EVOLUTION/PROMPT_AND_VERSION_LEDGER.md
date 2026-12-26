@@ -749,3 +749,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Fingerprint result: 494 formulas indexed (490 primary, four supplemental), one state assertion excluded, 469 unique normalized fingerprints, 24 exact-literal collision groups covering 49 records. Twenty-three groups are internal to the primary registry; one is cross-corpus (Agent Ω process-rate ↔ Ω-layer OMEGA.RATE).
 - Batch run completed 10 chunks; checkpoint digest `9d96cdaf5984c5b7a05ab6a855dc17c9c91590344608d855c0eb347751f061be`.
 - Duplicate fingerprints are literal string collisions only; they do not prove semantic equivalence or mathematical validity.
+
+
+## v0.3.56 — Source byte integrity verification (2026-12-26)
+- Added `reconstruction/the_i/source_byte_integrity_audit.py` and `reconstruction/tests/test_source_byte_integrity_audit.py`.
+- The verifier hashes locally available PDF bytes against the v0.3.50 14-document manifest. Exact matches are `MATCH`; mismatches are errors; absent files remain `UNKNOWN`.
+- Independently hashed all 14 PDFs mounted in the project runtime: 14/14 exact SHA-256 matches, 0 mismatches, 0 missing. This check is recorded in `reconstruction/reports/SOURCE_BYTE_INTEGRITY_AUDIT_v0.3.56.md`.
+- CI invokes the verifier without source bytes, so it must report 14 unavailable/UNKNOWN records rather than imply that CI re-hashed the PDFs. Source PDFs are not committed.
+- No source equations, formula interpretations, parameter bindings, THE I objective, or runtime computation were changed. Byte identity does not establish authenticity, correctness, or empirical validity.
