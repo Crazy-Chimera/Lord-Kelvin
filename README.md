@@ -72,3 +72,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Added `reconstruction/reports/EVOLUTION_LAW_CONTRAST_REGISTER_v0.3.44.md`.
 - Multiple literal right-hand-side forms are recorded as variations only; semantic relationship remains UNKNOWN and consistency NOT_ASSESSED.
 - CI now runs the evolution contrast validator. Latest exact commit's CI must be checked before claiming validation success.
+
+
+## v0.3.45 — Parameter provenance and formula-binding audit
+- Added `reconstruction/the_i/parameter_provenance_audit.py`, tests and report. It compares all 19 parameter records with the 490-row literal equation registry using exact formula IDs only.
+- Formula binding, source authority/locator quality, value class, glyph occurrence, declared dependencies, contract completeness and conversion status remain separately reported.
+- Preliminary finding: exact formula-ID matches are absent; several parameter records point to other source corpora or historical/chat artifacts, and this is recorded as unresolved binding rather than fuzzy-matched.
+- No glyph-based equivalence, unit compatibility, derivation or cross-profile conversion is inferred. CI now runs the new validator.
