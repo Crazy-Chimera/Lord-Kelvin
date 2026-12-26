@@ -795,3 +795,4 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/depth_basis_profile_scope_reconciliation_validator.py` — protects the nine-versus-eight count and prevents retroactive expansion of v0.3.7.
 - `reconstruction/tests/test_depth_basis_profile_scope_reconciliation.py` — regression tests, including exact source-registry formula concordance, historical evidence-discipline rules and protection against retroactive v0.3.7 scope expansion.
 - `reconstruction/reports/DEPTH_BASIS_PROFILE_SCOPE_RECONCILIATION_v0.3.77.md` — reconciles chat snapshot, depth coverage matrix and full source depth map.
+- `BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE_UPDATE_2026-12-26.md` — append-only v0.3.77 correction to earlier historical eight/five depth counts.
