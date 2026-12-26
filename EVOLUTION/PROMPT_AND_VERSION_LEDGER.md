@@ -315,7 +315,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 
 ### THE I v0.3.20 — ΦΩ² in-body equation source recovery (2026-12-26)
 - Reviewed the complete 56-page ΦΩ² recursive-resonance PDF, including main-text formula passages pp.4–50 and Appendix B pp.54–55 as deduplication baseline.
-- Added 25 unique in-body source records in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`; integrated them into the unified registry. Catalogue target advances 211→236.
+- Added 26 unique in-body source records in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`; integrated them into the unified registry. Catalogue target advances 211→237.
 - Excluded the Bell-violation expression because it is already represented in the Appendix B registry.
 - Preserved unresolved symbol collisions (R; ΦΩ²), competing consciousness definitions, multiple memory laws, and the singular initial condition without silently reconciling them.
 - Added architecture and validation records. Quantum, gravitational, biological, and consciousness predictions remain source-stated hypotheses, not validated empirical results.
