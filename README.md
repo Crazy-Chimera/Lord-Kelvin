@@ -170,6 +170,13 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Added validator, tests and report; CI executes the alias-aware crosswalk.
 
 
+## v0.3.56 — Source byte integrity verification
+- Added `reconstruction/the_i/source_byte_integrity_audit.py` and tests to compare locally available source PDFs against the SHA-256 values in the canonical 14-document manifest.
+- Exact matches are reported as `MATCH`; mismatches fail; unavailable bytes remain `UNKNOWN` and do not become false passes.
+- The 14 PDFs mounted in the 2026-12-26 project runtime were independently hashed: all 14 matched the recorded manifest digests. The PDFs are not committed, so CI can validate the verifier and report unavailable source bytes without claiming a byte-level check.
+- Report: `reconstruction/reports/SOURCE_BYTE_INTEGRITY_AUDIT_v0.3.56.md`. This proves snapshot byte identity only, not authenticity or mathematical validity.
+
+
 ## v0.3.53 — Deterministic resumable batch processing
 - Added `reconstruction/the_i/batch_processing.py`: deterministic input-plan fingerprints, processor identity, per-chunk input/output hashes, chained commits, full checkpoint validation and atomic checkpoint replacement.
 - Added six tests for pause/resume equivalence, interrupted chunks, changed inputs, changed processor/chunk size, tampering and empty input.
