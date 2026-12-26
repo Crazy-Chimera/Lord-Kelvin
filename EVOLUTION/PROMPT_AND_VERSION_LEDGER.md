@@ -484,3 +484,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The baseline report explicitly records that it was produced by a separate read-only audit over fetched JSON, not by executing the Python validation engine. It does not claim full JSON Schema validation or empirical validity.
 - Extended `reconstruction/tests/test_contract_validation_engine.py` with a repository integration regression test expecting zero structural errors and ten proposal-gap warnings when the Python test suite is actually run.
 - Python unittest suite, compileall and GitHub Actions were not run in this increment; code and regression test were written and read-back only.
+
+
+### v0.3.36 — Executable CI and profile parameter compatibility audit (2026-12-26)
+- Added .github/workflows/reconstruction-ci.yml: Python 3.11, compileall, standard-library unittest discovery and contract-validator CLI smoke check. The workflow is configured but its result must be read from GitHub Actions; configuration is not a test pass.
+- Added SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md. It inventories all ten manifest records, distinguishes conceptual profiles from the eleven-layer stack and three THE I milestones, maps early design targets and source parameters to their owning profile, and audits conversion/dependency boundaries.
+- Re-read the earliest available consolidated backup BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md and the two early Project TXT snapshots. The backup is curated rather than a verbatim full transcript; full first/second-chat coverage is not claimed.
+- Key compatibility conclusions: PRIME target values (Φ=1.00, Ω=.88, R=12, E=.85, Θ=8, ν thresholds and complexity/score limits) are scoped targets, not global constants; Θ/Ρ/Σ log-ratio bases remain distinct; THE I external R and D>0 boundary remain unchanged; Architect Ω remains symbolic; Substrate* E=C/K gives 0 at K=1,C=0 under ordinary scalar arithmetic; THE I geometric-mean aggregation remains proposal-only.
+- Identified missing parameter registry dimensions: namespace, owner/consumer, source equation/locator, formula version, value class, units/domain, normalization, derivation, conversion authorization and validation evidence.
+- No source equations, objective behavior, parameter values or runtime APIs changed. No claim of mathematical/empirical qualification.
