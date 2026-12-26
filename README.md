@@ -180,3 +180,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - C_self is an exact binding to the Agent Ω self-state integral because the parameter locator quotes that specific formula; the other Ω process-rate formula on the same PDF page is separately indexed and does not contaminate this direct binding.
 - The Ω process-rate occurrence in Agent Ω remains corroborating evidence for the separate Omega_process mismatch.
 - Updated v0.3.52 counts: 8 formula-ID mismatches, 2 exact bindings, 6 source-located formula-unbound, 3 with no exact evidence, 0 mixed.
+
+
+## v0.3.54 — Resumable batch edge-case hardening
+- Fixed processed_this_call for zero-chunk and already-complete resume calls.
+- Enforced exact chunk boundaries in checkpoint validation and rejected bool for integer sizing arguments.
+- Added regression tests for zero work, tampered chunk boundaries and bool arguments.
