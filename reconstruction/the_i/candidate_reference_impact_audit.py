@@ -58,7 +58,7 @@ def build_candidate_reference_impact_audit():
    "removal_impact":"NOT_DECIDED"})
  return {"schema_version":"agent-omega.candidate-reference-impact-audit/0.3.62",
   "status":"REFERENCE_IMPACT_ONLY","repository_root":"REPOSITORY_ROOT",
-  "candidate_formula_count":len(candidate_ids),"reference_file_count":len(file_hashes),
+  "candidate_formula_count":len(candidate_ids),"scanned_file_count":len(file_hashes),\n  "referenced_file_count":len({o["path"] for refs_for_id in refs.values() for o in refs_for_id}),
   "reference_occurrence_count":sum(r["reference_occurrence_count"] for r in rows),
   "category_occurrence_counts":{k:sum(r["category_occurrence_counts"].get(k,0) for r in rows) for k in sorted({c for r in rows for c in r["category_occurrence_counts"]})},
   "candidates":rows,"policy":["Literal text references are not necessarily executable dependencies.","SOURCE_DEFINITION, TEST_FIXTURE, AUDIT_ARTIFACT and DOCUMENTATION references are distinguished from profile/runtime references.",
@@ -83,12 +83,12 @@ def validate_candidate_reference_impact_audit(data=None):
    if not isinstance(ref.get("file_sha256"),str) or len(ref["file_sha256"])!=64:errors.append({"code":"REFERENCE_FILE_HASH_INVALID","location":f"{loc}.references[{j}]"})
   unknown.append({"code":"REMOVAL_IMPACT_REQUIRES_HUMAN_REVIEW","location":loc})
  cats={k:sum(r["category_occurrence_counts"].get(k,0) for r in rows) for k in sorted({c for r in rows for c in r["category_occurrence_counts"]})}
- if x.get("candidate_formula_count")!=len(rows) or x.get("reference_occurrence_count")!=sum(r["reference_occurrence_count"] for r in rows) or x.get("reference_file_count")!=expected["reference_file_count"]:errors.append({"code":"REFERENCE_IMPACT_SUMMARY_MISMATCH"})
+ if x.get("candidate_formula_count")!=len(rows) or x.get("reference_occurrence_count")!=sum(r["reference_occurrence_count"] for r in rows) or x.get("scanned_file_count")!=expected["scanned_file_count"] or x.get("referenced_file_count")!=expected["referenced_file_count"]:errors.append({"code":"REFERENCE_IMPACT_SUMMARY_MISMATCH"})
  if x.get("category_occurrence_counts")!=cats:errors.append({"code":"CATEGORY_OCCURRENCE_COUNT_MISMATCH"})
  if x.get("status")!="REFERENCE_IMPACT_ONLY":errors.append({"code":"FALSE_REMEDIATION_STATE"})
  return {"validator":"agent-omega.candidate-reference-impact-validation/0.3.62","ok":not errors,
   "error_count":len(errors),"unknown_count":len(unknown),"candidate_formula_count":len(rows),
-  "reference_file_count":x.get("reference_file_count"),"reference_occurrence_count":sum(r.get("reference_occurrence_count",0) for r in rows),
+  "scanned_file_count":x.get("scanned_file_count"),"referenced_file_count":x.get("referenced_file_count"),"reference_occurrence_count":sum(r.get("reference_occurrence_count",0) for r in rows),
   "category_occurrence_counts":cats,"diagnostics":errors+unknown,
   "limitations":["Textual reference counts are not dependency-graph reachability.","A path/snippet match does not establish that the referenced ID is loaded at runtime.","No deletion or canonicalization decision is made."]}
 def main():
