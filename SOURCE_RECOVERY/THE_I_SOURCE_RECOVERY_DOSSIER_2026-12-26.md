@@ -103,6 +103,20 @@ The v0.3.7 chat snapshot records three separate log-ratio definitions:
 
 These formulas share a mathematical pattern, but their inputs and meanings differ. No source mapping establishes interchangeability or justifies averaging.
 
+### Additional source-defined depth candidates
+
+A broader pass through the layer PDFs found five additional log-ratio formulas that are **not named in the historical v0.3.7 profile report**:
+- Ω²: `R = log₂(Ω²_local / Ω²_background)`;
+- ΦΩ²: `R = log₂(ΦΩ²_local / ΦΩ²_background)`;
+- Γ: `R = log₂(Γ_local / Γ_background)`;
+- Π: `R = log₂(Π_local / Π_background)`;
+- Ψ: `R = log₂(Ψ_local / Ψ_background)`.
+
+Thus the inspected layer sources contain eight layer-specific log-ratio depth definitions in total (Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ), while the chat-recorded v0.3.7 profile explicitly implements only Θ, Ρ, and Σ as parallel bases plus EXTERNAL R for the objective. The reconstruction intentionally preserves the narrower historical chat contract. It does not silently expand v0.3.7.
+
+The Ω² source additionally states `R_total = R + R_memory` and describes R_memory as memory of past recursive states. Its operational definition and relation to the local/background Ω² log-ratio remain unresolved.
+
+
 The v0.3.7 conversation reports:
 - \`DepthStateEvidence\` — evidence for one state;
 - \`BasisDepthResult\` — result for one basis;
