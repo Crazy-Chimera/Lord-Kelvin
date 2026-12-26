@@ -1,0 +1,184 @@
+{
+  "schema_version": "agent-omega.formula-binding-reconciliation/0.3.46",
+  "status": "REVIEW_PROPOSAL_ONLY",
+  "authority_policy": "Candidate aliases require human review. Original formula IDs are unchanged; no alias is approved.",
+  "records": [
+    {
+      "parameter_key": "phi_theory:PHI_FIELD:phi_field",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "PHI.DEF",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 10,
+      "rationale": "Φ field definition on PDF p.10.",
+      "approved": false
+    },
+    {
+      "parameter_key": "phi_theory:PHI_COST:K",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "rationale": "K in E=C/K on PDF p.13.",
+      "approved": false
+    },
+    {
+      "parameter_key": "phi_theory:PHI_COST:C",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "rationale": "C in E=C/K on PDF p.13.",
+      "approved": false
+    },
+    {
+      "parameter_key": "phi_theory:PHI_ELEGANCE:E",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "rationale": "E=C/K on PDF p.13; source prose characterizes it as in-elegance.",
+      "approved": false
+    },
+    {
+      "parameter_key": "agent_omega:AGENT_OMEGA_PROCESS:Omega_process",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "OMEGA.RATE",
+      "source_document": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "physical_pdf_page": 2,
+      "rationale": "Source points to Ω process rate equation, while existing formula_id names Agent Ω self-state integral; review required.",
+      "approved": false
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:THETA_DEPTH:R_theta",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "THETA.R_DEPTH",
+      "source_document": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_pdf_page": 13,
+      "rationale": "Θ local/background depth; distinct from Ρ/Σ and THE I external R.",
+      "approved": false
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:RHO_DEPTH:R_rho",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "RHO.R_DEPTH",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 8,
+      "rationale": "Ρ local/background depth; distinct from Θ/Σ and THE I external R.",
+      "approved": false
+    },
+    {
+      "parameter_key": "the_i_eleven_layer_stack:SIGMA_DEPTH:R_sigma",
+      "status": "CANDIDATE_ALIAS_REQUIRES_REVIEW",
+      "candidate_formula_id": "SIGMA.R_DEPTH",
+      "source_document": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_pdf_page": 8,
+      "rationale": "Σ local/background depth; distinct from Θ/Ρ and THE I external R.",
+      "approved": false
+    },
+    {
+      "parameter_key": "agent_omega:AGENT_OMEGA_SELF:C_self",
+      "status": "UNRESOLVED_EXTERNAL_CORPUS",
+      "candidate_formula_id": null,
+      "source_document": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "physical_pdf_page": 2,
+      "rationale": "External Agent Ω source, outside 490-row layer equation registry.",
+      "approved": false
+    },
+    {
+      "parameter_key": "the_i:THE_I_OBJECTIVE:R_external",
+      "status": "UNRESOLVED_HISTORICAL_CHAT_CONTRACT",
+      "candidate_formula_id": null,
+      "source_document": "Project chat snapshot: Připojení k repozitáři (1).txt",
+      "physical_pdf_page": 0,
+      "rationale": "Historical THE I external pathwise R; exact line locator unavailable.",
+      "approved": false
+    },
+    {
+      "parameter_key": "the_i:THE_I_OBJECTIVE:D",
+      "status": "UNRESOLVED_HISTORICAL_CHAT_CONTRACT",
+      "candidate_formula_id": null,
+      "source_document": "Project chat snapshot: Připojení k repozitáři (1).txt",
+      "physical_pdf_page": 0,
+      "rationale": "Historical D=min_t R(gamma(t)) and D>0 boundary; exact line locator unavailable.",
+      "approved": false
+    },
+    {
+      "parameter_key": "the_i:THE_I_OBJECTIVE:E_total",
+      "status": "UNRESOLVED_HISTORICAL_CHAT_CONTRACT",
+      "candidate_formula_id": null,
+      "source_document": "Project chat snapshot: Připojení k repozitáři (1).txt",
+      "physical_pdf_page": 0,
+      "rationale": "Historical objective aggregate; relationship to integral E and eleven E_i unresolved.",
+      "approved": false
+    },
+    {
+      "parameter_key": "prime_omega:PRIME_OMEGA_TARGETS:phi_target",
+      "status": "UNRESOLVED_DESIGN_TARGET_ARTIFACT",
+      "candidate_formula_id": null,
+      "source_document": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "physical_pdf_page": 0,
+      "rationale": "PRIME-Ω design target, not a source layer state.",
+      "approved": false
+    },
+    {
+      "parameter_key": "prime_omega:PRIME_OMEGA_TARGETS:omega_target",
+      "status": "UNRESOLVED_DESIGN_TARGET_ARTIFACT",
+      "candidate_formula_id": null,
+      "source_document": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "physical_pdf_page": 0,
+      "rationale": "PRIME-Ω target, not Agent Ω or Ω-layer runtime input.",
+      "approved": false
+    },
+    {
+      "parameter_key": "prime_omega:PRIME_OMEGA_TARGETS:R_target",
+      "status": "UNRESOLVED_DESIGN_TARGET_ARTIFACT",
+      "candidate_formula_id": null,
+      "source_document": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "physical_pdf_page": 0,
+      "rationale": "PRIME-Ω target R is not THE I external R or layer-local R.",
+      "approved": false
+    },
+    {
+      "parameter_key": "prime_omega:PRIME_OMEGA_TARGETS:E_target",
+      "status": "UNRESOLVED_DESIGN_TARGET_ARTIFACT",
+      "candidate_formula_id": null,
+      "source_document": "SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md",
+      "physical_pdf_page": 0,
+      "rationale": "PRIME-Ω target E is not Φ E=C/K, THE I E_total, or Substrate* E.",
+      "approved": false
+    },
+    {
+      "parameter_key": "substrate_star:SUBSTRATE_STAR_STATE:K",
+      "status": "UNRESOLVED_SOURCE_FORMULA_NOT_IN_REGISTRY",
+      "candidate_formula_id": null,
+      "source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_pdf_page": 56,
+      "rationale": "Substrate* K=1 appears on Γ PDF p.56; formula absent from 490 registry.",
+      "approved": false
+    },
+    {
+      "parameter_key": "substrate_star:SUBSTRATE_STAR_STATE:C",
+      "status": "UNRESOLVED_SOURCE_FORMULA_NOT_IN_REGISTRY",
+      "candidate_formula_id": null,
+      "source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "physical_pdf_page": 56,
+      "rationale": "Substrate* C=0 appears on Γ PDF p.56; formula absent from 490 registry.",
+      "approved": false
+    },
+    {
+      "parameter_key": "architect_omega:ARCHITECT_OMEGA_LIMIT:Alpha_limit",
+      "status": "UNRESOLVED_EXTERNAL_CORPUS",
+      "candidate_formula_id": null,
+      "source_document": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "physical_pdf_page": 5,
+      "rationale": "Architect Ω limit belongs to separate corpus.",
+      "approved": false
+    }
+  ],
+  "rules": [
+    "Original parameter registry formula_id fields are not overwritten.",
+    "Candidate aliases do not establish semantic equivalence, units, domain, codomain or profile compatibility.",
+    "External corpus and historical-chat formulas require their own source equation records and version identities.",
+    "THE I external R, PRIME target R and layer-local R remain distinct."
+  ]
+}
