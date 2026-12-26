@@ -18,7 +18,7 @@ def source_plan():
  records=[]
  for e in EQUATIONS:
   records.append({"record_key":"ELEVEN_LAYER_PDFS:"+e.equation_id,"corpus_id":"ELEVEN_LAYER_PDFS",
-   "formula_id":e.equation_id,"layer":e.layer,"source_document":e.source_document,
+   "formula_id":e.equation_id,"layer":e.layer_id,"source_document":e.source_document,
    "physical_pdf_pages":[e.pdf_page],"expression":e.expression,"record_kind":"FORMULA"})
  for r in supplemental["records"]:
   if r["record_kind"]!="FORMULA":continue
