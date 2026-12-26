@@ -313,3 +313,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - SOURCE_RECOVERY/EXECUTABLE_VALIDATION_RESULT_v0.3.36_2026-12-26.md — GitHub Actions run #11 (51916737388), executed commit fe387d8a5918fa7a2019d689c2c5a4903e739727; 74 tests passed, compileall passed, actual Python contract validator returned 0 errors, 10 warnings and 1 informational diagnostic.
 - SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md — all ten profile records, parameter ownership/targets and origin-chat compatibility findings.
 - .github/workflows/reconstruction-ci.yml — runs Python 3.11 compileall, unittest discovery and the actual repository validator with JSON output.
+
+
+## v0.3.37 — Profile Parameter Registry proposal
+- `reconstruction/the_i/profile_parameter_registry_proposal.json` — initial profile-scoped, namespace-aware parameter bindings; source values, design targets and unknowns remain distinct.
+- `reconstruction/the_i/profile_parameter_registry_schema_proposal.json` — Draft 2020-12 schema proposal; not yet executed by a schema validator.
+- `reconstruction/the_i/profile_parameter_validation_engine.py` — conservative standard-library validator; unknown contracts remain UNKNOWN rather than PASS.
+- `reconstruction/tests/test_profile_parameter_validation_engine.py` — synthetic tests for duplicate keys, namespace separation, versioning, unknowns, target status and conversion evidence.
+- `reconstruction/reports/PROFILE_PARAMETER_REGISTRY_v0.3.37.md` — scope, provenance limitations and next gaps.
