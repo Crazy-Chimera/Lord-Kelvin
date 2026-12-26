@@ -792,3 +792,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Same-page groups, including RHO page 22 and ΦΩ² page 19 pairs, remain review candidates; no registry rows are deleted or merged.
 - Multi-page body/appendix repetitions and cross-document literal matches retain separate source IDs and contexts. Semantic equivalence remains UNKNOWN.
 - Existing CI collision-review command and tests now cover source-occurrence classification; latest exact commit CI must be checked.
+
+
+### v0.3.57 — verified execution
+- CI #349 (`51924688811`) passed: 220 tests, all configured validators; collision review 0 errors / 24 UNKNOWN groups.
+- Occurrence pattern checks: 10 SAME_DOCUMENT_SAME_PAGE, 7 SAME_DOCUMENT_MULTI_PAGE, 7 CROSS_DOCUMENT. Source-section metadata remains provenance context only; no collision is merged or declared semantically equivalent.
