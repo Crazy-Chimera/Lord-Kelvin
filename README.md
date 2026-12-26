@@ -193,3 +193,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - The self-check pauses after 7 chunks / 175 records, resumes to 490, and compares outputs and final checkpoint hashes against a single-pass run.
 - Outputs are lexical profiles only: expression SHA-256, character/operator/notation counts; mathematical validity remains NOT_ASSESSED.
 - CI runs the full 490-row pause/resume self-check.
+
+
+## v0.3.55 — Deterministic formula fingerprint index
+- Added `reconstruction/the_i/formula_fingerprint_index.py`, tests and report.
+- Fingerprints 490 primary and four supplemental formula records using NFC normalization and whitespace removal only; the Γ Substrate* state assertion is excluded.
+- Uses the resumable batch engine with stable processor identity and 50-record chunks. Records raw/normalized SHA-256, source corpus, formula ID and physical page locator.
+- Exact fingerprint collisions are literal-string matches only. The known Agent Ω process-rate / Ω-layer OMEGA.RATE pair remains two separate corpus records; no semantic identity or formula conversion is inferred.
+- CI executes the deterministic fingerprint-index validator.
