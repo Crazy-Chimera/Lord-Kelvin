@@ -58,7 +58,8 @@ def build_candidate_reference_impact_audit():
    "removal_impact":"NOT_DECIDED"})
  return {"schema_version":"agent-omega.candidate-reference-impact-audit/0.3.62",
   "status":"REFERENCE_IMPACT_ONLY","repository_root":"REPOSITORY_ROOT",
-  "candidate_formula_count":len(candidate_ids),"scanned_file_count":len(file_hashes),\n  "referenced_file_count":len({o["path"] for refs_for_id in refs.values() for o in refs_for_id}),
+  "candidate_formula_count":len(candidate_ids),"scanned_file_count":len(file_hashes),
+  "referenced_file_count":len({o["path"] for refs_for_id in refs.values() for o in refs_for_id}),
   "reference_occurrence_count":sum(r["reference_occurrence_count"] for r in rows),
   "category_occurrence_counts":{k:sum(r["category_occurrence_counts"].get(k,0) for r in rows) for k in sorted({c for r in rows for c in r["category_occurrence_counts"]})},
   "candidates":rows,"policy":["Literal text references are not necessarily executable dependencies.","SOURCE_DEFINITION, TEST_FIXTURE, AUDIT_ARTIFACT and DOCUMENTATION references are distinguished from profile/runtime references.",
