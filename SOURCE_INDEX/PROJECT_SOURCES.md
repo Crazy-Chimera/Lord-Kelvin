@@ -428,3 +428,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_finding_evidence_locator_audit.py` — provenance, coverage and false-resolution regression tests.
 - `reconstruction/reports/FINDING_EVIDENCE_LOCATOR_AUDIT_v0.3.49.md` — evidence coverage and limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the evidence locator validator.
+
+
+## v0.3.50 — Source document integrity manifest
+- `reconstruction/the_i/source_document_manifest_v0.3.50.json` — 14 PDF fingerprints, page counts and extraction metadata.
+- `reconstruction/the_i/source_document_manifest.py` — validates primary-layer coverage, all equation locators and supplemental source locators.
+- `reconstruction/tests/test_source_document_manifest.py` — document count, page-boundary, hash-format and corpus-role tests.
+- `reconstruction/reports/SOURCE_DOCUMENT_MANIFEST_v0.3.50.md` — inventory and CI limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes the source-document manifest validator.
