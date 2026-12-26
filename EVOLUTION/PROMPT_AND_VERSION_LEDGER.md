@@ -476,3 +476,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `ARCHITECTURE/AGENT_OMEGA_v0.3.34_CONTRACT_VALIDATION_ENGINE.md` and `SOURCE_RECOVERY/CONTRACT_VALIDATION_ENGINE_AUDIT_2026-12-26.md`.
 - The engine does not implement full Draft 2020-12 validation, execute formulas or payload expressions, infer symbol meanings, calculate THE I scores, approve rules or assert empirical validity. Unknown source semantics remain warnings.
 - Test execution and CI are reported separately below/after execution; code presence is not treated as a passing test.
+
+
+### v0.3.35 — VALIDATION FIXTURES & REPRODUCIBLE BASELINE (2026-12-26)
+- Added `reconstruction/reports/contract_validation_baseline_v0.3.35.json`, pinning Git blob SHAs for the manifest, interface schema, dependency graph and lifecycle inputs.
+- Read-only structural audit: 10 profiles, 19 graph nodes, 12 edges, 9 lifecycle states; 0 structural errors, 10 warnings (declared open gaps, one per profile), 1 informational note (Draft 2020-12 schema not executed).
+- The baseline report explicitly records that it was produced by a separate read-only audit over fetched JSON, not by executing the Python validation engine. It does not claim full JSON Schema validation or empirical validity.
+- Extended `reconstruction/tests/test_contract_validation_engine.py` with a repository integration regression test expecting zero structural errors and ten proposal-gap warnings when the Python test suite is actually run.
+- Python unittest suite, compileall and GitHub Actions were not run in this increment; code and regression test were written and read-back only.
