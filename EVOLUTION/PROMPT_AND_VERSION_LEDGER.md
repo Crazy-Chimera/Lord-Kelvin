@@ -111,3 +111,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Replaced malformed LaTeX text with plain-text equations and verified the document contains no control characters.
 - Follow-up formatting and source-fidelity commits: `8c59b3ff1cbda3559073771acfb5895113ffb4c0`, `44016b2e46daba47b734630516cd392a4fc0ba02`, `aa2af1fa7e29e9d5bcdb5370ae4e3b0399356c02`, `2c39ef24be6ce1349180da3abcef835d4b4021ec`.
 - Current v0.3.10 contract blob SHA: `35550f7d6c0a26d83dd59e8d95c51ccd63a1cb14`.
+
+
+### THE I v0.3.11 — mathematical consistency audit (2026-12-26)
+- Added `ARCHITECTURE/THE_I_v0.3.11_MATHEMATICAL_CONSISTENCY_AUDIT.md` with nine findings M-01 through M-09, severity, source location, mathematical consequence, and required resolution.
+- Formalized the conditional dimensional result for Ω: if Φ and depth R are dimensionless, the product of two relative time derivatives has units T⁻². This is a conditional deduction, not a source-assigned unit.
+- Audited Ω² accumulation versus its later decay term; resonance/convergence denominator and dimension issues; ambiguous superscript strings; Ρ equation operator/index omissions; ΙΩΤΑ integration incompleteness; and THE I aggregate readiness.
+- Clarified that Σ in the Ρ evolution equation is a summation operator, not the essence field Σ. This namespace collision is now recorded in v0.3.10 and v0.3.11.
+- No source equation was changed, no implementation was written, and no tests or numerical experiments were run.
+- v0.3.11 audit file blob SHA: `48c5699156f65c527b1afb3fe17092fc35589ac9`.
+- v0.3.10 semantics contract updated for the summation/essence Σ collision; blob SHA: `2431453e2d06e71b3c856470d183a01a4cf37848`.
