@@ -749,3 +749,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/layer_profile_source_reconciliation_v0.3.71.json` — canonical 11-layer crosswalk, profile record classes, source authority distinctions and findings PF-01–PF-10.
 - `reconstruction/reports/LAYER_PROFILE_SOURCE_RECONCILIATION_v0.3.71.md` — review of all five available `Připojení k repozitáři` snapshots, curated backup, primary PDFs, profile manifest and parameter registry.
 - Corrects interpretive boundaries: 11 layers are not 11 executable profiles; `Phi.pdf` is supplemental; Latin P on Rho PDF is not Greek Ρ or PRIME phase P; THE I's external R and independent Θ/Ρ/Σ bases are not interchangeable with layer-local R or PRIME target R.
+
+
+### v0.3.72 — Substrate* and C-symbol namespace audit
+- `reconstruction/the_i/substrate_symbol_collision_audit_v0.3.72.json` — source claims and physical page locators across Γ, Φ Theory, Agent Ω and Architect Ω.
+- `reconstruction/the_i/profile_source_claim_audit_validator.py` — preserves the Γ p.4 / p.56 ambiguity and rejects duplicate or collapsed claim records.
+- `reconstruction/tests/test_profile_source_claim_audit.py` — synthetic regression tests.
+- `reconstruction/reports/SUBSTRATE_SYMBOL_COLLISION_AUDIT_v0.3.72.md` — detailed source interpretation. Key issue: Γ p.4 C=1 (convergence-function context) vs glossary p.56 unqualified C=0.
