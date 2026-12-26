@@ -58,6 +58,8 @@ jobs:
         run: python -m the_i.candidate_source_row_identity_audit --summary
       - name: Execute candidate source tuple field delta audit
         run: python -m the_i.candidate_source_tuple_delta_audit --summary
+      - name: Execute duplicate candidate mechanical review queue
+        run: python -m the_i.candidate_review_queue --summary
       - name: Execute RHO module collection membership audit
         run: python -m the_i.rho_module_collection_audit --summary
       - name: Execute 490-row formula registry batch audit
