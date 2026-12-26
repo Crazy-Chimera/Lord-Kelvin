@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_154_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 194)
+    def test_catalogue_contains_210_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 210)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -151,4 +151,41 @@ class SourceEquationRegistryTests(unittest.TestCase):
         self.assertIn("β·C(Ω)", uncertainty.expression)
         self.assertIn("R_ev", reversibility.expression)
         self.assertIn("not recursive depth", " ".join(reversibility.notes))
+
+
+
+    def test_omega2_in_body_equations_have_source_locators(self):
+        expected = {
+            "OMEGA2.BOOTSTRAP": (1, "Opening / Bootstrap condition"),
+            "OMEGA2.TIME_ARROW": (7, "§3.2.1"),
+            "OMEGA2.SUBSTRATE_LIMIT": (8, "§3.4.1–3.4.2"),
+            "OMEGA2.MEASUREMENT_COLLAPSE": (8, "§4.2.1"),
+            "OMEGA2.RICCI_CURVATURE": (10, "§5.2.1"),
+            "OMEGA2.BLACK_HOLE_INFORMATION": (12, "§6.2.1"),
+            "OMEGA2.CYCLE_MEMORY": (17, "§9.2.1"),
+            "OMEGA2.LIFE_ACCUMULATION": (18, "§10.2.1"),
+            "OMEGA2.CIVILIZATION_COLLAPSE": (20, "§11.2.1"),
+            "OMEGA2.OMEGA_EVOLUTION": (24, "§14.1.1"),
+            "OMEGA2.MEMORY_HORIZON": (28, "§17.1.1"),
+            "OMEGA2.POWER_SPECTRUM_ECHO": (28, "§17.2.1"),
+            "OMEGA2.BELL_CORRELATION": (29, "§18.1.1"),
+            "OMEGA2.GRAVITATIONAL_WAVE_SPEED": (30, "§19.1.1"),
+            "OMEGA2.FINE_STRUCTURE_DRIFT": (31, "§20.1.1"),
+            "OMEGA2.MEDITATION_MEMORY": (33, "§21.1.1"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "OMEGA2")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_omega2_distinguishes_general_and_life_memory_dynamics(self):
+        general = EQUATIONS_BY_ID["OMEGA2.MEMORY_ODE"]
+        life = EQUATIONS_BY_ID["OMEGA2.LIFE_ACCUMULATION"]
+        self.assertIn("− λ·Ω²", general.expression)
+        self.assertIn("Φ_life · Ω_life", life.expression)
+        self.assertNotEqual(general.expression, life.expression)
 
