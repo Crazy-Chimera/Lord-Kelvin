@@ -1232,3 +1232,12 @@ Follow-up review found that historical/specification/plan evidence labels could 
 - Structural validity is explicitly not semantic validation, proof of source relevance, runtime execution, or execution capability.
 - No source equations, parameters, profile identities, namespaces or runtime objectives changed.
 - CI verification pending.
+
+
+### v0.3.91 — Profile-Aware Method Execution Contract (2026-12-26)
+- Added `reconstruction/schemas/profile_method_execution_contract_v0_3_91.schema.json`, a structural contract schema, validator, eleven regression tests and an audit report.
+- Separates analytical eligibility, explicit caller authorization, implementation verification, execution attempt, execution outcome and independent result validation. No state implies the next.
+- An attempt is structurally permitted only with explicit authorization and separately verified implementation references; outcomes and validation require their own evidence.
+- Φ-Ř³ fallback remains routing-only and requires an authorization reference. Original profile `R` is preserved independently from caller-supplied `recursion_depth_mode` and its basis.
+- The validator does not execute methods, grant authorization, verify implementation truth, or establish mathematical/empirical validity. Unknown/unverified states remain explicit.
+- No source equations, profile parameters, namespaces, profile identities, objectives or runtime behavior changed. Exact-HEAD CI result is pending.
