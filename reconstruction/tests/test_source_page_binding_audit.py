@@ -3,8 +3,8 @@ from the_i.source_page_binding_audit import build_source_page_binding_audit,vali
 class SourcePageBindingAuditTests(unittest.TestCase):
  def test_candidate_coverage_and_source_excerpt(self):
   data=build_source_page_binding_audit()
-  self.assertEqual(data["evidence_record_count"],6)
-  self.assertEqual(data["parameter_coverage_count"],8)
+  self.assertEqual(data["evidence_record_count"],12)
+  self.assertEqual(data["parameter_coverage_count"],14)
   result=validate_source_page_binding_audit(data);self.assertTrue(result["ok"],result["diagnostics"])
  def test_all_candidate_aliases_remain_unapproved(self):
   data=build_source_page_binding_audit()
@@ -16,6 +16,12 @@ class SourcePageBindingAuditTests(unittest.TestCase):
   self.assertIn("Θ_local",rows["THETA.R_DEPTH"]["source_excerpt"])
   self.assertIn("Ρ_local",rows["RHO.R_DEPTH"]["source_excerpt"])
   self.assertIn("Σ_local",rows["SIGMA.R_DEPTH"]["source_excerpt"])
+ def test_six_additional_depth_candidates_are_not_the_i_v037_diagnostics(self):
+  data=build_source_page_binding_audit()
+  by={r["formula_id"]:r for r in data["rows"]}
+  for formula_id in ("OMEGA2.R_DEPTH","PHI_OMEGA2.R_DEPTH","GAMMA.R_DEPTH","PI.R_DEPTH","PSI.R_DEPTH","IOTA.R_DEPTH"):
+   self.assertIn(formula_id,by)
+   self.assertIn("not an accepted THE I v0.3.7 diagnostic",by[formula_id]["scope_note"])
  def test_validator_rejects_source_page_mismatch(self):
   data=build_source_page_binding_audit();data["rows"][0]["source_locator_match"]=False
   self.assertFalse(validate_source_page_binding_audit(data)["ok"])
