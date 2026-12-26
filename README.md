@@ -578,3 +578,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Reconciled all nine primary-source local/background depth ratios with separate parameter IDs, namespaces, source PDFs and page locators.
 - Preserved the historical THE I v0.3.7 boundary: Θ/Ρ/Σ are separate diagnostics; external R alone feeds the original objective; six other source candidates are not retroactively promoted.
 - Added source/scope validator, mutation tests and CI invocation. No cross-layer calibration, conversion or mathematical validity inferred.
+
+
+### v0.3.80 — Cross-profile parameter ownership and interface audit
+- Added a structural audit across 10 profile objects, 11 source layers and 25 parameter bindings.
+- Locked profile/namespace/parameter/formula/version ownership, consumer scopes, nine layer-depth bindings and non-equivalence of Agent Ω vs Ω, PRIME targets vs source values, and external THE I R vs layer-local R.
+- Added regression tests and CI invocation. No runtime, conversion, mathematical or empirical validity inferred.
