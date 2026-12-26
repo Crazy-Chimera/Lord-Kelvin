@@ -27,7 +27,7 @@ class OperatorWellposednessAuditTests(unittest.TestCase):
         self.assertIn("INTEGRAL", kinds)
         self.assertIn("DIVISION", kinds)
         self.assertEqual("UNKNOWN", obs["logarithm_argument_candidates"][0]["positivity_and_real_domain"])
-        self.assertEqual("UNKNOWN", obs["denominator_candidates"][0]["zero_exclusion"])
+        self.assertEqual("NOT_ESTABLISHED", obs["denominator_candidates"][0]["zero_exclusion"])
 
     def test_derivative_slash_is_not_mislabeled_as_plain_division(self):
         obs = _operator_observations("dX/dt = a·X")
