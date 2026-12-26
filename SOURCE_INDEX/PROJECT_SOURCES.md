@@ -727,3 +727,10 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 #### v0.3.68 verified CI #596
 - CI #596 (`51930714977`) passed on exact code HEAD `eb2530478a1da1ead214642406f5b66b170309cc`: 315 tests and compileall passed.
 - Manifest: 490/490 row records matched runtime construction; 14 collections; 490 unique IDs; 0 mismatch offsets. SHA-256 `e2b29b4237bba7e4cbbb94f225b1d779715ebd4e9ce4a461f225c30828775b73`.
+
+
+### v0.3.69 — Source PDF snapshot verification
+- `reconstruction/the_i/source_pdf_snapshot_verification.py` — checks mounted PDF SHA-256, physical page count, Poppler text character count and nonempty-page count against the source document manifest.
+- `reconstruction/tests/test_source_pdf_snapshot_verification.py` — synthetic exact-match, byte-change and missing-file tests.
+- `reconstruction/reports/SOURCE_PDF_SNAPSHOT_VERIFICATION_v0.3.69.md` — observed verification: 14/14 PDFs match all four fields; 685 pages; 1,030,481 extracted characters; Poppler 25.06.0.
+- This does not yet verify all 490 formula strings against their individual PDF pages.
