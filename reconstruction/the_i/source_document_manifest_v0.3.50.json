@@ -1,0 +1,219 @@
+{
+  "schema_version": "agent-omega.source-document-manifest/0.3.50",
+  "generated_date": "2026-12-26",
+  "manifest_document_count": 14,
+  "source_page_total": 685,
+  "primary_layer_document_count": 11,
+  "external_supplemental_document_count": 2,
+  "unmapped_additional_document_count": 1,
+  "extraction_method": "pdftotext -layout",
+  "poppler_version": "25.06.0",
+  "source_files_available_to_ci": false,
+  "hashes_recomputed_in_ci": false,
+  "documents": [
+    {
+      "document_id": "PHI",
+      "filename": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 56,
+      "sha256": "a2d3e613a26fad8f053982925061aa72481dbe3e2d6469fce5277f70e350814a",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 138505,
+        "nonempty_page_count": 56
+      }
+    },
+    {
+      "document_id": "SIGMA",
+      "filename": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 29,
+      "sha256": "5fe13611e381349aa48879e3cdfcf5b0853cc06b591777e7455e83c6bd3794ba",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 34137,
+        "nonempty_page_count": 29
+      }
+    },
+    {
+      "document_id": "IOTA",
+      "filename": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 59,
+      "sha256": "0cf86e49c864f81fd74217fbac50226c1374bd16ff3e490854581df62d86398c",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 79448,
+        "nonempty_page_count": 59
+      }
+    },
+    {
+      "document_id": "OMEGA",
+      "filename": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 34,
+      "sha256": "ff3becf8c18de1dcf7b91834308644fa0db5fc9189c7785b575b5372ec3cc250",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 37368,
+        "nonempty_page_count": 34
+      }
+    },
+    {
+      "document_id": "OMEGA2",
+      "filename": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 49,
+      "sha256": "f14d714784dfbcc604e58b5805db356a16ed070089bca80cf0979e8caeb4e774",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 68875,
+        "nonempty_page_count": 49
+      }
+    },
+    {
+      "document_id": "PHI_OMEGA2",
+      "filename": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 56,
+      "sha256": "bda936342d8ff4840866f3b9efd7a99c1f95d42e49e859ee84bc49f3a8e97002",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 65010,
+        "nonempty_page_count": 56
+      }
+    },
+    {
+      "document_id": "GAMMA",
+      "filename": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 58,
+      "sha256": "1f0a98f61237dd5132c9ca7e7ad6a2003fad82fbee19d3df9dc12483a403e4d5",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 75972,
+        "nonempty_page_count": 58
+      }
+    },
+    {
+      "document_id": "PI",
+      "filename": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 26,
+      "sha256": "336d34a71b289cc34e874c0f76f48a7cb66d0329a30e81f2758f48928858cedb",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 25289,
+        "nonempty_page_count": 26
+      }
+    },
+    {
+      "document_id": "PSI",
+      "filename": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 27,
+      "sha256": "5c23357a1956df0d99e36369baaf43389e9fef5236748364e398f380bf7c6861",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 25456,
+        "nonempty_page_count": 27
+      }
+    },
+    {
+      "document_id": "THETA",
+      "filename": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 40,
+      "sha256": "52a894fc0b5365595dc8d58a096caf34db76730c081aa1a5070e2f9d9504ac97",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 62327,
+        "nonempty_page_count": 40
+      }
+    },
+    {
+      "document_id": "RHO",
+      "filename": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "corpus_role": "PRIMARY_LAYER_SOURCE",
+      "page_count": 29,
+      "sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 34616,
+        "nonempty_page_count": 29
+      }
+    },
+    {
+      "document_id": "ARCHITECT_OMEGA",
+      "filename": "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+      "corpus_role": "EXTERNAL_SUPPLEMENTAL_CORPUS",
+      "page_count": 74,
+      "sha256": "d337b98f6435880232e0023c22bcc86a5cd4f508b48c1fa8fb77c420464413af",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 104888,
+        "nonempty_page_count": 74
+      }
+    },
+    {
+      "document_id": "AGENT_OMEGA_TCC",
+      "filename": "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+      "corpus_role": "EXTERNAL_SUPPLEMENTAL_CORPUS",
+      "page_count": 58,
+      "sha256": "a80e70304583ffd2f3528c60e593037fa8ffaf350a5042a760e69a7443cd5a25",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 89503,
+        "nonempty_page_count": 58
+      }
+    },
+    {
+      "document_id": "PHI_REFERENCE",
+      "filename": "Phi.pdf",
+      "corpus_role": "UNMAPPED_ADDITIONAL_REFERENCE",
+      "page_count": 90,
+      "sha256": "d05cb64dd1ac6f54936df7ccb59feb0bb8a88ad01f42916781e1e7e8bd4780a8",
+      "extraction": {
+        "tool": "pdftotext",
+        "layout": true,
+        "poppler_version": "25.06.0",
+        "extracted_character_count": 189087,
+        "nonempty_page_count": 90
+      }
+    }
+  ],
+  "policies": [
+    "SHA-256 hashes identify the uploaded source-file snapshots used during this audit.",
+    "The repository does not store the PDF bytes; CI validates manifest structure and page locators, not the underlying hashes.",
+    "Primary layer corpus remains the eleven layer PDFs and its 490 equation records.",
+    "Agent Ω and Architect Ω remain external supplemental corpora.",
+    "Phi.pdf is retained as an unmapped additional reference; no equivalence to the Φ layer PDF is assumed.",
+    "Physical PDF page numbers are distinct from printed chapter/page numbering."
+  ]
+}
