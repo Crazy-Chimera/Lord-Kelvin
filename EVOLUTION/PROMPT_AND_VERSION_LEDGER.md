@@ -1147,3 +1147,14 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - v0.3.83 source-aspect/state-space reconstruction validator passed; formula-interface inventory validator passed; all configured workflow steps succeeded.
 - Structural result: 490/490 formula records; 11 named source aspects; ten ΙΩΤΑ integral input glyphs; 10 profile taxonomy objects; 0 resolved semantic state variables, 0 independent coordinates and 0 causal edges. These zeros reflect conservative evidence status, not absence of source constructs.
 - No source equation, formula ID, runtime objective, profile conversion or runtime behavior was changed.
+
+
+### v0.3.84 — Layer transition and cross-aspect evidence audit (2026-12-26)
+- Composed existing v0.3.43 formula dependency graph, v0.3.44 evolution contrast register, layer registry and v0.3.73 ontology audit; no duplicate graph or formula corpus created.
+- Added a complete 11 × 11 ordered layer-pair matrix (121 pairs) with separate fields for registry input candidates, Rho mutual co-definition candidates and formula-graph candidate edges.
+- Kept registry input-role notation distinct from causal direction; preserved eight Rho co-definition pairs as mutual relational evidence.
+- Recorded IOTA's ten prior-aspect integration inputs without inserting IOTA as its own input.
+- Inventoried same-layer evolution formula occurrences while keeping state variables UNKNOWN and resolved state transitions/causal edges at zero.
+- Added structural validator and mutation tests for causal promotion and eleven-input IOTA drift.
+- No source equations, formula IDs, runtime objective, profile conversion or runtime behavior changed. Full first/second chat transcripts and original THE I v0.3.7 bundle remain unavailable.
+- CI workflow includes v0.3.84 validator; exact-HEAD result pending.
