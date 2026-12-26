@@ -603,3 +603,8 @@ A conservative inventory records literal LHS/RHS positions and lexical occurrenc
 ## Formal state-transition contract reconstruction v0.3.85
 
 The v0.3.85 audit records derivative notation, RHS occurrences, same-layer literal condition candidates and exact-formula-ID parameter proposal overlaps for source evolution/integral records. It preserves all source literals and keeps state types, units, domains, well-posedness and executable transition contracts UNKNOWN or NOT_ASSESSED. No source equation or runtime behavior is changed. See `reconstruction/reports/FORMAL_STATE_TRANSITION_CONTRACTS_v0.3.85.md`.
+
+
+## Mathematical operator and well-posedness evidence audit v0.3.86
+
+The v0.3.86 audit inventories literal operator occurrences across all canonical source formulas and records domain/regularity/well-posedness obligations without claiming they are satisfied. Denominator and logarithm arguments remain lexical candidates; existence, uniqueness, stability and mathematical validity are NOT_ASSESSED. See `reconstruction/reports/OPERATOR_WELLPOSEDNESS_AUDIT_v0.3.86.md`.
