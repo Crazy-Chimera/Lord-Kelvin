@@ -347,3 +347,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Tests, compileall, full suite, and CI have not been executed. No THE I objective, API, runtime behavior, or aggregation contract changed.
 
 **Catalogue count correction:** the authoritative pre-Γ HEAD had 239 records (not 238). Earlier duplicated v0.3.20 notes in this ledger contain stale intermediate counts and inconsistent summaries; the v0.3.20 final source increment is 239. The v0.3.21 target is therefore 266.
+
+
+## THE I v0.3.22 Π auto-poetic meaning source recovery (2026-12-26)
+- `reconstruction/the_i/appendix_b_pi_source_rows.py` — 33 additional source-located in-body Π equations/formal statements from the 26-page Auto-Poetic Reality PDF.
+- `ARCHITECTURE/THE_I_v0.3.22_PI_MEANING_SOURCE_RECOVERY.md` — source coverage, deduplication, mathematical consistency audit, and interpretation boundaries.
+- `SOURCE_RECOVERY/PI_MEANING_VALIDATION_2026-12-26.md` — 33-record locator checklist, structural test scope, unresolved issues, and unexecuted-test disclosure.
+- Unified equation registry target: 299 records (266 + 33). Π layer total: 49 records (6 core + 10 Appendix B supplements + 33 in-body).
+- No empirical validation, objective change, or runtime behavior change is claimed. Tests and CI have not yet been run for this increment.
