@@ -493,3 +493,16 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 #### v0.3.69 CI #607
 - CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: compileall and 318 tests passed.
 - CI exercised synthetic PDF verifier tests only; the 14/14 uploaded-file check was performed in the session runtime, not on GitHub Actions.
+
+
+### v0.3.70 — Primary-layer PDF locator concordance
+- Added a token-presence checker for 31 selected physical-page groups across all eleven primary layer PDFs. Observed result: 31/31 groups complete, 11/11 PDFs present.
+- Scope is selected layer definitions and evolution laws, not a verbatim audit of all 490 registry rows. CI tests the verifier synthetically because source PDFs are session uploads.
+- The ninth PDF cover/file uses Latin `P`; the registry's relational layer identity is Greek `Ρ`, distinct from PRIME phase P.
+
+### v0.3.71 — Layer/profile source reconciliation
+- Re-read all five available `Připojení k repozitáři` TXT snapshots and the curated conversation backup, then cross-checked the 11 primary layer PDFs, profile manifest, parameter registry and source-document manifest.
+- Confirmed 11 layers are not 11 executable profiles; ten manifest records mix six heterogeneous conceptual/system records, one source-theory stack and three THE I milestones.
+- Clarified `Phi.pdf` as a supplemental 2024 reference; the 2026 56-page Φ PDF is the primary layer source. Clarified Latin P vs Greek Ρ vs PRIME phase P.
+- Kept THE I external R separate from layer-local R and PRIME target R=12; retained Θ/Ρ/Σ as independent optional bases and the unresolved E/E_total/eleven-component aggregate relation.
+- Added machine-readable crosswalk and full report. No source equations or runtime objective changed.
