@@ -20,7 +20,7 @@ class RhoModuleCollectionAuditTests(unittest.TestCase):
  def test_validator_rejects_formula_id_mutation(self):
   x=build_rho_module_collection_audit();x["records"][0]["extended_rows_formula_id"]="RHO.APPROVED_CANONICAL"
   self.assertFalse(validate_rho_module_collection_audit(x)["ok"])
- def test_validator_rejects_false_docstring_resolution(self):
+ def test_validator_rejects_metadata_summary_tampering(self):\n  x=build_rho_module_collection_audit();x["metadata_difference_counts"]={"namespace":999}\n  self.assertFalse(validate_rho_module_collection_audit(x)["ok"])\n def test_validator_rejects_false_docstring_resolution(self):
   x=build_rho_module_collection_audit();x["rho_source_docstring_data_contradiction"]=False
   self.assertFalse(validate_rho_module_collection_audit(x)["ok"])
 if __name__=="__main__":unittest.main()
