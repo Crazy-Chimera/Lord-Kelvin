@@ -129,7 +129,7 @@ R(Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ) = 0
 dΡ/dt = Σ (δlayer_i / δlayer_j) · (∂layer_j / ∂t)
 ```
 
-The constraint equation does not by itself define a scalar value of relationality. The evolution expression omits index ranges, the exact meaning of δlayer_i/δlayer_j, summation conventions, and a complete state-space definition.
+The constraint equation does not by itself define a scalar value of relationality. The evolution expression omits index ranges, the exact meaning of δlayer_i/δlayer_j, summation conventions, and a complete state-space definition. The leading Σ is a summation operator here, not the essence field Σ.
 
 **Required resolution:** define the layer index set, derivative operator, state vector, and whether the constraint and evolution equation form a coupled system.
 
