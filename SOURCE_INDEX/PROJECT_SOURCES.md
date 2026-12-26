@@ -96,3 +96,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/layer_admissibility.py` implements a clean-room two-stage validator: source-backed registry validity and numeric admissibility.
 - `reconstruction/tests/test_layer_admissibility.py` adds 13 synthetic tests. Isolated run: 13/13 passed; compileall passed. Not a full repository test run.
 - Validator reports structured block reasons and does not compute layer values, repair source equations, change THE I objective, or claim compatibility with the unrecovered v0.3.7 baseline.
+
+
+## Canonical eleven-layer semantic registry (2026-12-26)
+- ARCHITECTURE/THE_I_CANONICAL_ELEVEN_LAYER_REGISTRY_2026-12-26.md — source-backed registry summary and evidence boundaries.
+- reconstruction/the_i/layer_registry.py — clean-room semantic registry for all eleven layer IDs, with PDF page locators, source statements, explicit source-input references, co-definition edges, and unresolved measurement issues.
+- reconstruction/tests/test_layer_registry.py — six synthetic registry/gate tests; execution status is not claimed until run.
+- The registry preserves the historical THE I external-R objective boundary and does not authorize numerical eleven-layer aggregation.
