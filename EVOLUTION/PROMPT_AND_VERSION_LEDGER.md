@@ -572,3 +572,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added regression checks for graph sparsity (<5,000 edges) and no cross-layer literal-reference edges. The threshold is a structural guard, not a correctness proof.
 - Updated the v0.3.41 dependency report to record this refinement. All graph edges remain `UNRESOLVED_CANDIDATE`; no semantics, derivation, equivalence, or compatibility are resolved.
 - Reconstruction CI run #82 (`51920766991`) passed on exact main commit `35319f4280b36bf09eff8aba7e513f1cea22166e`: 113 tests passed; compileall and all six validator commands succeeded. The refined graph contains 490 nodes and 1,704 unresolved candidate edges (0 errors, 1,704 UNKNOWN); the matrix contains 490 rows (0 errors, 490 UNKNOWN mathematical contracts). This is structural/software validation only, not mathematical or empirical validation.
+
+
+### v0.3.44 — Evolution-law contrast register (2026-12-26)
+- Added `reconstruction/the_i/evolution_contrast_register.py`, grouping source formula records in PROCESS_RATE, FIELD_DYNAMICS, FIELD_GROWTH, DEPTH_DYNAMICS and FUNCTION_FEEDBACK by layer/family/literal differentiated-state candidate.
+- Added `reconstruction/tests/test_evolution_contrast_register.py` and `reconstruction/reports/EVOLUTION_LAW_CONTRAST_REGISTER_v0.3.44.md`.
+- Multiple literal RHS forms are inventoried without declaring contradiction, equivalence, or regime compatibility. Semantic relationship remains UNKNOWN; consistency remains NOT_ASSESSED.
+- CI workflow updated to execute the new validator. Latest exact-commit CI is pending verification.
+- No source equation, formula transcription, objective, runtime behavior, dimensional claim or empirical claim was changed or validated.
