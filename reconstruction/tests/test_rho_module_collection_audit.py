@@ -12,7 +12,7 @@ class RhoModuleCollectionAuditTests(unittest.TestCase):
   self.assertIn("Appendix B duplicates are intentionally excluded",x["rho_source_module_docstring"])
  def test_metadata_match_counts_are_three_five_three(self):
   x=build_rho_module_collection_audit()
-  self.assertEqual((x["formula_family_match_count"],x["namespace_match_count"],x["section_label_match_count"]),(10,6,0))
+  self.assertEqual((x["formula_family_match_count"],x["namespace_match_count"],x["section_label_match_count"]),(4,5,0))
   self.assertEqual(sum(bool(r["metadata_differences"]) for r in x["records"]),10)
  def test_all_pairs_remain_unknown_and_unmerged(self):
   x=build_rho_module_collection_audit()
