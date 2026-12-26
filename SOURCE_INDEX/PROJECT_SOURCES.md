@@ -351,3 +351,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_cross_formula_dependency_graph.py` — coverage and regressions against dangling edges, invented edge kinds and false derivation claims.
 - `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md` — preserves Ω² forms, distinct layer evolution functions, Σ source-note tension, overloaded symbols, THE I external R and independent Θ/Ρ/Σ bases.
 - `.github/workflows/reconstruction-ci.yml` — executes the new graph validator.
+
+
+## v0.3.42 — Cross-layer formula consistency matrix
+- `reconstruction/the_i/consistency_matrix.py` — 490-row source-located matrix with syntactic observations, unresolved incoming/outgoing candidate edges and UNKNOWN contract fields.
+- `reconstruction/tests/test_consistency_matrix.py` — exact registry coverage, source locator, unresolved contract and regression checks.
+- `reconstruction/reports/CROSS_LAYER_CONSISTENCY_MATRIX_v0.3.42.md` — scope, preserved cross-layer distinctions and evidence limitations.
+- `.github/workflows/reconstruction-ci.yml` — executes dependency graph and consistency matrix validators.
