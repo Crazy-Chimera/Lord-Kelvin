@@ -15,6 +15,14 @@ class SourceDocumentManifestTests(unittest.TestCase):
   self.assertEqual(phi["corpus_role"],"UNMAPPED_ADDITIONAL_REFERENCE")
   phi["corpus_role"]="PRIMARY_LAYER_SOURCE"
   self.assertFalse(validate_source_document_manifest(d)["ok"])
+ def test_rho_filename_alias_resolves_without_replacing_canonical_name(self):
+  d=json.loads(BASE.read_text());rho=next(x for x in d["documents"] if x["document_id"]=="RHO")
+  self.assertEqual(rho["filename"],"9. P -  RELATIONAL CO-DEFINITION (1).pdf")
+  self.assertIn("9. P - RELATIONAL CO-DEFINITION (1).pdf",rho["source_filename_aliases"])
+  self.assertTrue(validate_source_document_manifest(d)["ok"])
+ def test_duplicate_filename_alias_rejected(self):
+  d=json.loads(BASE.read_text());d["documents"][0]["source_filename_aliases"]=["9. P - RELATIONAL CO-DEFINITION (1).pdf"]
+  self.assertFalse(validate_source_document_manifest(d)["ok"])
  def test_ci_does_not_claim_to_rehash_pdf_bytes(self):
   d=json.loads(BASE.read_text());d["hashes_recomputed_in_ci"]=True
   self.assertFalse(validate_source_document_manifest(d)["ok"])
