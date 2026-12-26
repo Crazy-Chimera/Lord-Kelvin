@@ -1029,3 +1029,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Reaffirmed external THE I R and optional independent Θ/Ρ/Σ evidence; the other layer-local logarithmic R forms are not automatically THE I inputs. PRIME R=12 remains target-only.
 - E path integral, E_total and proposed eleven-component geometric mean remain unbound. PRIME M-1…M-3 and slots 11–13,18 remain unrecovered. Original v0.3.7 bundle and complete chat transcripts remain unavailable.
 - Added machine-readable reconciliation and report. No source equation, formula ID or runtime objective changed.
+
+
+#### v0.3.71 — CI verification
+- CI #621 (`51933257594`) passed on commit `ba1fd2cbec1464c9e499029b8d1aa96ea2b14e2c`: Python 3.11 compileall and 322 standard-library tests passed.
+- Synthetic concordance tests passed; the 31/31 live-PDF token presence check was performed separately against uploaded PDF files in the session runtime.
