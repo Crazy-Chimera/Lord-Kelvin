@@ -22,6 +22,16 @@ class FormulaCollisionReviewTests(unittest.TestCase):
  def test_validator_rejects_semantic_equivalence_claim(self):
   x=build_formula_collision_review();x["groups"][0]["semantic_equivalence"]="EQUIVALENT"
   self.assertFalse(validate_formula_collision_review(x)["ok"])
+ def test_each_member_includes_exact_source_expression_and_normalized_text(self):
+  x=build_formula_collision_review()
+  for group in x["groups"]:
+   for member in group["members"]:
+    self.assertTrue(member["literal_expression"])
+    self.assertTrue(member["normalized_expression"])
+ def test_validator_rejects_literal_expression_tampering(self):
+  x=build_formula_collision_review()
+  x["groups"][0]["members"][0]["literal_expression"]="invented"
+  self.assertFalse(validate_formula_collision_review(x)["ok"])
  def test_validator_rejects_member_tampering(self):
   x=build_formula_collision_review();x["groups"][0]["members"].pop()
   self.assertFalse(validate_formula_collision_review(x)["ok"])
