@@ -714,3 +714,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The Agent Ω process-rate occurrence is retained as separate corroborating evidence for Omega_process, with relation LITERAL_MATCH_CANDIDATE_ONLY.
 - Crosswalk validator now validates declared direct evidence IDs against the exact source/page and corroborating IDs separately; it no longer assumes every excerpt on a cited PDF page belongs to every parameter on that page.
 - v0.3.52 counts: 8 formula-ID mismatches, 2 exact bindings, 6 source-located formula-unbound, 3 no exact evidence, 0 mixed.
+
+
+### v0.3.54 — Resumable batch edge-case hardening (2026-12-26)
+- Fixed zero-work reporting: max_chunks=0 and calls against an already-complete checkpoint now report processed_this_call=0.
+- Checkpoint validator enforces exact deterministic chunk-size boundaries in addition to contiguous offsets, input/output hashes and hash chain.
+- Rejects bool for chunk_size/max_chunks to avoid Python bool-is-int coercion.
+- Added regression tests for zero-chunk/no-op resume, chunk-boundary mutation and boolean argument rejection.
+- No source equations, parameter values or theory semantics changed.
