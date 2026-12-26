@@ -27,7 +27,7 @@ Each record carries task/profile/method identity, fit decision and evidence, inp
 - Unknown and unverified states remain explicit.
 
 ## Validation scope
-The tests cover required fields, evidence requirements, authorization/implementation gates, execution outcomes, independent validation, depth-mode separation and fallback routing. Structural success is not mathematical, empirical, security or runtime validation.
+The tests cover required fields (including an explicitly present depth-mode basis), analytical-fit gating, evidence requirements, authorization/implementation gates, execution outcomes, independent validation, depth-mode separation and fallback routing. The validator and JSON Schema both reject unknown properties in nested state objects. Structural success is not mathematical, empirical, security or runtime validation.
 
 Run:
 ```bash
