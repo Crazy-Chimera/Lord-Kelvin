@@ -770,3 +770,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Collision review: 24 groups / 49 formula records; 17 WITHIN_LAYER, 6 CROSS_LAYER, 1 CROSS_CORPUS; 0 errors, 24 UNKNOWN semantic identities, no merges.
 - Source-byte audit in CI: 14 unavailable, 0 mismatches, 14 UNKNOWN because PDF bytes are not in the repository. Separate local runtime hash check on mounted uploads reported 14/14 matches.
 - No source equation, formula ID, profile conversion or empirical claim was changed or validated.
+
+
+### v0.3.56 — verified collision and source-byte audit execution
+- CI run #320 (`51924267046`) passed on `4301648d61ee57bd1808953cb2b2e8a041e4a45b`: 210 tests, compileall and all configured validators passed.
+- Collision review: 24 groups / 49 records, 17 WITHIN_LAYER, 6 CROSS_LAYER, 1 CROSS_CORPUS; 0 errors, 24 semantic UNKNOWN.
+- Source-byte audit in CI: 0 errors, 14 unavailable/UNKNOWN because source PDFs are not present in the runner. Separately, the 14 PDFs mounted in this session matched all 14 manifest SHA-256 values locally.
+- Byte matches and literal collisions do not establish mathematical or empirical validity.
