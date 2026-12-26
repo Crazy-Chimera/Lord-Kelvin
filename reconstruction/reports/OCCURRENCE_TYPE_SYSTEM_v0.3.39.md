@@ -37,7 +37,7 @@ The stdlib validator checks unique occurrence IDs, required provenance fields, a
 
 ## Executable CI result
 
-GitHub Actions run **#44** (run ID `51918542815`) on commit `baec13a002cbb1c411a211fc0d4036ee57e5afd8` completed successfully.
+GitHub Actions run **#46** (run ID `51918542815`) on commit `baec13a002cbb1c411a211fc0d4036ee57e5afd8` completed successfully.
 
 - Python 3.11 compile step: passed.
 - Standard-library test suite: **95 tests passed**.
