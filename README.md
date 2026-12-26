@@ -550,3 +550,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Audited all eleven historical THE I vector components against the current source locator and parameter registries.
 - Only Φ has a directly located E=C/K formula (pp.12–13); even the mapping to E_Φ is not explicit. The other ten E_i formulas were not recovered in the current audited catalogue; layer R/evolution/function equations are not substitutes.
 - Added JSON coverage matrix, conservative validator, regression tests and CI step. No missing formula was inferred and no objective was computed.
+
+
+### v0.3.77 — Depth-basis count and THE I profile-scope reconciliation
+- Corrected the primary-source count from eight to **nine** local/background log-ratio depth definitions by including ΙΩΤΑ (PDF p.18). There are six source-discovered candidates beyond the three Θ/Ρ/Σ bases named by the historical v0.3.7 chat.
+- Preserved the historical THE I boundary: Θ/Ρ/Σ remain separate diagnostics; externally supplied R alone feeds the original objective; D>0; no averaging, imputation or automatic conversion.
+- Distinguished Φ conceptual depth and Ω process-controlled depth from the nine log-ratio definitions.
+- Clarified ΙΩΤΑ as a ten-input unifying meta-aspect, not eleven peer integral inputs. Added a machine-readable reconciliation, validator, tests and CI step.
