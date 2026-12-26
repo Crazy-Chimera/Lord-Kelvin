@@ -1015,3 +1015,17 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 #### v0.3.69 — CI verification
 - CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: Python 3.11 compileall and 318 standard-library tests passed.
 - The 14-file PDF snapshot check is an observed session-runtime result; CI ran the synthetic verifier tests because PDF bytes are not committed to the repository.
+
+
+### v0.3.70 — Primary-layer PDF locator concordance (2026-12-26)
+- Added a conservative page-token checker for 31 selected primary-layer definition/evolution locator groups across all 11 layer PDFs.
+- Live session execution: 31/31 groups contained all required tokens; no missing files or incomplete token groups. This is not an exact transcription proof or a 490-row audit.
+- Added synthetic tests to standard unittest discovery; CI cannot access uploaded PDF bytes.
+
+### v0.3.71 — Layer/profile source reconciliation (2026-12-26)
+- Re-read all five available `Připojení k repozitáři` TXT snapshots and the curated `CHAT_CONTEXT_AND_STATE.md`; reviewed the profile manifest, parameter registry, source locator catalog, source document manifest and architecture audits.
+- Confirmed the canonical 11-layer order against the eleven primary PDFs (463 physical pages). Distinguished the 11-layer source-theory stack from the THE I path evaluator, PRIME-Ω meta-method and three THE I lifecycle milestones.
+- Identified/clarified source authority: 2026 Φ layer PDF is primary; 2024 `Phi.pdf` is supplemental. Ninth PDF's Latin P label is not Greek Ρ or PRIME phase P.
+- Reaffirmed external THE I R and optional independent Θ/Ρ/Σ evidence; the other layer-local logarithmic R forms are not automatically THE I inputs. PRIME R=12 remains target-only.
+- E path integral, E_total and proposed eleven-component geometric mean remain unbound. PRIME M-1…M-3 and slots 11–13,18 remain unrecovered. Original v0.3.7 bundle and complete chat transcripts remain unavailable.
+- Added machine-readable reconciliation and report. No source equation, formula ID or runtime objective changed.
