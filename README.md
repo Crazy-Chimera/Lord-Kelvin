@@ -139,3 +139,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Current classifications: 2 exact formula bindings, 7 formula-ID mismatches, 6 located-but-formula-unbound records, and 4 without exact source evidence. These are traceability statuses, not semantic verdicts.
 - Exposes the Agent Ω `Omega_process` row's source-page/formula-ID mismatch without rewriting the parameter registry.
 - CI executes the new crosswalk validator.
+
+
+## v0.3.51 — Cross-corpus formula concordance audit
+- Added `reconstruction/the_i/cross_corpus_formula_concordance.py`, tests and report.
+- Compares four supplemental formula records against the 490-row primary layer registry using exact whitespace-insensitive literal matching; one exact match is found (Agent Ω process-rate expression ↔ Ω-layer OMEGA.RATE), while three have no exact literal match.
+- Preserves separate source IDs, corpora and namespaces. The exact match is candidate-only and semantic identity remains UNKNOWN; the Γ Substrate* state assertion is excluded from formula matching.
+- Clarifies PSEM-02: the Agent Ω PDF p.2 itself contains both the self-state integral and the Ω process-rate formula, so the intended Ω parameter binding remains ambiguous between the Agent Ω process-rate record and the Ω-layer OMEGA.RATE record. No parameter record is rewritten.
+- CI executes the concordance validator.
