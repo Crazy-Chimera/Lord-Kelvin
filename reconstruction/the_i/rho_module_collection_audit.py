@@ -32,6 +32,11 @@ def build_rho_module_collection_audit():
   out={}
   for r in rows:out[r[field]]=out.get(r[field],0)+1
   return dict(sorted(out.items()))
+ def difference_counts():
+  out={}
+  for r in rows:
+   for field in r["metadata_differences"]:out[field]=out.get(field,0)+1
+  return dict(sorted(out.items()))
  rho_doc=rho_module.__doc__ or ""
  ext_doc=extended_module.__doc__ or ""
  contradiction=("Appendix B duplicates are intentionally excluded" in rho_doc and len(rho)>0)
@@ -79,7 +84,7 @@ def validate_rho_module_collection_audit(data=None):
   unknown.append({"code":"AUTHOR_INTENT_AND_CANONICAL_ID_REQUIRE_HUMAN_REVIEW","location":loc})
  for key in ("primary_registry_count","extended_rows_rho_appendix_b_count","rho_source_rows_rho_appendix_b_count",
   "exact_expression_pair_count","unpaired_extended_expression_count","unpaired_rho_source_expression_count",
-  "formula_family_match_count","namespace_match_count","section_label_match_count",
+  "formula_family_match_count","namespace_match_count","section_label_match_count","metadata_difference_counts",
   "rho_source_module_docstring","extended_rows_module_docstring","rho_source_docstring_data_contradiction"):
   if x.get(key)!=expected.get(key):errors.append({"code":"MODULE_COLLECTION_SUMMARY_OR_DOCSTRING_MISMATCH","field":key})
  if x.get("primary_registry_count")!=490:errors.append({"code":"PRIMARY_REGISTRY_CARDINALITY_CHANGED"})
