@@ -851,3 +851,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Recorded the RHO module docstring/data contradiction: Appendix B duplicates are said to be excluded, while ten Appendix B rows are present in `RHO_SOURCE_ROWS` and included by `_ALL_ROWS`.
 - All pairs remain HUMAN_REVIEW_REQUIRED / semantic UNKNOWN / NO_MERGE. The 490-row primary registry is unchanged; 490→487 and 490→479 remain hypothetical projections only.
 - CI now runs the review-readiness validator; exact latest run must be checked before claiming validation.
+
+
+### v0.3.60 — verified execution
+- CI #418 (`51925865489`) passed with 257 tests; deduplication proposal validator 0 errors and 11 UNKNOWN review decisions.
+- Classifications: 3 exact structural duplicate candidates, 5 semantic-alias candidates, 3 label/construct conflicts. No registry rows were changed; 490 remains current.
+- Projected 487/479 counts remain hypothetical only and require explicit review before any mutation.
