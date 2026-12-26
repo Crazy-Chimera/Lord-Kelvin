@@ -21,10 +21,10 @@ class ParameterSourceEvidenceCrosswalkV052Tests(unittest.TestCase):
   self.assertNotIn("AGENT_OMEGA.SELF_STATE_INTEGRAL",r["evidence_formula_ids"])
   self.assertEqual(r["corroborating_evidence_ids"],["PSEM02-AGENT-OMEGA-RATE"])
   self.assertEqual(r["corroborating_formula_ids"],["AGENT_OMEGA.OMEGA_PROCESS_RATE"])
- def test_27_evidence_records_and_all_19_bindings_are_reconciled(self):
+ def test_27_evidence_records_and_all_25_bindings_are_reconciled(self):
   r=validate_parameter_source_evidence_crosswalk()
   self.assertTrue(r["ok"],r["diagnostics"])
-  self.assertEqual(r["binding_count"],19)
+  self.assertEqual(r["binding_count"],25)
   self.assertEqual(r["evidence_record_count"],27)
  def test_explicit_alias_only_no_fuzzy_match(self):
   d=build_parameter_source_evidence_crosswalk()
