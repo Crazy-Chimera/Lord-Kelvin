@@ -45,7 +45,7 @@ class ProfileInterfaceOwnershipTests(unittest.TestCase):
    next(x for x in p["records"] if x["parameter_id"]=="R_target")["allowed_consumer_profiles"].append("the_i")
   r=self._run(change)
   self.assertFalse(r["ok"])
-  self.assertIn("UNKNOWN_CONSUMER_PROFILE:R_target:the_i",r["errors"]) if "the_i" not in {x["profile_id"] for x in p["records"]} else self.assertIn("OWNER_NOT_AUTHORIZED_CONSUMER:R_target",r["errors"])
+  self.assertIn("SPECIAL_PARAMETER_CONSUMER_SCOPE:prime_omega:R_target",r["errors"])
  def test_same_glyph_in_agent_and_layer_profiles_stays_distinct(self):
   with patch.object(audit,"PROFILE_LAYER_RELATIONS",{
    **audit.PROFILE_LAYER_RELATIONS,
