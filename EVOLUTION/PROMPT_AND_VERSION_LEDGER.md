@@ -1175,7 +1175,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Cross-referenced existing parameter proposals only by exact formula ID and reported namespace matches without approving semantic bindings or profile compatibility.
 - Preserved Ω² integral/ODE/life-law distinctions, the Σ definition/evolution tension, Ρ summation namespace and external/layer/PRIME R separation; ΙΩΤΑ remains ten-input.
 - Types, units, domains, codomains, well-posedness and executable transition semantics remain UNKNOWN/NOT_ASSESSED. No source formula, objective, profile conversion or runtime behavior changed.
-- Added regression tests, report, source index and CI invocation. Exact-HEAD CI result must be verified before claiming success.
+- Added regression tests, report, source index and CI invocation. Exact-HEAD GitHub Actions run #810 at commit `c452d5d6ebc4adf08b9535f1a0dac79d88be6080` succeeded: Python 3.11 compileall, all configured validators, and 400 standard-library tests passed.
 
 
 ### v0.3.86 — Mathematical operator and well-posedness evidence audit (2026-12-26)
@@ -1185,4 +1185,4 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Records exact source IDs, layers, namespaces, PDFs, physical pages, sections and verbatim expressions.
 - Operator contracts, types, domains, codomains, denominator conditions, log domains, integral measure/bounds and regularity remain UNKNOWN; existence, uniqueness, stability, dimensional consistency and mathematical validity remain NOT_ASSESSED.
 - Preserves Ω² and Σ source distinctions, Ρ's summation glyph, ΙΩΤΑ's meta-aspect role and distinct R namespaces. No source formula or runtime behavior changed.
-- Added tests, report, source index and CI invocation. CI result pending exact-HEAD verification.
+- Added tests, report, source index and CI invocation. Initial CI #817 exposed one test expectation mismatch (`UNKNOWN` versus the implementation's explicit `NOT_ESTABLISHED` status); the test was corrected without changing audit semantics. Exact-HEAD CI #818 at commit `dbcae105ee4d7dce4431b7e935b693acadff4a56` succeeded: Python 3.11 compileall, all configured validators, and 406 standard-library tests passed. The v0.3.86 audit covered all 490 source formulas and observed lexical counts: 13 d'Alembertian, 92 derivative, 92 derivative-notation slash, 237 division, 24 gradient/divergence, 22 integral, 21 logarithm, 6 partial derivative, 422 power, 13 root and 105 summation-glyph occurrences. Resolved operator contracts: 0; resolved well-posedness contracts: 0.
