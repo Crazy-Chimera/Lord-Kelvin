@@ -79,6 +79,8 @@ def validate_profile_interface_ownership(manifest_path=MANIFEST,taxonomy_path=TA
  for pid,owner in EXPECTED_SPECIAL_OWNERS:
   matches=[r for r in by_parameter.get(pid,[]) if r.get("profile_id")==owner]
   if len(matches)!=1:errors.append("SPECIAL_PARAMETER_CARDINALITY:"+owner+":"+pid);continue
+  if set(matches[0].get("allowed_consumer_profiles",[]))!={owner}:
+   errors.append("SPECIAL_PARAMETER_CONSUMER_SCOPE:"+owner+":"+pid)
  # Same glyphs in different profiles/namespaces must remain separate bindings.
  glyph_groups={}
  for row in rows:
