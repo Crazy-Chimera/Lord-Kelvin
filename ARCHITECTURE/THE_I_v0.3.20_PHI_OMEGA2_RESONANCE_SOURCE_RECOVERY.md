@@ -10,7 +10,7 @@ The supplied PDF contains 56 physical pages. The review covered the opening defi
 
 ## Registry increment
 
-The unified catalogue advances from 211 to 238 records by adding 27 source records for layer `PHI_OMEGA2` in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`.
+The unified catalogue advances from 211 to 239 records by adding 28 source records for layer `PHI_OMEGA2` in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`.
 
 The 27 records include:
 - quantum collapse threshold and resonance-depth ratio;
@@ -23,13 +23,13 @@ The 27 records include:
 - resonance-encoded information;
 - Bell, gravity, gravitational-wave, lensing, meditation, healing, and creativity predictions.
 
-The existing base and extended Appendix B records already cover the core field definition, rational resonance function, principal field-evolution equation, growth, damping, feedback, spectrum, frequency, logarithmic information, field-based consciousness, dark-energy and expansion expressions, Bell relation, coherence time, and consciousness-effect relation. Those were not duplicated merely because the body repeats them.
+The new `PHI_OMEGA2.REALITY_SYNTHESIS` record captures the whole-reality statement in §15.1.3, PDF p.51: `Reality = Φ · Ω · Ω² · R(Φ, Ω, Ω²)`. It is kept distinct from the field-level definition of ΦΩ². The existing base and extended Appendix B records already cover the core field definition, rational resonance function, principal field-evolution equation, growth, damping, feedback, spectrum, frequency, logarithmic information, field-based consciousness, dark-energy and expansion expressions, Bell relation, coherence time, and consciousness-effect relation. Those were not duplicated merely because the body repeats them.
 
 ## Files
 
 - `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 28 main-text and protocol records.
 - `reconstruction/the_i/equation_registry.py` — imports and merges the ΦΩ² source module.
-- `reconstruction/tests/test_equation_registry.py` — expected total 238 and page/section assertions for all 27 records.
+- `reconstruction/tests/test_equation_registry.py` — expected total 239 and page/section assertions for all 28 records.
 - `ARCHITECTURE/THE_I_v0.3.20_PHI_OMEGA2_RESONANCE_SOURCE_RECOVERY.md` — this document.
 - `SOURCE_RECOVERY/PHI_OMEGA2_RESONANCE_VALIDATION_2026-12-26.md` — coverage, caveats, and validation status.
 
@@ -81,4 +81,4 @@ This increment is a source-evidence catalogue only. It does not change THE I obj
 
 ## Test status
 
-The test source now asserts 239 catalogue records and validates all 27 ΦΩ² source IDs against their page/section locators. The Python test suite, compileall, full repository suite, and GitHub Actions CI have not been executed for this increment. No passing test result is claimed.
+The test source now asserts 239 catalogue records and validates all 28 ΦΩ² source IDs against their page/section locators. The Python test suite, compileall, full repository suite, and GitHub Actions CI have not been executed for this increment. No passing test result is claimed.
