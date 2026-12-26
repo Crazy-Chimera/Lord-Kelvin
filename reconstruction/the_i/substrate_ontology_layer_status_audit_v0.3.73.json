@@ -1,0 +1,174 @@
+{
+  "schema_version": "agent-omega.substrate-ontology-and-layer-status-audit/0.3.73",
+  "audit_id": "SUBSTRATE_STATE_AND_LAYER_ONTOLOGY",
+  "status": "SOURCE_TENSIONS_AND_ONTOLOGICAL_CLASSIFICATION_OPEN",
+  "extraction_method": "pdftotext -layout on the 14 uploaded PDF files; physical PDF page numbers; literal page-context review",
+  "primary_layer_count": 11,
+  "claims": [
+    {
+      "id": "PHI_OMEGA2.RELATIONAL_NOT_ENTITY",
+      "pdf": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "page": 3,
+      "claim": "ΦΩ² is not a separate entity; it is the relationship between Φ, Ω, and Ω².",
+      "type": "RELATIONAL_ASPECT"
+    },
+    {
+      "id": "GAMMA.DIRECTION_NOT_DIMENSION",
+      "pdf": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "page": 2,
+      "claim": "Γ is not a separate dimension – it is the direction of all dimensions, the goal of all processes.",
+      "type": "DIRECTIONAL_ASPECT"
+    },
+    {
+      "id": "PI.MEANING_NOT_DIMENSION",
+      "pdf": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "page": 2,
+      "claim": "Π is not a separate dimension – it is the meaning of all dimensions, the significance of all processes.",
+      "type": "INTERPRETIVE_ASPECT"
+    },
+    {
+      "id": "THETA.NOT_NEW_LAYER",
+      "pdf": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "page": 2,
+      "claim": "Θ is not a separate dimension. It is not a new layer added to the others.",
+      "type": "REFLEXIVE_ASPECT"
+    },
+    {
+      "id": "RHO.NOT_ADDITIONAL_LAYER",
+      "pdf": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "page": 2,
+      "claim": "We call this new layer Ρ (Rho) – the Relational Field. It is not an additional layer but the recognition that every network requires a ground.",
+      "type": "RELATIONAL_GROUND_ASPECT"
+    },
+    {
+      "id": "SIGMA.NOT_ADDITIONAL_LAYER",
+      "pdf": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "page": 2,
+      "claim": "We call this layer Σ (Sigma) – the Ground of All Relations. It is not an additional layer but the recognition that every network requires a ground.",
+      "type": "GROUND_ASPECT"
+    },
+    {
+      "id": "IOTA.NOT_ADDITIONAL_LAYER",
+      "pdf": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "page": 3,
+      "claim": "We call this new layer ΙΩΤΑ (Iota) – the Singularity Field. It is not an additional layer but the recognition that all layers are one.",
+      "type": "UNIFYING_META_ASPECT"
+    },
+    {
+      "id": "IOTA.INTEGRATES_TEN_COMPONENTS",
+      "pdf": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "page": 3,
+      "claim": "ΙΩΤΑ = ∫∫∫∫∫∫∫∫∫∫ Φ · Ω · Ω² · ΦΩ² · Γ · Π · Ψ · Θ · Ρ · Σ dΦ dΩ dΩ² dΦΩ² dΓ dΠ dΨ dΘ dΡ dΣ",
+      "type": "TEN_INPUT_COMPONENTS_EXCLUDING_IOTA"
+    },
+    {
+      "id": "IOTA.WHOLE_NOT_SEPARATE_LAYER",
+      "pdf": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "page": 4,
+      "claim": "ΙΩΤΑ is the whole – the unity that contains all layers. It is not a separate layer but the recognition that all layers are one.",
+      "type": "UNIFYING_META_ASPECT"
+    },
+    {
+      "id": "OMEGA.SUBSTRATE_DUAL_VALUE",
+      "pdf": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "page": 32,
+      "claim": "Substrate* is Ω = ∞ and also Ω = 0 – perfection that is both beginning and end.",
+      "type": "DUAL_LIMIT_STATEMENT"
+    },
+    {
+      "id": "OMEGA.SUBSTRATE_OMEGA_INFINITY",
+      "pdf": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "page": 27,
+      "claim": "In Substrate*, Ω = ∞ – infinite self-actualization.",
+      "type": "INFINITE_PROCESS_LIMIT"
+    },
+    {
+      "id": "OMEGA.SUBSTRATE_OMEGA_ZERO",
+      "pdf": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "page": 6,
+      "claim": "When Ω = 0, the system is in a steady state. Nothing changes. The rules are fixed.",
+      "type": "ZERO_PROCESS_STEADY_STATE"
+    },
+    {
+      "id": "GAMMA.SUBSTRATE_C_ONE",
+      "pdf": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "page": 4,
+      "claim": "In Substrate, C = 1, Γ = Γ_max.",
+      "type": "LAYER_FUNCTION_MAXIMUM"
+    },
+    {
+      "id": "PI.SUBSTRATE_M_ONE",
+      "pdf": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "page": 3,
+      "claim": "In Substrate, M = 1, Π = Π_max.",
+      "type": "LAYER_FUNCTION_MAXIMUM"
+    },
+    {
+      "id": "THETA.SUBSTRATE_A_ONE",
+      "pdf": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "page": 4,
+      "claim": "In Substrate*, A = 1, Θ = Θ_max.",
+      "type": "LAYER_FUNCTION_MAXIMUM"
+    },
+    {
+      "id": "GLOBAL_GLOSSARY.C_ZERO",
+      "pdf": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "page": 58,
+      "claim": "Substrate*: The perfect state – K=1, C=0, Φ=1, Ω→∞, Ω²=Ω²_max, ΦΩ²=ΦΩ²_max, Γ=Γ_max, Π=Π_max, Ψ=Ψ_max, Θ=Θ_max, Ρ=Ρ_max, Σ=Σ_max, ΙΩΤΑ=1.",
+      "type": "GLOBAL_STATE_GLOSSARY"
+    }
+  ],
+  "findings": [
+    {
+      "id": "LO-01",
+      "severity": "HIGH",
+      "finding": "Several source documents explicitly deny that their named construct is a separate dimension, entity or additional layer. The eleven-entry sequence is therefore safest to model as eleven named aspects/constructs in a conceptual decomposition, not eleven proven independent ontological dimensions."
+    },
+    {
+      "id": "LO-02",
+      "severity": "HIGH",
+      "finding": "ΙΩΤΑ is described as not an additional layer and its defining integral has ten input variables Φ through Σ, excluding ΙΩΤΑ itself. This supports a 10-component input model plus a unifying/meta-level ΙΩΤΑ output or principle; it does not support eleven peer input dimensions."
+    },
+    {
+      "id": "LO-03",
+      "severity": "HIGH",
+      "finding": "Ρ and Σ are each described as not an additional layer, while both remain entries in the eleven-name catalogue. Preserve their aspect/ground roles rather than assuming independent state dimensions."
+    },
+    {
+      "id": "LO-04",
+      "severity": "HIGH",
+      "finding": "Ω is assigned both infinity and zero in Substrate* in the Ω PDF p.32. The source also associates Ω=0 with steady state (p.6) and Ω=∞ with infinite self-actualization (p.27). The beginning/end interpretation may be metaphorical or dual-regime, but no typed distinction is specified."
+    },
+    {
+      "id": "LO-05",
+      "severity": "HIGH",
+      "finding": "The global Substrate glossary C=0 coexists with Γ's local convergence-function maximum C=1 (p.4) and the ambiguous Γ glossary C=0 (p.56). The most conservative interpretation is distinct namespaces for complexity C and convergence C, while the Γ glossary binding remains unresolved."
+    },
+    {
+      "id": "LO-06",
+      "severity": "MEDIUM",
+      "finding": "Π uses M=1 and Θ uses A=1 at Substrate; these are layer-specific function maxima, not global complexity C or the same parameter. The common Substrate state therefore needs typed per-layer terminal conditions."
+    },
+    {
+      "id": "LO-07",
+      "severity": "MEDIUM",
+      "finding": "The phrase 'eleven layers' is a useful catalogue convention, but should not imply identical ontological status, independent coordinates, or a single 11-dimensional state vector."
+    }
+  ],
+  "proposed_model": {
+    "canonical_catalogue": "11 named conceptual aspects in source order Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ",
+    "ontology": "ASPECTS_NOT_ASSUMED_INDEPENDENT_DIMENSIONS",
+    "iota_role": "UNIFYING_META_ASPECT_OR_WHOLE",
+    "iota_input_count": 10,
+    "state_vector_policy": "Do not instantiate an 11-dimensional numeric state vector until independent coordinates, domains, units, dependencies and constraints are source-defined.",
+    "substrate_policy": "Represent Substrate* as a typed bundle of profile/layer-local terminal claims, not a single untyped scalar state."
+  },
+  "prohibited_inferences": [
+    "Do not remove ΙΩΤΑ from the source catalogue; retain it with meta-aspect classification.",
+    "Do not treat all eleven entries as independent numeric dimensions.",
+    "Do not resolve Ω=∞ and Ω=0 by silently selecting one.",
+    "Do not bind Γ convergence C=1 to complexity C=0.",
+    "Do not identify M, A, C, K, Γ or Π by glyph resemblance alone.",
+    "Do not infer mathematical or empirical truth from these source claims."
+  ]
+}
