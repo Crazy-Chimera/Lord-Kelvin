@@ -811,3 +811,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - 22 registry formula IDs map to 11 normalized literal occurrences (one occurrence per physical page cluster), with source PDF, raw page text, normalized page text and normalized expression SHA-256 fingerprints.
 - These are HIGH-PRIORITY DUPLICATE_REGISTRY_ENTRY_CANDIDATES only. No formula IDs or rows are removed, merged or re-keyed; section labels and source notes remain intact.
 - CI runs the metadata validator; actual PDF page text was extracted locally from uploaded files because the CI runner does not contain PDF bytes.
+
+
+### v0.3.58 — verified execution
+- CI #372 (`51925173647`) passed: 235 tests; source occurrence validator 0 errors, 11 UNKNOWN manual-review findings, 11 clusters, 22 registry IDs and 11 extracted source-page occurrences.
+- PDF hash and page metadata agree with the source manifest; CI does not contain PDF bytes and does not independently re-extract page text.
+- All 11 duplicate-registry candidates remain unresolved; no equation, formula ID or registry row was modified.
