@@ -25,3 +25,7 @@ The matrix validator checks exact coverage of the source equation registry, uniq
 
 ## No changes to theory
 No source equation, formula transcription, objective, runtime behavior, source PDF or empirical claim is modified or validated.
+
+
+## Executable result (latest verified snapshot)
+CI run #82 (`51920766991`) passed on commit `35319f4280b36bf09eff8aba7e513f1cea22166e`: 113 tests passed; matrix validator returned 490 rows, 0 errors and 490 UNKNOWN mathematical contracts. The matrix's graph dependency contained 1,704 unresolved candidate edges. No mathematical or empirical validity is inferred.
