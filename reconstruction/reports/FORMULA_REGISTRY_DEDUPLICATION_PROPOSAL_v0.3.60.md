@@ -19,3 +19,9 @@ These are projections only. No source or registry row has been changed. Even exa
 
 ## Non-goals
 No deduplication is applied, no formula IDs are re-keyed, and no mathematical or empirical claim is validated. The 490-row baseline remains the authoritative unmodified catalogue.
+
+
+## Executed CI evidence
+- CI #418 (`51925865489`) passed with 257 tests; deduplication proposal validator: 0 structural errors, 11 UNKNOWN decisions, 11 candidate pairs.
+- Classification counts: 3 exact structural duplicate candidates, 5 semantic-alias candidates, 3 label/construct conflicts.
+- The 490-row primary registry remains unchanged. Projected counts 487/479 remain hypothetical only.
