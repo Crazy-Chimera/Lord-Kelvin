@@ -67,7 +67,8 @@ def validate_duplicate_registry_candidate_matrix(data=None):
  x=data if data is not None else build_duplicate_registry_candidate_matrix()
  source=json.loads(BASE.read_text(encoding="utf-8"));manifest=json.loads(SOURCE_MANIFEST.read_text(encoding="utf-8"))
  docs={d["filename"]:d for d in manifest["documents"]};formulas={e.equation_id:e for e in EQUATIONS}
- errors=[];unknown=[];rows=x.get("clusters",[]);expected={r["cluster_id"]:r for r in source["records"]}
+ expected_matrix=build_duplicate_registry_candidate_matrix()
+ errors=[];unknown=[];rows=x.get("clusters",[]);expected={r["cluster_id"]:r for r in source["records"]};expected_matrix_rows={r["cluster_id"]:r for r in expected_matrix["clusters"]}
  ids=[r.get("cluster_id") for r in rows]
  if len(ids)!=len(set(ids)):errors.append({"code":"DUPLICATE_CLUSTER_ID"})
  if set(ids)!=set(expected):errors.append({"code":"SOURCE_CLUSTER_COVERAGE_MISMATCH"})
@@ -80,6 +81,9 @@ def validate_duplicate_registry_candidate_matrix(data=None):
   if r.get("formula_ids")!=src["formula_ids"] or r.get("source_sections")!=src["source_sections"]:errors.append({"code":"FORMULA_ID_OR_SECTION_SET_MUTATION","location":loc})
   if r.get("registry_record_count")!=len(src["formula_ids"]) or r.get("source_page_occurrence_count")!=1:errors.append({"code":"DUPLICATE_CANDIDATE_COUNT_MISMATCH","location":loc})
   if r.get("normalized_expression_sha256")!=src["normalized_expression_sha256"]:errors.append({"code":"SOURCE_EXPRESSION_FINGERPRINT_MISMATCH","location":loc})
+  expected_row=expected_matrix_rows.get(r.get("cluster_id"),{})
+  for field in ("source_page_raw_sha256","source_page_normalized_sha256","source_page_extracted_char_count","literal_expression","members","layer_scope","section_label_pattern","source_document_manifest_match","pairwise_collision_group_present"):
+   if r.get(field)!=expected_row.get(field):errors.append({"code":"SOURCE_OCCURRENCE_EVIDENCE_MISMATCH","location":loc,"field":field})
   if not r.get("source_document_manifest_match") or not r.get("pairwise_collision_group_present"):errors.append({"code":"SOURCE_OR_PAIRWISE_CROSSCHECK_FAILED","location":loc})
   for m in r.get("members",[]):
    e=formulas.get(m.get("formula_id"))
