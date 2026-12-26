@@ -27,3 +27,12 @@ Tests use synthetic fixtures. They validate this reconstruction only; they do no
 ## Scope warning
 
 A broader search of the layer PDFs found additional log-ratio depth formulas for Ω², ΦΩ², Γ, Π, and Ψ. They are documented as source-discovered candidates in SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md, but are not part of the chat-recorded v0.3.7 profile contract. This reconstruction intentionally keeps the reported v0.3.7 subset (EXTERNAL, THETA, RHO, SIGMA) and does not silently expand it.
+
+
+## v0.3.83 source-aspect/state-space reconstruction
+
+Run the conservative source projection and validator:
+
+    python -m the_i.state_space_reconstruction --json
+
+This composes the v0.3.73 ontology audit, v0.3.74 profile-object taxonomy and v0.3.82 literal formula-interface inventory. It classifies 490 formula occurrences by their registry family while leaving semantic state variables, independent coordinates, causal edges, types, units, domains and codomains unresolved. ΙΩΤΑ remains a ten-input unifying meta-aspect; no numeric state vector is instantiated. The audit does not change source equations or the THE I objective.
