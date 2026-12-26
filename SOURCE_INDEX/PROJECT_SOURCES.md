@@ -608,4 +608,8 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 
 ### v0.3.60 validation
 - CI #418 (`51925865489`): 257 tests passed; deduplication proposal validator 0 errors / 11 UNKNOWN; classification 3/5/3; primary registry 490.
-\n\n### v0.3.61 validation\n- CI #431 (`51926024361`): 258 tests passed; review matrix validator 0 errors / 11 UNKNOWN; 11 clusters / 22 registry records; primary registry 490.\n- Candidate classes: 3 exact structural, 5 semantic alias, 3 label/construct conflict. No remediation applied.\n
+
+
+### v0.3.61 validation
+- CI #431 (`51926024361`): 258 tests passed; review matrix validator 0 errors / 11 UNKNOWN; 11 clusters / 22 registry records; primary registry 490.
+- Candidate classes: 3 exact structural, 5 semantic alias, 3 label/construct conflict. No remediation applied.
