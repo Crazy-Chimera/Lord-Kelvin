@@ -355,3 +355,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - `SOURCE_RECOVERY/PI_MEANING_VALIDATION_2026-12-26.md` — 33-record locator checklist, structural test scope, unresolved issues, and unexecuted-test disclosure.
 - Unified equation registry target: 299 records (266 + 33). Π layer total: 49 records (6 core + 10 Appendix B supplements + 33 in-body).
 - No empirical validation, objective change, or runtime behavior change is claimed. Tests and CI have not yet been run for this increment.
+
+
+### THE I v0.3.23 — Ψ Unified Expression source recovery (2026-12-26)
+- Inspected the complete `7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf`, including main text and Appendices A–D.
+- Added 39 source-located in-body records in `reconstruction/the_i/appendix_b_psi_source_rows.py`; Appendix B duplicates were not counted again, while materially expanded in-body forms were retained with their own locators.
+- Unified equation registry advanced from 299 to 338 records; `PSI_SOURCE_ROWS` is merged by `equation_registry.py`.
+- Updated registry tests to expect 338 records and check the 39 new source locators, including the distinct `C_Ψ=Ψ·U` and `C_Ψ=I·U` definitions.
+- Preserved unresolved differences in the memory function argument lists, multiple Ψ evolution laws, the initial singularity, and the ambiguous superscript in the U denominator.
+- Added architecture and source-validation reports. Philosophical statements remain conceptual source claims; physics/consciousness/healing predictions remain unvalidated hypotheses.
+- Python tests, compileall and full suite were not run; no passing test or CI claim is made.
