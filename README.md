@@ -226,3 +226,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - CI #320 (`51924267046`) passed with 210 tests and all configured validators.
 - Collision scope: 17 within-layer, 6 cross-layer, 1 cross-corpus (24 groups / 49 records); all 24 remain UNKNOWN and unmerged.
 - Source-byte verifier in CI: 14 unavailable / UNKNOWN, 0 mismatches; local mounted PDF check separately matched 14/14 manifest hashes.
+
+
+### v0.3.57 — Source-located literal collision context
+- Collision-review members now include the exact registry expression and normalized fingerprint input alongside their corpus/formula/layer/source-page locators.
+- Validator reconstructs the literal text from the source registries and rejects expression tampering. Existing collision scope and membership checks remain.
+- Literal matches remain UNREVIEWED / semantic UNKNOWN / NO_MERGE; this is not semantic or mathematical validation.
