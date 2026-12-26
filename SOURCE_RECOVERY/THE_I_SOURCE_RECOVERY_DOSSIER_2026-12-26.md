@@ -153,16 +153,16 @@ A mathematical relationship remains unresolved: differentiating the plain integr
 ## 7. IZO-Φ v6.0 is a separate prompt namespace
 
 The recovered IZO-Φ v6.0 prompt contains its own layer shorthand, including:
-- \`Ω² = ∫ Ω dt;
-- IZO-Φ v6.0 Part V/§7.7 also states dΩ²/dt = Φ·Ω·R, distinct from the detailed Ω² PDF's dΩ²/dt = Φ·Ω − λ·Ω²\`;
-- \`ΦΩ² = Φ · Ω²\`;
-- \`Γ = -∇(C/K)\`;
-- \`Π = K/C\`;
-- \`Ψ = Φ · Ω · Ω² · ΦΩ² · Γ · Π\`;
-- \`Θ = |⟨ψ|ψ⟩|²\`;
-- \`Ρ = {Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ}\`;
-- \`Σ = ∫ Ρ dΡ\`;
-- \`ΙΩΤΑ = 1\`.
+- `Ω² = ∫ Ω dt`;
+- `dΩ²/dt = Φ·Ω·R` (Part V/§7.7; distinct from the detailed Ω² PDF's `dΩ²/dt = Φ·Ω − λ·Ω²`);
+- `ΦΩ² = Φ · Ω²`;
+- `Γ = -∇(C/K)`;
+- `Π = K/C`;
+- `Ψ = Φ · Ω · Ω² · ΦΩ² · Γ · Π`;
+- `Θ = |⟨ψ|ψ⟩|²`;
+- `Ρ = {Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ}`;
+- `Σ = ∫ Ρ dΡ`;
+- `ΙΩΤΑ = 1`.
 
 These are prompt-level shorthand equations in IZO-Φ v6.0, not replacements for the detailed layer-PDF equations and not THE I formulas. Keep prompt families separate. The prompt itself says the Theory of Everything is an unconfirmed framework awaiting experimental verification.
 
