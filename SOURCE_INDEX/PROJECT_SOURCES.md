@@ -452,3 +452,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_parameter_source_evidence_crosswalk.py` — tests for mismatch preservation and false PASS prevention.
 - `reconstruction/reports/PARAMETER_SOURCE_EVIDENCE_CROSSWALK_v0.3.51.md` — results and review queue.
 - `.github/workflows/reconstruction-ci.yml` — executes the crosswalk validator.
+
+
+## v0.3.51 — Cross-corpus formula concordance audit
+- `reconstruction/the_i/cross_corpus_formula_concordance.py` — exact normalized literal comparison of four supplemental formula records against the 490 primary equations; validates candidate source locators and declared candidate-only relations.
+- `reconstruction/tests/test_cross_corpus_formula_concordance.py` — exact-match, no-match, state-assertion and anti-identity tests.
+- `reconstruction/reports/CROSS_CORPUS_FORMULA_CONCORDANCE_v0.3.51.md` — cross-corpus result and PSEM-02 ambiguity.
+- `.github/workflows/reconstruction-ci.yml` — executes the concordance validator.
