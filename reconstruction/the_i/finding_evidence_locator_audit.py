@@ -3,6 +3,8 @@ from __future__ import annotations
 import argparse,json,re
 from pathlib import Path
 from .equation_registry import EQUATIONS
+from .supplemental_source_corpus_registry import BASE as SUPPLEMENTAL
+from .source_document_manifest import BASE as SOURCE_MANIFEST
 BASE=Path(__file__).with_name("finding_evidence_locator_audit_v0.3.49.json")
 FINDINGS=Path(__file__).with_name("parameter_semantic_discrepancy_register_v0.3.48.json")
 HEX64=re.compile(r"^[0-9a-f]{64}$")
@@ -14,7 +16,13 @@ def validate_finding_evidence_locator_audit(data=None):
  finding_ids={f["finding_id"] for f in findings}
  inventory={r["document"]:r for r in x.get("source_inventory",[])}
  internal={e.equation_id for e in EQUATIONS}
+ external={r["source_record_id"] for r in json.loads(SUPPLEMENTAL.read_text(encoding="utf-8"))["records"] if r.get("record_kind")=="FORMULA"}
+ manifest={d["filename"]:d for d in json.loads(SOURCE_MANIFEST.read_text(encoding="utf-8"))["documents"]}
  records=x.get("records",[]);errors=[];unknown=[];ids=[r.get("evidence_id") for r in records]
+ for source_name,src in inventory.items():
+  md=manifest.get(source_name)
+  if not md or md["page_count"]!=src["physical_page_count"] or md["sha256"]!=src["pdf_sha256"]:
+   errors.append({"code":"SOURCE_INVENTORY_MANIFEST_MISMATCH","document":source_name})
  if len(ids)!=len(set(ids)):errors.append({"code":"DUPLICATE_EVIDENCE_ID"})
  counts={f:0 for f in finding_ids}
  for i,r in enumerate(records):
@@ -40,7 +48,9 @@ def validate_finding_evidence_locator_audit(data=None):
   if status=="INTERNAL_FORMULA_REGISTRY":
    if not r.get("formula_id") or r["formula_id"] not in internal:errors.append({"code":"INTERNAL_FORMULA_ID_NOT_FOUND","location":loc})
   elif status in {"EXTERNAL_CORPUS_FORMULA","NO_FORMULA_ID","NOT_APPLICABLE"}:
-   if status=="EXTERNAL_CORPUS_FORMULA" and not r.get("formula_id"):errors.append({"code":"EXTERNAL_FORMULA_ID_MISSING","location":loc})
+   if status=="EXTERNAL_CORPUS_FORMULA":
+    if not r.get("formula_id"):errors.append({"code":"EXTERNAL_FORMULA_ID_MISSING","location":loc})
+    elif r["formula_id"] not in external:errors.append({"code":"EXTERNAL_FORMULA_ID_NOT_FOUND","location":loc})
   else:errors.append({"code":"UNSUPPORTED_FORMULA_REGISTRY_STATUS","location":loc})
   if not r.get("excerpt") or not r.get("note"):errors.append({"code":"EVIDENCE_TEXT_OR_NOTE_MISSING","location":loc})
   unknown.append({"code":"EVIDENCE_DOES_NOT_RESOLVE_SEMANTICS","location":loc,"finding_id":fid})
