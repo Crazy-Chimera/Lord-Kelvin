@@ -1,0 +1,488 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lord-kelvin.invalid/schemas/agent-omega-interface-v0.3.32.json",
+  "title": "Agent Omega profile and evidence interface schema",
+  "description": "Proposal-only schema. It validates structure, not scientific truth or equation semantics.",
+  "$defs": {
+    "validationState": {
+      "type": "string",
+      "enum": [
+        "UNREVIEWED",
+        "SOURCE_TRANSCRIBED",
+        "SOURCE_REVIEWED",
+        "SYNTHETICALLY_TESTED",
+        "EMPIRICALLY_VALIDATED",
+        "REJECTED",
+        "UNKNOWN"
+      ]
+    },
+    "sourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "locator",
+        "authority"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authority": {
+          "type": "string",
+          "enum": [
+            "PRIMARY_PROJECT_SOURCE",
+            "PROJECT_CHAT_SNAPSHOT",
+            "REPOSITORY_ARTIFACT",
+            "MODEL_INTERPRETATION",
+            "PROPOSAL"
+          ]
+        },
+        "content_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "evidenceEnvelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "artifact_id",
+        "profile_id",
+        "source_ref",
+        "content_hash",
+        "created_at",
+        "validation_state",
+        "payload_schema",
+        "payload",
+        "uncertainties"
+      ],
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ref": {
+          "$ref": "#/$defs/sourceRef"
+        },
+        "content_hash": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "validation_state": {
+          "$ref": "#/$defs/validationState"
+        },
+        "payload_schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "payload": {
+          "type": "object"
+        },
+        "uncertainties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "parent_artifact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "approval_record_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "interfaceContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "input_schema",
+        "output_schema",
+        "preconditions",
+        "postconditions",
+        "approval_required"
+      ],
+      "properties": {
+        "input_schema": {
+          "type": "string"
+        },
+        "output_schema": {
+          "type": "string"
+        },
+        "preconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "postconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "approval_required": {
+          "type": "boolean"
+        },
+        "prohibited_conversions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "profileRecord": {
+      "type": "object",
+      "required": [
+        "profile_id",
+        "display_name",
+        "profile_kind",
+        "source_authority",
+        "purpose_source",
+        "inputs",
+        "outputs",
+        "dependencies",
+        "interface_contract",
+        "prohibited_conversions",
+        "implementation_status",
+        "open_gaps"
+      ],
+      "properties": {
+        "profile_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "profile_kind": {
+          "type": "string"
+        },
+        "source_authority": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "purpose_source": {
+          "type": "string"
+        },
+        "source_expression": {
+          "type": "string"
+        },
+        "source_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "status",
+              "type"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "constraint": {
+                "type": "string"
+              },
+              "provenance_required": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "status",
+              "type"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "interface_contract": {
+          "$ref": "#/$defs/interfaceContract"
+        },
+        "prohibited_conversions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "implementation_status": {
+          "type": "string"
+        },
+        "open_gaps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "agentEvent": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "profile_id",
+        "event_type",
+        "occurred_at",
+        "input_artifact_ids",
+        "payload",
+        "provenance",
+        "approval_state"
+      ],
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "profile_id": {
+          "const": "agent_omega"
+        },
+        "event_type": {
+          "enum": [
+            "observation",
+            "reflection",
+            "rule_proposal",
+            "rule_approval",
+            "execution_record",
+            "feedback"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_artifact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "payload": {
+          "type": "object"
+        },
+        "provenance": {
+          "type": "object"
+        },
+        "approval_state": {
+          "enum": [
+            "NOT_APPLICABLE",
+            "PENDING",
+            "APPROVED",
+            "REJECTED"
+          ]
+        },
+        "approved_rule_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "const": "execution_record"
+              }
+            },
+            "required": [
+              "event_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "approval_state": {
+                "const": "APPROVED"
+              },
+              "approved_rule_version": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "const": "rule_proposal"
+              }
+            },
+            "required": [
+              "event_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "approval_state": {
+                "enum": [
+                  "PENDING",
+                  "APPROVED",
+                  "REJECTED"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "theICandidatePathInput": {
+      "type": "object",
+      "required": [
+        "path_id",
+        "L",
+        "D",
+        "E_total",
+        "R_evidence",
+        "depth_basis_evidence"
+      ],
+      "properties": {
+        "path_id": {
+          "type": "string"
+        },
+        "L": {},
+        "D": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "E_total": {},
+        "R_evidence": {
+          "type": "object",
+          "required": [
+            "value",
+            "source_ref"
+          ],
+          "properties": {
+            "value": {},
+            "source_ref": {
+              "$ref": "#/$defs/sourceRef"
+            }
+          }
+        },
+        "depth_basis_evidence": {
+          "type": "object",
+          "properties": {
+            "theta": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidenceEnvelope"
+              }
+            },
+            "rho": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidenceEnvelope"
+              }
+            },
+            "sigma": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidenceEnvelope"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_envelope",
+    "profile_record",
+    "agent_event",
+    "the_i_candidate_path_input"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "agent-omega.interface/0.3.32"
+    },
+    "artifact_envelope": {
+      "$ref": "#/$defs/evidenceEnvelope"
+    },
+    "profile_record": {
+      "$ref": "#/$defs/profileRecord"
+    },
+    "agent_event": {
+      "$ref": "#/$defs/agentEvent"
+    },
+    "the_i_candidate_path_input": {
+      "$ref": "#/$defs/theICandidatePathInput"
+    }
+  }
+}
