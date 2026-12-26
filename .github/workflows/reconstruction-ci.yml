@@ -26,6 +26,8 @@ jobs:
         run: python -m compileall -q the_i tests
       - name: Execute resumable batch processing self-check
         run: python -m the_i.batch_processing --self-check
+      - name: Execute 490-row formula registry batch audit
+        run: python -m the_i.formula_registry_batch_audit --self-check
       - name: Run standard-library test suite
         run: python -m unittest discover -s tests -v
       - name: Execute repository contract validator
