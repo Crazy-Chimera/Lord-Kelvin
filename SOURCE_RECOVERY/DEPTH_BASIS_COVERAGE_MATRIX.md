@@ -35,7 +35,7 @@ A broader search of the layer PDFs identified five more field-specific depth for
 | Π | \`R = log₂(Π_local / Π_background)\` | Π, §5.1.3 | No |
 | Ψ | \`R = log₂(Ψ_local / Ψ_background)\` | Ψ, §5.1.3 | No |
 
-Together with Θ, Ρ, and Σ, the inspected source set therefore contains **eight distinct layer-specific log-ratio depth definitions**. Including the separate Ω-controlled recursive-depth function/ODE, at least nine layer-local R contexts are explicitly documented. The project chat that describes v0.3.7 explicitly names only three of the log-ratio bases.
+Together with Θ, Ρ, and Σ, the inspected source set contains **nine distinct layer-specific log-ratio depth definitions**. The earlier five-candidate list omitted ΙΩΤΑ, whose PDF defines `R = log₂(ΙΩΤΑ_local / ΙΩΤΑ_background)` on physical p.18. The six additional local/background candidates beyond the three bases named in the historical v0.3.7 chat are Ω², ΦΩ², Γ, Π, Ψ, and ΙΩΤΑ. Including the separate Ω-controlled recursive-depth function/ODE, ten layer-local R contexts are documented, plus Φ's conceptual nested-self-model depth description.
 
 ## 4. Ω² has an additional recursive-memory construct
 
@@ -47,7 +47,7 @@ and describes \`R_memory\` as the depth of self-reflection / memory of past recu
 
 ## 5. Decision — do not silently expand v0.3.7
 
-The five additional formulas are **SOURCE-DISCOVERED CANDIDATES**, not evidence that the historical v0.3.7 implementation included them.
+The six additional formulas are **SOURCE-DISCOVERED CANDIDATES**, not evidence that the historical v0.3.7 implementation included them.
 
 Do not add these five bases to the v0.3.7 reconstruction without a versioned design decision. Doing so would change the historical profile contract and could affect completeness, path minima, data requirements, and future aggregation.
 
@@ -70,3 +70,8 @@ Each log-ratio requires both local and background values to be finite and strict
 ## 7. Open source question
 
 Why does the reported v0.3.7 profile include Θ, Ρ, and Σ but omit Ω², ΦΩ², Γ, Π, and Ψ even though their PDFs state similar depth formulas? The available chat snapshots do not answer this. Preserve the discrepancy as an explicit source gap until the original standalone THE I prompt or v0.3.7 archive is recovered.
+
+
+## v0.3.77 correction — ΙΩΤΑ depth coverage
+
+A reconciliation with `THE_I_ELEVEN_LAYER_DEPTH_MAP_2026-12-26.md` and `source_occurrence_locator_catalog_v0.3.38.json` found that the earlier count omitted ΙΩΤΑ's local/background log-ratio on physical p.18. The corrected count is nine log-ratio definitions (Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ), six additional candidates beyond the three Θ/Ρ/Σ bases named by the historical v0.3.7 chat. This does not expand v0.3.7's historical runtime scope.
