@@ -692,3 +692,7 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 ### v0.3.66 exact-HEAD CI #558
 - CI #558 (`51928136320`) passed on exact main HEAD `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: compileall and 301 tests passed.
 - Review-queue validator: 0 errors / 11 UNKNOWN; all 11 candidate pairs retained UNREVIEWED / NOT_AUTHORIZED.
+
+
+### v0.3.66 latest exact-HEAD CI #565
+- CI #565 (`51928252926`) passed on exact main HEAD `85a216cd6e2aa5efaa68228a9ddafe6487f281a9`: compileall and 301 tests passed; all configured validators succeeded.
