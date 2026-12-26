@@ -1,14 +1,14 @@
 {
   "schema_version": "agent-omega.parameter-source-evidence-crosswalk/0.3.52",
   "status": "BINDING_RECONCILIATION_ONLY",
-  "parameter_registry_record_count": 19,
+  "parameter_registry_record_count": 25,
   "evidence_record_count": 27,
   "source_manifest_document_count": 14,
-  "binding_count": 19,
+  "binding_count": 25,
   "status_counts": {
     "SOURCE_LOCATOR_FORMULA_ID_MISMATCH": 8,
     "EXACT_FORMULA_BINDING_PRESENT": 2,
-    "NO_EXACT_SOURCE_EVIDENCE": 3,
+    "NO_EXACT_SOURCE_EVIDENCE": 9,
     "SOURCE_LOCATED_FORMULA_UNBOUND": 6,
     "MIXED_FORMULA_BINDINGS": 0
   },
@@ -550,6 +550,150 @@
       "candidate_formula_ids": [
         "SIGMA.R_DEPTH"
       ]
+    },
+    {
+      "binding_index": 19,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "OMEGA2_DEPTH",
+      "parameter_id": "R_omega2",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "locator": "PDF pp.13, 26, 48 — R=log₂(Ω²_local/Ω²_background).",
+      "page": 13,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+      "accepted_source_filenames": [
+        "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf"
+      ],
+      "source_filename_alias_resolved": false,
+      "filename_alias_used": false,
+      "corroborating_evidence_ids": [],
+      "corroborating_formula_ids": [],
+      "candidate_formula_ids": []
+    },
+    {
+      "binding_index": 20,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "PHI_OMEGA2_DEPTH",
+      "parameter_id": "R_phi_omega2",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "locator": "PDF p.19 — R=log₂((ΦΩ²)_local/(ΦΩ²)_background).",
+      "page": 19,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "accepted_source_filenames": [
+        "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf"
+      ],
+      "source_filename_alias_resolved": false,
+      "filename_alias_used": false,
+      "corroborating_evidence_ids": [],
+      "corroborating_formula_ids": [],
+      "candidate_formula_ids": []
+    },
+    {
+      "binding_index": 21,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "GAMMA_DEPTH",
+      "parameter_id": "R_gamma",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "locator": "PDF p.18 — R=log₂(Γ_local/Γ_background).",
+      "page": 18,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+      "accepted_source_filenames": [
+        "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf"
+      ],
+      "source_filename_alias_resolved": false,
+      "filename_alias_used": false,
+      "corroborating_evidence_ids": [],
+      "corroborating_formula_ids": [],
+      "candidate_formula_ids": []
+    },
+    {
+      "binding_index": 22,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "PI_DEPTH",
+      "parameter_id": "R_pi",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "locator": "PDF p.8 — R=log₂(Π_local/Π_background).",
+      "page": 8,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+      "accepted_source_filenames": [
+        "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf"
+      ],
+      "source_filename_alias_resolved": false,
+      "filename_alias_used": false,
+      "corroborating_evidence_ids": [],
+      "corroborating_formula_ids": [],
+      "candidate_formula_ids": []
+    },
+    {
+      "binding_index": 23,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "PSI_DEPTH",
+      "parameter_id": "R_psi",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "locator": "PDF p.9 — R=log₂(Ψ_local/Ψ_background).",
+      "page": 9,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+      "accepted_source_filenames": [
+        "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf"
+      ],
+      "source_filename_alias_resolved": false,
+      "filename_alias_used": false,
+      "corroborating_evidence_ids": [],
+      "corroborating_formula_ids": [],
+      "candidate_formula_ids": []
+    },
+    {
+      "binding_index": 24,
+      "profile_id": "the_i_eleven_layer_stack",
+      "namespace": "IOTA_DEPTH",
+      "parameter_id": "R_iota",
+      "formula_id": "LAYER_DEPTH.LOG_RATIO",
+      "source_id": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "locator": "PDF p.18 — R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background).",
+      "page": 18,
+      "evidence_ids": [],
+      "evidence_formula_ids": [],
+      "status": "NO_EXACT_SOURCE_EVIDENCE",
+      "semantic_status": "PARTIAL",
+      "validation_state": "SOURCE_REVIEWED",
+      "canonical_source_document": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+      "accepted_source_filenames": [
+        "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf"
+      ],
+      "source_filename_alias_resolved": false,
+      "filename_alias_used": false,
+      "corroborating_evidence_ids": [],
+      "corroborating_formula_ids": [],
+      "candidate_formula_ids": []
     }
   ],
   "policy": [
