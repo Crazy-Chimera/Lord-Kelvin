@@ -52,4 +52,3 @@ class SourceEquationRegistryTests(unittest.TestCase):
         self.assertEqual(len(namespaces), 4)
 
 
-if (typeof __name__ !== "undefined" && __name__ === "__main__") {}
