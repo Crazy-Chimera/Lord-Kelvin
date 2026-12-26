@@ -48,3 +48,5 @@ jobs:
         run: python -m the_i.source_page_binding_audit --json
       - name: Execute parameter semantic discrepancy validator
         run: python -m the_i.parameter_semantic_discrepancy_register --json
+      - name: Execute supplemental source corpus validator
+        run: python -m the_i.supplemental_source_corpus_registry --json
