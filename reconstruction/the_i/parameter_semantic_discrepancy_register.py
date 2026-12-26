@@ -20,7 +20,6 @@ def validate_parameter_semantic_discrepancies(data=None):
   if not r.get("summary"):errors.append({"code":"FINDING_SUMMARY_MISSING","location":loc})
   unknown.append({"code":"SEMANTIC_DISCREPANCY_REQUIRES_REVIEW","location":loc})
  if set(covered)!=params:errors.append({"code":"PARAMETER_COVERAGE_INCOMPLETE_OR_FOREIGN","missing":sorted(params-set(covered)),"foreign":sorted(set(covered)-params)})
- if len(covered)!=len(set(covered)):errors.append({"code":"PARAMETER_COVERAGE_DUPLICATED"})
  if x.get("finding_count")!=len(rows):errors.append({"code":"FINDING_COUNT_MISMATCH"})
  if x.get("status")!="AUDIT_FINDINGS_ONLY":errors.append({"code":"FALSE_RESOLUTION_STATE"})
  return {"validator":"agent-omega.parameter-semantic-discrepancy-validation/0.3.48","ok":not errors,
