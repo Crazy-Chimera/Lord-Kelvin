@@ -146,3 +146,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.18_OMEGA_IN_BODY_EQUATION_SOURCE_RECOVERY.md` — coverage map, deduplication policy, and interpretation boundaries.
 - `SOURCE_RECOVERY/OMEGA_IN_BODY_EQUATION_VALIDATION_2026-12-26.md` — representative locators, structural test expectations, and unexecuted-test disclosure.
 - Unified registry count: 194. The Ω PDF's 34 pages were reviewed; repeated formulas already represented were not duplicated. This is not a claim that all mathematics across all 14 project PDFs has now been exhaustively transcribed.
+
+## THE I v0.3.19 Ω² in-body source recovery (2026-12-26)
+- `reconstruction/the_i/appendix_b_omega2_source_rows.py` — 16 additional source-located equations/conditions from the Ω² main text, including time-arrow, measurement, curvature, memory dynamics, cosmological and quantum predictions.
+- `ARCHITECTURE/THE_I_v0.3.19_OMEGA2_IN_BODY_EQUATION_SOURCE_RECOVERY.md` — page coverage, deduplication, source provenance, and interpretation boundaries.
+- `SOURCE_RECOVERY/OMEGA2_IN_BODY_EQUATION_VALIDATION_2026-12-26.md` — structural assertions and unexecuted-test disclosure.
+- Source PDF has 49 physical pages; theory and appendices occupy pp.1–48, final author page is p.49. Unified registry target: 210 records.
