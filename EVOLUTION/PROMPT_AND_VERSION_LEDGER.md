@@ -1195,3 +1195,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserves formula IDs, source literals, namespaces, PDF physical pages, sections, and shared lexical token evidence.
 - No mathematical applicability, constraint satisfiability, domain satisfaction, or mathematical binding is resolved. No source formula, profile objective, or runtime behavior is changed.
 - CI step added; exact run result to be recorded after the workflow completes.
+
+
+### v0.3.87 CI verification
+- Exact-main CI run #826: `51951557456`, completed `success` on commit `4253de4dd4e3edf403588c1d7ce1afc8479073a0`.
+- Python 3.11 compileall succeeded; the standard-library suite passed 412 tests; all configured validators completed successfully, including `python -m the_i.constraint_domain_applicability_graph --summary`.
+- v0.3.87 measured projection: 490 source formulas, 29 inequality-like constraint formulas, 317 operator-obligation formulas, and 362 candidate edges (12 same-formula, 318 same-layer, 32 same-namespace). Resolved applicability and mathematical-binding counts both remain 0.
+- CI verifies deterministic software structure and audit policy only; it does not validate the mathematical truth, domain satisfaction, or empirical validity of the source theory.
