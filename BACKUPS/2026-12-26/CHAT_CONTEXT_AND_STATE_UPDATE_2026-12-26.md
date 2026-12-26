@@ -99,3 +99,27 @@ This backup is an append-only continuation and does not replace the earlier snap
 ## Final package integrity update — 2026-12-26
 - The local recovery ZIP now also includes CROSS_LAYER_RECURSIVE_DEPTH_REGISTER.md with Ω dynamic R, eight field-specific log-ratio definitions, Ρ/Σ growth ODEs, Ω² accumulation/decay, and IZO-Φ v6.0's separate Ω² growth formula.
 - Final archive SHA-256: 38725b0e649e15ae6e7f84e8b449d31c288466927ec224141b006982a338643e. All file checksums and ZIP integrity checks passed; 14 synthetic tests and compileall passed.
+
+
+## Later source-count correction — v0.3.77 (2026-12-26)
+
+This is an append-only correction to the earlier “Supplemental depth-basis discovery” and “Expanded cross-layer R audit” sections above. Their count of eight log-ratio definitions and five additional candidates reflected an incomplete source inventory at that point in the history; those historical entries are preserved rather than rewritten.
+
+A later full cross-check of all eleven primary layer PDFs, the source occurrence locator catalog, the layer registry, and the full eleven-layer depth map found that ΙΩΤΑ also defines:
+
+`R = log₂(ΙΩΤΑ_local / ΙΩΤΑ_background)`
+
+at physical page 18 of the ΙΩΤΑ PDF.
+
+Corrected current-source inventory:
+- Nine local/background logarithmic depth definitions: Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ.
+- Six source-discovered definitions beyond the three bases explicitly named in the historical THE I v0.3.7 chat: Ω², ΦΩ², Γ, Π, Ψ, ΙΩΤΑ.
+- The historical v0.3.7 evidence boundary remains exactly Θ, Ρ and Σ as separate diagnostic bases, with externally supplied R as the sole depth input to the original objective; D>0; no averaging, imputation, automatic conversion or layer-R substitution.
+
+The correction is implemented in:
+- `reconstruction/the_i/depth_basis_profile_scope_reconciliation_v0.3.77.json`
+- `reconstruction/the_i/depth_basis_profile_scope_reconciliation_validator.py`
+- `reconstruction/tests/test_depth_basis_profile_scope_reconciliation.py`
+- `reconstruction/reports/DEPTH_BASIS_PROFILE_SCOPE_RECONCILIATION_v0.3.77.md`
+
+The v0.3.77 validator cross-checks the nine expressions against `layer_registry.py` and protects the historical THE I evidence-discipline rules. This correction does not change the original v0.3.7 profile or claim that the six additional candidates were part of its implementation.
