@@ -36,3 +36,12 @@ Run the conservative source projection and validator:
     python -m the_i.state_space_reconstruction --json
 
 This composes the v0.3.73 ontology audit, v0.3.74 profile-object taxonomy and v0.3.82 literal formula-interface inventory. It classifies 490 formula occurrences by their registry family while leaving semantic state variables, independent coordinates, causal edges, types, units, domains and codomains unresolved. ΙΩΤΑ remains a ten-input unifying meta-aspect; no numeric state vector is instantiated. The audit does not change source equations or the THE I objective.
+
+
+## v0.3.84 layer-transition evidence audit
+
+Run the source-grounded layer relationship audit:
+
+    python -m the_i.layer_transition_evidence_audit --json
+
+This composes the existing formula dependency graph, layer registry, evolution contrast register and ontology audit. It builds a complete 11-by-11 ordered pair matrix, preserves registry input candidates and Rho mutual co-definition separately, and inventories same-layer evolution-expression records. It does not infer causality or executable state transitions.
