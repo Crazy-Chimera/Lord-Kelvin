@@ -409,3 +409,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Across 11 pairs: layer key 0, local key 11, family 6, literal expression 0, physical page 0, source section 10, namespace 5, source note 11 differ.
 - Per-pair differing-field distribution: 2 fields (1 pair), 3 (2), 4 (5), 5 (3). Every pair differs in local key and source note; literal expression and page match.
 - These are tuple metadata distinctions, not semantic conclusions.
+
+
+### v0.3.65 verified CI #543
+- CI #543 (`51927954855`) passed on exact main HEAD `2ea4413117457fa46bc18202200fdfa84a6c2b23`.
+- Python 3.11 compileall passed; 295 standard-library tests passed.
+- Candidate source tuple delta validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 rows. Field differences: local key 11, family 6, section 10, namespace 5, source note 11; expression/page/layer key 0. Pairwise difference distribution: 1 pair with 2 fields, 2 with 3, 5 with 4, 3 with 5.
+- All configured validators passed; UNKNOWN diagnostics remain unresolved, not validation failures. Primary formula registry remains 490.
