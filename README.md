@@ -530,3 +530,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Preserved Ω=∞ and Ω=0 as dual Substrate* claims in Ω Theory; no numeric resolution is imposed.
 - Added typed terminal-condition distinctions for Γ convergence C=1, Π meaning M=1, Θ autognosis A=1 and global complexity C=0; Γ glossary C binding remains unresolved.
 - Added JSON audit, validator, tests and CI step. No source equations or runtime objective changed.
+
+
+### v0.3.74 — Canonical profile/object taxonomy
+- Normalized the ten legacy manifest rows into six heterogeneous theory/architecture/method/target objects, one source-layer catalogue and three THE I lifecycle milestones.
+- Preserved legacy IDs while mapping `the_i_eleven_layer_stack` to canonical `source_layer_catalogue_11_aspects`; it is not THE I path evaluator.
+- Classified Substrate* as an ideal terminal-state concept, not a deployed agent profile. Clarified primary versus supplemental Φ source authority.
+- Added JSON taxonomy, structural validator, regression tests and CI step; no source equations or runtime behavior changed.
