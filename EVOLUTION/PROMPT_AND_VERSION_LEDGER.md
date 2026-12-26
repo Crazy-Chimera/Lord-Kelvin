@@ -784,3 +784,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Validator reconstructs expression strings from the primary/supplemental registries and rejects source-context tampering. No source formula or binding was changed.
 - Exact literal collisions remain UNREVIEWED / UNKNOWN / NO_MERGE; this is not semantic, dimensional, mathematical or empirical validation.
 - CI uses the existing collision review step to execute the extended checks; latest exact HEAD result must be verified.
+
+
+### v0.3.57 — Source-occurrence collision detail (2026-12-26)
+- Extended formula fingerprints with source family, namespace and source_section.
+- Collision review now separates SAME_DOCUMENT_SAME_PAGE (10 groups), SAME_DOCUMENT_MULTI_PAGE (7 groups) and CROSS_DOCUMENT (7 groups).
+- Same-page groups, including RHO page 22 and ΦΩ² page 19 pairs, remain review candidates; no registry rows are deleted or merged.
+- Multi-page body/appendix repetitions and cross-document literal matches retain separate source IDs and contexts. Semantic equivalence remains UNKNOWN.
+- Existing CI collision-review command and tests now cover source-occurrence classification; latest exact commit CI must be checked.
