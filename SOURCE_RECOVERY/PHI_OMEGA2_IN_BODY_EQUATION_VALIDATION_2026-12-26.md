@@ -10,12 +10,12 @@ Primary source: `4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf`
 - Main-text formula passages reviewed: pp.4–50.
 - Appendix B deduplication baseline: pp.54–55.
 - New body-source records: 25.
-- Unified registry target: 236 records (previously 211).
+- Unified registry target: 237 records (previously 211).
 
 ## Structural assertions committed
 
-- Registry total expected to equal 236.
-- All 25 new IDs are checked for layer `PHI_OMEGA2`, exact PDF page, source section, expression presence, and namespace.
+- Registry total expected to equal 237.
+- All 26 new IDs are checked for layer `PHI_OMEGA2`, exact PDF page, source section, expression presence, and namespace.
 - Additional test asserts that two consciousness definitions are retained separately.
 
 ## Source interpretation boundaries
