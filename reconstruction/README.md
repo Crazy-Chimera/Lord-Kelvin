@@ -1,0 +1,24 @@
+# THE I — recursive-depth profile reconstruction
+
+**Package version:** 0.3.7-reconstruction.1  
+**Status:** clean-room reconstruction from available project evidence  
+**Compatibility:** not asserted against the missing original THE_I_v0.3.7_bundle.zip.
+
+This package reconstructs the reported v0.3.7 recursive-depth profile boundary:
+
+- independent depth bases: EXTERNAL, THETA, RHO, SIGMA;
+- Θ/Ρ/Σ are derived from their source log-ratio formulas;
+- each basis is evaluated independently along the ordered path;
+- incomplete, duplicate, non-finite, or untraceable evidence is not imputed;
+- only complete, strictly positive external R may feed the original THE I objective;
+- no averaging, conversion, or substitution across depth bases occurs.
+
+The original v0.3.7 code and ZIP were not recovered. API names are retained from the historical conversation report, but exact constructor signatures and behavior are reconstructed and require review before claiming compatibility.
+
+## Run tests
+
+From this directory:
+
+    python -m unittest discover -s tests -v
+
+Tests use synthetic fixtures. They validate this reconstruction only; they do not validate the underlying theory or physical claims.
