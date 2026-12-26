@@ -1075,3 +1075,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Compared the chat-recorded eleven-component THE I elegance vector against the primary source locator and parameter registries.
 - Φ contains the located E=C/K formula (pp.12–13), but its binding to E_Φ is not explicit. The other ten E_i formulas were not recovered in the current audited catalogue; their R/evolution/function formulas are not treated as elegance scores.
 - Added coverage JSON, validator, tests and CI invocation. No missing E_i formula, aggregate or objective was inferred or computed.
+
+
+### v0.3.77 — Depth-basis count and THE I profile-scope reconciliation (2026-12-26)
+- Corrected a source-coverage omission: ΙΩΤΑ has a local/background depth ratio at physical p.18. Nine layer-local log-ratio definitions are present across Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ and ΙΩΤΑ; the earlier matrix counted eight.
+- Six additional source candidates (Ω², ΦΩ², Γ, Π, Ψ, ΙΩΤΑ) are outside the three diagnostic bases explicitly named by the historical v0.3.7 chat (Θ, Ρ, Σ).
+- Preserved EXTERNAL R as the only depth input to the original THE I objective; no change to objective or historical profile scope.
+- Clarified ΙΩΤΑ's ten-input unifying role in `layer_registry.py`; added reconciliation JSON, validator, tests and CI invocation.
