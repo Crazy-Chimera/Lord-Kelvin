@@ -128,14 +128,21 @@
       "page": 2,
       "evidence_ids": [
         "PSEM02-OMEGA-RATE",
-        "PSEM04-OMEGA-R-INPUT"
+        "PSEM04-OMEGA-R-INPUT",
+        "PSEM02-AGENT-OMEGA-RATE"
       ],
       "evidence_formula_ids": [
-        "OMEGA.RATE"
+        "OMEGA.RATE",
+        "AGENT_OMEGA.OMEGA_PROCESS_RATE"
       ],
       "status": "SOURCE_LOCATOR_FORMULA_ID_MISMATCH",
       "semantic_status": "UNKNOWN",
-      "validation_state": "SOURCE_TRANSCRIBED"
+      "validation_state": "SOURCE_TRANSCRIBED",
+      "candidate_formula_ids": [
+        "AGENT_OMEGA.OMEGA_PROCESS_RATE",
+        "OMEGA.RATE"
+      ],
+      "binding_note": "The Agent Ω PDF p.2 itself contains the same Ω process-rate expression as the Ω-layer PDF p.2. Both source formula IDs remain candidate occurrences; original parameter formula_id AGENT_OMEGA.SELF_STATE_INTEGRAL is unchanged."
     },
     {
       "binding_index": 6,
