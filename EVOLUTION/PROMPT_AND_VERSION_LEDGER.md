@@ -1158,3 +1158,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added structural validator and mutation tests for causal promotion and eleven-input IOTA drift.
 - No source equations, formula IDs, runtime objective, profile conversion or runtime behavior changed. Full first/second chat transcripts and original THE I v0.3.7 bundle remain unavailable.
 - CI workflow includes v0.3.84 validator; exact-HEAD result pending.
+
+
+#### v0.3.84 — exact-HEAD CI verification
+- GitHub Actions run #51948673793 passed on exact main HEAD `1bb9c7171ed1b5201f438a2ad7d9c08a1ef63f4e`.
+- Python 3.11 compileall passed; **394 standard-library tests passed**.
+- v0.3.84 layer-transition evidence validator, v0.3.83 state-space reconstruction validator, formula-interface inventory, and upstream cross-formula/evolution/ontology validators all passed.
+- The 121-pair matrix, registry input candidates, eight mutual Rho co-definition pairs, and ten IOTA input aspects passed structural validation. No causal edge or executable state transition was resolved.
+- No source equation, formula ID, runtime objective, profile conversion or runtime behavior was changed.
