@@ -742,3 +742,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Formula fingerprint index: 494 formulas (490 primary + 4 supplemental), 469 unique normalized fingerprints, 24 literal collision groups containing 49 records; 1 cross-corpus collision (Agent Ω process-rate / Ω-layer OMEGA.RATE), 23 primary-only collision groups. All 494 semantic identities remain UNKNOWN.
 - Formula registry batch audit: 490 records, 25 per chunk, 20 chunks; paused at 175 after 7 chunks, resumed to 490. Plan and checkpoint hashes were stable against single-pass execution.
 - These are reproducibility and literal fingerprint checks only; no semantic equivalence, mathematical validity, dimensional validity or empirical truth is established.
+
+
+### v0.3.55 — verified formula fingerprint index
+- CI run #293 (`51923943650`) passed on `bc716bd650e6def87818279e753bc5c15daa6bd7`: 201 tests, compileall and all configured validators passed.
+- Fingerprint result: 494 formulas indexed (490 primary, four supplemental), one state assertion excluded, 469 unique normalized fingerprints, 24 exact-literal collision groups covering 49 records. Twenty-three groups are internal to the primary registry; one is cross-corpus (Agent Ω process-rate ↔ Ω-layer OMEGA.RATE).
+- Batch run completed 10 chunks; checkpoint digest `9d96cdaf5984c5b7a05ab6a855dc17c9c91590344608d855c0eb347751f061be`.
+- Duplicate fingerprints are literal string collisions only; they do not prove semantic equivalence or mathematical validity.
