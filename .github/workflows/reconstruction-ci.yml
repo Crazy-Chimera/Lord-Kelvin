@@ -36,3 +36,5 @@ jobs:
         run: python -m the_i.formula_contract_reconstruction --json
       - name: Execute cross-formula dependency graph validator
         run: python -m the_i.cross_formula_dependency_graph --json
+      - name: Execute cross-layer consistency matrix validator
+        run: python -m the_i.consistency_matrix --json
