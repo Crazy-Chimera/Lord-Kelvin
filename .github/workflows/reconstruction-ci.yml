@@ -54,8 +54,6 @@ jobs:
         run: python -m the_i.parameter_source_evidence_crosswalk --json
       - name: Execute v0.3.52 manifest-alias-aware parameter crosswalk validator
         run: python -m the_i.parameter_source_evidence_crosswalk_v052 --json
-      - name: Execute v0.3.52 alias-aware parameter crosswalk
-        run: python -m the_i.parameter_source_evidence_crosswalk_v052 --json
       - name: Execute parameter semantic discrepancy validator
         run: python -m the_i.parameter_semantic_discrepancy_register --json
       - name: Execute supplemental source corpus validator
