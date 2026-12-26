@@ -547,3 +547,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_collision_occurrence_audit.py` — verifies normalized literal equality, cross-corpus preservation, UNKNOWN status and no-merge behavior.
 - `reconstruction/reports/COLLISION_OCCURRENCE_AUDIT_v0.3.57.md` — method and evidence limits.
 - `.github/workflows/reconstruction-ci.yml` — executes the occurrence-topology validator.
+
+
+## v0.3.57 — Source-occurrence collision detail
+- `reconstruction/the_i/formula_fingerprint_index.py` — fingerprints now retain family, namespace and source section for every member.
+- `reconstruction/the_i/formula_collision_review.py` — classifies same-page, multi-page and cross-document occurrence patterns.
+- `reconstruction/tests/test_formula_collision_review.py` — verifies RHO same-page and PSI body/appendix multi-page examples.
+- `reconstruction/reports/FORMULA_COLLISION_SOURCE_OCCURRENCE_REVIEW_v0.3.57.md` — occurrence-pattern interpretation boundaries.
