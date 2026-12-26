@@ -840,3 +840,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/state_space_reconstruction.py` — deterministic projection of the 490 source formulas into conservative occurrence-family candidates; preserves source literals and UNKNOWN semantic contracts.
 - `reconstruction/tests/test_state_space_reconstruction.py` — coverage, Iota ten-input, and anti-promotion mutation tests.
 - `reconstruction/reports/STATE_SPACE_RECONSTRUCTION_v0.3.83.md` — ontology/state-space boundary, profile reconciliation and limitations.
+
+
+### v0.3.84 — Layer transition evidence audit
+- `reconstruction/the_i/layer_transition_evidence_audit.py` — 121-pair source relationship matrix, input/co-definition distinction and local evolution inventory.
+- `reconstruction/tests/test_layer_transition_evidence_audit.py` — matrix coverage, IOTA ten-input, mutual Rho and anti-causal-promotion tests.
+- `reconstruction/reports/LAYER_TRANSITION_EVIDENCE_AUDIT_v0.3.84.md` — source evidence classes, transition boundary and limitations.
