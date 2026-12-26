@@ -888,3 +888,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #477 (`51926874674`) passed on exact main commit `a62900795fe9ff5104c2e0d46a26df3c49ed062b`: 269 tests, compileall and all configured validators succeeded.
 - Candidate-reference audit: 0 errors / 22 UNKNOWN removal decisions; 232 scanned files, 11 referenced files, 189 occurrences.
 - RHO Appendix B crosswalk: 0 errors / 10 UNKNOWN canonical-ID decisions; 10 clusters / 20 registry records / 10 source-page occurrences; 9 topic matches / 1 variant.
+
+
+### v0.3.63 — Pairwise candidate reference impact matrix (2026-12-26)
+- Added a pairwise matrix joining the 11 duplicate-registry candidate pairs with v0.3.60 class and v0.3.62 reference evidence.
+- Each side records reference counts by category/kind, source-definition paths, referenced paths and shared-path overlap.
+- Preserved 189 total occurrences: 69 source-definition and 120 non-source-definition. These are textual references, not executable dependency edges.
+- Every pair remains UNREVIEWED / canonical UNKNOWN / migration NOT_AUTHORIZED. No formula IDs or registry rows were changed.
+- CI executes the new validator; exact latest run must be checked before claiming validation.
