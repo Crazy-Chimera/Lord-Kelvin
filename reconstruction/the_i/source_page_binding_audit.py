@@ -20,6 +20,7 @@ def build_source_page_binding_audit():
   rows.append({"formula_id":item["formula_id"],"parameter_keys":item["parameter_keys"],
    "source_document":item["source_document"],"physical_pdf_page":item["physical_pdf_page"],
    "pdf_sha256":item["pdf_sha256"],"source_excerpt":item["source_excerpt"],
+   "scope_note":item.get("scope_note",""),
    "registry_expression":eq.expression if eq else None,
    "source_locator_match":bool(eq and eq.source_document==item["source_document"] and eq.pdf_page==item["physical_pdf_page"]),
    "excerpt_correspondence":bool(eq and _compact(item["source_excerpt"]) in _compact(eq.expression)),
