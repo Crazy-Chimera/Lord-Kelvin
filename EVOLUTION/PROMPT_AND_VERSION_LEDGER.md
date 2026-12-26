@@ -60,3 +60,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added `ARCHITECTURE/THE_I_SOURCE_RECOVERY_AUDIT_2026-12-26.md` to preserve the evidence boundary and recovery sequence.
 - v0.3.7 remains a historical report (including the reported 51 tests), not independently verified source or a fresh test run. v0.3.8 remains specification-only.
 - Next gate: recover and hash the exact v0.3.7 artifact; if unavailable, any clean-room replacement must receive a new baseline/version rather than claim compatibility.
+
+
+### THE I — archive review and implementation readiness (2026-12-26)
+- Re-inspected the complete recursive tree of `main` at `7cbc315f58b5ad567f07841e2831830c403b2c50`: the documentation archive and v0.3.8 specification are present; `the_i/`, `tests/`, and an executable v0.3.7 bundle are absent from this repository tree.
+- Read the archived README, evolution snapshot, 17-slot formula register, provenance register, v0.3.0 technical contract, and planned validation suite.
+- Confirmed the source/proposal boundary: formula slots 1–7 are marked SOURCE-RECORDED from prior prompt context; slots 8–17 are RETRIEVED; typed operators and domain restrictions remain PROPOSAL. The original standalone prompt and PDF binaries are not included in the archive.
+- Added `ARCHITECTURE/THE_I_ARCHIVE_REVIEW_AND_READINESS_2026-12-26.md`. It records unresolved operator semantics, geometric-mean and objective-domain issues, and the v0.3.8 dependencies on actual v0.3.7 interfaces.
+- No code or tests were run. v0.3.8 remains blocked as a compatible implementation until the original v0.3.7 source is recovered; a clean-room baseline would require separate versioning and explicit approval.
