@@ -756,3 +756,7 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/the_i/profile_source_claim_audit_validator.py` — preserves the Γ p.4 / p.56 ambiguity and rejects duplicate or collapsed claim records.
 - `reconstruction/tests/test_profile_source_claim_audit.py` — synthetic regression tests.
 - `reconstruction/reports/SUBSTRATE_SYMBOL_COLLISION_AUDIT_v0.3.72.md` — detailed source interpretation. Key issue: Γ p.4 C=1 (convergence-function context) vs glossary p.56 unqualified C=0.
+
+
+### v0.3.73 — Primary-layer PDF live evidence
+- `reconstruction/reports/PRIMARY_LAYER_PDF_LIVE_EVIDENCE_v0.3.73.json` — live execution evidence for 31/31 token-presence locator groups across all eleven primary layer PDFs, with physical page, role, required-token count and explicit limitations.
