@@ -1,4 +1,4 @@
-"""Conservative cross-formula dependency graph (v0.3.41).
+"""Conservative cross-formula dependency graph (v0.3.42).
 
 Edges are lexical/source-evidence candidates only. They never establish semantic
 identity, causality, derivation, equivalence, or profile conversion.
@@ -9,7 +9,7 @@ from collections import defaultdict
 from .equation_registry import EQUATIONS
 
 TOKENS = ("ΙΩΤΑ","ΦΩ²","Ω²","Φ","Ω","Γ","Π","Ψ","Θ","Ρ","Σ","Α","R","C","S","I","A","M","P","D","E","K","V","U","F","J","L","T","G","c","η","λ","α","β","γ")
-TOKEN_RE = re.compile(r"(?<![\\w])(?:" + "|".join(re.escape(x) for x in sorted(TOKENS,key=len,reverse=True)) + r")(?![\\w])")
+TOKEN_RE = re.compile(r"(?<![\w])(?:" + "|".join(re.escape(x) for x in sorted(TOKENS,key=len,reverse=True)) + r")(?![\w])")
 RELATION_KINDS = {"LITERAL_SYMBOL_REFERENCE","CANDIDATE_FUNCTION_INPUT","CANDIDATE_DERIVATIVE_RELATION","CANDIDATE_INTEGRAL_RELATION","SOURCE_NOTE_TENSION","UNSPECIFIED_CROSS_FORMULA_RELATION"}
 
 def _parts(eq):
@@ -46,10 +46,10 @@ def build_dependency_graph():
                 add(src,dst,"LITERAL_SYMBOL_REFERENCE",tok,symbol=tok)
     # Function name and argument text are recorded separately from function semantics.
     for src,(lhs,rhs,eq) in parts.items():
-        for match in re.finditer(r"([A-Za-zΑ-Ωα-ω_][\\wΑ-Ωα-ω²]*)\\s*\\(([^()]*)\\)",eq.expression):
+        for match in re.finditer(r"([A-Za-zΑ-Ωα-ω_][\wΑ-Ωα-ω²]*)\s*\(([^()]*)\)",eq.expression):
             name,args=match.group(1),match.group(2)
             for dst,(dlhs,drhs,deq) in parts.items():
-                if dst!=src and re.search(r"(?<![\\w])"+re.escape(name)+r"(?![\\w])",dlhs):
+                if dst!=src and re.search(r"(?<![\w])"+re.escape(name)+r"(?![\w])",dlhs):
                     add(src,dst,"CANDIDATE_FUNCTION_INPUT",name,function_name=name,
                         literal_argument_text=args)
     # Derivative/integral candidates are narrowly matched to formulas whose
@@ -57,7 +57,7 @@ def build_dependency_graph():
     # This avoids creating a dense all-pairs graph from generic shared tokens.
     for src,(lhs,rhs,eq) in parts.items():
         lhs_tokens=_tokens(lhs)
-        derivative_match=re.search(r"(?:d|∂)\\s*([\\wΑ-Ωα-ω²]+)\\s*/\\s*d[tτ]",eq.expression)
+        derivative_match=re.search(r"(?:d|∂)\s*([\wΑ-Ωα-ω²]+)\s*/\s*d[tτ]",eq.expression)
         if derivative_match:
             state_tokens=_tokens(derivative_match.group(1))
             for dst,(dlhs,drhs,deq) in parts.items():
@@ -90,7 +90,7 @@ def build_dependency_graph():
         if a in present and b in present:
             add(a,b,"SOURCE_NOTE_TENSION" if a=="SIGMA.DEF" else "UNSPECIFIED_CROSS_FORMULA_RELATION",note)
     edges.sort(key=lambda e:(e["source_formula_id"],e["target_formula_id"],e["edge_kind"],e["evidence"]))
-    return {"schema_version":"agent-omega.cross-formula-dependency-graph/0.3.41",
+    return {"schema_version":"agent-omega.cross-formula-dependency-graph/0.3.42",
       "status":"AUDIT_PROPOSAL_ONLY","source_equation_count":len(nodes),
       "node_count":len(nodes),"edge_count":len(edges),"nodes":nodes,"edges":edges,
       "edge_kinds":sorted(RELATION_KINDS),
@@ -111,7 +111,7 @@ def validate_dependency_graph(graph=None):
     errors=[]; unknowns=[]
     nodes=data.get("nodes"); edges=data.get("edges")
     if not isinstance(nodes,list) or not isinstance(edges,list):
-        return {"validator":"agent-omega-cross-formula-dependency-validation/0.3.41","ok":False,"error_count":1,"unknown_count":0,"diagnostics":[{"code":"NODES_OR_EDGES_NOT_LIST"}]}
+        return {"validator":"agent-omega-cross-formula-dependency-validation/0.3.42","ok":False,"error_count":1,"unknown_count":0,"diagnostics":[{"code":"NODES_OR_EDGES_NOT_LIST"}]}
     ids=[n.get("formula_id") for n in nodes]; known=set(ids)
     if len(ids)!=len(known): errors.append({"code":"DUPLICATE_NODE_ID"})
     allowed=RELATION_KINDS
@@ -131,7 +131,7 @@ def validate_dependency_graph(graph=None):
         unknowns.append({"code":"EDGE_SEMANTICS_UNKNOWN","location":loc})
     if data.get("node_count")!=len(nodes) or data.get("edge_count")!=len(edges): errors.append({"code":"COUNT_MISMATCH"})
     if data.get("source_equation_count")!=len(nodes): errors.append({"code":"SOURCE_COUNT_MISMATCH"})
-    return {"validator":"agent-omega-cross-formula-dependency-validation/0.3.41","ok":not errors,
+    return {"validator":"agent-omega-cross-formula-dependency-validation/0.3.42","ok":not errors,
       "error_count":len(errors),"unknown_count":len(unknowns),"node_count":len(nodes),
       "edge_count":len(edges),"diagnostics":errors+unknowns,
       "limitations":["Graph edges are candidates, not proven dependencies.","UNKNOWN is not PASS."]}
