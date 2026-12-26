@@ -441,3 +441,8 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Python 3.11 compileall passed; 301 standard-library tests passed.
 - Mechanical review queue validator: 0 errors / 11 UNKNOWN; 11 pairs / 22 rows. Tier distribution: T1 1, T2 2, T3 5, T4 3. The order is administrative only; no semantic/canonical/migration decision was made.
 - All configured validators passed; primary registry remains 490.
+
+
+### v0.3.66 exact latest HEAD CI #565
+- CI #565 (`51928252926`) passed on exact main HEAD `85a216cd6e2aa5efaa68228a9ddafe6487f281a9`: Python 3.11 compileall, 301 tests and all configured validators passed.
+- The mechanical review queue reports 0 structural errors / 11 UNKNOWN; T1=1, T2=2, T3=5, T4=3. No semantic/canonical/migration decision was made.
