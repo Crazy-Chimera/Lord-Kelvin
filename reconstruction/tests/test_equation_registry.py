@@ -22,6 +22,9 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
+    def test_catalogue_contains_fifty_nine_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 59)
+
     def test_registry_validator_is_clean(self):
         self.assertEqual(validate_equation_registry(), ())
 
