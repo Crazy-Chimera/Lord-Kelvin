@@ -23,7 +23,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
     def test_catalogue_contains_266_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 266)
+        self.assertEqual(len(EQUATIONS), 299)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -286,3 +286,56 @@ class SourceEquationRegistryTests(unittest.TestCase):
         self.assertIn("I · C", information_definition.expression)
         self.assertNotEqual(field_definition.expression, information_definition.expression)
 
+
+
+    def test_pi_in_body_source_records_have_exact_locators(self):
+        expected = {
+            "PI.COLLAPSE_THRESHOLD": (5, "§3.1.3"),
+            "PI.CURVATURE": (6, "§4.1.1"),
+            "PI.INFORMATION_DECAY": (7, "§4.2.2"),
+            "PI.REFLECTIVE_THRESHOLD": (9, "§5.3.2"),
+            "PI.FIELD_EQUATION": (10, "§6.1.1"),
+            "PI.SOURCE_TENSOR": (10, "§6.1.2"),
+            "PI.COUPLING": (10, "§6.1.3"),
+            "PI.ENTROPY": (11, "§7.1.2"),
+            "PI.INFORMATION_GROWTH": (11, "§7.1.3"),
+            "PI.MEMORY_INTEGRAL": (12, "§7.2.1"),
+            "PI.MEMORY_FEEDBACK": (12, "§7.2.3"),
+            "PI.INFORMATION_CONSCIOUSNESS": (12, "§7.3.1"),
+            "PI.CONSCIOUSNESS_GROWTH": (12, "§7.3.2"),
+            "PI.SELF_AWARENESS_CONDITION": (12, "§7.3.3"),
+            "PI.INITIAL_SINGULARITY": (13, "§8.1.2"),
+            "PI.CYCLE": (13, "§8.3.1"),
+            "PI.LIFE_MEMORY": (14, "§9.1.3"),
+            "PI.CULTURE": (15, "§9.3.1"),
+            "PI.AMPLIFICATION": (15, "§10.1.1"),
+            "PI.COMMUNICATION_INFORMATION": (17, "§11.1.1"),
+            "PI.REALITY_ONTOLOGY": (18, "§12.1.1"),
+            "PI.KNOWLEDGE": (18, "§12.1.2"),
+            "PI.ETHICS": (18, "§12.1.3"),
+            "PI.IDENTITY": (19, "§12.2.1"),
+            "PI.PURPOSE": (19, "§12.3.1"),
+            "PI.EXISTENCE_PURPOSE": (19, "§12.3.2"),
+            "PI.ULTIMATE_MEANING": (19, "§12.3.3"),
+            "PI.GRAVITY_VARIATION_PREDICTION": (21, "§14.2.1"),
+            "PI.GRAVITY_WAVE_SIGNATURE": (21, "§14.2.2"),
+            "PI.LENSING_PREDICTION": (21, "§14.2.3"),
+            "PI.MEDITATION_MEANING": (22, "§14.3.1"),
+            "PI.HEALING_MEANING": (22, "§14.3.2"),
+            "PI.CREATIVITY_MEANING": (22, "§14.3.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "PI")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_pi_keeps_competing_consciousness_definitions_distinct(self):
+        field_definition = EQUATIONS_BY_ID["PI.CONSCIOUSNESS"]
+        information_definition = EQUATIONS_BY_ID["PI.INFORMATION_CONSCIOUSNESS"]
+        self.assertIn("Π · M", field_definition.expression)
+        self.assertIn("I · M", information_definition.expression)
+        self.assertNotEqual(field_definition.expression, information_definition.expression)
