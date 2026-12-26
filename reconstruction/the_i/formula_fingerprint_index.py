@@ -18,18 +18,18 @@ def source_plan():
  records=[]
  for e in EQUATIONS:
   records.append({"record_key":"ELEVEN_LAYER_PDFS:"+e.equation_id,"corpus_id":"ELEVEN_LAYER_PDFS",
-   "formula_id":e.equation_id,"layer":e.layer_id,"source_document":e.source_document,
+   "formula_id":e.equation_id,"layer":e.layer_id,"family":e.family,"namespace":e.namespace,"source_section":e.source_section,"source_document":e.source_document,
    "physical_pdf_pages":[e.pdf_page],"expression":e.expression,"record_kind":"FORMULA"})
  for r in supplemental["records"]:
   if r["record_kind"]!="FORMULA":continue
   records.append({"record_key":r["corpus_id"]+":"+r["source_record_id"],"corpus_id":r["corpus_id"],
-   "formula_id":r["source_record_id"],"layer":None,"source_document":r["source_document"],
+   "formula_id":r["source_record_id"],"layer":None,"family":r.get("family"),"namespace":r.get("namespace"),"source_section":r.get("source_section"),"source_document":r["source_document"],
    "physical_pdf_pages":r["physical_pdf_pages"],"expression":r["literal_expression"],"record_kind":"FORMULA"})
  return records,supplemental
 def fingerprint_record(record):
  normalized=normalize_expression(record["expression"])
  return {"record_key":record["record_key"],"corpus_id":record["corpus_id"],
-  "formula_id":record["formula_id"],"layer":record["layer"],
+  "formula_id":record["formula_id"],"layer":record["layer"],"family":record.get("family"),"namespace":record.get("namespace"),"source_section":record.get("source_section"),
   "source_document":record["source_document"],"physical_pdf_pages":record["physical_pdf_pages"],
   "raw_expression_sha256":hashlib.sha256(record["expression"].encode("utf-8")).hexdigest(),
   "normalized_expression_sha256":hashlib.sha256(normalized.encode("utf-8")).hexdigest(),
@@ -78,7 +78,7 @@ def validate_formula_fingerprint_index(data=None):
  for i,row in enumerate(rows):
   loc=f"records[{i}]";src=expected.get(row.get("record_key"))
   if not src:errors.append({"code":"UNKNOWN_FORMULA_RECORD","location":loc});continue
-  if row.get("corpus_id")!=src["corpus_id"] or row.get("formula_id")!=src["formula_id"] or row.get("source_document")!=src["source_document"] or row.get("physical_pdf_pages")!=src["physical_pdf_pages"]:errors.append({"code":"SOURCE_RECORD_IDENTITY_MISMATCH","location":loc})
+  if row.get("corpus_id")!=src["corpus_id"] or row.get("formula_id")!=src["formula_id"] or row.get("layer")!=src["layer"] or row.get("family")!=src.get("family") or row.get("namespace")!=src.get("namespace") or row.get("source_section")!=src.get("source_section") or row.get("source_document")!=src["source_document"] or row.get("physical_pdf_pages")!=src["physical_pdf_pages"]:errors.append({"code":"SOURCE_RECORD_IDENTITY_MISMATCH","location":loc})
   normalized=normalize_expression(src["expression"])
   if row.get("literal_expression")!=src["expression"]:errors.append({"code":"LITERAL_EXPRESSION_MUTATION","location":loc})
   if row.get("raw_expression_sha256")!=hashlib.sha256(src["expression"].encode("utf-8")).hexdigest():errors.append({"code":"RAW_EXPRESSION_HASH_MISMATCH","location":loc})
