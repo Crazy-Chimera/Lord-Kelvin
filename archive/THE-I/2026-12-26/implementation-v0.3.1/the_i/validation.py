@@ -22,6 +22,8 @@ def validate_candidate(candidate: PathCandidate, expected_start: str, expected_e
         errors.append("ENDPOINT_MISMATCH")
     if not candidate.states:
         errors.append("INVALID_PATH_SCHEMA")
+    elif candidate.states[0] != candidate.start_state or candidate.states[-1] != candidate.end_state:
+        errors.append("ENDPOINT_MISMATCH")
     if not candidate.metric_ref or not candidate.model_version:
         errors.append("INVALID_PATH_SCHEMA")
     if tuple(candidate.layer_costs.keys()) != CANONICAL_LAYERS:
@@ -29,6 +31,9 @@ def validate_candidate(candidate: PathCandidate, expected_start: str, expected_e
     for value in candidate.layer_costs.values():
         if not _finite(value):
             errors.append("NON_FINITE_VALUE")
+            break
+        if value < 0:
+            errors.append("NEGATIVE_LAYER_COST")
             break
     if not candidate.provenance:
         errors.append("PROVENANCE_MISSING")
@@ -65,7 +70,10 @@ def evaluate_objective(metrics: MetricInputs) -> ObjectiveResult:
         total_cost = 0.0
         diagnostics = ("ZERO_LAYER_COST_PRESENT; geometric mean is zero by the recorded formula",)
     else:
-        total_cost = math.exp(sum(math.log(value) for value in costs) / len(CANONICAL_LAYERS))
+        try:
+            total_cost = math.exp(sum(math.log(value) for value in costs) / len(CANONICAL_LAYERS))
+        except OverflowError as exc:
+            raise ValueError("NON_FINITE_VALUE") from exc
         diagnostics = ()
     objective = float(metrics.path_length) * (1.0 / float(metrics.depth)) * total_cost
     if not _finite(objective):
@@ -93,7 +101,7 @@ def fhat(candidate: PathCandidate, thresholds: Mapping[str, float] | None = None
     for layer in CANONICAL_LAYERS:
         threshold = thresholds[layer]
         cost = candidate.layer_costs.get(layer)
-        if cost is None or not _finite(threshold) or not _finite(cost):
+        if cost is None or not _finite(threshold) or not _finite(cost) or threshold < 0 or cost < 0:
             return FilterResult(Decision.REJECT, ("INVALID_ELEGANCE_THRESHOLD",))
         if cost > threshold:
             return FilterResult(Decision.REJECT, (f"LAYER_THRESHOLD_EXCEEDED:{layer}",))
