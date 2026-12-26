@@ -63,3 +63,11 @@ Additional findings beyond the earlier five-layer review:
 - ΙΩΤΑ defines a local/background log ratio (p.18).
 - Ω² also defines (R_{total}=R+R_{memory}) (Appendix B, p.48); the source does not specify a universal cross-layer combination rule.
 These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain separate diagnostic bases, and externally supplied R alone feeds the original objective.
+
+
+## Cross-layer recursive-depth audit (expanded, 2026-12-26)
+- Ω source defines R(Ω)=R₀+α·ln(1+Ω/Ω₀) and dR/dt=α·Ω·(R_max−R), a dynamic depth model rather than a local/background log-ratio.
+- Eight layer PDFs define local/background log-ratio depth: Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, and Σ. The historical v0.3.7 chat profile names only Θ, Ρ, and Σ as parallel bases; external R remains the objective input.
+- Ω² also defines R_total=R+R_memory. Its operational R_memory contract is unresolved.
+- See ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md and SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md. No additional layer basis was silently added to the v0.3.7 reconstruction.
+- IZO-Φ v6.0 Part V/§7.7 states dΩ²/dt=Φ·Ω·R, distinct from the detailed Ω² PDF's dΩ²/dt=Φ·Ω−λ·Ω²; keep these prompt/source namespaces separate.
