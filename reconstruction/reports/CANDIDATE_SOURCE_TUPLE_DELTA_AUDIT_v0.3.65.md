@@ -15,6 +15,20 @@ Extend the v0.3.64 AST source-row identity audit by comparing both literal sourc
 
 The audit retains the left and right literal values, a per-field difference flag, the list and count of differing fields, the two qualified formula IDs, source modules, collections, and source tuple line numbers.
 
+
+## Observed literal field differences
+Across 11 candidate pairs / 22 source tuples, the field-level comparison found:
+- layer key: 0 differing pairs;
+- local key: 11;
+- formula family: 6;
+- literal expression: 0;
+- physical PDF page: 0;
+- source-section label: 10;
+- namespace: 5;
+- source note: 11.
+
+The number of differing fields per pair is distributed as follows: 1 pair differs in 2 fields, 2 pairs in 3 fields, 5 pairs in 4 fields, and 3 pairs in 5 fields. Every pair differs in local key and source note, while expression and physical page are identical across each pair. These are source-record facts only; they do not settle semantic identity.
+
 ## Interpretation boundary
 A field difference proves only that the stored source tuples are not identical in that field. A field match proves only literal equality of that field. Neither establishes semantic equivalence, author intent, duplicate error, mathematical identity, or permission to merge.
 
