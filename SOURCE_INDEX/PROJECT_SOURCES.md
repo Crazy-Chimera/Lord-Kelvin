@@ -132,3 +132,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_v0.3.16_OMEGA2_APPENDIX_B_COMPLETION_AND_CORE_LAYER_AUDIT.md` — completion scope and direct equation-page survey of Φ, Ω, and Ω².
 - `SOURCE_RECOVERY/OMEGA2_APPENDIX_B_COMPLETION_VALIDATION_2026-12-26.md` — source locators, structural checks, and test limitations.
 - The unified equation catalogue contains 144 rows. Ω² Appendix B items 1–10 are represented; Φ and Ω remain partial catalogues, and in-body equations in all three PDFs remain to be transcribed. Python tests and CI were not run for v0.3.16.
+
+
+## THE I v0.3.17 — Φ in-body equation source recovery (2026-12-26)
+- `reconstruction/the_i/appendix_b_phi_rows.py` — ten in-body Φ formula transcriptions with PDF page and section locators.
+- `ARCHITECTURE/THE_I_v0.3.17_PHI_IN_BODY_EQUATION_SOURCE_RECOVERY.md` — source scope, catalogue counts, and interpretation boundaries.
+- `SOURCE_RECOVERY/PHI_IN_BODY_EQUATION_VALIDATION_2026-12-26.md` — locator and structural review.
+- Unified registry count: 154 (Φ 13, Ω 3, Ω² 10, eight later layers 16 each). The Φ PDF is not yet exhaustively transcribed; tests and CI were not run in v0.3.17.
