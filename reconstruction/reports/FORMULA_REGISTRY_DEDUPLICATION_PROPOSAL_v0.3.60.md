@@ -2,8 +2,8 @@
 
 ## Classification of 11 same-page pairs
 - 3 EXACT_STRUCTURAL_DUPLICATE_CANDIDATE: same literal, source document/page, formula family and namespace.
-- 4 SEMANTIC_ALIAS_CANDIDATE: same literal/source locator and either family or namespace, but not both.
-- 4 LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE: same literal/source locator but both family and namespace differ.
+- 5 SEMANTIC_ALIAS_CANDIDATE: same literal/source locator and either family or namespace, but not both.
+- 3 LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE: same literal/source locator but both family and namespace differ.
 
 ## Hypothetical impact
 - Primary registry today: 490 records.
