@@ -117,3 +117,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - It records that the current registry includes Appendix B items 1–4 and 6 plus depth ratios, while items 5 and 7–15 remain untranscribed. It therefore must not be described as a complete Appendix B transcription.
 - It preserves the three separately printed evolution/growth/damping laws as unresolved source statements and distinguishes mathematical source references from runtime dependency edges.
 - Documentation-only audit; no runtime behavior, objective, API, or numeric aggregation changed. See the evolution ledger for commit provenance.
+
+
+## THE I v0.3.15 — extended Appendix B equation registry (2026-12-26)
+- Unified registry now contains 139 literal records: the original 59 plus 80 additional Appendix B transcriptions (items 5 and 7–15) across ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, and ΙΩΤΑ.
+- `reconstruction/the_i/appendix_b_extended_rows.py` stores the supplemental source rows; `reconstruction/the_i/equation_registry.py` merges them into `EQUATIONS`.
+- `ARCHITECTURE/THE_I_v0.3.15_EXTENDED_APPENDIX_B_EQUATION_REGISTRY.md` documents scope, page locators, counts, and interpretation boundaries.
+- `SOURCE_RECOVERY/EXTENDED_APPENDIX_B_REGISTRY_VALIDATION_2026-12-26.md` records structural validation. Python unit tests and CI were not run.
+- The 15-item Appendix B sequences are now represented for the eight named later-layer PDFs; this is not exhaustive transcription of all mathematical content in the eleven source PDFs.
