@@ -125,3 +125,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Added a SHA-256/page-count/extraction manifest for 14 uploaded PDFs (685 pages): 11 primary layer sources, 2 external supplemental corpora and 1 unmapped additional reference (`Phi.pdf`).
 - Added validation of all 490 equation source-page locators and all supplemental source-page locators against manifest page counts.
 - `Phi.pdf` remains unmapped; it is not assumed identical to the primary Φ layer PDF. PDF bytes are not in the repository, so CI validates metadata and locators but does not recompute hashes.
+
+
+### Finding evidence locator audit (v0.3.49)
+- Added `finding_evidence_locator_audit_v0.3.49.json`, validator, tests and report to trace all 10 semantic discrepancy findings to 26 evidence records: 21 primary-PDF page excerpts and 5 chat/repository summaries.
+- Architect Ω evidence now resolves to the supplemental corpus record `ARCHITECT_OMEGA.A_LIMIT`; Substrate* K/C prose is not misclassified as a formula.
+- The validator cross-checks internal IDs, external corpus IDs and source-document metadata against the canonical manifest. Semantic conclusions remain UNKNOWN.
