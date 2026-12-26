@@ -504,3 +504,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Actual engine output: ok=true, 0 errors, 10 PROFILE_OPEN_GAPS warnings, 1 SCHEMA_NOT_EXECUTED informational diagnostic. Ten warnings correspond to the ten manifest profile records. Schema was parsed as JSON but no Draft 2020-12 validator was executed.
 - Added SOURCE_RECOVERY/EXECUTABLE_VALIDATION_RESULT_v0.3.36_2026-12-26.md. This Python execution agrees in headline counts with the independent JavaScript v0.3.35 baseline; the two reports retain distinct provenance.
 - No symbolic equation solver, formula evaluator, dimensional checker over all 490 equations, or empirical validation was run. Profile parameter semantics and cross-profile conversion remain partially UNKNOWN.
+
+
+### v0.3.37 — Profile Parameter Registry proposal (2026-12-26)
+- Added `reconstruction/the_i/profile_parameter_registry_proposal.json` with 19 source-aware parameter bindings. Composite identity separates profile, namespace, parameter ID, formula ID and version; source_ref is retained as provenance dimension.
+- Added `reconstruction/the_i/profile_parameter_registry_schema_proposal.json` (Draft 2020-12 proposal; not executed by a JSON Schema validator).
+- Added `reconstruction/the_i/profile_parameter_validation_engine.py` and `reconstruction/tests/test_profile_parameter_validation_engine.py`. Validator is stdlib-only and conservative: malformed records/duplicate keys/unsupported value classes/unauthorized conversion evidence are errors; incomplete source locators or parameter contracts remain UNKNOWN, never PASS.
+- Added `reconstruction/reports/PROFILE_PARAMETER_REGISTRY_v0.3.37.md`.
+- Initial bindings preserve separate namespaces for PRIME targets, THE I external R/D/E_total, Agent Ω process quantities, Substrate* K/C, Architect Ω symbolic limit and Θ/Ρ/Σ depth bases. TARGET is not SOURCE_VALUE. Same glyph in different namespaces is not a duplicate.
+- The registry does not modify the source equation catalogue, THE I objective, or profile runtime. No 490-row recount, source-PDF re-extraction, dimensional analysis, symbolic evaluation, or empirical validation was performed in this increment.
+- CI execution is pending at this ledger revision; do not treat commit presence as test success.
