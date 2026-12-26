@@ -38,3 +38,5 @@ jobs:
         run: python -m the_i.cross_formula_dependency_graph --json
       - name: Execute cross-layer consistency matrix validator
         run: python -m the_i.consistency_matrix --json
+      - name: Execute evolution-law contrast validator
+        run: python -m the_i.evolution_contrast_register --json
