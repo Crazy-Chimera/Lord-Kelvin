@@ -1,0 +1,252 @@
+{
+  "schema_version": "agent-omega.formula-source-occurrence-audit/0.3.58",
+  "status": "DUPLICATE_REGISTRY_ENTRY_CANDIDATES_ONLY",
+  "generated_date": "2026-12-26",
+  "extraction": {
+    "tool": "pdftotext -layout",
+    "poppler_version": "25.06.0",
+    "normalization": "Unicode NFC followed by whitespace removal",
+    "occurrence_count_method": "Count normalized literal expression substrings in normalized extracted physical-page text."
+  },
+  "candidate_cluster_count": 11,
+  "total_registry_record_count": 22,
+  "total_source_literal_occurrences": 11,
+  "records": [
+    {
+      "cluster_id": "RHO-P22-DARK-ENERGY",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.DARK_ENERGY_APPENDIX_B",
+        "RHO.DARK_ENERGY"
+      ],
+      "source_sections": [
+        "Appendix B / 11",
+        "Appendix B / DARK_ENERGY"
+      ],
+      "literal_expression": "Λ(Ρ) = Λ₀ · exp(-ξ·Ρ)",
+      "normalized_expression_sha256": "098ddd3f3e6c5a6ab52e67b28d78f0a350d5c4fff9a11f06afde5d06db0508be",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-SPECTRUM",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.SPECTRUM_APPENDIX_B",
+        "RHO.SPECTRUM"
+      ],
+      "source_sections": [
+        "Appendix B / 7",
+        "Appendix B / SPECTRUM"
+      ],
+      "literal_expression": "R_n = R₀ · exp(-n·α) · cos(n·ω·t)",
+      "normalized_expression_sha256": "0ba456297d454ca5244166acd713b9ffa409725836d5feefb7d925482f5b374a",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-BELL",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.BELL_VIOLATION",
+        "RHO.BELL"
+      ],
+      "source_sections": [
+        "Appendix B / 13",
+        "Appendix B / BELL"
+      ],
+      "literal_expression": "S_Bell(Ρ) = S_Bell⁰ · (1 + κ·Ρ)",
+      "normalized_expression_sha256": "28823617eeb774956b51f19a13b5fa03fc00df9f22e3e2497af4b7ed7c2558c6",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-COHERENCE",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.COHERENCE_TIME",
+        "RHO.COHERENCE"
+      ],
+      "source_sections": [
+        "Appendix B / 14",
+        "Appendix B / COHERENCE"
+      ],
+      "literal_expression": "τ_coh(Ρ) = τ_coh⁰ · exp(Ρ/Ρ₀)",
+      "normalized_expression_sha256": "6ca3066225069d85ae8c0752f246dde3c1732063502d2838b52d71198f06b59f",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-INFORMATION",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.INFORMATION_APPENDIX_B",
+        "RHO.INFORMATION"
+      ],
+      "source_sections": [
+        "Appendix B / 9",
+        "Appendix B / INFORMATION"
+      ],
+      "literal_expression": "I = log₂(R)",
+      "normalized_expression_sha256": "7b9080ded96d47acc31efcc0e9d4e7bd3ffe133a054cd1e9177fa57c1f8e6f72",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-DAMPING",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.DAMPING_APPENDIX_B",
+        "RHO.DAMPING"
+      ],
+      "source_sections": [
+        "Appendix B / 5",
+        "Appendix B / DAMPING"
+      ],
+      "literal_expression": "dΡ/dt = -λ·Ρ · (1 - R/R_critical)",
+      "normalized_expression_sha256": "82f779b5161be12ec11b9a827e4702a6433fc53bdeb3d06b16b862a0b135a668",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-CONSCIOUSNESS",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.CONSCIOUSNESS_APPENDIX_B",
+        "RHO.CONSCIOUSNESS"
+      ],
+      "source_sections": [
+        "Appendix B / 10",
+        "Appendix B / CONSCIOUSNESS"
+      ],
+      "literal_expression": "C_Ρ = Ρ · R",
+      "normalized_expression_sha256": "99ba026a3b2d89de9000b3c09517f26601ebf6981650a5409c8b9e3a2db8ab7e",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-CONSCIOUSNESS-EFFECT",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.CONSCIOUSNESS_EFFECT",
+        "RHO.MEASUREMENT_EFFECT"
+      ],
+      "source_sections": [
+        "Appendix B / 15",
+        "Appendix B / MEASUREMENT_EFFECT"
+      ],
+      "literal_expression": "ΔP = η · C_Ρ · (δΡ/δt)",
+      "normalized_expression_sha256": "9b126feff36b54434b0c6c4eb3d5d70d48dcb809079ac99bb6e0af8c58cfeaa7",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-FREQUENCY",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.FREQUENCY_APPENDIX_B",
+        "RHO.FREQUENCY"
+      ],
+      "source_sections": [
+        "Appendix B / 8",
+        "Appendix B / FREQUENCY"
+      ],
+      "literal_expression": "ω₀ = (Ρ · R) / ℏ",
+      "normalized_expression_sha256": "bbebdc44a3928a63c1e1593ebe1574e90a87b043eff42b7017f7ce3ad23bc3f3",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "RHO-P22-EXPANSION",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 22,
+      "source_pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_page_raw_sha256": "49e6918bb70f03c3cf176162045a842f845284dd90024eb33419fde7014c9537",
+      "source_page_normalized_sha256": "e1d0d062be3e94f648c8f9be5d37075e13d9210a33c15e33847eda1b4f0a41b1",
+      "source_page_extracted_char_count": 1781,
+      "formula_ids": [
+        "RHO.EXPANSION_APPENDIX_B",
+        "RHO.EXPANSION"
+      ],
+      "source_sections": [
+        "Appendix B / 12",
+        "Appendix B / EXPANSION"
+      ],
+      "literal_expression": "(ȧ/a) = H₀ · √( Ρ/Ρ₀ + (1 - Ρ/Ρ₀)·(a₀/a)³ )",
+      "normalized_expression_sha256": "dca8d77839be0c7864736e3d36b7233a5241f2d66e418bb7ffe59a715b568150",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    },
+    {
+      "cluster_id": "PHI-OMEGA2-P19-DEPTH",
+      "source_document": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+      "physical_pdf_page": 19,
+      "source_pdf_sha256": "bda936342d8ff4840866f3b9efd7a99c1f95d42e49e859ee84bc49f3a8e97002",
+      "source_page_raw_sha256": "77a439df264ed0e816288270c7dbf32d9519ab55b66b21a76d1e15f41065dcfb",
+      "source_page_normalized_sha256": "21ceb77c51a27eec53e1597c3ffd98cbda7e197f0b552c1de6d5c9d0942c8862",
+      "source_page_extracted_char_count": 1217,
+      "formula_ids": [
+        "PHI_OMEGA2.R_DEPTH",
+        "PHI_OMEGA2.RESONANCE_DEPTH"
+      ],
+      "source_sections": [
+        "§5.1.3"
+      ],
+      "literal_expression": "R = log₂(ΦΩ²_local / ΦΩ²_background)",
+      "normalized_expression_sha256": "ecbf21ada02706180ada1a8629db00596c90d0ce8180deca87d1b907a7486b7a",
+      "registry_record_count": 2,
+      "source_page_occurrence_count": 1
+    }
+  ],
+  "policies": [
+    "A registry count of two and extracted page-text occurrence count of one is a duplicate-entry candidate, not an automatic deletion decision.",
+    "Source sections and formula IDs are preserved verbatim; different section labels may represent distinct indexing conventions.",
+    "Page text hashes identify the extracted text snapshot; CI does not contain PDF bytes or re-extract these pages.",
+    "No source equation, formula ID, or registry row is changed."
+  ]
+}
