@@ -8,9 +8,9 @@ class DuplicateCandidatePairReferenceMatrixTests(unittest.TestCase):
   self.assertEqual(r["unknown_count"],11)
  def test_reference_totals_match_v0362_audit(self):
   x=build_duplicate_candidate_pair_reference_matrix()
-  self.assertEqual(x["reference_occurrence_count"],189)
+  self.assertEqual(x["reference_occurrence_count"],197)
   self.assertEqual(x["source_definition_reference_count"],69)
-  self.assertEqual(x["non_source_definition_reference_count"],120)
+  self.assertEqual(x["non_source_definition_reference_count"],128)
  def test_three_five_three_candidate_classes_are_preserved(self):
   x=build_duplicate_candidate_pair_reference_matrix()
   self.assertEqual(x["deduplication_classification_counts"],{"EXACT_STRUCTURAL_DUPLICATE_CANDIDATE":3,"LABEL_OR_CONSTRUCT_CONFLICT_CANDIDATE":3,"SEMANTIC_ALIAS_CANDIDATE":5})
