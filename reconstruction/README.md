@@ -45,3 +45,12 @@ Run the source-grounded layer relationship audit:
     python -m the_i.layer_transition_evidence_audit --json
 
 This composes the existing formula dependency graph, layer registry, evolution contrast register and ontology audit. It builds a complete 11-by-11 ordered pair matrix, preserves registry input candidates and Rho mutual co-definition separately, and inventories same-layer evolution-expression records. It does not infer causality or executable state transitions.
+
+
+## v0.3.88 profile method eligibility audit
+
+Run the source-aware method eligibility register:
+
+    python -m the_i.profile_method_eligibility_audit
+
+This distinguishes source-described methods, partial specifications, historical milestones, repository reconstruction components and implementation/validation status across the ten canonical taxonomy objects. It does not claim that a source-described method is executable, and it does not change profile identity, equations, parameters or runtime behavior.
