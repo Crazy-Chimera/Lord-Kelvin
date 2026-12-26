@@ -966,3 +966,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #558 (`51928136320`) passed on exact main commit `6ea1067f2e069a74ba7e1649727e6196ef7ce577`: 301 tests, compileall and all configured validators succeeded.
 - Candidate review queue validator: 0 structural errors / 11 UNKNOWN semantic decisions; 11 pairs / 22 source tuples / 490-row registry.
 - Queue distribution: 2 differing fields (1 pair), 3 (2), 4 (5), 5 (3). The ordering is mechanical triage only; no canonical-ID or migration decision was made.
+
+
+### v0.3.66 — latest exact-HEAD validation
+- CI #565 (`51928252926`) passed on exact main HEAD `85a216cd6e2aa5efaa68228a9ddafe6487f281a9`: compileall, 301 tests and all configured validators passed.
+- Candidate review queue validator: 0 structural errors / 11 UNKNOWN; all 11 pairs remain unreviewed and migration unauthorized.
