@@ -843,3 +843,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Hypothetical counts: 490→487 if only 3 exact structural pairs are resolved; 490→479 if all 11 pairs are collapsed. Neither action is applied.
 - The proposal preserves all formula IDs and source rows, marks every decision UNRESOLVED_NO_CHANGE and requires human approval before any registry mutation.
 - CI updated to run the proposal validator.
+
+
+### v0.3.61 — Duplicate registry review readiness (2026-12-26)
+- Added `reconstruction/the_i/duplicate_registry_review_matrix.py`, tests and report.
+- Expanded all 11 same-page candidates into pairwise source/module/family/namespace/section evidence and retained the v0.3.60 classification: 3 exact structural, 5 semantic-alias, 3 label/construct conflicts.
+- Recorded the RHO module docstring/data contradiction: Appendix B duplicates are said to be excluded, while ten Appendix B rows are present in `RHO_SOURCE_ROWS` and included by `_ALL_ROWS`.
+- All pairs remain HUMAN_REVIEW_REQUIRED / semantic UNKNOWN / NO_MERGE. The 490-row primary registry is unchanged; 490→487 and 490→479 remain hypothetical projections only.
+- CI now runs the review-readiness validator; exact latest run must be checked before claiming validation.
