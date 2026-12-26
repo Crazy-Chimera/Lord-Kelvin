@@ -118,6 +118,8 @@ jobs:
         run: python -m the_i.the_i_layer_elegance_evidence_coverage_validator
       - name: Execute depth-basis profile-scope reconciliation validator
         run: python -m the_i.depth_basis_profile_scope_reconciliation_validator
+      - name: Execute depth parameter source-scope validator
+        run: python -m the_i.depth_parameter_source_scope_validator
       - name: Execute source byte integrity audit (bytes unavailable in CI remain UNKNOWN)
         run: python -m the_i.source_byte_integrity_audit --json
       - name: Execute cross-corpus formula concordance validator
