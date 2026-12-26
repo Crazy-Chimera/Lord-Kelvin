@@ -564,3 +564,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved the three Ω² memory forms, distinct layer evolution functions/multipliers, Σ source-note tension, overloaded glyph boundaries, THE I external R and independent Θ/Ρ/Σ depth bases.
 - CI workflow now executes both dependency graph and consistency matrix validators. Latest-commit CI is pending until its exact run is polled.
 - No source equation, formula transcription, objective, runtime behavior, profile conversion or empirical claim was changed or validated.
+
+
+### v0.3.43 — Dependency graph sparsity and namespace refinement (2026-12-26)
+- CI for v0.3.42 passed 112 tests, but reported 18,918 candidate edges. Although unresolved, this density was not a useful representation and risked implying broad dependencies from generic glyph reuse.
+- Refined `cross_formula_dependency_graph.py`: literal-symbol edges require explicit scalar/derivative LHS states and same-layer scope; function-input candidates target only same-layer function-definition LHS forms; derivative/integral candidates are layer-scoped; identical edge records are deduplicated.
+- Added regression checks for graph sparsity (<5,000 edges) and no cross-layer literal-reference edges. The threshold is a structural guard, not a correctness proof.
+- Updated the v0.3.41 dependency report to record this refinement. All graph edges remain `UNRESOLVED_CANDIDATE`; no semantics, derivation, equivalence, or compatibility are resolved.
+- New CI run is required for the exact latest commit before this refinement can be called verified.
