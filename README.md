@@ -403,3 +403,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - CI #535 (`51927815387`) passed with 295 tests; source tuple delta validator 0 errors / 11 UNKNOWN.
 - Field differences across 11 pairs: local key 11, family 6, section 10, namespace 5, source note 11; layer key, literal expression and PDF page 0.
 - Pairwise difference distribution: 1 pair with 2 differing fields, 2 with 3, 5 with 4, 3 with 5. No semantic or migration decisions were made.
+
+
+#### Observed v0.3.65 tuple deltas
+- Across 11 pairs: layer key 0, local key 11, family 6, literal expression 0, physical page 0, source section 10, namespace 5, source note 11 differ.
+- Per-pair differing-field distribution: 2 fields (1 pair), 3 (2), 4 (5), 5 (3). Every pair differs in local key and source note; literal expression and page match.
+- These are tuple metadata distinctions, not semantic conclusions.
