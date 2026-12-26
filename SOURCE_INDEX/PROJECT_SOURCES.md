@@ -533,3 +533,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 ### v0.3.56 verified CI result
 - CI #320 (`51924267046`): 210 tests passed; collision review 0 errors / 24 UNKNOWN; source-byte verifier 0 matches, 14 unavailable/UNKNOWN, 0 mismatches.
 - Collision scopes: 17 within-layer, 6 cross-layer, 1 cross-corpus.
+
+
+## v0.3.57 — Source-located literal collision context
+- `reconstruction/the_i/formula_collision_review.py` — enriched each literal collision member with exact registry expression and normalized fingerprint input, retaining source IDs and physical page locators.
+- `reconstruction/tests/test_formula_collision_review.py` — added source-text presence and tamper-rejection tests.
+- `reconstruction/reports/FORMULA_COLLISION_SOURCE_CONTEXT_v0.3.57.md` — describes evidence fields and limitations.
+- Existing CI collision-review validator checks enriched members against source registries.
