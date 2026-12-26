@@ -32,7 +32,7 @@ Tool versions in this execution: Poppler `pdfinfo 25.06.0` and `pdftotext 25.06.
 | AGENT_OMEGA_TCC | Supplemental | 58 | Match | 89,503 | MATCH |
 | PHI_REFERENCE | Unmapped reference | 90 | Match | 189,087 | MATCH |
 
-**Aggregate:** 14/14 files matched all four recorded integrity fields; 0 mismatches; 0 missing or ambiguous files; 685 physical pages; 1,000,? characters are intentionally not summed here because the source manifest's per-document counts are the authoritative comparison values.
+**Aggregate:** 14/14 files matched all four recorded integrity fields; 0 mismatches; 0 missing or ambiguous files; 685 physical pages; 1,030,481 extracted characters in total.
 
 The RHO source filename alias resolved to the mounted file and did not create an ambiguity.
 
