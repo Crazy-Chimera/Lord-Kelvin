@@ -21,8 +21,11 @@ def validate_reconciliation(path=DEFAULT_PATH):
   glyph=row.get("layer")
   entry=layer_ids.get(glyph)
   if entry is None:continue
-  if row.get("kind")=="LOCAL_BACKGROUND_LOG_RATIO" and "log₂" not in entry.record.source_equation:
-   errors.append("LAYER_REGISTRY_DEPTH_FORMULA_MISMATCH:"+glyph)
+  if row.get("kind")=="LOCAL_BACKGROUND_LOG_RATIO":
+   source_eq="".join(entry.record.source_equation.split())
+   row_eq="".join(str(row.get("expression","")).split())
+   if "log₂" not in source_eq or row_eq not in source_eq:
+    errors.append("LAYER_REGISTRY_DEPTH_FORMULA_MISMATCH:"+glyph)
   if row.get("kind")=="CONCEPTUAL_RECURSIVE_DEPTH" and glyph=="Φ" and "nested self-model" not in entry.record.source_equation:
    errors.append("PHI_CONCEPTUAL_DEPTH_MISMATCH")
   if row.get("kind")=="PROCESS_CONTROLLED_DEPTH_FUNCTION_AND_ODE" and glyph=="Ω" and "R(Ω)" not in entry.record.source_equation:
