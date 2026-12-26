@@ -307,3 +307,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md — all ten profile records, parameter ownership, early PRIME targets, version and cross-profile compatibility, and limits of first/second-chat evidence.
 - SOURCE_RECOVERY/RECONSTRUCTION_CI_EXECUTION_2026-12-26.md — GitHub Actions run #6, 74 passing tests, compileall and CLI smoke check; records earlier failures and metadata corrections.
 - .github/workflows/reconstruction-ci.yml — automated Python 3.11 compilation, unittest and validator CLI workflow.
+
+
+## v0.3.36 — Executed validation evidence
+- SOURCE_RECOVERY/EXECUTABLE_VALIDATION_RESULT_v0.3.36_2026-12-26.md — GitHub Actions run #11 (51916737388), executed commit fe387d8a5918fa7a2019d689c2c5a4903e739727; 74 tests passed, compileall passed, actual Python contract validator returned 0 errors, 10 warnings and 1 informational diagnostic.
+- SOURCE_RECOVERY/PROFILE_PARAMETER_COMPATIBILITY_AUDIT_2026-12-26.md — all ten profile records, parameter ownership/targets and origin-chat compatibility findings.
+- .github/workflows/reconstruction-ci.yml — runs Python 3.11 compileall, unittest discovery and the actual repository validator with JSON output.
