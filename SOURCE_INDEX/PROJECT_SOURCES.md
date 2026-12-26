@@ -722,3 +722,8 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_registry_row_provenance_manifest.py` — 490-row coverage, ordered offsets, source locators, tuple hashes, runtime match and anti-overclaim tests.
 - `reconstruction/reports/REGISTRY_ROW_PROVENANCE_MANIFEST_v0.3.68.md` — schema, method and validation boundary.
 - `.github/workflows/reconstruction-ci.yml` — runs the v0.3.68 validator.
+
+
+#### v0.3.68 verified CI #596
+- CI #596 (`51930714977`) passed on exact code HEAD `eb2530478a1da1ead214642406f5b66b170309cc`: 315 tests and compileall passed.
+- Manifest: 490/490 row records matched runtime construction; 14 collections; 490 unique IDs; 0 mismatch offsets. SHA-256 `e2b29b4237bba7e4cbbb94f225b1d779715ebd4e9ce4a461f225c30828775b73`.
