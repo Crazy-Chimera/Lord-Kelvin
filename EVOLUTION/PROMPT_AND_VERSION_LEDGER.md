@@ -763,3 +763,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Added formula collision review over the 24 exact-literal collision groups / 49 records, classifying scope without merging or inferring semantic equivalence.
 - Added source-byte integrity audit for the 14-document PDF manifest. The uploaded PDFs mounted in this session matched all 14 recorded SHA-256 values; CI does not contain PDF bytes, so unavailable files remain UNKNOWN.
 - CI updated to run collision review and source-byte audit; no source equations or mathematical claims were changed.
+
+
+### v0.3.56 — verified execution
+- CI #320 (`51924267046`) passed on the code/workflow snapshot: 210 tests; all configured validators succeeded.
+- Collision review: 24 groups / 49 formula records; 17 WITHIN_LAYER, 6 CROSS_LAYER, 1 CROSS_CORPUS; 0 errors, 24 UNKNOWN semantic identities, no merges.
+- Source-byte audit in CI: 14 unavailable, 0 mismatches, 14 UNKNOWN because PDF bytes are not in the repository. Separate local runtime hash check on mounted uploads reported 14/14 matches.
+- No source equation, formula ID, profile conversion or empirical claim was changed or validated.
