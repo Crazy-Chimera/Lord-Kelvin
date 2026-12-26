@@ -24,6 +24,12 @@ class ParameterSourceEvidenceCrosswalkV052Tests(unittest.TestCase):
   self.assertEqual(len(r["accepted_source_filenames"]),2)
   r["accepted_source_filenames"].append("invented-near-match.pdf")
   self.assertFalse(validate_parameter_source_evidence_crosswalk(d)["ok"])
+ def test_agent_omega_self_page_has_two_distinct_formula_occurrences(self):
+  d=build_parameter_source_evidence_crosswalk()
+  r=next(x for x in d["bindings"] if x["parameter_id"]=="C_self")
+  self.assertEqual(r["status"],"MIXED_FORMULA_BINDINGS")
+  self.assertIn("AGENT_OMEGA.SELF_STATE_INTEGRAL",r["evidence_formula_ids"])
+  self.assertIn("AGENT_OMEGA.OMEGA_PROCESS_RATE",r["evidence_formula_ids"])
  def test_unresolved_formula_identity_stays_unknown(self):
   r=validate_parameter_source_evidence_crosswalk()
   self.assertGreater(r["unknown_count"],0)
