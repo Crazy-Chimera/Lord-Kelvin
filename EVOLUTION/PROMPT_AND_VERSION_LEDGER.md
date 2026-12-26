@@ -985,3 +985,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - No repeated qualified formula IDs and no exact full-tuple duplicates. Eleven repeated layer/expression/page signatures remain: ten Ρ Appendix B occurrences across `EXTENDED_ROWS` and `RHO_SOURCE_ROWS`, plus the ΦΩ² depth-ratio occurrence across `_ROWS` and `PHI_OMEGA2_SOURCE_ROWS`.
 - Only one of the eleven repeated source signatures also matches its source-section label (ΦΩ² depth ratio); the ten Ρ pairs differ in section metadata. All are distinct qualified IDs; no canonicalization is inferred.
 - CI #581 (`51930173198`) passed on code commit `52ccd4aabe1290966297036d5ab3f2f48ac10f28`: compileall and 308 tests passed; v0.3.67 validator 0 errors / 11 UNKNOWN.
+
+
+#### v0.3.67 — reference impact baseline refresh
+- Repository-wide candidate formula-ID literal matches now total 197: SOURCE_DEFINITION 69, AUDIT_ARTIFACT 108, TEST_FIXTURE 20. The previous 189 total (69 source + 120 non-source) was stale because new audit artifacts introduced eight more textual references; no executable/runtime dependency is inferred.
+- Updated the pair-reference matrix test baseline to 197 total / 69 source-definition / 128 non-source. CI #586 (`51930422573`) passed on code commit `b19834e963182c13a0cca1296eaa8402fb92dba8`: compileall and 308 tests passed; all configured validators passed.
