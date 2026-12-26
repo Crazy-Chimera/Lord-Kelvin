@@ -30,6 +30,11 @@ class FindingEvidenceLocatorTests(unittest.TestCase):
   row=next(r for r in d["records"] if r["formula_registry_status"]=="INTERNAL_FORMULA_REGISTRY")
   row["formula_id"]="MADE_UP.ID"
   self.assertFalse(validate_finding_evidence_locator_audit(d)["ok"])
+ def test_rejects_unknown_external_formula_id(self):
+  d=build_finding_evidence_locator_audit()
+  row=next(r for r in d["records"] if r["formula_registry_status"]=="EXTERNAL_CORPUS_FORMULA")
+  row["formula_id"]="UNKNOWN.EXTERNAL"
+  self.assertFalse(validate_finding_evidence_locator_audit(d)["ok"])
  def test_rejects_orphan_finding(self):
   d=build_finding_evidence_locator_audit()
   d["records"][0]["finding_id"]="PSEM-404"
