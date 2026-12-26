@@ -115,3 +115,41 @@ On 2026-12-26, the GitHub connector successfully resolved repository metadata:
 - Repository was reported public and writable by the connected account.
 - Earlier attempt to fetch `README.md` returned 404; repository metadata reported size 0, consistent with an empty repository before initialization.
 - This backup and its companion index files are the initial repository contents. No claim is made that the v0.3.7 implementation code was uploaded.
+
+
+## 9. Additional source material captured in this continuation
+
+### THE I — “Hledač elegantní cesty”
+User supplied a full design description dated 2026-12-26. Its central intent is a path search over states of Φ that jointly considers:
+- path length: `L[γ] = ∫γ ds`;
+- worst-point recursive depth: `D[γ] = min_t R(γ(t))`;
+- path elegance: `E[γ] = ∫γ (C/K) ds`;
+- eleven layer components: Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ;
+- proposed aggregate: geometric mean of the eleven component integrals;
+- original objective: `J_I[γ] = L[γ] · (1/D[γ]) · E_total[γ]`.
+
+The source describes a five-stage search loop: map state space, generate candidates, evaluate, select, iterate. It also proposes a stationarity/convergence interpretation and examples in learning, relationships, and speculative warp travel.
+
+Audit notes:
+1. The source alternates between minimizing a product objective and requiring each of three functionals to be stationary. These are not generally equivalent; a stationary point of the product need not be a stationary point of each factor.
+2. The expression `D = min R` and reciprocal `1/D` require explicit domain rules. D=0 is undefined; D<0 changes the sign and does not encode “greater depth is better” in the intended straightforward way.
+3. A geometric mean requires a compatible nonnegative domain and scale assumptions. The eleven layer measures need operational definitions and normalization before aggregation is justified.
+4. The proposed condition `lim J_I = 0` is a target/limit claim, not a proven convergence theorem. Existence, compactness/coercivity, continuity, and an optimization/search method with convergence guarantees are not yet specified.
+5. The speculative warp-drive example is not evidence that the metric permits faster-than-light travel.
+
+### PRIME-Ω 2.0 — supplied P-phase formulas
+User supplied the following material for Phase P — Podstata:
+- PRIME-Ω-1: `Ess(Q) = argmin_{e ⊆ Q} { C(e) | K(e) = K(Q) }`
+- PRIME-Ω-2: `Type(Ess) ∈ { VALUE, PROOF, MECHANISM, FRAMEWORK, TRANSCEND }`
+- PRIME-Ω-19: `Keywords(Q) = { w ∈ Q | w is a domain term or key word }`
+
+Phase P output is `Ess(Q)`, `Type(Ess)`, and `Keywords(Q)`, passed to Phase R. The source's example classifies TRANSCEND cases for a refusal/underdetermination response.
+
+Formalization caveats:
+- The set `e ⊆ Q` needs a token/span representation and a definition of what it means for K(e)=K(Q).
+- C and K require measurable, reproducible definitions before the argmin is computable.
+- Keyword extraction requires a domain vocabulary or explicit extraction policy.
+- TRANSCEND should distinguish genuinely undecidable/underspecified questions from questions that are merely difficult or currently unknown.
+
+### Next task and dependency
+Continue the formal audit of THE I and PRIME-Ω, but do not claim a working v0.3.8 implementation until the actual v0.3.7 source bundle is available and inspected. The requested bundle name in the prior conversation was `THE_I_v0.3.7_bundle.zip`.
