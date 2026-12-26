@@ -14,6 +14,28 @@ class ResumableBatchProcessingTests(unittest.TestCase):
         single=run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path.parent/"single.json",chunk_size=3)
         self.assertFalse(first["complete"]); self.assertTrue(resumed["complete"])
         self.assertEqual(resumed["outputs"],single["outputs"]); self.assertEqual(resumed["checkpoint_sha256"],single["checkpoint_sha256"])
+    def test_zero_chunk_call_reports_zero_new_records(self):
+        paused=run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path,chunk_size=3,max_chunks=0)
+        self.assertFalse(paused["complete"]); self.assertEqual(paused["next_index"],0)
+        self.assertEqual(paused["processed_this_call"],0)
+        done=run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path,chunk_size=3)
+        again=run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path,chunk_size=3)
+        self.assertTrue(done["complete"]); self.assertEqual(again["processed_this_call"],0)
+    def test_chunk_boundaries_are_bound_to_chunk_size(self):
+        from the_i.batch_processing import seal_checkpoint
+        run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path,chunk_size=3,max_chunks=1)
+        state=json.loads(self.path.read_text())
+        state["chunks"][0]["end"]=2
+        state["outputs"]=state["outputs"][:2]
+        state["next_index"]=2
+        state["chunks"][0]["output_sha256"]=__import__("the_i.batch_processing",fromlist=["sha256_json"]).sha256_json(state["outputs"])
+        state["chunks"][0]["chunk_sha256"]=__import__("the_i.batch_processing",fromlist=["sha256_json"]).sha256_json({k:v for k,v in state["chunks"][0].items() if k!="chunk_sha256"})
+        state["chain_head"]=state["chunks"][0]["chunk_sha256"]
+        state=seal_checkpoint(state)
+        self.assertIn("CHUNK_SIZE_BOUNDARY_INVALID",validate_checkpoint(state,self.records,"unit/1",3)["errors"])
+    def test_boolean_sizes_are_rejected(self):
+        with self.assertRaises(ValueError): run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path,chunk_size=True)
+        with self.assertRaises(ValueError): run_batch(self.records,self.processor,processor_id="unit/1",checkpoint_path=self.path,chunk_size=2,max_chunks=True)
     def test_failure_preserves_last_committed_chunk(self):
         calls={"n":0}
         def flaky(record):
