@@ -168,3 +168,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Records the additional Agent Ω PDF occurrence of the Ω process-rate formula. The C_self and Omega_process bindings remain distinct and unresolved where formula-role binding is ambiguous.
 - Current statuses: 8 formula-ID mismatches, 1 mixed formula binding, 6 source-located/formula-unbound records, 3 without exact source evidence, and 1 exact formula binding.
 - Added validator, tests and report; CI executes the alias-aware crosswalk.
+
+
+## v0.3.53 — Deterministic resumable batch processing
+- Added `reconstruction/the_i/batch_processing.py`: deterministic input-plan fingerprints, processor identity, per-chunk input/output hashes, chained commits, full checkpoint validation and atomic checkpoint replacement.
+- Added six tests for pause/resume equivalence, interrupted chunks, changed inputs, changed processor/chunk size, tampering and empty input.
+- CI runs a pause/resume self-check. Processors must be pure or externally idempotent; checkpoint atomicity cannot roll back third-party side effects.
