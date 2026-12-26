@@ -39,7 +39,7 @@ def self_check():
    "checkpoint_hash_deterministic":resumed["checkpoint_sha256"]==single["checkpoint_sha256"],
    "expected_chunk_count":resumed["completed_chunks"]==(len(records)+CHUNK_SIZE-1)//CHUNK_SIZE}
   return {"ok":all(checks.values()) and not paused["complete"] and resumed["complete"],
-   "processor_id":PROCESSOR_ID,"chunk_size":CHUNK_SIZE,"pause_after_chunks":7,"pause_index":paused["next_index"],
+   "processor_id":PROCESSOR_ID,"chunk_size":CHUNK_SIZE,"input_count":len(records),"output_count":len(resumed["outputs"]),"pause_after_chunks":7,"pause_index":paused["next_index"],
    "resume_index":resumed["next_index"],"input_count":len(records),"output_count":len(resumed["outputs"]),
    "completed_chunks":resumed["completed_chunks"],
    "plan_sha256":sha256_json(records),"checkpoint_sha256":resumed["checkpoint_sha256"],
