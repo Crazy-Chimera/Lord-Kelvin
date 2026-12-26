@@ -683,3 +683,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Exact matching does not establish semantic identity, authorship, units, derivation or profile conversion. The two corpus records and namespaces remain separate, and semantic identity remains UNKNOWN.
 - PSEM-02 clarification: Agent Ω PDF p.2 contains both its self-state integral and the Ω process-rate formula. The profile parameter still points to the self-integral ID while its source locator points to the Ω layer rate; the exact intended binding remains ambiguous. No registry field is changed.
 - CI updated to run the cross-corpus concordance validator. Latest exact-commit CI must be checked before claiming success.
+
+
+### v0.3.52 — Source filename alias and crosswalk hardening (2026-12-26)
+- Added explicit RHO source filename alias for the one-space source_id spelling; canonical uploaded filename retains its two spaces.
+- Reconciled the RHO depth source evidence to PSEM04-RHO-DEPTH / RHO.R_DEPTH without changing original formula_id LAYER_DEPTH.LOG_RATIO.
+- Crosswalk validator now checks evidence IDs and formula-ID sets against the finding evidence index, canonical/alias source document identity against the manifest, and physical page ranges.
+- Crosswalk counts: 8 formula-ID mismatches, 2 exact formula bindings, 3 with no exact source evidence, 6 source-located formula-unbound.
+- No formula or parameter identity was automatically resolved. CI run on the latest exact commit must be checked before claiming success.
