@@ -598,3 +598,8 @@ A conservative inventory records literal LHS/RHS positions and lexical occurrenc
 - Physically reviewed all 14 candidate parameter-to-formula aliases against their cited primary PDF pages; all 14 source document/page/target IDs match.
 - Preserved all aliases as unapproved: 0 semantic or executable bindings approved. Flagged the Φ E=C/K polarity ambiguity and Agent Ω process formula-ID/role ambiguity.
 - Added source-page review JSON, validator, regression tests and CI step. This confirms locators only, not mathematical contracts or parameter equivalence.
+
+
+## Formal state-transition contract reconstruction v0.3.85
+
+The v0.3.85 audit records derivative notation, RHS occurrences, same-layer literal condition candidates and exact-formula-ID parameter proposal overlaps for source evolution/integral records. It preserves all source literals and keeps state types, units, domains, well-posedness and executable transition contracts UNKNOWN or NOT_ASSESSED. No source equation or runtime behavior is changed. See `reconstruction/reports/FORMAL_STATE_TRANSITION_CONTRACTS_v0.3.85.md`.
