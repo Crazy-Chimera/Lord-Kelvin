@@ -1078,7 +1078,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 
 
 ### v0.3.77 — Depth-basis count and THE I profile-scope reconciliation (2026-12-26)
-- Corrected a source-coverage omission: ΙΩΤΑ has a local/background depth ratio at physical p.18. Nine layer-local log-ratio definitions are present across Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ and ΙΩΤΑ; the earlier matrix counted eight.
+- Corrected a source-coverage omission: ΙΩΤΑ has a local/background depth ratio at physical p.18. The validator and tests also cross-check all nine formulas against `layer_registry.py`, including ΙΩΤΑ's exact source binding. Nine layer-local log-ratio definitions are present across Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ and ΙΩΤΑ; the earlier matrix counted eight.
 - Six additional source candidates (Ω², ΦΩ², Γ, Π, Ψ, ΙΩΤΑ) are outside the three diagnostic bases explicitly named by the historical v0.3.7 chat (Θ, Ρ, Σ).
 - Preserved EXTERNAL R as the only depth input to the original THE I objective; no change to objective or historical profile scope.
 - Clarified ΙΩΤΑ's ten-input unifying role in `layer_registry.py`; added reconciliation JSON, validator, tests and CI invocation.
