@@ -65,3 +65,10 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Reconstruction CI run #82 (`51920766991`) passed on exact main commit `35319f4280b36bf09eff8aba7e513f1cea22166e`.
 - 113 unittest tests passed; compileall and all six validator commands passed. The v0.3.43 dependency graph contains 490 nodes and 1,704 unresolved candidate edges; graph validator reports 0 errors and 1,704 UNKNOWN edge semantics. The v0.3.42 matrix covers 490 rows, reports 0 errors and 490 UNKNOWN mathematical contracts.
 - This confirms structural/software checks only. It does not establish mathematical consistency, dimensional validity, physical truth, or empirical validation.
+
+
+## v0.3.44 — Evolution-law contrast register
+- Added `reconstruction/the_i/evolution_contrast_register.py` and tests to group source evolution/dynamics/growth/feedback records by layer, declared family and literal differentiated state.
+- Added `reconstruction/reports/EVOLUTION_LAW_CONTRAST_REGISTER_v0.3.44.md`.
+- Multiple literal right-hand-side forms are recorded as variations only; semantic relationship remains UNKNOWN and consistency NOT_ASSESSED.
+- CI now runs the evolution contrast validator. Latest exact commit's CI must be checked before claiming validation success.
