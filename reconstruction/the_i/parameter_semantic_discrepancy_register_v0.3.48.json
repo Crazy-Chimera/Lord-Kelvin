@@ -114,7 +114,13 @@
         "the_i_eleven_layer_stack:THETA_DEPTH:R_theta",
         "the_i_eleven_layer_stack:RHO_DEPTH:R_rho",
         "the_i_eleven_layer_stack:SIGMA_DEPTH:R_sigma",
-        "agent_omega:AGENT_OMEGA_PROCESS:Omega_process"
+        "agent_omega:AGENT_OMEGA_PROCESS:Omega_process",
+        "the_i_eleven_layer_stack:OMEGA2_DEPTH:R_omega2",
+        "the_i_eleven_layer_stack:PHI_OMEGA2_DEPTH:R_phi_omega2",
+        "the_i_eleven_layer_stack:GAMMA_DEPTH:R_gamma",
+        "the_i_eleven_layer_stack:PI_DEPTH:R_pi",
+        "the_i_eleven_layer_stack:PSI_DEPTH:R_psi",
+        "the_i_eleven_layer_stack:IOTA_DEPTH:R_iota"
       ],
       "summary": "R appears as THE I's externally supplied pathwise input, PRIME-Ω target, layer-local logarithmic depth, recursive-depth input in Ω process, and as a function symbol in other layer equations. These are not interchangeable.",
       "evidence": [
@@ -145,12 +151,55 @@
           ],
           "formula_id": "SIGMA.R_DEPTH",
           "excerpt": "R=log₂(Σ_local/Σ_background."
+        },
+        {
+          "source": "3. Ω² – MEMORY (THE SELF-REFERENTIAL MEMORY OF REALITY)(1).pdf",
+          "pages": [
+            13
+          ],
+          "excerpt": "R=log₂(Ω²_local/Ω²_background)."
+        },
+        {
+          "source": "4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf",
+          "pages": [
+            19
+          ],
+          "excerpt": "R=log₂((ΦΩ²)_local/(ΦΩ²)_background)."
+        },
+        {
+          "source": "5. Γ - CONVERGENCE (CONVERGENT RESONANCE)(1).pdf",
+          "pages": [
+            18
+          ],
+          "excerpt": "R=log₂(Γ_local/Γ_background)."
+        },
+        {
+          "source": "6. Π - MEANING (AUTO-POETIC REALITY)(1).pdf",
+          "pages": [
+            8
+          ],
+          "excerpt": "R=log₂(Π_local/Π_background)."
+        },
+        {
+          "source": "7. Ψ - EXPRESSION (UNIFIED EXPRESSION)(1).pdf",
+          "pages": [
+            9
+          ],
+          "excerpt": "R=log₂(Ψ_local/Ψ_background)."
+        },
+        {
+          "source": "11. ΙΩΤΑ - UNITY (THE SINGULARITY OF ALL RELATIONS) (1).pdf",
+          "pages": [
+            18
+          ],
+          "excerpt": "R=log₂(ΙΩΤΑ_local/ΙΩΤΑ_background)."
         }
       ],
       "unresolved_questions": [
         "What is the type and provenance contract for THE I external R?",
         "Are the logarithmic bases calibrated on comparable dimensionless measures?",
-        "What is the intended namespace for R function occurrences?"
+        "What is the intended namespace for R function occurrences?",
+        "Do the six additional layer-local logarithmic depth constructs have any approved THE I consumer scope? Historical v0.3.7 only names Θ, Ρ and Σ; no expansion is inferred."
       ],
       "status": "UNRESOLVED_NO_REPAIR"
     },
