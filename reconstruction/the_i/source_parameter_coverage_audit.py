@@ -57,6 +57,7 @@ def build_source_parameter_coverage(parameter_data=None,binding_data=None,manife
  for row in p_rows:
   key=_key(row);binding=b_by_key.get(key,{})
   status=binding.get("status","MISSING_BINDING_REVIEW_RECORD")
+  if binding.get("approved") is True:errors.append("UNSUPPORTED_APPROVED_PARAMETER_FORMULA_BINDING:"+key)
   candidate=binding.get("candidate_formula_id")
   target=eq_by_id.get(candidate) if candidate else None
   if status=="CANDIDATE_ALIAS_REQUIRES_REVIEW":
