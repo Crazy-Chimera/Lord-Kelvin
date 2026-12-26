@@ -108,6 +108,8 @@ jobs:
         run: python -m the_i.substrate_ontology_audit_validator
       - name: Execute canonical profile object taxonomy validator
         run: python -m the_i.canonical_profile_object_taxonomy_validator
+      - name: Execute profile manifest-taxonomy concordance validator
+        run: python -m the_i.profile_manifest_taxonomy_concordance_validator
       - name: Execute THE I elegance aggregate reconciliation validator
         run: python -m the_i.the_i_elegance_aggregate_reconciliation_validator
       - name: Execute THE I layer elegance evidence coverage validator
