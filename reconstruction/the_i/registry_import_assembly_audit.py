@@ -47,7 +47,10 @@ def _groups(rows,keyfn):
   "count":len(v),"origins":[{"collection":r["collection"],"module":r["module"],
    "formula_id":r["formula_id"],"collection_index":r["collection_index"]} for r in v]}
   for k,v in sorted(groups.items(),key=lambda x:str(x[0])) if len(v)>1]
-def _compact_groups(groups):\n return [{"key":g["key"],"count":g["count"],"collections":sorted({o["collection"] for o in g["origins"]}),\n  "formula_ids":sorted({o["formula_id"] for o in g["origins"]})} for g in groups]\ndef build_registry_import_assembly_audit():
+def _compact_groups(groups):
+ return [{"key":g["key"],"count":g["count"],"collections":sorted({o["collection"] for o in g["origins"]}),
+  "formula_ids":sorted({o["formula_id"] for o in g["origins"]})} for g in groups]
+def build_registry_import_assembly_audit():
  rows=[];collections=[]
  for name,module,values in COLLECTIONS:
   start=len(rows);local=[_row_dict(tuple(r),i,name,module) for i,r in enumerate(values)]
