@@ -607,3 +607,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI run #108 (`51921611363`) passed: 128 tests, compileall and all configured validators. Binding proposal validator: 19 records, 0 errors, 8 candidate aliases, 11 unresolved and 19 UNKNOWN review diagnostics.
 - CI run #111 (`51921636238`) passed on documentation-updated HEAD `41ec4c44cc6ea9dc468ddb8ab2597c9754df389b`.
 - Candidate aliases remain unapproved; passing CI validates proposal structure, not source semantics or mathematical equivalence.
+
+
+### v0.3.47 — Source-page binding evidence audit (2026-12-26)
+- Extracted physical PDF pages for the six candidate formula IDs PHI.DEF, PHI.ELEGANCE, OMEGA.RATE, THETA.R_DEPTH, RHO.R_DEPTH and SIGMA.R_DEPTH using `pdftotext -layout`.
+- Recorded six formula excerpts and source PDF SHA-256 fingerprints in `reconstruction/the_i/source_page_binding_evidence_v0.3.47.json`, covering eight candidate parameter records.
+- Added `reconstruction/the_i/source_page_binding_audit.py`, tests and `reconstruction/reports/SOURCE_PAGE_BINDING_AUDIT_v0.3.47.md`.
+- Source excerpts correspond to the registry expressions after whitespace-insensitive comparison; each candidate parameter glyph appears in its candidate expression. This corroborates transcription/page location only, not semantic identity.
+- All aliases remain unapproved. Agent Ω's formula-ID/source-locator mismatch is preserved; Θ/Ρ/Σ depth bases remain distinct. PDF hashes were computed locally from uploaded files; CI validates metadata, not underlying PDF bytes.
+- CI updated to run the new evidence validator. Latest exact-commit CI must be checked before claiming success.
