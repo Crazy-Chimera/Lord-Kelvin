@@ -52,3 +52,5 @@ jobs:
         run: python -m the_i.parameter_semantic_discrepancy_register --json
       - name: Execute supplemental source corpus validator
         run: python -m the_i.supplemental_source_corpus_registry --json
+      - name: Execute source document manifest validator
+        run: python -m the_i.source_document_manifest --json
