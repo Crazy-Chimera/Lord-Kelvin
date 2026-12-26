@@ -616,3 +616,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Source excerpts correspond to the registry expressions after whitespace-insensitive comparison; each candidate parameter glyph appears in its candidate expression. This corroborates transcription/page location only, not semantic identity.
 - All aliases remain unapproved. Agent Ω's formula-ID/source-locator mismatch is preserved; Θ/Ρ/Σ depth bases remain distinct. PDF hashes were computed locally from uploaded files; CI validates metadata, not underlying PDF bytes.
 - CI updated to run the new evidence validator. Latest exact-commit CI must be checked before claiming success.
+
+
+### v0.3.47 — verified execution and correction
+- Intermediate CI attempts exposed an over-escaped whitespace regex; corrected to a true whitespace matcher and improved the regression test to expose diagnostics.
+- CI #124 (`51921911721`) passed: 134 tests, compileall and all configured validators; source-page validator 0 errors, 6 UNKNOWN semantic bindings, 6 evidence records and 8 parameter records covered.
+- Source-level semantic tension preserved: Φ calls E elegance, says high consistency/low complexity is desirable, prints E=C/K (K consistency, C complexity), and then calls C/K a measure of in-elegance to minimize. No inversion or semantic choice applied.
+- CI #124 validates the corrected code/test snapshot; the latest documentation-updated HEAD still needs its own run confirmation.
