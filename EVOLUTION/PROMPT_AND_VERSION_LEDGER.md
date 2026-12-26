@@ -916,3 +916,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - The `appendix_b_rho_source_rows.py` docstring says Appendix B duplicates are intentionally excluded while its tuple contains ten Appendix B rows. The contradiction is explicit; intended canonical collection remains UNKNOWN.
 - All ten pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / NO_MERGE. The 490-row primary registry is unchanged.
 - CI integration added; exact latest run must be checked before claiming validation.
+
+
+### v0.3.64 — Candidate source-row identity audit (2026-12-26)
+- Added `reconstruction/the_i/candidate_source_row_identity_audit.py`, tests and report.
+- AST-extracts each candidate's source tuple from the declared module/collection and verifies `equation_id=f"{row[0]}.{row[1]}"` against the 22 qualified formula IDs.
+- Records source tuple line, layer key, local suffix, family, expression, page, section, namespace and note. All pairs retain distinct local keys and module origins.
+- Preserves the 3/5/3 candidate classes; all canonical-ID decisions remain UNKNOWN and migration NOT_AUTHORIZED. The primary registry remains 490.
+- CI executes the source-row identity validator; exact latest run must be checked before claiming validation.
