@@ -304,3 +304,8 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - Preserves pairwise metadata for 11 same-page candidates and carries forward v0.3.60 classes: 3 exact structural, 5 semantic-alias and 3 label/construct conflicts.
 - Records the RHO module docstring/data contradiction for ten Appendix B entries. All pairs remain HUMAN_REVIEW_REQUIRED / UNKNOWN / NO_MERGE; primary registry remains 490.
 - CI executes the review-readiness validator.
+
+
+### v0.3.60 verified CI
+- CI #418 (`51925865489`) passed with 257 tests; dedup proposal validator 0 errors / 11 UNKNOWN decisions.
+- Candidate classes: 3 exact structural, 5 semantic alias, 3 label/construct conflict. No rows were removed; primary registry remains 490.
