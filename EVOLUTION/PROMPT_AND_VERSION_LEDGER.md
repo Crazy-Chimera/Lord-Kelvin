@@ -1186,3 +1186,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Operator contracts, types, domains, codomains, denominator conditions, log domains, integral measure/bounds and regularity remain UNKNOWN; existence, uniqueness, stability, dimensional consistency and mathematical validity remain NOT_ASSESSED.
 - Preserves Ω² and Σ source distinctions, Ρ's summation glyph, ΙΩΤΑ's meta-aspect role and distinct R namespaces. No source formula or runtime behavior changed.
 - Added tests, report, source index and CI invocation. Initial CI #817 exposed one test expectation mismatch (`UNKNOWN` versus the implementation's explicit `NOT_ESTABLISHED` status); the test was corrected without changing audit semantics. Exact-HEAD CI #818 at commit `dbcae105ee4d7dce4431b7e935b693acadff4a56` succeeded: Python 3.11 compileall, all configured validators, and 406 standard-library tests passed. The v0.3.86 audit covered all 490 source formulas and observed lexical counts: 13 d'Alembertian, 92 derivative, 92 derivative-notation slash, 237 division, 24 gradient/divergence, 22 integral, 21 logarithm, 6 partial derivative, 422 power, 13 root and 105 summation-glyph occurrences. Resolved operator contracts: 0; resolved well-posedness contracts: 0.
+
+
+### v0.3.87 — Constraint-to-domain applicability graph (2026-12-26)
+- Added `reconstruction/the_i/constraint_domain_applicability_graph.py`, `reconstruction/tests/test_constraint_domain_applicability_graph.py`, and `reconstruction/reports/CONSTRAINT_DOMAIN_APPLICABILITY_GRAPH_v0.3.87.md`.
+- Audits the 490 canonical equation-registry rows. Explicit inequality-like literals are catalogued as constraint candidates; formulas with logarithm, division, root, integral, derivative, partial-derivative, or power tokens are catalogued as operator-obligation candidates.
+- Emits only same-formula, same-namespace-overlap, or same-layer-overlap candidate relationships. Cross-layer and cross-namespace shared-glyph-only matches are excluded.
+- Preserves formula IDs, source literals, namespaces, PDF physical pages, sections, and shared lexical token evidence.
+- No mathematical applicability, constraint satisfiability, domain satisfaction, or mathematical binding is resolved. No source formula, profile objective, or runtime behavior is changed.
+- CI step added; exact run result to be recorded after the workflow completes.
