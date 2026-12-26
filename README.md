@@ -608,3 +608,11 @@ The v0.3.85 audit records derivative notation, RHS occurrences, same-layer liter
 ## Mathematical operator and well-posedness evidence audit v0.3.86
 
 The v0.3.86 audit inventories literal operator occurrences across all canonical source formulas and records domain/regularity/well-posedness obligations without claiming they are satisfied. Denominator and logarithm arguments remain lexical candidates; existence, uniqueness, stability and mathematical validity are NOT_ASSESSED. See `reconstruction/reports/OPERATOR_WELLPOSEDNESS_AUDIT_v0.3.86.md`.
+
+
+## v0.3.87 — Constraint-to-domain applicability graph
+- Added `reconstruction/the_i/constraint_domain_applicability_graph.py`, tests, and `reconstruction/reports/CONSTRAINT_DOMAIN_APPLICABILITY_GRAPH_v0.3.87.md`.
+- Maps explicit inequality-like source formula records to formulas with lexical operator-domain obligations, preserving exact formula IDs, literals, namespaces, PDF pages, and sections.
+- Candidate classes are limited to same-formula evidence, same-namespace symbol overlap, and same-layer symbol overlap. Cross-scope glyph-only links are excluded.
+- Applicability, satisfiability, domain satisfaction, and mathematical binding remain UNKNOWN / NOT_ASSESSED; no constraint is promoted to a valid mathematical condition.
+- Scope is the 490-row canonical equation registry, not a claim of exhaustive mathematical extraction from all PDFs or chat history.
