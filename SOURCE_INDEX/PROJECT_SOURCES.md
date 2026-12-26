@@ -521,3 +521,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_collision_review.py` — group coverage, cross-corpus preservation and anti-merge regression tests.
 - `reconstruction/reports/FORMULA_COLLISION_REVIEW_v0.3.56.md` — scope and interpretation limits.
 - `.github/workflows/reconstruction-ci.yml` — executes the collision-review validator.
+
+
+## v0.3.56 — Collision and source-byte integrity review
+- `reconstruction/the_i/formula_collision_review.py` and tests — classifies 24 literal collision groups by source-corpus/layer scope; no merge or semantic equivalence.
+- `reconstruction/the_i/source_byte_integrity_audit.py` and tests — compares available PDF bytes to the source manifest SHA-256; missing bytes remain UNKNOWN.
+- `reconstruction/reports/FORMULA_COLLISION_REVIEW_v0.3.56.md` and `SOURCE_BYTE_INTEGRITY_AUDIT_v0.3.56.md` — results and limitations.
+- CI executes both validators; the source-byte check has no PDF files in the runner and therefore reports unavailable/UNKNOWN.
