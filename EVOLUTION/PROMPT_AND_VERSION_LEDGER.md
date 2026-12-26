@@ -646,3 +646,8 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Architect Ω Α limit and recursive-depth threshold remain in their own corpus. Γ p.56 Substrate* remains a state assertion, not a formula row.
 - The primary eleven-layer registry remains at 490 records. No external formula is merged, no profile conversion approved, and no mathematical/empirical validity asserted.
 - CI updated to run the supplemental corpus validator; latest exact-commit CI must be checked before claiming success.
+
+
+### v0.3.49 — verified CI evidence
+- CI run #150 (`51922375949`) passed: 143 tests, compileall and all configured validators; supplemental corpus validator 0 errors, 5 UNKNOWN, 3 corpora, 5 records (4 formula records, 1 state assertion).
+- The Substrate* glossary assertion is explicitly prevented from being promoted into a formula. Primary 490-row registry remains unchanged.
