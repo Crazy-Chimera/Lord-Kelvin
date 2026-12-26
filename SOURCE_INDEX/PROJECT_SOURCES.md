@@ -344,3 +344,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/reports/FORMULA_CONTRACT_RECONSTRUCTION_v0.3.40.md` — scope, contract fields, limitations and CI evidence.
 - `.github/workflows/reconstruction-ci.yml` — runs the formula contract validator.
 - CI run #53: 101 tests passed; 490 formula contracts, 0 structural errors, 490 UNKNOWN contracts. No dimensional or mathematical PASS is claimed.
+
+
+## v0.3.41 — Cross-formula dependency and consistency audit
+- `reconstruction/the_i/cross_formula_dependency_graph.py` — source-aware lexical graph over the 490 registry records; edge classes remain unresolved candidates.
+- `reconstruction/tests/test_cross_formula_dependency_graph.py` — coverage and regressions against dangling edges, invented edge kinds and false derivation claims.
+- `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md` — preserves Ω² forms, distinct layer evolution functions, Σ source-note tension, overloaded symbols, THE I external R and independent Θ/Ρ/Σ bases.
+- `.github/workflows/reconstruction-ci.yml` — executes the new graph validator.
