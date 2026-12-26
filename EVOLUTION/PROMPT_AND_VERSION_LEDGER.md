@@ -1055,3 +1055,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Recorded Ω Theory's Substrate* dual statement Ω=∞ and Ω=0 (p.32), alongside Ω=0 steady state (p.6) and Ω=∞ self-actualization (p.27). No resolution imposed.
 - Typed terminal function maxima Γ:C=1, Π:M=1, Θ:A=1 separately from global complexity C=0. Γ glossary's unqualified C=0 remains unresolved.
 - Added machine-readable audit, conservative validator, tests and CI step. No source formula or THE I objective changed.
+
+
+### v0.3.74 — Canonical profile/object taxonomy (2026-12-26)
+- Normalized the ten legacy profile-manifest rows into explicit object classes: six heterogeneous conceptual/system objects, one source-layer catalogue and three THE I lifecycle milestones.
+- Preserved legacy IDs; mapped `the_i_eleven_layer_stack` to canonical `source_layer_catalogue_11_aspects` to avoid confusing it with the THE I path evaluator.
+- Substrate* is an ideal terminal-state concept, not an executable agent. The eleven layer names remain conceptual aspects, not proven independent dimensions.
+- Added taxonomy JSON, validator, tests and CI invocation. No source equations, layer order or runtime objective changed.
