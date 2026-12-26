@@ -30,7 +30,23 @@ def build_candidate_reference_impact_audit():
     count=line.count(fid)
     if count:
      refs[fid].append({"path":rel.as_posix(),"line":line_no,"occurrence_count":count,
-      "category":_category(rel.as_posix()),"file_sha256":digest,"snippet":line.strip()[:400]})
+      "category":_category(rel.as_posix()),"reference_kind":"FULL_FORMULA_ID_LITERAL","matched_token":fid,
+      "file_sha256":digest,"snippet":line.strip()[:400]})
+ for cluster in source["records"]:
+  for origin in cluster["formula_origins"]:
+   fid=origin["formula_id"];module=Path(origin["source_module"])
+   module_path=(ROOT/module if module.parts and module.parts[0]=="reconstruction" else ROOT/"reconstruction"/"the_i"/module.name)
+   if not module_path.is_file():continue
+   raw=module_path.read_bytes();module_text=raw.decode("utf-8");digest=hashlib.sha256(raw).hexdigest()
+   local_id=fid.split(".",1)[-1]
+   import re
+   pattern=re.compile(r"(?<![A-Za-z0-9_])"+re.escape(local_id)+r"(?![A-Za-z0-9_])")
+   for line_no,line in enumerate(module_text.splitlines(),1):
+    count=len(pattern.findall(line))
+    if count:
+     refs[fid].append({"path":module_path.relative_to(ROOT).as_posix(),"line":line_no,"occurrence_count":count,
+      "category":"SOURCE_DEFINITION","reference_kind":"SOURCE_MODULE_LOCAL_ID","matched_token":local_id,
+      "file_sha256":digest,"snippet":line.strip()[:400]})
  rows=[]
  for fid in candidate_ids:
   occurrences=refs[fid];categories={}
@@ -63,11 +79,11 @@ def validate_candidate_reference_impact_audit(data=None):
    path=ROOT/ref["path"]
    if not path.is_file():errors.append({"code":"REFERENCE_FILE_MISSING","location":f"{loc}.references[{j}]"})
    if ref.get("line",0)<1 or ref.get("occurrence_count",0)<1:errors.append({"code":"REFERENCE_LOCATOR_INVALID","location":f"{loc}.references[{j}]"})
-   if r["formula_id"] not in ref.get("snippet",""):errors.append({"code":"REFERENCE_SNIPPET_MISSING_FORMULA_ID","location":f"{loc}.references[{j}]"})
+   if ref.get("matched_token") not in ref.get("snippet",""):errors.append({"code":"REFERENCE_SNIPPET_MISSING_MATCHED_TOKEN","location":f"{loc}.references[{j}]"})
    if not isinstance(ref.get("file_sha256"),str) or len(ref["file_sha256"])!=64:errors.append({"code":"REFERENCE_FILE_HASH_INVALID","location":f"{loc}.references[{j}]"})
   unknown.append({"code":"REMOVAL_IMPACT_REQUIRES_HUMAN_REVIEW","location":loc})
  cats={k:sum(r["category_occurrence_counts"].get(k,0) for r in rows) for k in sorted({c for r in rows for c in r["category_occurrence_counts"]})}
- if x.get("candidate_formula_count")!=len(rows) or x.get("reference_occurrence_count")!=sum(r["reference_occurrence_count"] for r in rows):errors.append({"code":"REFERENCE_IMPACT_SUMMARY_MISMATCH"})
+ if x.get("candidate_formula_count")!=len(rows) or x.get("reference_occurrence_count")!=sum(r["reference_occurrence_count"] for r in rows) or x.get("reference_file_count")!=expected["reference_file_count"]:errors.append({"code":"REFERENCE_IMPACT_SUMMARY_MISMATCH"})
  if x.get("category_occurrence_counts")!=cats:errors.append({"code":"CATEGORY_OCCURRENCE_COUNT_MISMATCH"})
  if x.get("status")!="REFERENCE_IMPACT_ONLY":errors.append({"code":"FALSE_REMEDIATION_STATE"})
  return {"validator":"agent-omega.candidate-reference-impact-validation/0.3.62","ok":not errors,
