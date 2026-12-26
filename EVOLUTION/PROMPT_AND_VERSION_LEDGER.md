@@ -150,3 +150,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Corrected Ω² audit statements in commits `5ffeefc53055d8e1ebcc01a71704b0576028014e` and `443baac52e94679ec1bff7a0228320566d4debd0`.
 - Added dossier commit `948bcf4623f14ed186638bfb6bbe270b2fb42142`, blueprint commit `c04d9125f1a4ae311a1254d9f55a626618475a97`, implementation commit `e98ea54e29672ad24dd2e435a191913ff7a237ba`, tests commit `e1edab33b7a6eb3cf17d77b7dcf361d2d8bf90a6`, and test-report commit `8789f9e7045beaeb475d0ddc7f7b4f02df7cf376`.
 - Next gate: recover the original ZIP/source and compare the reconstruction with it. Until then, v0.3.8 remains blocked from compatibility implementation; no original v0.3.7 compatibility is claimed.
+
+
+### Supplemental layer depth-basis discovery (2026-12-26)
+- A broader Library search of the eight layer PDFs identified five additional log-ratio depth formulas beyond the three bases explicitly named in the historical v0.3.7 chat report: Ω², ΦΩ², Γ, Π, and Ψ. Together with Θ, Ρ, and Σ, the inspected layer sources contain eight distinct field-specific log-ratio depth definitions.
+- Ω² also states R_total = R + R_memory; R_memory is described as memory of past recursive states, but its operational definition and relation to the Ω² local/background log-ratio remain unspecified.
+- This is a source-coverage discrepancy, not permission to change the historical v0.3.7 API. The clean-room reconstruction remains limited to EXTERNAL + THETA + RHO + SIGMA because that is the explicit v0.3.7 chat-reported contract. The five other bases are documented as candidates in SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md and are not implemented.
+- Updated the local recovery ZIP to include the supplemental depth-coverage audit. New ZIP SHA-256: 8d4cdf7ed8c842306c1d5cd2539c7a1b72827e9f09002f6aa394424108e639a8.
+- Coverage matrix commit: 342308b120fcda754cc9ec7e845c1b5a9a2a921f; dossier extension commit: de5ce1bede455c63b9394b5636ba40030de15c93; reconstruction-scope README commit: 4c264848ffbeb5530b2826fb13a8491aca110cc1; source-index update commit: fe8baa862f87443783894741187b7dd2ddeb51a7.
