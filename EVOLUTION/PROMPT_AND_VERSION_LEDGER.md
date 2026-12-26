@@ -830,3 +830,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Confirmed the RHO source module docstring says Appendix B duplicates are intentionally excluded, while ten matching Appendix B records are present in that module and also in EXTENDED_ROWS.
 - Proposed review of duplicate rows, but no equation or registry record was deleted or merged. Hypothetical 490→479 is only a projection if one row per cluster were later removed.
 - Validator checks source module text, collection symbols, exact formula IDs, family, namespace, source section, PDF page and v0.3.58 occurrence evidence. CI updated to run it.
+
+
+### v0.3.59 — verified execution
+- CI #398 (`51925578833`) passed: 246 tests; formula registry input-overlap validator 0 errors / 11 UNKNOWN manual-review findings.
+- Confirmed source-module provenance for 22 formula IDs across 11 source-page occurrences; primary registry remains 490 rows. RHO module docstring/data conflict is structurally verified.
+- No source row was deleted, merged, re-keyed or corrected. The hypothetical 490→479 remains an unexecuted proposal only.
