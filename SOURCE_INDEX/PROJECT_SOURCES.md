@@ -577,3 +577,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_collision_pairwise_provenance.py` — pair coverage, cross-corpus preservation and anti-semantic-promotion tests.
 - `reconstruction/reports/COLLISION_PAIRWISE_PROVENANCE_v0.3.59.md` — method, counts and evidence limits.
 - CI #371 (`51925168860`) passed: 235 tests; 26 pairs, 0 errors, 26 semantic UNKNOWN.
+
+
+## v0.3.59 — Registry source-module overlap audit
+- `reconstruction/the_i/formula_registry_input_overlap_audit_v0.3.59.json` — 11 formula-ID pairs with source module, collection, family, namespace, section and page provenance.
+- `reconstruction/the_i/formula_registry_input_overlap_audit.py` — validates exact formula rows against their source modules and registry composition.
+- `reconstruction/tests/test_formula_registry_input_overlap_audit.py` — overlap coverage and no-remediation regression tests.
+- `reconstruction/reports/FORMULA_REGISTRY_INPUT_OVERLAP_AUDIT_v0.3.59.md` — documents RHO docstring conflict and candidate remediation.
+- CI executes the source-module overlap validator.
