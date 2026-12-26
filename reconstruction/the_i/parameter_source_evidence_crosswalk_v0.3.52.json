@@ -134,8 +134,8 @@
         "PSEM10-AGENT-CSELF"
       ],
       "evidence_formula_ids": [
-        "AGENT_OMEGA.SELF_STATE_INTEGRAL",
-        "AGENT_OMEGA.OMEGA_PROCESS_RATE"
+        "AGENT_OMEGA.OMEGA_PROCESS_RATE",
+        "AGENT_OMEGA.SELF_STATE_INTEGRAL"
       ],
       "status": "MIXED_FORMULA_BINDINGS",
       "semantic_status": "UNKNOWN",
