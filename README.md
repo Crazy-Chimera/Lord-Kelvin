@@ -272,3 +272,11 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 ### v0.3.59 verified CI
 - CI #371 (`51925168860`) passed with 235 tests and all validators.
 - 26 pairwise provenance records: 1 cross-corpus, 7 cross-layer, 7 same-document/different-page, 10 same-page/different-section, 1 same-source-context. All remain semantic UNKNOWN / NO_MERGE.
+
+
+## v0.3.60 — Duplicate registry-entry candidate matrix
+- Added `reconstruction/the_i/duplicate_registry_candidate_matrix.py`, tests and report.
+- Cross-checks 11 physical-page clusters: 22 registry formula IDs map to 11 extracted literal occurrences (10 clusters on Ρ p.22, one on ΦΩ² p.19).
+- Verifies formula IDs, layer, source document/page/section, expression fingerprints, PDF manifest hashes and pairwise collision membership.
+- These are high-priority review candidates only. All remain UNREVIEWED / UNKNOWN / NO_MERGE; no registry rows or IDs are removed or merged.
+- CI executes the candidate-matrix validator.
