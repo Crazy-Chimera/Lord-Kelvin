@@ -544,3 +544,13 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI run #52 passed on the first integrated snapshot. After correcting the life-law registry identifier to `OMEGA2.LIFE_ACCUMULATION`, CI run #53 (ID `51919195320`, commit `df8ed1af4d6c0fc519dea84e2f00e0dc2120e9c0`) also passed: Python 3.11 compileall, 101 unittest tests, contract validator, parameter validator, occurrence validator and formula-contract validator.
 - Run #53 validator outputs: formula contracts 490, 0 errors, 490 UNKNOWN; occurrence validator 0 errors, 1,354 UNKNOWN; parameter validator 0 errors, 91 UNKNOWN. No resolved formula types or dimensional PASS results were produced.
 - No source equation, THE I objective, profile runtime or empirical claim was changed or validated.
+
+
+### v0.3.41 — Cross-formula dependency and consistency audit (2026-12-26)
+- Added `reconstruction/the_i/cross_formula_dependency_graph.py`, a conservative graph over the literal equation registry, with nodes retaining formula ID, layer, namespace, source document/page/section and original expression.
+- Added distinct edge classes for literal symbol references, candidate function inputs, candidate derivative/integral relationships, source-note tensions and unspecified cross-formula relationships. Shared-state observations are non-directional candidates represented as paired edges.
+- Added `reconstruction/tests/test_cross_formula_dependency_graph.py` and `reconstruction/reports/CROSS_FORMULA_DEPENDENCY_AUDIT_v0.3.41.md`.
+- Preserved Ω² integral, general ODE and life-specific law as separate records; retained distinct layer evolution formulae and their different functions/multipliers; retained the Σ source-note tension without correction.
+- Preserved overloaded R/C/S/A/Α/Ω/Σ, THE I external R separation, and independent Θ/Ρ/Σ depth bases. No profile conversion, semantic equivalence, causality, derivation or mathematical validity is asserted.
+- Updated CI to execute the new graph validator. CI result is pending; code presence is not test success.
+- No source equations, objective/runtime behavior, source PDFs or empirical claims were changed or validated.
