@@ -522,3 +522,11 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 ### v0.3.73 — Primary-layer PDF live evidence
 - Recorded the live 31/31 primary-layer PDF locator token-presence run as machine-readable evidence, including all 31 physical page locators, tool version and limitations.
 - Direct execution used the 11 uploaded primary-layer PDFs in the session runtime. It is not a full transcription check of all 490 equations; GitHub CI only tests the verifier synthetically because uploaded PDFs are not repository assets.
+
+
+### v0.3.73 — Substrate* state and layer-ontology audit
+- Re-extracted the eleven primary layer PDFs and found multiple explicit statements that ΦΩ², Γ, Π, Θ, Ρ, Σ and ΙΩΤΑ are not separate entities/dimensions/additional layers. Keep the 11-name source catalogue, but do not assume 11 independent ontological coordinates.
+- ΙΩΤΑ's defining integral has ten input variables Φ through Σ; ΙΩΤΑ is described as the unifying whole/meta-aspect. Treat catalogue as ten input aspects plus an ΙΩΤΑ unifying principle, pending formal semantics.
+- Preserved Ω=∞ and Ω=0 as dual Substrate* claims in Ω Theory; no numeric resolution is imposed.
+- Added typed terminal-condition distinctions for Γ convergence C=1, Π meaning M=1, Θ autognosis A=1 and global complexity C=0; Γ glossary C binding remains unresolved.
+- Added JSON audit, validator, tests and CI step. No source equations or runtime objective changed.
