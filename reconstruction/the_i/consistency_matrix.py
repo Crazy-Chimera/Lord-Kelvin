@@ -9,9 +9,9 @@ from collections import Counter, defaultdict
 from .cross_formula_dependency_graph import build_dependency_graph, validate_dependency_graph, TOKENS
 from .equation_registry import EQUATIONS
 
-TOKEN_RE = re.compile(r"(?<![\\w])(?:" + "|".join(re.escape(x) for x in sorted(TOKENS,key=len,reverse=True)) + r")(?![\\w])")
-FUNCTION_RE = re.compile(r"([A-Za-zΑ-Ωα-ω_][\\wΑ-Ωα-ω²]*)\\s*\\(")
-DERIVATIVE_RE = re.compile(r"(?:d|∂)\\s*([^=/]+?)\\s*/\\s*d[tτ]")
+TOKEN_RE = re.compile(r"(?<![\w])(?:" + "|".join(re.escape(x) for x in sorted(TOKENS,key=len,reverse=True)) + r")(?![\w])")
+FUNCTION_RE = re.compile(r"([A-Za-zΑ-Ωα-ω_][\wΑ-Ωα-ω²]*)\s*\(")
+DERIVATIVE_RE = re.compile(r"(?:d|∂)\s*([^=/]+?)\s*/\s*d[tτ]")
 
 def build_consistency_matrix():
     graph=build_dependency_graph()
