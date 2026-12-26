@@ -6,13 +6,13 @@ Date: 2026-12-26
 
 Reviewed the complete supplied `4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf`: 56 physical pages. Formula-bearing main-text passages were reviewed across pp.4–50, and Appendix B pp.54–55 was used as the deduplication baseline.
 
-The unified equation registry advances from 211 to 237 records through 26 additional page-located ΦΩ² source records.
+The unified equation registry advances from 211 to 236 records through 25 additional page-located ΦΩ² source records.
 
 ## Implementation
 
-- `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 26 in-body source rows.
+- `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py` — 25 in-body source rows.
 - `reconstruction/the_i/equation_registry.py` — imports and integrates the new rows.
-- `reconstruction/tests/test_equation_registry.py` — expects 237 records and checks each new identifier's layer, page, section, expression, and namespace.
+- `reconstruction/tests/test_equation_registry.py` — expects 236 records and checks each new identifier's layer, page, section, expression, and namespace.
 
 ## New source families
 
@@ -32,7 +32,7 @@ The new records cover:
 
 The Appendix B equations already represented in the registry were not re-added merely because they occur in the body. These include the core field definition, resonance function, base field evolution, logistic growth, damping, feedback, spectrum, fundamental frequency, information-log relation, baseline consciousness product, dark-energy relation, expansion relation, Bell violation, coherence time, and observer-effect equation.
 
-The Bell prediction in §14.1.1 is included as a body-source provenance record only if its source-specific expression is not already present as an identical Appendix B record; the row is deliberately retained as an explicit page-located test statement and should be treated as source provenance, not a second independent law.
+The Bell prediction in §14.1.1 is not duplicated because its expression is already represented in the Appendix B registry.
 
 ## Source ambiguities and mathematical audit
 
