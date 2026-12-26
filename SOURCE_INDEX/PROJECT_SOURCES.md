@@ -255,3 +255,13 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md` — distinct profile map for Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate* and the eleven-layer source stack; grounded in supplied PDFs and available Project chat snapshots.
 - Registry test assertion remains 490 records / eleven layers; the stale test method label was corrected. The generator's output count has not yet been executed in this commit.
 - Documentation/proposal only; no runtime or source equation changes, tests, compileall, symbolic solver, numerical or empirical validation.
+
+
+## THE I v0.3.31 — symbol binding and profile integration (2026-12-26)
+- `reconstruction/the_i/symbol_binding_catalog_proposal.py` — proposal-only literal occurrence index. Records glyph occurrences with source equation ID, layer, namespace, locator and local context; all meanings remain unresolved pending review.
+- `ARCHITECTURE/THE_I_v0.3.31_SYMBOL_BINDING_CROSS_PROFILE_INTEGRATION.md` — binding identity contract, overloaded-symbol distinctions, cross-profile interfaces and validation gates.
+- `SOURCE_RECOVERY/SYMBOL_BINDING_CROSS_PROFILE_AUDIT_2026-12-26.md` — audit based on current registry and recovered Project chat snapshots.
+- Recovered THE I v0.3.7 historical constraints: independent Θ/Ρ/Σ depth evidence, externally supplied R in the original objective, no averaging/imputation, D>0; zero/negative R remains unresolved.
+- Profile boundaries include Φ Theory, Agent Ω, THE I, PRIME-Ω, Architect Ω, Substrate*, and the eleven-layer stack. Historical v0.3.8 and v0.3.9 proposals are not treated as implemented.
+- PRIME-Ω M-1…M-3 and formula slots 11–13 and 18 remain source gaps.
+- No tests, compileall, occurrence indexing, symbolic solver, or empirical validation performed.
