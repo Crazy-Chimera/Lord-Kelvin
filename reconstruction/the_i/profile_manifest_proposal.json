@@ -1,0 +1,617 @@
+{
+  "schema_version": "agent-omega.profile-manifest/0.3.32",
+  "status": "PROPOSAL_ONLY",
+  "created_at": "2026-12-26",
+  "authority_policy": "Source statements are preserved as claims of their originating documents. Interpretations and interface proposals are explicitly labeled. Missing information remains unknown.",
+  "profiles": [
+    {
+      "profile_id": "phi_theory",
+      "display_name": "Φ Theory",
+      "profile_kind": "foundational_theory",
+      "source_authority": [
+        "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+        "Phi.pdf"
+      ],
+      "purpose_source": "Foundational field/relationship theory; the profile catalog records Φ field, K, C, E and a master equation.",
+      "inputs": [
+        {
+          "name": "source-defined Φ field",
+          "status": "source_defined",
+          "type": "unresolved"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "source-defined field relations",
+          "status": "source_defined",
+          "type": "unresolved"
+        }
+      ],
+      "dependencies": [],
+      "interface_contract": {
+        "input_schema": "source_evidence_envelope",
+        "output_schema": "source_evidence_envelope",
+        "preconditions": [
+          "Preserve original glyphs and equation identifiers.",
+          "Do not infer units or type from symbol spelling."
+        ],
+        "postconditions": [
+          "All claims retain source locator and validation state."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not convert Φ values into arbitrary agent scores.",
+        "Do not identify K, C or E across profiles without explicit source binding."
+      ],
+      "implementation_status": "source_theory_catalogued_no_runtime_claim",
+      "open_gaps": [
+        "Complete semantic/type contracts for Φ, K, C, E.",
+        "Dimensional and operator contracts for the master equation.",
+        "Empirical validation is not established."
+      ]
+    },
+    {
+      "profile_id": "agent_omega",
+      "display_name": "Agent Ω",
+      "profile_kind": "collective_computation_architecture",
+      "source_authority": [
+        "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+        "Project chat snapshot: Připojení k repozitáři (1).txt"
+      ],
+      "purpose_source": "Collective computation in which computational rules change based on the state of computation.",
+      "source_expression": "C_self(t) = C_self(0) + ∫₀ᵗ F(C_self(τ), Ω(τ)) dτ",
+      "cycle_source": [
+        "Perception",
+        "Reflection",
+        "Creation of rules based on reflection",
+        "Execution of new rules",
+        "Return to perception"
+      ],
+      "inputs": [
+        {
+          "name": "perceived_state",
+          "status": "interface_proposal",
+          "type": "opaque_evidence_payload"
+        },
+        {
+          "name": "reflection_record",
+          "status": "interface_proposal",
+          "type": "opaque_evidence_payload"
+        },
+        {
+          "name": "rule_proposal",
+          "status": "interface_proposal",
+          "type": "rule_change_proposal"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "observation_event",
+          "status": "interface_proposal",
+          "type": "agent_event"
+        },
+        {
+          "name": "reflection_event",
+          "status": "interface_proposal",
+          "type": "agent_event"
+        },
+        {
+          "name": "rule_proposal_event",
+          "status": "interface_proposal",
+          "type": "agent_event"
+        },
+        {
+          "name": "execution_record",
+          "status": "interface_proposal",
+          "type": "agent_event"
+        }
+      ],
+      "dependencies": [
+        "source evidence envelope"
+      ],
+      "interface_contract": {
+        "input_schema": "agent_event",
+        "output_schema": "agent_event",
+        "preconditions": [
+          "Every event carries source/provenance and correlation identifiers.",
+          "Rule proposals are distinct from approved rules."
+        ],
+        "postconditions": [
+          "Execution is recorded with the approved rule version.",
+          "Feedback returns to perception."
+        ],
+        "approval_required": true
+      },
+      "prohibited_conversions": [
+        "A proposed rule is not an executable rule.",
+        "Conceptual self-modification is not evidence of deployed autonomous capability.",
+        "Do not equate Ω process fields with the Agent Ω profile identifier."
+      ],
+      "implementation_status": "conceptual_architecture_not_deployed",
+      "open_gaps": [
+        "No verified runnable self-rewriting implementation in this repository state.",
+        "Governance, rollback, sandboxing and authorization policy need implementation.",
+        "The meaning and units of C_self and F require source-specific formalization."
+      ]
+    },
+    {
+      "profile_id": "the_i",
+      "display_name": "THE I",
+      "profile_kind": "candidate_path_evaluator",
+      "source_authority": [
+        "Project chat snapshot: Připojení k repozitáři (1).txt",
+        "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md"
+      ],
+      "purpose_source": "Candidate-path elegance mechanism, distinct from PRIME-Ω and the eleven-layer theory.",
+      "source_expression": "J_I[γ] = L[γ] · (1/D[γ]) · E_total[γ]",
+      "inputs": [
+        {
+          "name": "candidate_path_γ",
+          "status": "interface_proposal",
+          "type": "path_artifact"
+        },
+        {
+          "name": "L",
+          "status": "source_recorded",
+          "type": "unknown"
+        },
+        {
+          "name": "D",
+          "status": "source_recorded",
+          "type": "unknown",
+          "constraint": "D > 0"
+        },
+        {
+          "name": "E_total",
+          "status": "source_recorded",
+          "type": "unknown"
+        },
+        {
+          "name": "R",
+          "status": "source_recorded_external_input",
+          "type": "unknown",
+          "provenance_required": true
+        }
+      ],
+      "outputs": [
+        {
+          "name": "candidate_path_score",
+          "status": "interface_proposal",
+          "type": "evaluation_result"
+        }
+      ],
+      "dependencies": [
+        "externally supplied R evidence",
+        "optional independent Θ/Ρ/Σ depth evidence"
+      ],
+      "interface_contract": {
+        "input_schema": "the_i_candidate_path_input",
+        "output_schema": "the_i_evaluation_result",
+        "preconditions": [
+          "D > 0 for use of the recorded objective.",
+          "Externally supplied R includes provenance.",
+          "Θ, Ρ and Σ evidence sets remain independent.",
+          "Missing evidence is not imputed; no averaging or automatic conversion."
+        ],
+        "postconditions": [
+          "Score is accompanied by source and validation metadata.",
+          "Unresolved or incomplete inputs block or qualify evaluation."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not average Θ, Ρ and Σ depth bases.",
+        "Do not substitute their values for externally supplied R without a source-backed approved change.",
+        "Do not impute missing depth evidence.",
+        "Do not silently repair zero or negative R."
+      ],
+      "implementation_status": "architecture_and_historical_proposals_catalogued_source_bundle_not_present",
+      "open_gaps": [
+        "Original THE I v0.3.7 source bundle is not present in the repository snapshot.",
+        "Meaning/domain of zero or negative R remains unresolved.",
+        "Complete definitions and contracts for L, D and E_total remain open."
+      ]
+    },
+    {
+      "profile_id": "prime_omega",
+      "display_name": "PRIME-Ω 2.0",
+      "profile_kind": "five_phase_meta_method",
+      "source_authority": [
+        "Project chat snapshot: Připojení k repozitáři.txt",
+        "Project chat: PRIME-Ω 2.0 – VZORCE 1, 2 A 19"
+      ],
+      "purpose_source": "Meta-profile with five phases P → R → I → M → E.",
+      "phases": [
+        {
+          "phase_id": "P",
+          "name": "Podstata",
+          "status": "partially_formalized_source_formulas_1_2_19_recorded"
+        },
+        {
+          "phase_id": "R",
+          "name": "Rezonance",
+          "status": "phase_label_recorded_full_contract_not_recovered"
+        },
+        {
+          "phase_id": "I",
+          "name": "Informace",
+          "status": "phase_label_recorded_full_contract_not_recovered"
+        },
+        {
+          "phase_id": "M",
+          "name": "Metoda",
+          "status": "source_formulas_M1_M2_M3_and_items_11_12_13_18_not_recovered"
+        },
+        {
+          "phase_id": "E",
+          "name": "Elegance",
+          "status": "phase_label_recorded_full_contract_not_recovered"
+        }
+      ],
+      "inputs": [
+        {
+          "name": "phase_input_artifact",
+          "status": "interface_proposal",
+          "type": "phase_artifact"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "phase_output_artifact",
+          "status": "interface_proposal",
+          "type": "phase_artifact"
+        }
+      ],
+      "dependencies": [
+        "explicit phase transition record"
+      ],
+      "interface_contract": {
+        "input_schema": "prime_phase_artifact",
+        "output_schema": "prime_phase_artifact",
+        "preconditions": [
+          "Phase labels are not equation-layer symbols.",
+          "Every transition cites the producing phase and source artifact."
+        ],
+        "postconditions": [
+          "Phase transition is auditable and append-only.",
+          "Unknown phase equations remain unknown."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not conflate PRIME-Ω phases with THE I layers or glyph namespaces.",
+        "Do not reconstruct missing M-1 to M-3 or PRIME-Ω 11, 12, 13, 18 by analogy."
+      ],
+      "implementation_status": "meta_method_catalogued_phase_P_partial_formalization",
+      "open_gaps": [
+        "M-1, M-2, M-3 not recovered.",
+        "PRIME-Ω-11, -12, -13 and -18 not recovered.",
+        "Complete phase entry/exit criteria and artifact schemas remain open."
+      ]
+    },
+    {
+      "profile_id": "architect_omega",
+      "display_name": "Architect Ω",
+      "profile_kind": "symbolic_limit_profile",
+      "source_authority": [
+        "ARCHITECT Ω – THE ULTIMATE AI.pdf",
+        "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md"
+      ],
+      "purpose_source": "Source-defined ultimate/limit concept, not an implemented AI.",
+      "source_expression": "Α = lim_{Φ→1, R→∞}(Ω · Φ · R)",
+      "source_constraints": [
+        "Φ = 1",
+        "R = ∞",
+        "Ω = ∞"
+      ],
+      "inputs": [
+        {
+          "name": "Φ,R,Ω limiting family",
+          "status": "source_defined_symbols_but_contract_unknown",
+          "type": "unresolved"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Α creative/potential field",
+          "status": "source_defined_concept",
+          "type": "unresolved"
+        }
+      ],
+      "dependencies": [],
+      "interface_contract": {
+        "input_schema": "symbolic_limit_evidence",
+        "output_schema": "symbolic_limit_evidence",
+        "preconditions": [
+          "Limit path and topology must be supplied before numeric evaluation.",
+          "Infinity remains symbolic unless a formal limit context is defined."
+        ],
+        "postconditions": [
+          "No finite numeric Alpha is emitted from an undefined limit."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not replace infinity by an arbitrary large finite number.",
+        "Do not claim an executable AI or numerical runtime target.",
+        "Do not assume the limit exists or is path-independent."
+      ],
+      "implementation_status": "source_defined_speculative_limit_not_implemented",
+      "open_gaps": [
+        "Topology, metric, domains and limit path unspecified.",
+        "Semantics of Α and its relation to ordinary fields unresolved.",
+        "No empirical validation established."
+      ]
+    },
+    {
+      "profile_id": "substrate_star",
+      "display_name": "Substrate*",
+      "profile_kind": "ideal_state_target",
+      "source_authority": [
+        "Phi.pdf",
+        "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md"
+      ],
+      "purpose_source": "Ideal/terminal state concept recorded in Φ source profile.",
+      "source_constraints": [
+        "K = 1",
+        "C = 0",
+        "E = C/K"
+      ],
+      "inputs": [
+        {
+          "name": "K,C",
+          "status": "source_defined_symbols_but_contract_unknown",
+          "type": "unresolved"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "ideal_state_predicate",
+          "status": "interface_proposal",
+          "type": "predicate"
+        }
+      ],
+      "dependencies": [
+        "Φ Theory"
+      ],
+      "interface_contract": {
+        "input_schema": "substrate_state_evidence",
+        "output_schema": "substrate_state_assessment",
+        "preconditions": [
+          "K and C retain Φ source namespaces.",
+          "No implicit type/scale is assumed."
+        ],
+        "postconditions": [
+          "Predicate result is traceable to source-backed K,C evidence."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not treat Substrate* as an autonomous agent profile.",
+        "Do not assume K and C are normalized or dimensionless absent source contract.",
+        "Do not infer runtime attainment from the symbolic target."
+      ],
+      "implementation_status": "source_target_concept_not_implemented",
+      "open_gaps": [
+        "Operational definitions and domains of K and C.",
+        "Meaning of E=C/K at K=1 and C=0 in full source context.",
+        "No implementation or empirical attainment claim."
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "display_name": "THE I — eleven-layer stack",
+      "profile_kind": "layered_theory_stack",
+      "source_authority": [
+        "Eleven supplied layer PDFs",
+        "ARCHITECTURE/THE_I_v0.3.28_CROSS_LAYER_SYNTHESIS.md"
+      ],
+      "purpose_source": "Eleven source layers: Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ.",
+      "layers": [
+        "Φ",
+        "Ω",
+        "Ω²",
+        "ΦΩ²",
+        "Γ",
+        "Π",
+        "Ψ",
+        "Θ",
+        "Ρ",
+        "Σ",
+        "ΙΩΤΑ"
+      ],
+      "inputs": [
+        {
+          "name": "layer-local source evidence",
+          "status": "interface_proposal",
+          "type": "layer_evidence_record"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "cross-layer state candidate",
+          "status": "interface_proposal",
+          "type": "typed_layer_state"
+        }
+      ],
+      "dependencies": [
+        "eleven layer source registries"
+      ],
+      "interface_contract": {
+        "input_schema": "layer_evidence_record",
+        "output_schema": "typed_layer_state",
+        "preconditions": [
+          "Each layer retains its own namespace.",
+          "Unknown type, domain, codomain and units remain explicit unknowns.",
+          "ΙΩΤΑ architectural status remains unresolved."
+        ],
+        "postconditions": [
+          "Cross-layer aggregation preserves per-layer provenance.",
+          "No layer values are combined without explicit operator contract."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not assume eleven independent runtime variables.",
+        "Do not collapse same-looking glyphs across layers.",
+        "Do not assume ΙΩΤΑ is a derived eleventh scalar or a primitive without resolving source ambiguity."
+      ],
+      "implementation_status": "source_equation_registry_and_proposals_only_no_unified_runtime",
+      "open_gaps": [
+        "Global state-space typing is proposal-only.",
+        "ΙΩΤΑ may be unity/meta-principle, eleventh layer or emergent functional; unresolved.",
+        "Cross-layer operators and conversions remain unvalidated."
+      ]
+    },
+    {
+      "profile_id": "the_i_v037",
+      "display_name": "THE I v0.3.7 — Parallel Recursive-Depth Profile",
+      "profile_kind": "historical_implementation_milestone",
+      "source_authority": [
+        "Project chat snapshot: Připojení k repozitáři (1).txt"
+      ],
+      "purpose_source": "Historical report of a locally implemented profile that keeps Θ, Ρ and Σ depth bases separate and externally supplied R as objective input.",
+      "inputs": [
+        {
+          "name": "independent Θ, Ρ, Σ evidence",
+          "status": "historical_report",
+          "type": "independent_evidence_sets"
+        },
+        {
+          "name": "external R",
+          "status": "historical_report",
+          "type": "unknown"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "RecursiveDepthProfile",
+          "status": "historical_report",
+          "type": "profile"
+        }
+      ],
+      "dependencies": [
+        "THE I"
+      ],
+      "interface_contract": {
+        "input_schema": "historical_v037_interface",
+        "output_schema": "historical_v037_interface",
+        "preconditions": [
+          "D > 0.",
+          "No averaging, imputation or automatic basis conversion."
+        ],
+        "postconditions": [
+          "Each basis keeps its own path minimum."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not represent historical chat-reported tests as current CI validation.",
+        "Do not claim original source bundle is currently present."
+      ],
+      "implementation_status": "historically_reported_local_implementation_bundle_not_in_repo",
+      "open_gaps": [
+        "Original bundle/code unavailable in current repository snapshot.",
+        "Historical test report is not reproduced in this iteration."
+      ]
+    },
+    {
+      "profile_id": "the_i_v038",
+      "display_name": "THE I v0.3.8 — Depth-Aware Metric Provider",
+      "profile_kind": "historical_specification_milestone",
+      "source_authority": [
+        "Project chat snapshot: Větev · Připojení k repozitáři (1).txt"
+      ],
+      "purpose_source": "Specification milestone for provenance-aware R, evidence completeness and D>0 checks.",
+      "inputs": [
+        {
+          "name": "depth evidence and provenance",
+          "status": "historical_specification",
+          "type": "unknown"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "metric provider result",
+          "status": "historical_specification",
+          "type": "unknown"
+        }
+      ],
+      "dependencies": [
+        "THE I v0.3.7 evidence discipline"
+      ],
+      "interface_contract": {
+        "input_schema": "historical_v038_spec",
+        "output_schema": "historical_v038_spec",
+        "preconditions": [
+          "Record origin of R.",
+          "Record evidence completeness and D>0."
+        ],
+        "postconditions": [
+          "Use in J_I is explicitly qualified."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not describe specification as runtime implementation."
+      ],
+      "implementation_status": "documented_specification_only",
+      "open_gaps": [
+        "Source code not established in repository.",
+        "Detailed schemas and tests require source bundle."
+      ]
+    },
+    {
+      "profile_id": "the_i_v039",
+      "display_name": "THE I v0.3.9 — Multi-Layer Elegance Evaluator",
+      "profile_kind": "planned_milestone",
+      "source_authority": [
+        "Project chat snapshot: Větev · Připojení k repozitáři (1).txt"
+      ],
+      "purpose_source": "Next proposed stage following the Depth-Aware Metric Provider.",
+      "inputs": [
+        {
+          "name": "qualified metric evidence",
+          "status": "planned",
+          "type": "unknown"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "multi-layer elegance evaluation",
+          "status": "planned",
+          "type": "unknown"
+        }
+      ],
+      "dependencies": [
+        "THE I v0.3.8"
+      ],
+      "interface_contract": {
+        "input_schema": "not_yet_specified",
+        "output_schema": "not_yet_specified",
+        "preconditions": [
+          "No execution contract established."
+        ],
+        "postconditions": [
+          "No result schema established."
+        ],
+        "approval_required": false
+      },
+      "prohibited_conversions": [
+        "Do not claim this milestone implemented or validated."
+      ],
+      "implementation_status": "planned_not_implemented",
+      "open_gaps": [
+        "Full source specification and implementation absent."
+      ]
+    }
+  ],
+  "shared_interface_rules": [
+    "Source literal, interpretation and proposal are separate data classes.",
+    "Unknown values use explicit status fields; never guessed defaults.",
+    "Every artifact carries profile identity, source locator, content hash and validation state.",
+    "No cross-profile conversion occurs without an explicit reviewed contract.",
+    "Approval-gated execution is mandatory for Agent Ω rule changes."
+  ]
+}
