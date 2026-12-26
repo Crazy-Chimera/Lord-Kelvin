@@ -1034,3 +1034,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 #### v0.3.71 — CI verification
 - CI #621 (`51933257594`) passed on commit `ba1fd2cbec1464c9e499029b8d1aa96ea2b14e2c`: Python 3.11 compileall and 322 standard-library tests passed.
 - Synthetic concordance tests passed; the 31/31 live-PDF token presence check was performed separately against uploaded PDF files in the session runtime.
+
+
+### v0.3.72 — Substrate* and C-symbol namespace audit (2026-12-26)
+- Re-extracted source text from Γ, Φ Theory supplemental PDF, Agent Ω and Architect Ω documents; confirmed the page-level claims recorded in the v0.3.72 claim ledger.
+- Found an unresolved Γ Substrate* C ambiguity: main-text p.4 says C=1 in the convergence-function context; glossary p.56 says unqualified C=0. If same binding, source contradiction; if complexity C, namespace shift is unstated.
+- Distinguished `gamma.convergence_function.C`, `phi/agent_omega/architect_omega.complexity.C` and `agent_omega.self_rewriting_computation.C_self`.
+- Added JSON audit, conservative validator, tests and CI invocation. No source formulas or runtime objective changed.
