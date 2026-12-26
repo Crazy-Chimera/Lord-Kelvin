@@ -21,6 +21,9 @@ class DuplicateRegistryCandidateMatrixTests(unittest.TestCase):
  def test_validator_rejects_formula_id_mutation(self):
   x=build_duplicate_registry_candidate_matrix();x["clusters"][0]["formula_ids"][0]="NOT_A_FORMULA"
   self.assertFalse(validate_duplicate_registry_candidate_matrix(x)["ok"])
+ def test_validator_rejects_source_page_hash_mutation(self):
+  x=build_duplicate_registry_candidate_matrix();x["clusters"][0]["source_page_raw_sha256"]="0"*64
+  self.assertFalse(validate_duplicate_registry_candidate_matrix(x)["ok"])
  def test_validator_rejects_merge_decision(self):
   x=build_duplicate_registry_candidate_matrix();x["clusters"][0]["merge_decision"]="MERGE"
   self.assertFalse(validate_duplicate_registry_candidate_matrix(x)["ok"])
