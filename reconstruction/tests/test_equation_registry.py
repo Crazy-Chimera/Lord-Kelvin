@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_210_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 210)
+    def test_catalogue_contains_211_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 211)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -157,6 +157,7 @@ class SourceEquationRegistryTests(unittest.TestCase):
     def test_omega2_in_body_equations_have_source_locators(self):
         expected = {
             "OMEGA2.BOOTSTRAP": (1, "Opening / Bootstrap condition"),
+            "OMEGA2.REALITY_SYNTHESIS": (2, "§0.2.1"),
             "OMEGA2.TIME_ARROW": (7, "§3.2.1"),
             "OMEGA2.SUBSTRATE_LIMIT": (8, "§3.4.1–3.4.2"),
             "OMEGA2.MEASUREMENT_COLLAPSE": (8, "§4.2.1"),
