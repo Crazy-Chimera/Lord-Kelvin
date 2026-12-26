@@ -15,6 +15,10 @@ __all__ = [
     "EvolutionResult", "RejectedCandidate", "ScoredCandidate", "m_operator",
     "LayerMetricEvidence", "MetricEvidence", "MetricProvider", "MetricProviderOutput",
     "path_fingerprint", "validate_metric_output",
+    "RawFieldObservation", "RawStateRecord", "LayerIntegralIncrement",
+    "RawEdgeRecord", "RawFieldValidation", "validate_state_record", "build_metric_output",
 ]
 
 from .metric_provider import LayerMetricEvidence, MetricEvidence, MetricProvider, MetricProviderOutput, path_fingerprint, validate_metric_output
+
+from .raw_fields import RawFieldObservation, RawStateRecord, LayerIntegralIncrement, RawEdgeRecord, RawFieldValidation, validate_state_record, build_metric_output
