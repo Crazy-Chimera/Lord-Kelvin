@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent-omega.execution-evidence-package/0.3.92",
+  "title": "Agent Omega Execution Evidence Package v0.3.92",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_id", "evidence_items", "contract_links"],
+  "properties": {
+    "contract_id": {"type": "string", "minLength": 1},
+    "evidence_items": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["evidence_id", "kind", "subject_ref", "artifact_ref", "sha256", "collected_at", "producer_id", "independence_group"],
+        "properties": {
+          "evidence_id": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["FIT", "AUTHORIZATION", "IMPLEMENTATION", "EXECUTION", "OUTPUT", "INDEPENDENT_VALIDATION", "FAILURE_ROLLBACK", "FALLBACK"]},
+          "subject_ref": {"type": "string", "minLength": 1},
+          "artifact_ref": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "collected_at": {"type": "string", "minLength": 1},
+          "producer_id": {"type": "string", "minLength": 1},
+          "independence_group": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "contract_links": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "fit_evidence_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "authorization_ref": {"type": ["string", "null"]},
+        "implementation_ref": {"type": ["string", "null"]},
+        "execution_evidence_ref": {"type": ["string", "null"]},
+        "output_artifact_ref": {"type": ["string", "null"]},
+        "validation_evidence_ref": {"type": ["string", "null"]},
+        "failure_evidence_ref": {"type": ["string", "null"]},
+        "fallback_authorization_ref": {"type": ["string", "null"]}
+      }
+    }
+  }
+}
