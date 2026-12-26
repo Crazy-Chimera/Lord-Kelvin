@@ -23,3 +23,10 @@ These are audit findings and open questions, not all proven mathematical contrad
 
 ## Next gate
 Resolve evidence ownership and semantics through source-backed review. Recover complete historical THE I chat transcripts if possible, establish versioned external-corpus equation registries, and obtain an explicit source-level decision on the Φ E=C/K naming and optimization convention.
+
+
+## Executed CI evidence
+- CI run #141 (`51922172223`) passed on documentation-updated HEAD `8460456eac81e895567865983d38d70a78fbec06`.
+- 138 tests passed; compileall and all configured validators succeeded.
+- Discrepancy validator: 10 findings, 0 structural errors, 10 UNKNOWN findings, 19 unique parameter records covered across 31 references.
+- This confirms audit coverage and unresolved-state enforcement only; it does not resolve any semantic discrepancy.
