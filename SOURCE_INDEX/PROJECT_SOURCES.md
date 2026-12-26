@@ -399,3 +399,8 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_source_page_binding_audit.py` — source evidence coverage and anti-overclaim regression tests.
 - `reconstruction/reports/SOURCE_PAGE_BINDING_AUDIT_v0.3.47.md` — results and source-evidence limitations.
 - `.github/workflows/reconstruction-ci.yml` — executes the source-page evidence validator.
+
+
+### v0.3.47 validation note
+- CI #124 (`51921911721`): 134 tests passed; source-page evidence validator 0 errors, 6 UNKNOWN semantic bindings, 6 formula excerpts and 8 candidate parameter records.
+- Φ source's E=C/K naming/optimization-direction tension is explicitly retained in the report; no formula correction is made.
