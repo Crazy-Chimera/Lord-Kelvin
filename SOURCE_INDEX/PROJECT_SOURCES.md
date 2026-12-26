@@ -620,7 +620,12 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 
 ## v0.3.62 — Duplicate candidate source-reference and locator audits
 - `reconstruction/the_i/candidate_reference_impact_audit.py` — indexes 22 candidate formula-ID text references by file, line, hash and category; no removal decision.
-- `reconstruction/tests/test_candidate_reference_impact_audit.py` — coverage and anti-removal tests.\n- `reconstruction/reports/CANDIDATE_REFERENCE_IMPACT_AUDIT_v0.3.62.md` — describes literal reference scope and limitations.\n- `reconstruction/the_i/rho_appendix_locator_crosswalk.py` — crosswalks ten Ρ Appendix B numeric/named source-section locator pairs against the PDF page occurrence index.\n- `reconstruction/tests/test_rho_appendix_locator_crosswalk.py` and `reconstruction/reports/RHO_APPENDIX_LOCATOR_CROSSWALK_v0.3.62.md` — crosswalk tests and source interpretation.\n- CI executes both v0.3.62 audits.\n
+- `reconstruction/tests/test_candidate_reference_impact_audit.py` — coverage and anti-removal tests.
+- `reconstruction/reports/CANDIDATE_REFERENCE_IMPACT_AUDIT_v0.3.62.md` — describes literal reference scope and limitations.
+- `reconstruction/the_i/rho_appendix_locator_crosswalk.py` — crosswalks ten Ρ Appendix B numeric/named source-section locator pairs against the PDF page occurrence index.
+- `reconstruction/tests/test_rho_appendix_locator_crosswalk.py` and `reconstruction/reports/RHO_APPENDIX_LOCATOR_CROSSWALK_v0.3.62.md` — crosswalk tests and source interpretation.
+- CI executes both v0.3.62 audits.
+
 
 ### v0.3.62 validation
 - CI #471 (`51926722550`): 269 tests passed; candidate-reference validator 0 errors / 22 UNKNOWN; 22 formula IDs, 189 occurrences, 11 referenced files, 232 scanned files.
