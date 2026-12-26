@@ -12,6 +12,7 @@ EVENT_TYPES = {"DECISION_RECORDED", "ANALYSIS_RECORDED", "EXECUTION_ATTEMPT_RECO
 DECISION_STATUSES = {"PROFILE_METHOD_ANALYTICALLY_ELIGIBLE", "EXECUTION_NOT_VERIFIED",
                      "FALLBACK_TO_PHI_R3", "NOT_APPLICABLE", "UNKNOWN"}
 FIT_STATES = {"SUPPORTED", "NOT_ESTABLISHED", "INCOMPATIBLE"}
+EXECUTION_STATUSES = {"NOT_ATTEMPTED", "ATTEMPTED", "NOT_RUN", "SUCCEEDED", "FAILED", "UNKNOWN", "VERIFIED"}
 REQUIRED = {"trace_id", "event_type", "timestamp", "task_type", "active_profile_id",
             "method_id", "task_method_fit", "fit_evidence_ref", "decision_status",
             "decision_evidence_refs", "execution_status", "execution_evidence_refs",
@@ -45,6 +46,8 @@ def validate_trace_records(records: Any) -> dict[str, Any]:
             errors.append(f"{prefix}:INVALID_TASK_METHOD_FIT")
         if row.get("decision_status") not in DECISION_STATUSES:
             errors.append(f"{prefix}:INVALID_DECISION_STATUS")
+        if row.get("execution_status") not in EXECUTION_STATUSES:
+            errors.append(f"{prefix}:INVALID_EXECUTION_STATUS")
         for field in ("decision_evidence_refs", "execution_evidence_refs", "validation_evidence_refs"):
             if field in row and (not isinstance(row[field], list) or any(not isinstance(x, str) or not x for x in row[field])):
                 errors.append(f"{prefix}:INVALID_EVIDENCE_LIST:{field}")
