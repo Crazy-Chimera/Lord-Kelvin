@@ -481,3 +481,10 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - 315 standard-library tests and Python 3.11 compileall passed.
 - Row provenance validator: 490 records / 14 collections, 490 unique formula IDs, 490 runtime tuple matches, zero mismatch offsets; manifest SHA-256 `e2b29b4237bba7e4cbbb94f225b1d779715ebd4e9ce4a461f225c30828775b73`.
 - The 490 UNKNOWN diagnostics are mathematical/semantic validity boundaries, not source-to-runtime mismatches.
+
+
+### v0.3.69 — Source PDF snapshot verification
+- Added a reusable verifier for mounted source PDFs: SHA-256, physical page count, `pdftotext -layout` character count and nonempty-page count.
+- Session execution against all uploaded PDFs: 14/14 exact matches, 0 mismatches, 0 missing/ambiguous files; 685 pages and 1,030,481 extracted characters. Poppler 25.06.0.
+- Added synthetic tests for exact matches, changed bytes and missing files. PDFs are not stored in the repository, so CI cannot reproduce the 14-file check from checkout.
+- This confirms file-snapshot integrity and extraction metadata only; per-equation text-to-page reconciliation remains open.
