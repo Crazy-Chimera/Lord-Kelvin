@@ -4,7 +4,7 @@ import argparse,json
 from pathlib import Path
 from .equation_registry import EQUATIONS
 ROOT=Path(__file__).parent
-OVERLAP=ROOT/"formula_registry_input_overlap_audit_v0.3.59.json"
+OVERLAP=ROOT/"formula_registry_input_overlap_audit_v0.3.59.json"\nDEDUP=ROOT/"formula_registry_deduplication_proposal_v0.3.60.json"
 def build_duplicate_registry_review_matrix():
  data=json.loads(OVERLAP.read_text(encoding="utf-8"))
  rows=[]
@@ -67,7 +67,7 @@ def validate_duplicate_registry_review_matrix(data=None):
               "source_page_occurrence_count","literal_expression_exact_match","same_source_document_and_page",
               "formula_family_match","namespace_match","source_section_match","metadata_differences",
               "source_section_labels","formula_families","namespaces","source_module_docstring_conflict",
-              "ingestion_pattern","review_signal","recommended_review","decision_state"):
+              "ingestion_pattern","review_signal","deduplication_classification","recommended_review","decision_state"):
    if r.get(key)!=src.get(key):errors.append({"code":"PAIRWISE_REVIEW_EVIDENCE_MISMATCH","location":loc,"field":key})
   if r.get("source_page_occurrence_count")!=1 or not r.get("literal_expression_exact_match") or not r.get("same_source_document_and_page"):
    errors.append({"code":"SOURCE_OCCURRENCE_NOT_SINGLE_EXACT_MATCH","location":loc})
@@ -86,14 +86,14 @@ def validate_duplicate_registry_review_matrix(data=None):
                     ("namespace_match_count",count("namespace_match")),
                     ("source_section_match_count",count("source_section_match"))):
   if x.get(key)!=actual:errors.append({"code":"SUMMARY_COUNT_MISMATCH","field":key})
- if x.get("review_signal_counts")!=counts("review_signal"):errors.append({"code":"REVIEW_SIGNAL_COUNTS_MISMATCH"})
+ if x.get("review_signal_counts")!=counts("review_signal"):errors.append({"code":"REVIEW_SIGNAL_COUNTS_MISMATCH"})\n if x.get("deduplication_classification_counts")!=counts("deduplication_classification"):errors.append({"code":"DEDUPLICATION_CLASSIFICATION_COUNTS_MISMATCH"})
  if x.get("status")!="REVIEW_READINESS_ONLY":errors.append({"code":"FALSE_DECISION_STATE"})
  return {"validator":"agent-omega.duplicate-registry-review-matrix-validation/0.3.61","ok":not errors,
   "error_count":len(errors),"unknown_count":len(unknown),"candidate_cluster_count":len(rows),
   "candidate_registry_record_count":sum(len(r.get("formula_ids",[])) for r in rows),
   "primary_registry_count":len(EQUATIONS),"formula_family_match_count":count("formula_family_match"),
   "namespace_match_count":count("namespace_match"),"source_section_match_count":count("source_section_match"),
-  "review_signal_counts":counts("review_signal"),"diagnostics":errors+unknown,
+  "review_signal_counts":counts("review_signal"),"deduplication_classification_counts":counts("deduplication_classification"),"diagnostics":errors+unknown,
   "limitations":["The validator checks source registry metadata and candidate provenance; it does not adjudicate author intent.",
    "A docstring contradiction is evidence of inconsistent implementation/documentation, not proof of the correct remedy.",
    "No source equation, formula ID, profile binding or registry row is changed."]}
