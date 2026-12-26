@@ -971,3 +971,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 ### v0.3.66 — latest exact-HEAD validation
 - CI #565 (`51928252926`) passed on exact main HEAD `85a216cd6e2aa5efaa68228a9ddafe6487f281a9`: compileall, 301 tests and all configured validators passed.
 - Candidate review queue validator: 0 structural errors / 11 UNKNOWN; all 11 pairs remain unreviewed and migration unauthorized.
+
+
+### v0.3.67 — Registry import and assembly audit (2026-12-26)
+- Added a runtime-import and AST-assembly audit for the 14 tuple collections concatenated into `_ALL_ROWS`.
+- The audit records each collection's contribution, order, offsets, layer distribution and tuple digest; it separately inspects repeated formula IDs, exact tuple duplicates, repeated layer/expression/page signatures and `EQUATIONS_BY_ID` cardinality.
+- These are assembly/provenance observations only. No semantic equivalence, canonical ID, author intent, runtime reachability or migration is inferred.
+- The validator enforces the 490-row primary registry invariant and rejects assembly-order tampering. CI integration added; exact latest run must be checked before claiming validation.
