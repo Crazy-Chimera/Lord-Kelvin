@@ -320,3 +320,11 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Preserved unresolved symbol collisions (R; ΦΩ²), competing consciousness definitions, multiple memory laws, and the singular initial condition without silently reconciling them.
 - Added architecture and validation records. Quantum, gravitational, biological, and consciousness predictions remain source-stated hypotheses, not validated empirical results.
 - No THE I objective, API, runtime behavior, layer aggregation, or compatibility claim changed. Python tests, compileall, full suite, and CI were not run.
+
+### THE I v0.3.20 — ΦΩ² recursive-resonance source recovery (2026-12-26)
+- Reviewed the supplied 56-page `4. ΦΩ² - RESONANCE (RECURSIVE RESONANCE)(1).pdf`, including body equations, Appendix B, and Appendix C experimental-protocol expressions.
+- Added 28 source-located ΦΩ² records in `reconstruction/the_i/appendix_b_phi_omega2_source_rows.py`; integrated them into the unified registry. Catalogue target advances 211→239.
+- Existing Appendix B expressions already represented in the registry were not duplicated. Added main-text records for collapse/depth, curvature, field source, entropy/information, memory, consciousness, cosmology, collective resonance, amplification, and experimental predictions.
+- Audited unresolved source conflicts: three field-evolution laws, overloaded R, dimension/normalization gap in the rational resonance function, competing memory and consciousness definitions, and the zero-field/infinite-R initial condition.
+- Added architecture and validation reports. Source physics and experimental protocols remain unvalidated claims/predictions.
+- No THE I objective, external-R input boundary, API, runtime behavior, or layer aggregation changed. Python tests, compileall, full suite, and CI were not run.
