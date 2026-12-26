@@ -84,3 +84,9 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `ARCHITECTURE/THE_I_ELEVEN_LAYER_ELEGANCE_AGGREGATION_AUDIT_2026-12-26.md` compares the Φ source's `E=C/K` with the archived THE I per-layer elegance and geometric-mean formulas.
 - The Φ source describes C/K as in-elegance to be minimized. The layer PDFs do not establish eleven calibrated `C_i,K_i` pairs or a common scale for aggregation.
 - The geometric-mean objective remains blocked pending definitions, units/normalization, zero/negative/missing-value rules, and primary-prompt authentication. No code or objective change is implied.
+
+
+## THE I v0.3.12 — Layer input admissibility gate (2026-12-26)
+- `ARCHITECTURE/THE_I_v0.3.12_LAYER_INPUT_ADMISSIBILITY_GATE.md` defines a proposed two-stage contract: source-backed registry validity versus numerical admissibility.
+- It specifies source/equation/measurement/dependency record fields, independent status vocabularies, BLOCKED reason codes, and 12 future acceptance tests.
+- All eleven layers remain blocked for numeric aggregation pending measurement, dimensional, provenance, and dependency requirements. Documentation-only; no runtime code or objective formula changed.
