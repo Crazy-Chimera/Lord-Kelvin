@@ -1,0 +1,147 @@
+{
+  "schema_version": "agent-omega.the-i-elegance-aggregate-reconciliation/0.3.75",
+  "status": "SOURCE_CONFLICT_AND_AGGREGATE_MAPPING_UNRESOLVED",
+  "source_basis": [
+    {
+      "source": "BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE.md",
+      "section": "THE I — Hledač elegantní cesty",
+      "status": "CURATED_CHAT_BACKUP_NOT_VERBATIM_FULL_TRANSCRIPT"
+    },
+    {
+      "source": "reconstruction/the_i/profile_manifest_proposal.json",
+      "profile_id": "the_i",
+      "status": "REPOSITORY_PROPOSAL_RECORD"
+    },
+    {
+      "source": "11 primary layer PDFs",
+      "status": "PRIMARY_LAYER_SOURCE_SET"
+    }
+  ],
+  "representations": [
+    {
+      "id": "CATALOGUE_11",
+      "kind": "NAMED_ASPECT_CATALOGUE",
+      "count": 11,
+      "members": [
+        "Φ",
+        "Ω",
+        "Ω²",
+        "ΦΩ²",
+        "Γ",
+        "Π",
+        "Ψ",
+        "Θ",
+        "Ρ",
+        "Σ",
+        "ΙΩΤΑ"
+      ],
+      "status": "SOURCE_CATALOGUE; MEMBERS_HAVE_HETEROGENEOUS_ONTOLOGICAL_ROLES"
+    },
+    {
+      "id": "IOTA_INTEGRAL_10",
+      "kind": "UNIFYING_INTEGRAL_EXPRESSION",
+      "input_count": 10,
+      "inputs": [
+        "Φ",
+        "Ω",
+        "Ω²",
+        "ΦΩ²",
+        "Γ",
+        "Π",
+        "Ψ",
+        "Θ",
+        "Ρ",
+        "Σ"
+      ],
+      "output": "ΙΩΤΑ",
+      "status": "SOURCE_EXPRESSION; MATHEMATICAL_MEASURE_AND_DOMAIN_UNKNOWN"
+    },
+    {
+      "id": "THE_I_ELEVEN_COMPONENT_VECTOR",
+      "kind": "PROPOSED_ELEGANCE_COMPONENT_VECTOR",
+      "count": 11,
+      "members": [
+        "E_Φ",
+        "E_Ω",
+        "E_Ω²",
+        "E_ΦΩ²",
+        "E_Γ",
+        "E_Π",
+        "E_Ψ",
+        "E_Θ",
+        "E_Ρ",
+        "E_Σ",
+        "E_ΙΩΤΑ"
+      ],
+      "status": "CHAT_RECORDED_DESIGN; ORIGINAL_IMPLEMENTATION_BUNDLE_ABSENT"
+    },
+    {
+      "id": "THE_I_GEOMETRIC_MEAN",
+      "kind": "PROPOSED_AGGREGATE",
+      "input_count": 11,
+      "inputs": "THE_I_ELEVEN_COMPONENT_VECTOR",
+      "status": "PROPOSAL; DOMAIN/NORMALIZATION/DEPENDENCE/ZERO_POLICY_UNRESOLVED"
+    },
+    {
+      "id": "THE_I_PATH_ELEGANCE",
+      "kind": "PATH_INTEGRAL",
+      "expression": "E[γ] = ∫_γ (C/K) ds",
+      "status": "CHAT_RECORDED_OBJECTIVE_COMPONENT; RELATION_TO_E_TOTAL_AND_E_I_UNKNOWN"
+    },
+    {
+      "id": "THE_I_OBJECTIVE",
+      "kind": "PATH_OBJECTIVE",
+      "expression": "J_I[γ] = L[γ] · (1/D[γ]) · E_total[γ]",
+      "status": "CHAT_RECORDED; CONTRACT_AND_UNITS_OPEN"
+    }
+  ],
+  "findings": [
+    {
+      "id": "EA-01",
+      "severity": "HIGH",
+      "finding": "The eleven-name catalogue, ten-input ΙΩΤΑ integral, eleven-component THE I elegance vector, geometric mean, path integral E[γ], and E_total are different representations. No source-backed mapping equates them."
+    },
+    {
+      "id": "EA-02",
+      "severity": "HIGH",
+      "finding": "If E_ΙΩΤΑ is itself derived from the ten other layer components, including it alongside E_Φ…E_Σ in a geometric mean creates a nested/dependent aggregate. This is not necessarily invalid, but it is not an eleven-independent-component mean and may double-weight information. The source does not define whether that nesting is intended."
+    },
+    {
+      "id": "EA-03",
+      "severity": "HIGH",
+      "finding": "ΙΩΤΑ is described as the whole/unifying aspect and not a separate layer, while the THE I vector lists E_ΙΩΤΑ as a peer component. This is a representational tension, not grounds to delete either source claim."
+    },
+    {
+      "id": "EA-04",
+      "severity": "HIGH",
+      "finding": "The path integral E[γ]=∫(C/K)ds and E_total have no recovered formula-level mapping to the eleven E_i or the proposed geometric mean."
+    },
+    {
+      "id": "EA-05",
+      "severity": "MEDIUM",
+      "finding": "The geometric mean requires a compatible nonnegative domain, common or explicitly normalized scales, missing/zero handling, and a dependence policy. These contracts remain unknown."
+    },
+    {
+      "id": "EA-06",
+      "severity": "MEDIUM",
+      "finding": "The eleven-component vector is chat-backed design evidence, not proof of an implemented evaluator. The historical v0.3.7 bundle is absent from the repository snapshot."
+    }
+  ],
+  "required_policy": [
+    "Retain all six representations separately.",
+    "Do not remove E_ΙΩΤΑ from the historical eleven-component proposal.",
+    "Do not assert eleven independent components.",
+    "Do not silently expand or collapse E_total into the geometric mean.",
+    "Do not compute a geometric mean until domain, scale, normalization, zero and dependence policies are explicit.",
+    "Treat E_ΙΩΤΑ as potentially dependent on E_Φ through E_Σ until source mapping proves otherwise.",
+    "No code in this audit implements the THE I objective."
+  ],
+  "open_questions": [
+    "Is E_ΙΩΤΑ intended as an independent measurement or a meta-score derived from the ten other E_i?",
+    "Does E_total equal the geometric mean, the path integral E[γ], a weighted combination, or another quantity?",
+    "Are E_i dimensionless and normalized to comparable scales?",
+    "How should zero, negative, missing and non-finite E_i be handled?",
+    "Does the path integral E[γ] aggregate local C/K or a layer-specific elegance field?",
+    "Where is the original THE I v0.3.7 source bundle and its exact aggregate implementation?"
+  ]
+}
