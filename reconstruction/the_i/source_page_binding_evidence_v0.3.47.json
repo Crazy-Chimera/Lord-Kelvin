@@ -1,0 +1,93 @@
+{
+  "schema_version": "agent-omega.source-page-binding-evidence/0.3.47",
+  "status": "SOURCE_EXCERPT_CORROBORATION_ONLY",
+  "extraction": {
+    "tool": "pdftotext -layout",
+    "method": "physical PDF page extraction",
+    "timestamp_utc": "2026-12-26",
+    "hash_algorithm": "SHA-256",
+    "note": "PDF hashes were calculated from the project-uploaded source files mounted in this session. CI validates recorded metadata and formula correspondence, but does not independently re-hash PDFs because the source PDFs are not stored in the repository."
+  },
+  "records": [
+    {
+      "parameter_keys": [
+        "phi_theory:PHI_FIELD:phi_field"
+      ],
+      "formula_id": "PHI.DEF",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 10,
+      "pdf_sha256": "a2d3e613a26fad8f053982925061aa72481dbe3e2d6469fce5277f70e350814a",
+      "source_excerpt": "Φ = (1/V) · Σ I(A:B)",
+      "normalization": "Whitespace preserved; excerpt must occur after whitespace-insensitive comparison.",
+      "scope_note": "Source defines Φ as an entanglement measure; no units or operational measurement protocol inferred."
+    },
+    {
+      "parameter_keys": [
+        "phi_theory:PHI_COST:K",
+        "phi_theory:PHI_COST:C",
+        "phi_theory:PHI_ELEGANCE:E"
+      ],
+      "formula_id": "PHI.ELEGANCE",
+      "source_document": "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf",
+      "physical_pdf_page": 13,
+      "pdf_sha256": "a2d3e613a26fad8f053982925061aa72481dbe3e2d6469fce5277f70e350814a",
+      "source_excerpt": "E=C/K",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "Adjacent prose identifies K as consistency and C as complexity; the source calls C/K a measure of in-elegance to be minimized. This is not a unit or calibration contract."
+    },
+    {
+      "parameter_keys": [
+        "agent_omega:AGENT_OMEGA_PROCESS:Omega_process"
+      ],
+      "formula_id": "OMEGA.RATE",
+      "source_document": "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf",
+      "physical_pdf_page": 2,
+      "pdf_sha256": "ff3becf8c18de1dcf7b91834308644fa0db5fc9189c7785b575b5372ec3cc250",
+      "source_excerpt": "Ω = (1/Φ)·dΦ/dt · (1/R)·dR/dt",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "This corroborates the Ω-process source locator, not the original Agent Ω self-state-integral formula_id. The alias discrepancy remains review-required."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:THETA_DEPTH:R_theta"
+      ],
+      "formula_id": "THETA.R_DEPTH",
+      "source_document": "8. Θ - SELF-KNOWLEGE (AUTOGNOSIS).pdf",
+      "physical_pdf_page": 13,
+      "pdf_sha256": "52a894fc0b5365595dc8d58a096caf34db76730c081aa1a5070e2f9d9504ac97",
+      "source_excerpt": "R = log₂(Θ_local / Θ_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "R is depth relative to the Θ basis; it is not THE I external R or Ρ/Σ depth."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:RHO_DEPTH:R_rho"
+      ],
+      "formula_id": "RHO.R_DEPTH",
+      "source_document": "9. P -  RELATIONAL CO-DEFINITION (1).pdf",
+      "physical_pdf_page": 8,
+      "pdf_sha256": "219183e6fb500aecf3be6ef4661f374f1e2836104026a565ee6a9f4dab48aa19",
+      "source_excerpt": "R = log₂(Ρ_local / Ρ_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "R is depth relative to the Ρ basis; it is not THE I external R or Θ/Σ depth."
+    },
+    {
+      "parameter_keys": [
+        "the_i_eleven_layer_stack:SIGMA_DEPTH:R_sigma"
+      ],
+      "formula_id": "SIGMA.R_DEPTH",
+      "source_document": "10. Σ - ESSENCE (THE GROUND OF ALL RELATIONS)(1).pdf",
+      "physical_pdf_page": 8,
+      "pdf_sha256": "5fe13611e381349aa48879e3cdfcf5b0853cc06b591777e7455e83c6bd3794ba",
+      "source_excerpt": "R = log₂(Σ_local / Σ_background)",
+      "normalization": "Whitespace-insensitive comparison only.",
+      "scope_note": "R is depth relative to the Σ basis; it is not THE I external R or Θ/Ρ depth."
+    }
+  ],
+  "rules": [
+    "Evidence excerpt corroborates a literal formula transcription and physical page locator only.",
+    "Evidence does not approve the candidate alias or prove parameter semantic identity.",
+    "No cross-profile conversion, units, domain, codomain, normalization, calibration or mathematical validity is inferred.",
+    "Original parameter formula IDs remain unchanged."
+  ]
+}
