@@ -176,7 +176,10 @@
       "accepted_source_filenames": [
         "2. Ω – PROCESS (THE STORY OF REALITY)(1).pdf"
       ],
-      "source_filename_alias_resolved": false
+      "source_filename_alias_resolved": false,
+      "corroborating_formula_ids": [
+        "AGENT_OMEGA.OMEGA_PROCESS_RATE"
+      ]
     },
     {
       "binding_index": 6,
