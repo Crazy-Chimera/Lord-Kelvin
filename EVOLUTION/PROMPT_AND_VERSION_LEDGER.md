@@ -637,3 +637,12 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI run #141 (`51922172223`) passed on HEAD `8460456eac81e895567865983d38d70a78fbec06`: 138 tests, compileall and all configured validators succeeded.
 - Discrepancy validator: 10 findings, 0 errors, 10 UNKNOWN findings, 19 unique parameter records covered across 31 references.
 - Structural coverage does not resolve the underlying source semantics or prove a mathematical contradiction.
+
+
+### v0.3.49 — Supplemental source corpus registry (2026-12-26)
+- Added `reconstruction/the_i/supplemental_source_corpus_registry_v0.3.49.json`, validator, tests and report.
+- Catalogues 4 formula records and 1 state assertion across Agent Ω, Architect Ω and Γ/Substrate* source documents, with source-page locators and SHA-256 fingerprints.
+- Agent Ω self-state integral and Ω process-rate formula are separate source records; the latter's literal match to Ω-layer OMEGA.RATE does not establish identity.
+- Architect Ω Α limit and recursive-depth threshold remain in their own corpus. Γ p.56 Substrate* remains a state assertion, not a formula row.
+- The primary eleven-layer registry remains at 490 records. No external formula is merged, no profile conversion approved, and no mathematical/empirical validity asserted.
+- CI updated to run the supplemental corpus validator; latest exact-commit CI must be checked before claiming success.
