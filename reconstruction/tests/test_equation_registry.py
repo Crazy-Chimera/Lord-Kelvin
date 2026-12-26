@@ -22,8 +22,25 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_139_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 139)
+    def test_catalogue_contains_144_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 144)
+
+
+    def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
+        expected = {
+            "OMEGA2.EXTENDED_MASTER": (47, "Appendix B / 4"),
+            "OMEGA2.GRAVITY_MODIFICATION": (48, "Appendix B / 5"),
+            "OMEGA2.DARK_ENERGY": (48, "Appendix B / 8"),
+            "OMEGA2.DARK_MATTER": (48, "Appendix B / 9"),
+            "OMEGA2.EXPANSION": (48, "Appendix B / 10"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "OMEGA2")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
 
     def test_registry_validator_is_clean(self):
         self.assertEqual(validate_equation_registry(), ())
