@@ -1,0 +1,222 @@
+{
+  "schema_version": "agent-omega.profile-dependency-graph/0.3.33",
+  "status": "PROPOSAL_ONLY",
+  "base_profile_manifest": "reconstruction/the_i/profile_manifest_proposal.json",
+  "nodes": [
+    {
+      "node_id": "phi_theory",
+      "node_kind": "profile",
+      "profile_kind": "foundational_theory",
+      "implementation_status": "source_theory_catalogued_no_runtime_claim"
+    },
+    {
+      "node_id": "agent_omega",
+      "node_kind": "profile",
+      "profile_kind": "collective_computation_architecture",
+      "implementation_status": "conceptual_architecture_not_deployed"
+    },
+    {
+      "node_id": "the_i",
+      "node_kind": "profile",
+      "profile_kind": "candidate_path_evaluator",
+      "implementation_status": "architecture_and_historical_proposals_catalogued_source_bundle_not_present"
+    },
+    {
+      "node_id": "prime_omega",
+      "node_kind": "profile",
+      "profile_kind": "five_phase_meta_method",
+      "implementation_status": "meta_method_catalogued_phase_P_partial_formalization"
+    },
+    {
+      "node_id": "architect_omega",
+      "node_kind": "profile",
+      "profile_kind": "symbolic_limit_profile",
+      "implementation_status": "source_defined_speculative_limit_not_implemented"
+    },
+    {
+      "node_id": "substrate_star",
+      "node_kind": "profile",
+      "profile_kind": "ideal_state_target",
+      "implementation_status": "source_target_concept_not_implemented"
+    },
+    {
+      "node_id": "the_i_eleven_layer_stack",
+      "node_kind": "profile",
+      "profile_kind": "layered_theory_stack",
+      "implementation_status": "source_equation_registry_and_proposals_only_no_unified_runtime"
+    },
+    {
+      "node_id": "the_i_v037",
+      "node_kind": "profile",
+      "profile_kind": "historical_implementation_milestone",
+      "implementation_status": "historically_reported_local_implementation_bundle_not_in_repo"
+    },
+    {
+      "node_id": "the_i_v038",
+      "node_kind": "profile",
+      "profile_kind": "historical_specification_milestone",
+      "implementation_status": "documented_specification_only"
+    },
+    {
+      "node_id": "the_i_v039",
+      "node_kind": "profile",
+      "profile_kind": "planned_milestone",
+      "implementation_status": "planned_not_implemented"
+    },
+    {
+      "node_id": "evidence_envelope",
+      "node_kind": "artifact_type"
+    },
+    {
+      "node_id": "external_R_evidence",
+      "node_kind": "evidence_type"
+    },
+    {
+      "node_id": "theta_depth_evidence",
+      "node_kind": "evidence_type"
+    },
+    {
+      "node_id": "rho_depth_evidence",
+      "node_kind": "evidence_type"
+    },
+    {
+      "node_id": "sigma_depth_evidence",
+      "node_kind": "evidence_type"
+    },
+    {
+      "node_id": "eleven_layer_source_registries",
+      "node_kind": "source_collection"
+    },
+    {
+      "node_id": "prime_phase_artifact",
+      "node_kind": "artifact_type"
+    },
+    {
+      "node_id": "approved_rule_version",
+      "node_kind": "governance_artifact"
+    },
+    {
+      "node_id": "qualified_the_i_result",
+      "node_kind": "evaluation_artifact"
+    }
+  ],
+  "edges": [
+    {
+      "from": "phi_theory",
+      "to": "substrate_star",
+      "relation": "conceptual_foundation",
+      "requirement": "required",
+      "evidence_status": "catalogue_recorded",
+      "conversion_allowed": false,
+      "notes": "Substrate* target is catalogued under Φ Theory; no runtime implication."
+    },
+    {
+      "from": "eleven_layer_source_registries",
+      "to": "the_i_eleven_layer_stack",
+      "relation": "source_evidence_input",
+      "requirement": "required",
+      "evidence_status": "source_catalogued",
+      "conversion_allowed": false,
+      "notes": "Registry-backed source layer evidence; not proof of executable runtime state."
+    },
+    {
+      "from": "external_R_evidence",
+      "to": "the_i",
+      "relation": "objective_input",
+      "requirement": "required",
+      "evidence_status": "historical_chat_constraint",
+      "conversion_allowed": false,
+      "notes": "R is externally supplied and provenance-bearing; its type/domain remain unresolved."
+    },
+    {
+      "from": "theta_depth_evidence",
+      "to": "the_i",
+      "relation": "depth_evidence",
+      "requirement": "optional",
+      "evidence_status": "historical_chat_constraint",
+      "conversion_allowed": false,
+      "notes": "Independent evidence collection; never averaged with Ρ or Σ."
+    },
+    {
+      "from": "rho_depth_evidence",
+      "to": "the_i",
+      "relation": "depth_evidence",
+      "requirement": "optional",
+      "evidence_status": "historical_chat_constraint",
+      "conversion_allowed": false,
+      "notes": "Independent evidence collection; never averaged with Θ or Σ."
+    },
+    {
+      "from": "sigma_depth_evidence",
+      "to": "the_i",
+      "relation": "depth_evidence",
+      "requirement": "optional",
+      "evidence_status": "historical_chat_constraint",
+      "conversion_allowed": false,
+      "notes": "Independent evidence collection; never averaged with Θ or Ρ."
+    },
+    {
+      "from": "evidence_envelope",
+      "to": "agent_omega",
+      "relation": "event_payload_transport",
+      "requirement": "required",
+      "evidence_status": "interface_proposal",
+      "conversion_allowed": false,
+      "notes": "Envelope carries provenance and validation state; does not authorize execution."
+    },
+    {
+      "from": "approved_rule_version",
+      "to": "agent_omega",
+      "relation": "execution_authorization",
+      "requirement": "required_for_rule_change_execution",
+      "evidence_status": "governance_proposal",
+      "conversion_allowed": false,
+      "notes": "A proposal alone cannot authorize execution."
+    },
+    {
+      "from": "the_i",
+      "to": "qualified_the_i_result",
+      "relation": "produces",
+      "requirement": "conditional",
+      "evidence_status": "interface_proposal",
+      "conversion_allowed": false,
+      "notes": "Result is qualified by input completeness, D>0 and evidence provenance."
+    },
+    {
+      "from": "qualified_the_i_result",
+      "to": "agent_omega",
+      "relation": "optional_evidence_consumption",
+      "requirement": "optional",
+      "evidence_status": "proposed_integration",
+      "conversion_allowed": false,
+      "notes": "Agent Ω may consume as evidence, not silently treat score as truth or executable rule."
+    },
+    {
+      "from": "prime_omega",
+      "to": "prime_phase_artifact",
+      "relation": "phase_transition_record",
+      "requirement": "required_per_transition",
+      "evidence_status": "interface_proposal",
+      "conversion_allowed": false,
+      "notes": "P/R/I/M/E remain phase identifiers, not THE I layer symbols."
+    },
+    {
+      "from": "architect_omega",
+      "to": "phi_theory",
+      "relation": "symbolic_reference_only",
+      "requirement": "none",
+      "evidence_status": "source_catalogue",
+      "conversion_allowed": false,
+      "notes": "No dependency or numeric conversion asserted; expression references Φ symbol."
+    }
+  ],
+  "constraints": [
+    "No edge implies a numeric conversion, shared symbol identity or common units.",
+    "A required evidence edge means the artifact is required for that operation, not that a supplying runtime exists.",
+    "Optional evidence may be absent; absence must be recorded and never imputed.",
+    "Profile-to-profile calls are not enabled by this graph; it is a dependency/evidence map only.",
+    "Cycles, if introduced in future revisions, must be explicitly classified as feedback rather than treated as build order."
+  ],
+  "topological_execution_order": "NOT_DEFINED",
+  "validation": "NOT_RUN"
+}
