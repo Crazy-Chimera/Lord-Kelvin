@@ -376,3 +376,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_evolution_contrast_register.py` — source coverage and unresolved-semantics regression tests.
 - `reconstruction/reports/EVOLUTION_LAW_CONTRAST_REGISTER_v0.3.44.md` — describes grouping and interpretation boundaries.
 - `.github/workflows/reconstruction-ci.yml` — executes the contrast validator.
+
+
+## v0.3.45 — Parameter provenance and formula-binding audit
+- `reconstruction/the_i/parameter_provenance_audit.py` — exact-key comparison of 19 parameter records with source equation registry, provenance classification, glyph occurrence and contract-gap audit.
+- `reconstruction/tests/test_parameter_provenance_audit.py` — coverage and anti-overclaim regression tests.
+- `reconstruction/reports/PARAMETER_PROVENANCE_AUDIT_v0.3.45.md` — results and evidence boundaries.
+- `.github/workflows/reconstruction-ci.yml` — executes the provenance validator.
