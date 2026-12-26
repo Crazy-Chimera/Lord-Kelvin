@@ -558,3 +558,11 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 
 ### v0.3.57 validation
 - CI #349 (`51924688811`): 220 tests passed; collision review 0 errors / 24 UNKNOWN groups; occurrence classification tests passed for 10 same-page, 7 multi-page and 7 cross-document groups.
+
+
+## v0.3.58 — Source-page occurrence audit
+- `reconstruction/the_i/formula_source_occurrence_audit_v0.3.58.json` — 11 same-page clusters, 22 registry IDs and 11 extracted page occurrences with PDF/page/text fingerprints.
+- `reconstruction/the_i/formula_source_occurrence_audit.py` — validates source manifest linkage, hashes, page ranges and one-occurrence candidate status.
+- `reconstruction/tests/test_formula_source_occurrence_audit.py` — verifies Rho p.22 and ΦΩ² p.19 duplicate candidates.
+- `reconstruction/reports/FORMULA_SOURCE_OCCURRENCE_AUDIT_v0.3.58.md` — describes evidence and no-merge boundary.
+- CI runs the metadata validator; it cannot re-extract source PDFs absent from the runner.
