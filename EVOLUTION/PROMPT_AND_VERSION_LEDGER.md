@@ -83,7 +83,7 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 
 ### THE I — eleven-layer cost source audit (2026-12-26)
 - Inspected the uploaded theory PDFs for operational definitions of the eleven per-layer inputs in `E_i[γ] = ∫(C_i/K_i) ds`.
-- Confirmed global definitions in `Phi.pdf`: `K=1−ρ), `C` as elementary computational operations, and `E=C/K`; these passages do not define eleven separate `(C_i,K_i)` pairs.
+- Confirmed global definitions in `Phi.pdf`: `K=1−ρ`, `C` as elementary computational operations, and `E=C/K`; these passages do not define eleven separate `(C_i,K_i)` pairs.
 - Confirmed a process-dependent `C(Ω)` expression in the Ω source, but not a full eleven-layer cost schema.
 - Found layer-local C-prefixed expressions in ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, and ΙΩΤΑ documents. Their local descriptions identify them as consciousness constructs (e.g. `C_R`, `C_C`, `C_P`, `C_Ψ`, `C_Θ`, `C_Ρ`, `C_Σ`, `C_S`), not as the THE I computational cost `C_i`. They must not be silently repurposed as cost variables.
 - No corresponding complete layer-indexed `K_i` set was established in the inspected passages.
