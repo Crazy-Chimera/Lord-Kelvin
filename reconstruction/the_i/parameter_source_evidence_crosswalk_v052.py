@@ -50,7 +50,7 @@ def validate_parameter_source_evidence_crosswalk(data=None):
     if ev.get("source_document")!=canonical or (page is not None and ev.get("physical_pdf_page")!=page):errors.append({"code":"DIRECT_EVIDENCE_LOCATOR_MISMATCH","location":loc,"evidence_id":ev["evidence_id"]})
    elif not doc and ev.get("source_document")!=source:errors.append({"code":"NON_PDF_DIRECT_SOURCE_MISMATCH","location":loc,"evidence_id":ev["evidence_id"]})
   for ev in corroborating_rows:
-   if ev.get("source_kind")!="PRIMARY_PDF" or r.get("corroborating_relation_status")!="LITERAL_MATCH_CANDIDATE_ONLY":errors.append({"code":"CORROBORATING_EVIDENCE_NOT_CANDIDATE_ONLY","location":loc,"evidence_id":ev["evidence_id"]})
+   if ev.get("source_kind")!="PRIMARY_PDF" or ev.get("source_document") in accepted or r.get("corroborating_relation_status")!="LITERAL_MATCH_CANDIDATE_ONLY":errors.append({"code":"CORROBORATING_EVIDENCE_NOT_CANDIDATE_ONLY","location":loc,"evidence_id":ev["evidence_id"]})
   direct_formula_ids=sorted({ev["formula_id"] for ev in direct_rows if ev.get("formula_id")})
   corroborating_formula_ids=sorted({ev["formula_id"] for ev in corroborating_rows if ev.get("formula_id")})
   if r.get("evidence_formula_ids")!=direct_formula_ids:errors.append({"code":"DIRECT_EVIDENCE_FORMULA_ID_SET_MISMATCH","location":loc,"expected":direct_formula_ids,"actual":r.get("evidence_formula_ids")})
@@ -70,7 +70,8 @@ def validate_parameter_source_evidence_crosswalk(data=None):
   if status not in allowed:errors.append({"code":"UNSUPPORTED_BINDING_STATUS","location":loc})
   if status!="EXACT_FORMULA_BINDING_PRESENT":unknown.append({"code":"PARAMETER_SOURCE_BINDING_NOT_RESOLVED","location":loc,"status":status})
  for status_name in allowed:counts.setdefault(status_name,0)
- if x.get("status_counts")!=counts:errors.append({"code":"STATUS_COUNT_MISMATCH"})
+ declared=x.get("status_counts",{})
+ if any(declared.get(k,0)!=v for k,v in counts.items()) or any(k not in counts and v!=0 for k,v in declared.items()):errors.append({"code":"STATUS_COUNT_MISMATCH"})
  if x.get("status")!="BINDING_RECONCILIATION_ONLY":errors.append({"code":"FALSE_RESOLUTION_STATE"})
  return {"validator":"agent-omega.parameter-source-evidence-crosswalk-validation/0.3.52","ok":not errors,"error_count":len(errors),"unknown_count":len(unknown),"binding_count":len(rows),"evidence_record_count":len(evidence),"status_counts":counts,"filename_alias_binding_count":sum(bool(r.get("source_filename_alias_resolved")) for r in rows),"diagnostics":errors+unknown,"limitations":["Direct and corroborating source evidence are kept separate.","Explicit filename aliases resolve spelling only; they do not establish formula semantic identity.","Exact source/page/formula traceability does not establish mathematical or empirical validity."]}
 def main():
