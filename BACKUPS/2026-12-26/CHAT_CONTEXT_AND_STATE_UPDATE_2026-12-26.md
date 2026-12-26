@@ -85,3 +85,12 @@ This backup is an append-only continuation and does not replace the earlier snap
 - The historical v0.3.7 chat explicitly reports only Θ, Ρ, Σ as parallel bases and external R as the objective input. The reconstruction intentionally remains faithful to that narrower reported contract; the five other bases are documented but not silently implemented.
 - Ω² also states R_total = R + R_memory; R_memory remains operationally undefined in the recovered v0.3.7 chat.
 - Added SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md and updated the recovery ZIP. Current SHA-256: 8d4cdf7ed8c842306c1d5cd2539c7a1b72827e9f09002f6aa394424108e639a8.
+
+
+## Expanded cross-layer R audit — 2026-12-26
+- The Ω PDF defines R(Ω)=R₀+α·ln(1+Ω/Ω₀) and dR/dt=α·Ω·(R_max−R), a dynamic depth model separate from log-ratio bases.
+- Eight layer PDFs define local/background log-ratio depth: Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ. The v0.3.7 chat profile names only Θ, Ρ, Σ as parallel bases; external R remains the objective input.
+- Ω² also defines R_total=R+R_memory; the R_memory operational contract is unresolved.
+- IZO-Φ v6.0 Part V/§7.7 states dΩ²/dt=Φ·Ω·R, distinct from the detailed Ω² PDF's dΩ²/dt=Φ·Ω−λ·Ω². This prompt-vs-layer-source discrepancy is preserved.
+- Updated ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md and SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md. No extra basis was added to the clean-room v0.3.7 profile.
+- Refreshed recovery ZIP SHA-256: 6a61859f47efeb55aec1016e601d3c04c1865c4a8730bec7e47018dd45caf2ba.
