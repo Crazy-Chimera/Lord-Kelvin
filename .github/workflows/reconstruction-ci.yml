@@ -104,6 +104,8 @@ jobs:
         run: python -m the_i.source_document_manifest --json
       - name: Execute profile source claim audit validator
         run: python -m the_i.profile_source_claim_audit_validator
+      - name: Execute Substrate ontology audit validator
+        run: python -m the_i.substrate_ontology_audit_validator
       - name: Execute source byte integrity audit (bytes unavailable in CI remain UNKNOWN)
         run: python -m the_i.source_byte_integrity_audit --json
       - name: Execute cross-corpus formula concordance validator
