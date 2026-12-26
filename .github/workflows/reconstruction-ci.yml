@@ -60,6 +60,8 @@ jobs:
         run: python -m the_i.candidate_source_tuple_delta_audit --summary
       - name: Execute candidate mechanical review queue
         run: python -m the_i.candidate_review_queue --summary
+      - name: Execute registry import and assembly audit
+        run: python -m the_i.registry_import_assembly_audit --summary
       - name: Execute RHO module collection membership audit
         run: python -m the_i.rho_module_collection_audit --summary
       - name: Execute 490-row formula registry batch audit
