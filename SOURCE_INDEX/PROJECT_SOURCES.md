@@ -738,3 +738,14 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 
 #### v0.3.69 CI #607
 - CI #607 (`51932250473`) passed on exact main HEAD `7b72739395e600c8ac438ee6e9c22e7c0b51ce77`: compileall and 318 tests passed. CI did not have access to the uploaded PDF bytes.
+
+
+### v0.3.70 — Primary-layer PDF locator concordance
+- `reconstruction/the_i/primary_layer_pdf_locator_concordance.py` — checks required literal tokens on 31 selected physical-page groups across the eleven primary layer PDFs.
+- `reconstruction/tests/test_primary_layer_pdf_locator_concordance.py` — synthetic match, missing-token and missing-file tests; included in unittest discovery.
+- `reconstruction/reports/PRIMARY_LAYER_PDF_LOCATOR_CONCORDANCE_v0.3.70.md` — observed live-PDF result 31/31 token groups across 11/11 PDFs. This is not a full 490-row verbatim concordance.
+
+### v0.3.71 — Layer/profile source reconciliation
+- `reconstruction/the_i/layer_profile_source_reconciliation_v0.3.71.json` — canonical 11-layer crosswalk, profile record classes, source authority distinctions and findings PF-01–PF-10.
+- `reconstruction/reports/LAYER_PROFILE_SOURCE_RECONCILIATION_v0.3.71.md` — review of all five available `Připojení k repozitáři` snapshots, curated backup, primary PDFs, profile manifest and parameter registry.
+- Corrects interpretive boundaries: 11 layers are not 11 executable profiles; `Phi.pdf` is supplemental; Latin P on Rho PDF is not Greek Ρ or PRIME phase P; THE I's external R and independent Θ/Ρ/Σ bases are not interchangeable with layer-local R or PRIME target R.
