@@ -528,3 +528,8 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/the_i/source_byte_integrity_audit.py` and tests — compares available PDF bytes to the source manifest SHA-256; missing bytes remain UNKNOWN.
 - `reconstruction/reports/FORMULA_COLLISION_REVIEW_v0.3.56.md` and `SOURCE_BYTE_INTEGRITY_AUDIT_v0.3.56.md` — results and limitations.
 - CI executes both validators; the source-byte check has no PDF files in the runner and therefore reports unavailable/UNKNOWN.
+
+
+### v0.3.56 verified CI result
+- CI #320 (`51924267046`): 210 tests passed; collision review 0 errors / 24 UNKNOWN; source-byte verifier 0 matches, 14 unavailable/UNKNOWN, 0 mismatches.
+- Collision scopes: 17 within-layer, 6 cross-layer, 1 cross-corpus.
