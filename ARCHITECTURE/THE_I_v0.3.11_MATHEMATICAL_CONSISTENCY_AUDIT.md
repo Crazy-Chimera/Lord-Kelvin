@@ -69,7 +69,7 @@ The source gives:
 Ω²(x,t) = ∫₀ᵗ Φ(x,τ) · Ω(x,τ) dτ
 ```
 
-and later describes a memory-decay term involving λ·Ω². The opening integral by itself is a cumulative integral without decay. A single implementation cannot assume both a pure cumulative integral and a decay differential equation are identical without a stated relationship and initial condition.
+and Chapter 12.3.3 plus Appendix B explicitly provide the evolution equation dΩ²/dt = Φ·Ω − λ·Ω². The source therefore contains both an accumulation definition and a writing/decay ODE. They are not identical under ordinary differentiation: differentiating the plain integral yields dΩ²/dt = Φ·Ω, while the ODE adds −λ·Ω². The source does not state whether the integral is a no-decay special case, whether a decay kernel/initial condition is implicit, or whether the two expressions apply in distinct regimes. Preserve both equations and require source clarification; do not invent a reconciliation.
 
 If Φ is dimensionless and Ω has T⁻² under M-02, the integral has T⁻¹ units. This conditional result must be reconciled with uses of Ω² in other layer formulas.
 
