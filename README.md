@@ -397,3 +397,9 @@ Latest exact-HEAD CI #441 (51926193663) passed with 258 tests and all configured
 - Compares eight literal tuple fields across all 11 candidate pairs, preserving both values and exact difference flags.
 - Source-field differences are not semantic judgments. All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED; registry remains 490.
 - CI executes the delta validator.
+
+
+### v0.3.65 verified CI
+- CI #535 (`51927815387`) passed with 295 tests; source tuple delta validator 0 errors / 11 UNKNOWN.
+- Field differences across 11 pairs: local key 11, family 6, section 10, namespace 5, source note 11; layer key, literal expression and PDF page 0.
+- Pairwise difference distribution: 1 pair with 2 differing fields, 2 with 3, 5 with 4, 3 with 5. No semantic or migration decisions were made.
