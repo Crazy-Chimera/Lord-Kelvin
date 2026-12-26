@@ -214,3 +214,9 @@ The original THE_I_v0.3.7_bundle.zip is still not recovered. The package under r
 - CI #293 (`51923943650`) passed with 201 tests and all validators.
 - Formula fingerprint index: 494 formulas (490 primary + 4 supplemental), 469 unique normalized strings, 24 literal collision groups / 49 records, including 1 cross-corpus collision. Semantic identity remains UNKNOWN.
 - 490-row batch audit: 20 chunks of 25; paused at 175, resumed to 490; output and checkpoint hashes matched the single-pass run.
+
+
+### v0.3.56 source integrity and collision review
+- Added a structured review of 24 literal collision groups (49 formula records), with scope labels and no-merge/UNKNOWN safeguards.
+- Added an opt-in source-byte verifier: local mounted PDFs matched the 14 manifest SHA-256 values; missing bytes in CI remain UNKNOWN, not a match.
+- CI now runs the collision review validator and the source-byte verifier (which reports unavailable bytes without failing structural CI).
