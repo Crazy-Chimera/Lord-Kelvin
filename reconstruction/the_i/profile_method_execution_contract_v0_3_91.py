@@ -21,6 +21,7 @@ REQUIRED = {
     "constraints", "authorization", "implementation", "execution",
     "expected_output_schema_ref", "invariant_checks", "independent_validation",
     "failure_and_rollback", "fallback", "original_R", "recursion_depth_mode",
+    "recursion_depth_mode_basis",
 }
 
 def _nonempty_string(value: Any) -> bool:
@@ -87,6 +88,8 @@ def validate_execution_contract(record: Any) -> dict[str, Any]:
         if not _nonempty_string(execution.get("evidence_ref")):
             errors.append("EXECUTION_OUTCOME_REQUIRES_EVIDENCE")
     if execution.get("attempt_status") == "ATTEMPTED":
+        if record.get("fit_decision") != "ANALYTICALLY_ELIGIBLE":
+            errors.append("ATTEMPT_REQUIRES_ANALYTICAL_ELIGIBILITY")
         if auth.get("status") != "AUTHORIZED":
             errors.append("ATTEMPT_REQUIRES_EXPLICIT_AUTHORIZATION")
         if impl.get("status") != "VERIFIED":
