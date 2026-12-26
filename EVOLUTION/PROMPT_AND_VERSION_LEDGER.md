@@ -990,3 +990,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 #### v0.3.67 — reference impact baseline refresh
 - Repository-wide candidate formula-ID literal matches now total 197: SOURCE_DEFINITION 69, AUDIT_ARTIFACT 108, TEST_FIXTURE 20. The previous 189 total (69 source + 120 non-source) was stale because new audit artifacts introduced eight more textual references; no executable/runtime dependency is inferred.
 - Updated the pair-reference matrix test baseline to 197 total / 69 source-definition / 128 non-source. CI #586 (`51930422573`) passed on code commit `b19834e963182c13a0cca1296eaa8402fb92dba8`: compileall and 308 tests passed; all configured validators passed.
+
+
+### v0.3.68 — Row-level registry provenance manifest (2026-12-26)
+- Added a complete 490-record row-level trace from each of the 14 literal tuple collections through AST source line and collection index to the runtime `SourceEquation` fields.
+- Manifest records retain registry offset, formula ID, module path, source tuple hash, layer/family/expression, PDF filename/page/section, namespace and source note.
+- Validator checks complete ordered reconstruction, 490 unique IDs, contiguous offsets, source locators and exact runtime field correspondence. Semantic/mathematical validity remains NOT_ASSESSED.
+- No source equation, formula ID, registry record or runtime behavior is modified. CI integration added; exact latest run must be checked before claiming validation.
