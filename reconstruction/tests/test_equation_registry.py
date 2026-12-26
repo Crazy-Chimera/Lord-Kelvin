@@ -22,8 +22,8 @@ class SourceEquationRegistryTests(unittest.TestCase):
                 self.assertTrue(equation.expression)
                 self.assertEqual(equation.transcription_status, "PDF_TEXT_VERBATIM")
 
-    def test_catalogue_contains_211_equation_records(self):
-        self.assertEqual(len(EQUATIONS), 211)
+    def test_catalogue_contains_237_equation_records(self):
+        self.assertEqual(len(EQUATIONS), 237)
 
 
     def test_omega2_appendix_b_missing_items_are_now_catalogued(self):
@@ -189,4 +189,51 @@ class SourceEquationRegistryTests(unittest.TestCase):
         self.assertIn("− λ·Ω²", general.expression)
         self.assertIn("Φ_life · Ω_life", life.expression)
         self.assertNotEqual(general.expression, life.expression)
+
+
+
+    def test_phi_omega2_in_body_equations_have_source_locators(self):
+        expected = {
+            "PHI_OMEGA2.GRAVITY_CURVATURE": (15, "§4.1.1"),
+            "PHI_OMEGA2.BLACK_HOLE_INFORMATION": (16, "§4.2.2"),
+            "PHI_OMEGA2.SELF_AWARENESS_THRESHOLD": (21, "§5.3.2"),
+            "PHI_OMEGA2.FIELD_EQUATION": (22, "§6.1.1"),
+            "PHI_OMEGA2.RESONANCE_SOURCE_TENSOR": (22, "§6.1.2"),
+            "PHI_OMEGA2.CONSCIOUSNESS_COUPLING": (22, "§6.1.3"),
+            "PHI_OMEGA2.ENTROPY_RESONANCE": (25, "§7.1.2"),
+            "PHI_OMEGA2.INFORMATION_GROWTH": (26, "§7.1.3"),
+            "PHI_OMEGA2.MEMORY_RESONANCE_INTEGRAL": (27, "§7.2.1"),
+            "PHI_OMEGA2.MEMORY_RESONANCE_FEEDBACK": (27, "§7.2.3"),
+            "PHI_OMEGA2.CONSCIOUS_INFORMATION": (27, "§7.3.1"),
+            "PHI_OMEGA2.CONSCIOUSNESS_GROWTH": (28, "§7.3.2"),
+            "PHI_OMEGA2.CONSCIOUSNESS_THRESHOLD": (28, "§7.3.3"),
+            "PHI_OMEGA2.RESONANCE_SINGULARITY": (29, "§8.1.2"),
+            "PHI_OMEGA2.RESONANCE_CYCLE": (31, "§8.3.1"),
+            "PHI_OMEGA2.LIFE_RESONANCE_GROWTH": (32, "§9.1.3"),
+            "PHI_OMEGA2.CULTURE_RESONANCE": (34, "§9.3.1"),
+            "PHI_OMEGA2.RESONANCE_AMPLIFICATION": (35, "§10.1.1"),
+            "PHI_OMEGA2.RESONANCE_INFORMATION": (38, "§11.1.1"),
+            "PHI_OMEGA2.BELL_TEST_PREDICTION": (47, "§14.1.1"),
+            "PHI_OMEGA2.GRAVITY_VARIATION_PREDICTION": (48, "§14.2.1"),
+            "PHI_OMEGA2.GRAVITY_WAVE_SIGNATURE": (49, "§14.2.2"),
+            "PHI_OMEGA2.LENSING_PREDICTION": (49, "§14.2.3"),
+            "PHI_OMEGA2.MEDITATION_RESONANCE": (50, "§14.3.1"),
+            "PHI_OMEGA2.HEALING_RESONANCE": (50, "§14.3.2"),
+            "PHI_OMEGA2.CREATIVITY_RESONANCE": (50, "§14.3.3"),
+        }
+        for equation_id, (page, section) in expected.items():
+            with self.subTest(equation=equation_id):
+                equation = EQUATIONS_BY_ID[equation_id]
+                self.assertEqual(equation.layer_id, "PHI_OMEGA2")
+                self.assertEqual(equation.pdf_page, page)
+                self.assertEqual(equation.source_section, section)
+                self.assertTrue(equation.expression)
+                self.assertTrue(equation.namespace)
+
+    def test_phi_omega2_distinguishes_multiple_consciousness_definitions(self):
+        field_definition = EQUATIONS_BY_ID["PHI_OMEGA2.CONSCIOUSNESS"]
+        information_definition = EQUATIONS_BY_ID["PHI_OMEGA2.CONSCIOUS_INFORMATION"]
+        self.assertIn("ΦΩ²", field_definition.expression)
+        self.assertIn("I · R", information_definition.expression)
+        self.assertNotEqual(field_definition.expression, information_definition.expression)
 
