@@ -219,6 +219,8 @@ The same glyph is used for different concepts in different documents. The implem
 | (K) | Global elegance discussion | Consistency/coherence | `global_consistency` |
 | (K_i) | THE I per-layer cost objective | Proposed per-layer consistency input | `the_i_consistency.<layer>` |
 
+**Additional glyph collision:** The leading `Σ` in the Ρ evolution expression is used as a summation operator. It must not be confused with the essence field Σ; use a distinct software identifier such as `sum_operator` for the former and `SIGMA` for the latter.
+
 **Hard rule:** No mapping from a layer-local (C_X) consciousness construct to THE I cost (C_i) is permitted without an explicit source passage or a separately approved PROPOSAL. Likewise, a resonance or relational (R(cdot)) must never be substituted for depth (R).
 
 ## 5. Conceptual status versus measurement status
