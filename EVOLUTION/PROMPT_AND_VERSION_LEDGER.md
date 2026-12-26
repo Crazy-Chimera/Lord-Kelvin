@@ -580,3 +580,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Multiple literal RHS forms are inventoried without declaring contradiction, equivalence, or regime compatibility. Semantic relationship remains UNKNOWN; consistency remains NOT_ASSESSED.
 - CI workflow updated to execute the new validator. Latest exact-commit CI is pending verification.
 - No source equation, formula transcription, objective, runtime behavior, dimensional claim or empirical claim was changed or validated.
+
+
+### v0.3.45 — Parameter provenance and formula-binding audit (2026-12-26)
+- Added `reconstruction/the_i/parameter_provenance_audit.py`, `reconstruction/tests/test_parameter_provenance_audit.py` and `reconstruction/reports/PARAMETER_PROVENANCE_AUDIT_v0.3.45.md`.
+- Audits all 19 parameter registry records against the 490 literal equation records by exact formula ID, preserving unresolved bindings rather than using fuzzy matching.
+- Separates source authority/locator quality, SOURCE_VALUE/TARGET/UNKNOWN classes, literal glyph matches, declared dependencies, missing contract fields and conversion approval.
+- No mathematical derivation, unit compatibility, parameter identity, cross-profile conversion or empirical validity is inferred. CI updated to run the new validator; latest HEAD CI must be checked before claiming success.
