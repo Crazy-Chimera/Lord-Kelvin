@@ -514,3 +514,10 @@ These findings do not alter THE I v0.3.7's reported contract: Θ/Ρ/Σ remain se
 - `reconstruction/tests/test_formula_fingerprint_index.py` — corpus coverage, cross-corpus collision, pause/resume determinism and anti-identity tests.
 - `reconstruction/reports/FORMULA_FINGERPRINT_INDEX_v0.3.55.md` — results: 494 indexed, 469 unique fingerprints, 24 collision groups (49 records), 23 primary-only and one cross-corpus.
 - CI #293 (`51923943650`) passed with 201 tests and 0 fingerprint-validator errors.
+
+
+## v0.3.56 — Exact literal collision review
+- `reconstruction/the_i/formula_collision_review.py` — classifies fingerprint collision groups by corpus/layer scope, verifies source members and blocks merge/semantic-equivalence claims.
+- `reconstruction/tests/test_formula_collision_review.py` — group coverage, cross-corpus preservation and anti-merge regression tests.
+- `reconstruction/reports/FORMULA_COLLISION_REVIEW_v0.3.56.md` — scope and interpretation limits.
+- `.github/workflows/reconstruction-ci.yml` — executes the collision-review validator.
