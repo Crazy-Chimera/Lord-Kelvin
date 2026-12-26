@@ -796,3 +796,9 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - `reconstruction/tests/test_depth_basis_profile_scope_reconciliation.py` — regression tests, including exact source-registry formula concordance, historical evidence-discipline rules and protection against retroactive v0.3.7 scope expansion.
 - `reconstruction/reports/DEPTH_BASIS_PROFILE_SCOPE_RECONCILIATION_v0.3.77.md` — reconciles chat snapshot, depth coverage matrix and full source depth map.
 - `BACKUPS/2026-12-26/CHAT_CONTEXT_AND_STATE_UPDATE_2026-12-26.md` — append-only v0.3.77 correction to earlier historical eight/five depth counts.
+
+
+### v0.3.78 — Profile manifest and canonical taxonomy concordance
+- `reconstruction/the_i/profile_manifest_taxonomy_concordance_validator.py` — checks manifest/taxonomy IDs, object classes, alias, milestone and layer catalogue boundaries.
+- `reconstruction/tests/test_profile_manifest_taxonomy_concordance.py` — regression tests for class, alias and eleven-layer membership drift.
+- `reconstruction/reports/PROFILE_MANIFEST_TAXONOMY_CONCORDANCE_v0.3.78.md` — object-class reconciliation and scope limitations.
