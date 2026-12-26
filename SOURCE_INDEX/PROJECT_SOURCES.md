@@ -710,3 +710,8 @@ Latest exact-HEAD CI #441 (51926193663): 258 tests passed; all configured workfl
 - Runtime registry and ID index both contain 490 entries; 0 duplicate qualified-ID groups and 0 exact tuple duplicate groups.
 - 11 repeated layer/expression/page signatures: 10 Ρ Appendix B pairs (`EXTENDED_ROWS` / `RHO_SOURCE_ROWS`) and one ΦΩ² depth-ratio pair (`_ROWS` / `PHI_OMEGA2_SOURCE_ROWS`). Only the ΦΩ² pair also matches the section label.
 - CI #581 passed: 308 tests, compileall, 0 validator errors / 11 UNKNOWN.
+
+
+#### v0.3.67 reference impact baseline refresh
+- Candidate formula-ID literal references: 197 total = 69 source-definition + 108 audit-artifact + 20 test-fixture occurrences. The eight-occurrence increase over the old 189 baseline comes from newly added repository audit artifacts; no runtime binding changed.
+- Test baseline refreshed to 197 / 69 / 128. CI #586 passed on code HEAD `b19834e963182c13a0cca1296eaa8402fb92dba8`: 308 tests, compileall and all configured validators passed.
