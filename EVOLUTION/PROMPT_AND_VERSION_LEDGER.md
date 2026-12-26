@@ -823,3 +823,10 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - CI #371 (`51925168860`) passed: 235 tests, compileall and all configured validators.
 - Pairwise matrix: 26 pairs, 0 errors, 26 semantic UNKNOWN. Patterns: 1 cross-corpus, 7 cross-layer, 7 same-document/different-page, 10 same-page/different-section, 1 same-source-context.
 - Differing metadata dimensions across pairs: corpus 1, layer 8, family 12, namespace 15, source document 8, physical page list 14, source section 21. No semantic difference is inferred.
+
+
+### v0.3.59 — Registry source-module overlap audit (2026-12-26)
+- Added source-module provenance for all 11 same-page duplicate candidates (22 formula IDs): ten RHO pairs from EXTENDED_ROWS + RHO_SOURCE_ROWS and one ΦΩ² depth pair from base _ROWS + PHI_OMEGA2_SOURCE_ROWS.
+- Confirmed the RHO source module docstring says Appendix B duplicates are intentionally excluded, while ten matching Appendix B records are present in that module and also in EXTENDED_ROWS.
+- Proposed review of duplicate rows, but no equation or registry record was deleted or merged. Hypothetical 490→479 is only a projection if one row per cluster were later removed.
+- Validator checks source module text, collection symbols, exact formula IDs, family, namespace, source section, PDF page and v0.3.58 occurrence evidence. CI updated to run it.
