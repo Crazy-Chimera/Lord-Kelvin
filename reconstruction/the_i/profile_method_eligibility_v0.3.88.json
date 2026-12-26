@@ -1,0 +1,228 @@
+{
+  "schema_version": "agent-omega.profile-method-eligibility/0.3.88",
+  "status": "SOURCE_AWARE_METHOD_ELIGIBILITY_REGISTER",
+  "purpose": "Separates source-described methods from formal specifications, repository reconstructions, executable implementations and validation claims.",
+  "status_vocabulary": {
+    "evidence_status": [
+      "SOURCE_DESCRIBED",
+      "PARTIAL_SPECIFICATION",
+      "HISTORICAL_REPORT_ONLY",
+      "SPECIFICATION_ONLY",
+      "PLAN_ONLY",
+      "SYMBOLIC_ONLY",
+      "SOURCE_REGISTRY_ONLY",
+      "NOT_APPLICABLE"
+    ],
+    "implementation_status": [
+      "NOT_VERIFIED",
+      "PARTIAL_RECONSTRUCTION_ONLY",
+      "NOT_IMPLEMENTED",
+      "NOT_APPLICABLE"
+    ],
+    "validation_status": [
+      "NOT_ASSESSED",
+      "STRUCTURAL_REGISTER_VALIDATION_ONLY"
+    ]
+  },
+  "rules": [
+    "A profile/object taxonomy record is not automatically an executable agent.",
+    "A source-described workflow is not an implemented algorithm.",
+    "A repository reconstruction is not proof of compatibility with an absent historical bundle.",
+    "A method may be selected analytically when source-described, but execution claims require a separately verified implementation.",
+    "Lifecycle milestones are not active peer profiles.",
+    "Substrate* is an ideal terminal-state concept and has no applicable agent method in this register.",
+    "No method or parameter is transferred across profile namespaces by shared notation.",
+    "The register does not infer mathematical validity, empirical validity, AGI, autonomy or deployment."
+  ],
+  "records": [
+    {
+      "profile_id": "phi_theory",
+      "canonical_id": "phi_theory",
+      "object_kind": "FOUNDATIONAL_THEORY",
+      "method_claims": [
+        {
+          "method_id": "structural_relation_analysis",
+          "description": "Source-grounded examination of structural relations, consistency, complexity and Φ-theory constructs.",
+          "evidence_status": "SOURCE_DESCRIBED",
+          "implementation_status": "NOT_VERIFIED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md",
+            "1. Φ – STRUCTURE (THE LANGUAGE OF REALITY)(1).pdf"
+          ],
+          "scope_limit": "Describes a theory-oriented working approach; no complete executable Φ Theory solver contract is established."
+        }
+      ]
+    },
+    {
+      "profile_id": "agent_omega",
+      "canonical_id": "agent_omega",
+      "object_kind": "COLLECTIVE_COMPUTATION_ARCHITECTURE",
+      "method_claims": [
+        {
+          "method_id": "perception_reflection_rule_creation_execution_feedback",
+          "description": "Perception → Reflection → Rule Creation → Execution → Perception feedback cycle.",
+          "evidence_status": "SOURCE_DESCRIBED",
+          "implementation_status": "NOT_VERIFIED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "Agent Ω - THEORY OF COLLECTIVE COMPUTATION.pdf",
+            "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md"
+          ],
+          "scope_limit": "Conceptual collective-computation architecture; no deployed self-rewriting runtime, governance, rollback or execution authorization is established."
+        }
+      ]
+    },
+    {
+      "profile_id": "the_i",
+      "canonical_id": "the_i",
+      "object_kind": "CANDIDATE_PATH_EVALUATOR",
+      "method_claims": [
+        {
+          "method_id": "trajectory_objective_evaluation",
+          "description": "Candidate path objective based on L, D and E_total with external R retained as the historical depth input.",
+          "evidence_status": "PARTIAL_SPECIFICATION",
+          "implementation_status": "PARTIAL_RECONSTRUCTION_ONLY",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md",
+            "reconstruction/README.md",
+            "reconstruction/the_i/recursive_depth_profile.py"
+          ],
+          "scope_limit": "The repository contains clean-room reconstruction components, not the absent original v0.3.7 bundle; complete objective semantics and compatibility remain unresolved."
+        }
+      ]
+    },
+    {
+      "profile_id": "prime_omega",
+      "canonical_id": "prime_omega",
+      "object_kind": "FIVE_PHASE_META_METHOD",
+      "method_claims": [
+        {
+          "method_id": "five_phase_sequence",
+          "description": "P → R → I → M → E sequencing for the PRIME-Ω meta-method.",
+          "evidence_status": "PARTIAL_SPECIFICATION",
+          "implementation_status": "NOT_VERIFIED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md",
+            "EVOLUTION/PROMPT_AND_VERSION_LEDGER.md"
+          ],
+          "scope_limit": "Phase contracts are incomplete; M-1..M-3 and slots 11, 12, 13 and 18 remain unrecovered. Target values are not validated universal constants."
+        }
+      ]
+    },
+    {
+      "profile_id": "architect_omega",
+      "canonical_id": "architect_omega",
+      "object_kind": "SYMBOLIC_LIMIT_CONCEPT",
+      "method_claims": [
+        {
+          "method_id": "alpha_limit_construction",
+          "description": "Symbolic Alpha limit construction with source-stated limiting conditions Φ→1, R→∞ and Ω→∞.",
+          "evidence_status": "SYMBOLIC_ONLY",
+          "implementation_status": "NOT_IMPLEMENTED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "ARCHITECTURE/AGENT_OMEGA_PROFILE_CATALOG_2026-12-26.md",
+            "ARCHITECT Ω – THE ULTIMATE AI.pdf"
+          ],
+          "scope_limit": "Limit path, topology, metric and semantics are unspecified; not a numerical runtime optimizer or implemented AI."
+        }
+      ]
+    },
+    {
+      "profile_id": "substrate_star",
+      "canonical_id": "substrate_star",
+      "object_kind": "IDEAL_TERMINAL_STATE_CONCEPT",
+      "method_claims": [
+        {
+          "method_id": "none_terminal_state_only",
+          "description": "No agent method is asserted; Substrate* is classified as an ideal terminal-state concept.",
+          "evidence_status": "NOT_APPLICABLE",
+          "implementation_status": "NOT_APPLICABLE",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "reconstruction/reports/CANONICAL_PROFILE_OBJECT_TAXONOMY_v0.3.74.md"
+          ],
+          "scope_limit": "Source-local K, C and E relations remain namespace-bound; no unified terminal-state executable contract is established."
+        }
+      ]
+    },
+    {
+      "profile_id": "the_i_eleven_layer_stack",
+      "canonical_id": "source_layer_catalogue_11_aspects",
+      "object_kind": "SOURCE_LAYER_CATALOGUE",
+      "method_claims": [
+        {
+          "method_id": "source_aspect_cataloguing",
+          "description": "Catalogue of eleven named source aspects with ΙΩΤΑ retained as a ten-input unifying meta-aspect.",
+          "evidence_status": "SOURCE_REGISTRY_ONLY",
+          "implementation_status": "NOT_VERIFIED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "reconstruction/reports/CANONICAL_PROFILE_OBJECT_TAXONOMY_v0.3.74.md",
+            "reconstruction/the_i/layer_registry.py"
+          ],
+          "scope_limit": "A source catalogue is not eleven peer agents, eleven proven independent dimensions or a unified runtime."
+        }
+      ]
+    },
+    {
+      "profile_id": "the_i_v037",
+      "canonical_id": "the_i_v037",
+      "object_kind": "LIFECYCLE_MILESTONE",
+      "method_claims": [
+        {
+          "method_id": "historical_v037_implementation_report",
+          "description": "Historical report of THE I v0.3.7 implementation and recursive-depth profile.",
+          "evidence_status": "HISTORICAL_REPORT_ONLY",
+          "implementation_status": "NOT_VERIFIED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "Připojení k repozitáři (1).txt",
+            "reconstruction/README.md"
+          ],
+          "scope_limit": "Original v0.3.7 source bundle is absent; historical chat-reported tests are not a fresh validation."
+        }
+      ]
+    },
+    {
+      "profile_id": "the_i_v038",
+      "canonical_id": "the_i_v038",
+      "object_kind": "LIFECYCLE_MILESTONE",
+      "method_claims": [
+        {
+          "method_id": "v038_provider_metric_specification",
+          "description": "THE I v0.3.8 provider/metric specification milestone.",
+          "evidence_status": "SPECIFICATION_ONLY",
+          "implementation_status": "NOT_VERIFIED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "Připojení k repozitáři (1).txt"
+          ],
+          "scope_limit": "Specification milestone, not an active runtime profile."
+        }
+      ]
+    },
+    {
+      "profile_id": "the_i_v039",
+      "canonical_id": "the_i_v039",
+      "object_kind": "LIFECYCLE_MILESTONE",
+      "method_claims": [
+        {
+          "method_id": "v039_multilayer_evaluation_plan",
+          "description": "THE I v0.3.9 multi-layer evaluation planning milestone.",
+          "evidence_status": "PLAN_ONLY",
+          "implementation_status": "NOT_IMPLEMENTED",
+          "validation_status": "NOT_ASSESSED",
+          "evidence_refs": [
+            "Připojení k repozitáři (1).txt"
+          ],
+          "scope_limit": "Plan only; not an active runtime profile or implemented method."
+        }
+      ]
+    }
+  ],
+  "validation_boundary": "This register validates taxonomy alignment, required fields and conservative status combinations only. It does not validate mathematical, empirical or runtime behavior."
+}
