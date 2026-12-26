@@ -93,4 +93,9 @@ This backup is an append-only continuation and does not replace the earlier snap
 - Ω² also defines R_total=R+R_memory; the R_memory operational contract is unresolved.
 - IZO-Φ v6.0 Part V/§7.7 states dΩ²/dt=Φ·Ω·R, distinct from the detailed Ω² PDF's dΩ²/dt=Φ·Ω−λ·Ω². This prompt-vs-layer-source discrepancy is preserved.
 - Updated ARCHITECTURE/RECURSIVE_DEPTH_CROSS_LAYER_SOURCE_REGISTER_2026-12-26.md and SOURCE_RECOVERY/DEPTH_BASIS_COVERAGE_MATRIX.md. No extra basis was added to the clean-room v0.3.7 profile.
-- Refreshed recovery ZIP SHA-256: 6a61859f47efeb55aec1016e601d3c04c1865c4a8730bec7e47018dd45caf2ba.
+- Refreshed recovery ZIP SHA-256: 38725b0e649e15ae6e7f84e8b449d31c288466927ec224141b006982a338643e.
+
+
+## Final package integrity update — 2026-12-26
+- The local recovery ZIP now also includes CROSS_LAYER_RECURSIVE_DEPTH_REGISTER.md with Ω dynamic R, eight field-specific log-ratio definitions, Ρ/Σ growth ODEs, Ω² accumulation/decay, and IZO-Φ v6.0's separate Ω² growth formula.
+- Final archive SHA-256: 38725b0e649e15ae6e7f84e8b449d31c288466927ec224141b006982a338643e. All file checksums and ZIP integrity checks passed; 14 synthetic tests and compileall passed.
