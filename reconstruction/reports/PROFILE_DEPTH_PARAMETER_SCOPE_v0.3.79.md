@@ -65,3 +65,11 @@ No numerical values, calibration, dimensional contracts, conversions, objective 
 ## 6. CI result
 
 The integrated CI run #717 (run ID 51940547037) passed on commit c25f0de192016a0704b8aed5ff8ab669efd9ed7b. Python 3.11 compilation succeeded and 351 standard-library tests passed. The new depth-parameter scope validator and the existing parameter provenance, formula-binding, source-evidence crosswalk and semantic-discrepancy validators all executed successfully. Earlier intermediate CI runs failed while the 19-record assumptions in downstream audit fixtures were being updated; the final integrated run includes the synchronized 25-record fixtures and passed.
+
+## 7. Source evidence and formula-alias reconciliation
+
+The six additional source formulas were cross-checked against the mounted PDFs and the equation registry. Their PDF and extracted-page SHA-256 fingerprints were recorded, and six direct primary-PDF evidence rows were added. The evidence locator now contains 33 records (28 primary-PDF records and 5 non-PDF historical/audit records); the six new page excerpts are separately traceable to their source documents and physical pages.
+
+The generic parameter formula ID LAYER_DEPTH.LOG_RATIO is not silently rewritten. Six source-specific equation IDs (OMEGA2.R_DEPTH, PHI_OMEGA2.R_DEPTH, GAMMA.R_DEPTH, PI.R_DEPTH, PSI.R_DEPTH, IOTA.R_DEPTH) are recorded as candidate aliases requiring review, not approved bindings. The formula-binding proposal now has 14 candidate aliases and 11 unresolved records. The source-page corroboration inventory covers 12 source excerpts and 14 parameter keys; semantic identity and conversions remain unresolved.
+
+CI run #738 (run ID 51941423841) passed on commit b026f9d11172d1d1e521d9ef0a86f5b97b3d6df6: Python 3.11 compilation and 353 tests passed, with all workflow validators successful.
