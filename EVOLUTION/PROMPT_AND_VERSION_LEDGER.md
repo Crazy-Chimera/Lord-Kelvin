@@ -932,3 +932,9 @@ Recover THE_I_v0.3.7_bundle.zip or original source tree before implementing v0.3
 - Field differences are source-record distinctions only; no semantic equivalence, canonical ID, alias, merge, deletion or migration is inferred.
 - All pairs remain UNREVIEWED / semantic UNKNOWN / canonical UNKNOWN / migration NOT_AUTHORIZED. The primary registry remains 490.
 - CI executes the delta validator; exact latest run must be checked before claiming validation.
+
+
+#### v0.3.65 observed tuple deltas
+- 11 pairs / 22 rows: differing fields across pairs — layer key 0, local key 11, formula family 6, literal expression 0, PDF page 0, source section 10, namespace 5, source note 11.
+- Pairwise number of differing fields: 2 fields (1 pair), 3 (2 pairs), 4 (5 pairs), 5 (3 pairs). All pairs differ in local key and source note; expression and page match.
+- These findings preserve source-row distinctions and do not resolve semantic equivalence, canonical IDs or migration.
